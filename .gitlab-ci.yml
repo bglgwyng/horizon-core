@@ -1,6 +1,7 @@
 stages:
 - generate
-- check
+- ghc
+- packages
 
 generate-flake-ci:
   stage: generate
@@ -9,8 +10,12 @@ generate-flake-ci:
     paths:
       - flake-ci.yml
 
+ghc:
+  stage: ghc
+  script: nix build -L .#ghc
+
 flake-ci:
-  stage: check
+  stage: packages
   trigger:
     include:
       - artifact: flake-ci.yml
