@@ -412,5 +412,5 @@ let packages =
 in  H.HorizonExport.MakePackageSet
       { packagesDir = "pkgs"
       , packageSetFile = "initial-packages.nix"
-      , packageSet = { compiler = "ghc-9.4.2", packages = toMap packages }
+      , packageSet = { compiler = "UNUSED_FIELD", packages = toMap packages }
       }
