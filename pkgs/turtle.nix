@@ -8,6 +8,7 @@
 , directory
 , doctest
 , exceptions
+, fetchgit
 , filepath
 , foldl
 , hostname
@@ -31,9 +32,12 @@
 mkDerivation {
   pname = "turtle";
   version = "1.6.1";
-  sha256 = "2795445c93a4b646dd02b68ebf4006f8ec3588c85ccfe9d47810597e638e3b9c";
-  revision = "1";
-  editedCabalFile = "1x4hk9kk8ra855jkzs7dc9691pk14xydixswbx2srs3r9rc6dpjb";
+  src = fetchgit {
+    url = "https://github.com/locallycompact/turtle";
+    sha256 = "11fndkkfhizqajm3nl0h5wl55rhvxk4kvdwnmxbp01i69sns2aka";
+    rev = "9d3e12d1d235c05bc262ace0f9e68c45f5c0ab13";
+    fetchSubmodules = true;
+  };
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
