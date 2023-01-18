@@ -1,6 +1,8 @@
 { mkDerivation
 , base
+, criterion-measurement
 , deepseq
+, fetchgit
 , ghc
 , lib
 , mtl
@@ -10,15 +12,19 @@
 }:
 mkDerivation {
   pname = "weigh";
-  version = "0.0.16";
-  sha256 = "a92a19209b6e8999be21fed8c6ddad8cddf5b98352341b58d2c3e3ef4e96eb8e";
-  revision = "1";
-  editedCabalFile = "0y71p1fg2q9ig955b21fhfaipdamdrlzfl302prqz8g0sfcxvmfg";
+  version = "0.0.17";
+  src = fetchgit {
+    url = "https://github.com/locallycompact/weigh";
+    sha256 = "1ljv0437q13z1mwg5kp7srw6xwgfy0ljxrrk5pgq3jwzw8k8r512";
+    rev = "601a661542ae0846506642d0a10080e7b28f0c4a";
+    fetchSubmodules = true;
+  };
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     base
+    criterion-measurement
     deepseq
     ghc
     mtl
