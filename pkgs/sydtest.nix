@@ -1,5 +1,4 @@
 { mkDerivation
-, Diff
 , MonadRandom
 , QuickCheck
 , async
@@ -10,6 +9,7 @@
 , containers
 , dlist
 , envparse
+, fetchgit
 , filepath
 , lib
 , mtl
@@ -23,15 +23,21 @@
 , safe
 , safe-coloured-text
 , safe-coloured-text-terminfo
-, split
 , stm
 , sydtest-discover
 , text
+, vector
 }:
 mkDerivation {
   pname = "sydtest";
-  version = "0.13.0.0";
-  sha256 = "856583d832d8b9e52a4d0ba6290b70e984ad1663cb300464961800ea8c2f4a57";
+  version = "0.13.0.1";
+  src = fetchgit {
+    url = "https://github.com/locallycompact/sydtest";
+    sha256 = "0ab1v9lqaq42ajndsddcaqbjv9467iaidp1vwmyb65ic0g0wl4nz";
+    rev = "01c7d35b822c66a68e4d2ba5594858afbcc1cbf0";
+    fetchSubmodules = true;
+  };
+  postUnpack = "sourceRoot+=/sydtest/; echo source root reset to $sourceRoot";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -42,7 +48,6 @@ mkDerivation {
     base
     bytestring
     containers
-    Diff
     dlist
     envparse
     filepath
@@ -59,9 +64,9 @@ mkDerivation {
     safe
     safe-coloured-text
     safe-coloured-text-terminfo
-    split
     stm
     text
+    vector
   ];
   testHaskellDepends = [
     base
@@ -73,6 +78,7 @@ mkDerivation {
     safe-coloured-text
     stm
     text
+    vector
   ];
   testToolDepends = [ sydtest-discover ];
   enableLibraryProfiling = true;
