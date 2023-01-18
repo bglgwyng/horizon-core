@@ -2,14 +2,6 @@ let H =
       https://gitlab.homotopic.tech/horizon/horizon-spec/-/raw/0.4.2/dhall/package.dhall
         sha256:63d99b8dc5d0a7b25230dfde746003c5f4b30a607c89f6a104634062eec44503
 
-let callGitAutodocodec
-    : H.Subdir → H.HaskellPackage.Type
-    = λ(subdir : H.Subdir) →
-        H.callGit
-          "https://github.com/NorfairKing/autodocodec"
-          "8821ffb7003aabe49ecab286650266a1889a3a3e"
-          (Some subdir)
-
 let callGitCabal
     : H.Subdir → H.HaskellPackage.Type
     = λ(subdir : H.Subdir) →
@@ -57,9 +49,9 @@ let packages =
       , async = H.callHackage "async" "2.2.4"
       , atomic-write = H.callHackage "atomic-write" "0.2.0.7"
       , attoparsec = H.callHackage "attoparsec" "0.14.4"
-      , autodocodec = callGitAutodocodec "autodocodec"
-      , autodocodec-schema = callGitAutodocodec "autodocodec-schema"
-      , autodocodec-yaml = callGitAutodocodec "autodocodec-yaml"
+      , autodocodec = H.callHackage "autodocodec" "0.2.0.1"
+      , autodocodec-schema = H.callHackage "autodocodec-schema" "0.1.0.3"
+      , autodocodec-yaml = H.callHackage "autodocodec-yaml" "0.2.0.3"
       , barbies = H.callHackage "barbies" "2.0.3.1"
       , base-compat = H.callHackage "base-compat" "0.12.2"
       , base-compat-batteries = H.callHackage "base-compat-batteries" "0.12.2"
