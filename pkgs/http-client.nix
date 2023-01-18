@@ -34,6 +34,8 @@ mkDerivation {
   pname = "http-client";
   version = "0.7.13.1";
   sha256 = "c98e86a0382fa877e320d83dbbd173c41c966a60a32c9bc597058929a7aa0e27";
+  revision = "1";
+  editedCabalFile = "168nbb80kcxyz59sz4mnaydpag5flq32y9ikfxa1jygj8j8p9034";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

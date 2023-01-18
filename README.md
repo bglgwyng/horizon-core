@@ -1,20 +1,10 @@
-# Haskell Horizon Platform
+# Haskell Horizon Platform Core
 
 [horizon-haskell.net](https://horizon-haskell.net).
 
 Horizon is a haskell package set targetting new builds of GHC.
 
-## Getting started
-
-You an can use this package set instead of your haskell packages set in
-nixpkgs. To see an example you can use the template supplied with this
-repository.
-
-```
-mkdir myProject
-cd myProject
-nix flake init -t 'git+https://gitlab.homotopic.tech/horizon/horizon-templates'
-```
+This is the core subset required to bootstrap horizon-gen-nix.
 
 ## Updating the package set
 

@@ -21,8 +21,8 @@ mkDerivation {
   pname = "foldl";
   version = "1.4.12";
   sha256 = "4f59360d96fb9ff10861944dd8a89b2448ea2b7dedc376546f4de80125f5c47d";
-  revision = "5";
-  editedCabalFile = "1b97k85zryid7x2ygi92ilv480ahfjn5yf1f4blllwyxn7zgvjv4";
+  revision = "6";
+  editedCabalFile = "1rli018i812pq294hffpd4x517fszp28hvrlh2x8vm69yh10clfa";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

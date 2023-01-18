@@ -16,6 +16,8 @@ mkDerivation {
   pname = "concurrent-output";
   version = "1.10.16";
   sha256 = "b0aa45d8707f504623ed8abc67873bc139fefdb3e391e054c6adad82e7029350";
+  revision = "1";
+  editedCabalFile = "0ak0nnfznsvq3vs8czsnlrw586hw4hj3299y75p7rhqi5jyvi932";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
