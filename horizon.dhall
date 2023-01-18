@@ -113,11 +113,7 @@ let packages =
       , distributive = H.callHackage "distributive" "0.6.2.1"
       , dlist = H.callHackage "dlist" "1.0"
       , doctest-parallel = H.callHackage "doctest-parallel" "0.2.5"
-      , doctest =
-          H.callGit
-            "https://github.com/sol/doctest"
-            "4eb97c213acf7abe965a3a1b67397199ed155f3c"
-            (None Text)
+      , doctest = H.callHackage "doctest" "0.20.1"
       , dotgen = H.callHackage "dotgen" "0.4.3"
       , either = H.callHackage "either" "5.0.2"
       , envparse = H.callHackage "envparse" "0.5.0"

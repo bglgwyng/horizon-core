@@ -7,7 +7,6 @@
 , deepseq
 , directory
 , exceptions
-, fetchgit
 , filepath
 , ghc
 , ghc-paths
@@ -25,13 +24,8 @@
 }:
 mkDerivation {
   pname = "doctest";
-  version = "0.20.0";
-  src = fetchgit {
-    url = "https://github.com/sol/doctest";
-    sha256 = "1i29zi7qgbkjz7cg4s1qdgjblfvb601kcc7jizlh2vghskjmxi77";
-    rev = "4eb97c213acf7abe965a3a1b67397199ed155f3c";
-    fetchSubmodules = true;
-  };
+  version = "0.20.1";
+  sha256 = "44a56fd4b70f22f314ad67dcff21e32e8e96da2129d2405cb5a177cc36be4b02";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
