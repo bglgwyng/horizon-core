@@ -1,8 +1,21 @@
-{ mkDerivation, Cabal, base, bytestring, lib, postgresql, unix }:
+{ mkDerivation
+, Cabal
+, base
+, bytestring
+, fetchgit
+, lib
+, postgresql
+, unix
+}:
 mkDerivation {
   pname = "postgresql-libpq";
   version = "0.9.5.0";
-  sha256 = "d1592bd805c088bb0c136c03eea92af9c1d7dbd85e32d0b6d522fd940f325470";
+  src = fetchgit {
+    url = "http://github.com/locallycompact/postgresql-libpq";
+    sha256 = "141xb9r8driqfjj33m2p3iji5a96f4qm9z6hqvj4qshi6jal5hqh";
+    rev = "91c5308e026a4ebf63c0a204e9a5e6d9c43882da";
+    fetchSubmodules = true;
+  };
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

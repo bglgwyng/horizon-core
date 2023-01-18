@@ -765,7 +765,11 @@ let packages =
       , polysemy-zoo = H.callHackage "polysemy-zoo" "0.8.0.0"
       , polysemy = H.callHackage "polysemy" "1.7.1.0"
       , port-utils = H.callHackage "port-utils" "0.2.1.0"
-      , postgresql-libpq = H.callHackage "postgresql-libpq" "0.9.5.0"
+      , postgresql-libpq =
+          H.callGit
+            "http://github.com/locallycompact/postgresql-libpq"
+            "91c5308e026a4ebf63c0a204e9a5e6d9c43882da"
+            (None H.Subdir)
       , postgresql-migration = H.callHackage "postgresql-migration" "0.2.1.4"
       , postgresql-simple = H.callHackage "postgresql-simple" "0.6.4"
       , postgresql-simple-migration =
