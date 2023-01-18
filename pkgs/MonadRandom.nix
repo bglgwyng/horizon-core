@@ -9,10 +9,10 @@
 }:
 mkDerivation {
   pname = "MonadRandom";
-  version = "0.5.3";
-  sha256 = "27184dadda0a49abac0208a1e6576b14217a60dc45b6839cd9e90af25ee00a9f";
+  version = "0.6";
+  sha256 = "c9388630895c3e68035ab804004de852b63a95d083aa140dc0e1481c854ed044";
   revision = "2";
-  editedCabalFile = "1diy29if7w1c9ckc465mrrb52fm0zmd8zzym1h5ryh5a58qafwhr";
+  editedCabalFile = "0pkfprfr4386s2a67dk0kazn2x3m2nfr3w5r32y75rb2aa25dbmy";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
