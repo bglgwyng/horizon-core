@@ -370,7 +370,11 @@ let packages =
       , foldl = H.callHackage "foldl" "1.4.12"
       , foreign-store = H.callHackage "foreign-store" "0.2"
       , formatting = H.callHackage "formatting" "7.1.3"
-      , foundation = H.callHackage "foundation" "0.0.29"
+      , foundation =
+          H.callGit
+            "https://github.com/Topsii/foundation"
+            "d3136f4bb8b69e273535352620e53f2196941b35"
+            (Some "foundation")
       , free = H.callHackage "free" "5.1.9"
       , freer-simple = H.callHackage "freer-simple" "1.2.1.2"
       , friendly-time = H.callHackage "friendly-time" "0.4.1"
