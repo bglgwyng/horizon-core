@@ -3,6 +3,7 @@
 , base
 , bytestring
 , containers
+, fetchgit
 , hashable
 , lib
 , mtl
@@ -17,7 +18,13 @@
 mkDerivation {
   pname = "autodocodec";
   version = "0.2.0.1";
-  sha256 = "4f4e2c2c57608a7e3060247a0f1b86e3f1257c2ba15af3c4649b9d87a6155bde";
+  src = fetchgit {
+    url = "https://github.com/NorfairKing/autodocodec";
+    sha256 = "1b6sx3v5gx9r15d2a2v4fbx2cgdyw1kwbkg9mj7nk211zhzb2kyl";
+    rev = "8821ffb7003aabe49ecab286650266a1889a3a3e";
+    fetchSubmodules = true;
+  };
+  postUnpack = "sourceRoot+=/autodocodec/; echo source root reset to $sourceRoot";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

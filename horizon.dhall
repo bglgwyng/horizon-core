@@ -11,6 +11,14 @@ let callHorizonAdopted
           revision
           (None Text)
 
+let callGitAutodocodec
+    : H.Subdir → H.HaskellPackage.Type
+    = λ(subdir : H.Subdir) →
+        H.callGit
+          "https://github.com/NorfairKing/autodocodec"
+          "8821ffb7003aabe49ecab286650266a1889a3a3e"
+          (Some subdir)
+
 let callGitBeam
     : H.Subdir → H.HaskellPackage.Type
     = λ(subdir : H.Subdir) →
@@ -121,11 +129,11 @@ let packages =
       , attoparsec-iso8601 = H.callHackage "attoparsec-iso8601" "1.1.0.0"
       , attoparsec = H.callHackage "attoparsec" "0.14.4"
       , auto-update = H.callHackage "auto-update" "0.1.6"
-      , autodocodec = H.callHackage "autodocodec" "0.2.0.1"
-      , autodocodec-schema = H.callHackage "autodocodec-schema" "0.1.0.2"
+      , autodocodec = callGitAutodocodec "autodocodec"
+      , autodocodec-schema = callGitAutodocodec "autodocodec-schema"
       , autodocodec-servant-multipart =
-          H.callHackage "autodocodec-servant-multipart" "0.0.0.0"
-      , autodocodec-yaml = H.callHackage "autodocodec-yaml" "0.2.0.2"
+          callGitAutodocodec "autodocodec-servant-multipart"
+      , autodocodec-yaml = callGitAutodocodec "autodocodec-yaml"
       , autoexporter = H.callHackage "autoexporter" "2.0.0.2"
       , barbies = H.callHackage "barbies" "2.0.3.1"
       , base-prelude = H.callHackage "base-prelude" "1.6.1"

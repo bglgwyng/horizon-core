@@ -3,6 +3,7 @@
 , autodocodec
 , base
 , bytestring
+, fetchgit
 , lib
 , servant-multipart
 , servant-multipart-api
@@ -13,7 +14,13 @@
 mkDerivation {
   pname = "autodocodec-servant-multipart";
   version = "0.0.0.0";
-  sha256 = "fa0983ebc5d83ec0d510542adf4004011cb204aab0719428fc5bb70b8b4a5fdf";
+  src = fetchgit {
+    url = "https://github.com/NorfairKing/autodocodec";
+    sha256 = "1b6sx3v5gx9r15d2a2v4fbx2cgdyw1kwbkg9mj7nk211zhzb2kyl";
+    rev = "8821ffb7003aabe49ecab286650266a1889a3a3e";
+    fetchSubmodules = true;
+  };
+  postUnpack = "sourceRoot+=/autodocodec-servant-multipart/; echo source root reset to $sourceRoot";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
