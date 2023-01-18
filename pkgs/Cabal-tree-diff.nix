@@ -11,8 +11,8 @@ mkDerivation {
   version = "3.9.0.0";
   src = fetchgit {
     url = "https://gitlab.haskell.org/ghc/packages/Cabal";
-    sha256 = "13prqza1wk1gc0az8lizrm97w6rwxv5lzvy5a4gahpr2wsliqjfg";
-    rev = "e9fdb85427ad1ef11a25c8b1f2286614c86a65ff";
+    sha256 = "02wfpglr6q4nfg23gd0rzm49yb92d7vgwm7qhz3hl7x7ynj6n4c2";
+    rev = "fff7a9819a530a7cbb29dad924313b3c15a4f4be";
     fetchSubmodules = true;
   };
   postUnpack = "sourceRoot+=/Cabal-tree-diff/; echo source root reset to $sourceRoot";

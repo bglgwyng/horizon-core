@@ -24,7 +24,7 @@ let callGitCabal
     = λ(subdir : H.Subdir) →
         H.callGit
           "https://gitlab.haskell.org/ghc/packages/Cabal"
-          "e9fdb85427ad1ef11a25c8b1f2286614c86a65ff"
+          "fff7a9819a530a7cbb29dad924313b3c15a4f4be"
           (Some subdir)
 
 let callGitCursorDirforest
@@ -54,7 +54,7 @@ let callGitServant
 let packages =
       { BNFC = H.callHackage "BNFC" "2.9.4.1"
       , Boolean = H.callHackage "Boolean" "0.2.4"
-      , Cabal = H.callHackage "Cabal" "3.8.1.0"
+      , Cabal = callGitCabal "Cabal"
       , Cabal-QuickCheck = callGitCabal "Cabal-QuickCheck"
       , Cabal-described = callGitCabal "Cabal-described"
       , Cabal-syntax = callGitCabal "Cabal-syntax"
