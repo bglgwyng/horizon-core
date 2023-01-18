@@ -186,7 +186,7 @@ let packages =
       , indexed-traversable-instances =
           H.callHackage "indexed-traversable-instances" "0.1.1.1"
       , infer-license = H.callHackage "infer-license" "0.2.0"
-      , inspection-testing = H.callHackage "inspection-testing" "0.5"
+      , inspection-testing = H.callHackage "inspection-testing" "0.5.0.1"
       , integer-logarithms = H.callHackage "integer-logarithms" "1.0.3.1"
       , interpolate = H.callHackage "interpolate" "0.2.1"
       , invariant = H.callHackage "invariant" "0.6"
