@@ -1,14 +1,42 @@
-{ mkDerivation, array, base, containers, lib, mtl, process }:
+{ mkDerivation
+, array
+, base
+, containers
+, fetchgit
+, happy-backend-glr
+, happy-backend-lalr
+, happy-codegen-common
+, happy-frontend
+, happy-grammar
+, happy-tabular
+, lib
+, mtl
+, process
+}:
 mkDerivation {
   pname = "happy";
-  version = "1.20.0";
-  sha256 = "3b1d3a8f93a2723b554d9f07b2cd136be1a7b2fcab1855b12b7aab5cbac8868c";
-  revision = "1";
-  editedCabalFile = "16dy1cv942rizxp8slnnbwi5l24ggsmy38madbin9scz38idqisx";
+  version = "1.21.0";
+  src = fetchgit {
+    url = "https://github.com/locallycompact/happy/";
+    sha256 = "0dh9sb0c1zbzqsqrsqmif6q679py07gqr2djry8fyzf821j35v1h";
+    rev = "af7454d189d1835ec97abd26026453ba23365fac";
+    fetchSubmodules = true;
+  };
   isLibrary = false;
   isExecutable = true;
-  enableSeparateDataOutput = true;
-  executableHaskellDepends = [ array base containers mtl ];
+  enableSeparateDataOutput = false;
+  executableHaskellDepends = [
+    array
+    base
+    containers
+    happy-backend-glr
+    happy-backend-lalr
+    happy-codegen-common
+    happy-frontend
+    happy-grammar
+    happy-tabular
+    mtl
+  ];
   testHaskellDepends = [ base process ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

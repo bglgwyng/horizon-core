@@ -667,6 +667,18 @@ self: with pkgs.haskell.lib; {
 
   happy = self.callPackage (./pkgs/happy.nix) { };
 
+  happy-backend-glr = self.callPackage (./pkgs/happy-backend-glr.nix) { };
+
+  happy-backend-lalr = self.callPackage (./pkgs/happy-backend-lalr.nix) { };
+
+  happy-codegen-common = self.callPackage (./pkgs/happy-codegen-common.nix) { };
+
+  happy-frontend = self.callPackage (./pkgs/happy-frontend.nix) { };
+
+  happy-grammar = self.callPackage (./pkgs/happy-grammar.nix) { };
+
+  happy-tabular = self.callPackage (./pkgs/happy-tabular.nix) { };
+
   hashable = self.callPackage (./pkgs/hashable.nix) { };
 
   hashing = self.callPackage (./pkgs/hashing.nix) { };

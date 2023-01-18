@@ -35,6 +35,14 @@ let callGitCursorDirforest
           "6ad5b168e26eb4e647df9f007d812aaf59338d40"
           (Some subdir)
 
+let callGitHappy
+    : Optional H.Subdir → H.HaskellPackage.Type
+    = λ(subdir : Optional H.Subdir) →
+        H.callGit
+          "https://github.com/locallycompact/happy/"
+          "af7454d189d1835ec97abd26026453ba23365fac"
+          subdir
+
 let callGitKvStoreEffectful
     : H.Subdir → H.HaskellPackage.Type
     = λ(subdir : H.Subdir) →
@@ -443,7 +451,13 @@ let packages =
       , haddock-library = H.callHackage "haddock-library" "1.11.0"
       , hakyll = H.callHackage "hakyll" "4.15.1.1"
       , half = H.callHackage "half" "0.3.1"
-      , happy = H.callHackage "happy" "1.20.0"
+      , happy-backend-glr = callGitHappy (Some "packages/backend-glr")
+      , happy-backend-lalr = callGitHappy (Some "packages/backend-lalr")
+      , happy-codegen-common = callGitHappy (Some "packages/codegen-common")
+      , happy-frontend = callGitHappy (Some "packages/frontend")
+      , happy-grammar = callGitHappy (Some "packages/grammar")
+      , happy-tabular = callGitHappy (Some "packages/tabular")
+      , happy = callGitHappy (None H.Subdir)
       , hashable = H.callHackage "hashable" "1.4.1.0"
       , hashing = H.callHackage "hashing" "0.1.0.1"
       , hashmap = H.callHackage "hashmap" "1.3.3"
