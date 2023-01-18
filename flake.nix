@@ -40,13 +40,13 @@
         haskellLib = pkgs.haskell.lib.compose;
 
         legacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
-          buildHaskellPackages = pkgs.haskell.packages.ghc944;
+          buildHaskellPackages = pkgs.haskell.packages.ghcHEAD;
           compilerConfig = pkgs.callPackage ./configuration-ghc-9.4.x.nix { inherit haskellLib; };
           configurationArm = { pkgs, haskellLib }: self: super: { };
           configurationCommon = import ./configuration.nix;
           configurationDarwin = { pkgs, haskellLib }: self: super: { };
           configurationNix = { pkgs, haskellLib }: self: super: { };
-          ghc = pkgs.haskell.compiler.ghc944;
+          ghc = pkgs.haskell.compiler.ghcHEAD;
           inherit haskellLib;
           initialPackages = import ./initial-packages.nix;
           nonHackagePackages = self: super: { };
