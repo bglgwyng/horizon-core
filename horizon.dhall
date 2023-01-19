@@ -30,6 +30,7 @@ let packages =
       , HUnit = H.callHackage "HUnit" "1.6.2.0"
       , ListLike = H.callHackage "ListLike" "4.7.7"
       , MonadRandom = H.callHackage "MonadRandom" "0.6"
+      , PSQueue = H.callHackage "PSQueue" "1.1.1"
       , OneTuple = H.callHackage "OneTuple" "0.3.1"
       , QuickCheck = H.callHackage "QuickCheck" "2.14.2"
       , SHA = H.callHackage "SHA" "1.6.4.4"
@@ -52,6 +53,7 @@ let packages =
       , autodocodec = H.callHackage "autodocodec" "0.2.0.2"
       , autodocodec-schema = H.callHackage "autodocodec-schema" "0.1.0.3"
       , autodocodec-yaml = H.callHackage "autodocodec-yaml" "0.2.0.3"
+      , auto-update = H.callHackage "auto-update" "0.1.6"
       , barbies = H.callHackage "barbies" "2.0.3.1"
       , base-compat = H.callHackage "base-compat" "0.12.2"
       , base-compat-batteries = H.callHackage "base-compat-batteries" "0.12.2"
@@ -89,6 +91,7 @@ let packages =
       , colour = H.callHackage "colour" "2.3.6"
       , comonad = H.callHackage "comonad" "5.0.8"
       , concurrent-output = H.callHackage "concurrent-output" "1.10.16"
+      , conduit-extra = H.callHackage "conduit-extra" "1.3.6"
       , conduit = H.callHackage "conduit" "1.3.4.2"
       , connection = H.callHackage "connection" "0.3.1"
       , constraints = H.callHackage "constraints" "0.13.4"
@@ -123,6 +126,11 @@ let packages =
       , extra = H.callHackage "extra" "1.7.12"
       , fail = H.callHackage "fail" "4.9.0.0"
       , fingertree = H.callHackage "fingertree" "0.1.5.0"
+      , fingertree-psqueue =
+          H.callGit
+            "https://gitlab.homotopic.tech/horizon/adopted/fingertree-psqueue"
+            "d466b18e18d706dc1373ed2894c1e20ea2826329"
+            (None Text)
       , fin = H.callHackage "fin" "0.2.1"
       , fmlist = H.callHackage "fmlist" "0.9.4"
       , foldl = H.callHackage "foldl" "1.4.12"
@@ -169,6 +177,7 @@ let packages =
       , hspec = H.callHackage "hspec" "2.10.3"
       , http-client-tls = H.callHackage "http-client-tls" "0.3.6.1"
       , http-client = H.callHackage "http-client" "0.7.13.1"
+      , http-conduit = H.callHackage "http-conduit" "2.3.8"
       , http-types = H.callHackage "http-types" "0.12.3"
       , ieee754 = H.callHackage "ieee754" "0.8.0"
       , indexed-traversable = H.callHackage "indexed-traversable" "0.1.2"
@@ -187,6 +196,7 @@ let packages =
             "f654f1e7ef47c591bb5ea23f1234289f99d09d05"
             (None Text)
       , language-nix = H.callHackage "language-nix" "2.2.0"
+      , lens-aeson = H.callHackage "lens-aeson" "1.2.2"
       , lens-family-core = H.callHackage "lens-family-core" "2.1.2"
       , lens = H.callHackage "lens" "5.2"
       , libxml = H.callHackage "libxml" "0.1.1"
@@ -249,7 +259,9 @@ let packages =
       , primitive-addr = H.callHackage "primitive-addr" "0.1.0.2"
       , primitive = H.callHackage "primitive" "0.7.4.0"
       , process-extras = H.callHackage "process-extras" "0.7.4"
+      , procex = H.callHackage "procex" "0.3.3"
       , profunctors = H.callHackage "profunctors" "5.6.2"
+      , psqueues = H.callHackage "psqueues" "0.2.7.3"
       , quickcheck-classes-base =
           H.callHackage "quickcheck-classes-base" "0.6.2.0"
       , quickcheck-classes = H.callHackage "quickcheck-classes" "0.6.5.0"
@@ -348,6 +360,7 @@ let packages =
       , th-utilities = H.callHackage "th-utilities" "0.2.5.0"
       , these = H.callHackage "these" "1.1.1.1"
       , time-compat = H.callHackage "time-compat" "1.9.6.1"
+      , tls-session-manager = H.callHackage "tls-session-manager" "0.0.4"
       , tls = H.callHackage "tls" "1.6.0"
       , transformers-base = H.callHackage "transformers-base" "0.4.6"
       , transformers-compat = H.callHackage "transformers-compat" "0.7.2"
@@ -382,6 +395,7 @@ let packages =
       , validity-unordered-containers =
           H.callHackage "validity-unordered-containers" "0.2.0.3"
       , validity-vector = H.callHackage "validity-vector" "0.2.0.3"
+      , vault = H.callHackage "vault" "0.3.1.5"
       , vec = H.callHackage "vec" "0.4.1"
       , vector-algorithms = H.callHackage "vector-algorithms" "0.9.0.1"
       , vector-binary-instances =
@@ -390,6 +404,9 @@ let packages =
       , vector-th-unbox = H.callHackage "vector-th-unbox" "0.2.2"
       , vector = H.callHackage "vector" "0.13.0.0"
       , void = H.callHackage "void" "0.7.3"
+      , wai = H.callHackage "wai" "3.2.3"
+      , wai-conduit = H.callHackage "wai-conduit" "3.0.0.4"
+      , warp-tls = H.callHackage "warp-tls" "3.3.3"
       , weigh =
           H.callGit
             "https://github.com/locallycompact/weigh"

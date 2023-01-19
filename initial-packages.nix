@@ -25,6 +25,8 @@ self: with pkgs.haskell.lib; {
 
   OneTuple = self.callPackage (./pkgs/OneTuple.nix) { };
 
+  PSQueue = self.callPackage (./pkgs/PSQueue.nix) { };
+
   QuickCheck = self.callPackage (./pkgs/QuickCheck.nix) { };
 
   SHA = self.callPackage (./pkgs/SHA.nix) { };
@@ -60,6 +62,8 @@ self: with pkgs.haskell.lib; {
   atomic-write = self.callPackage (./pkgs/atomic-write.nix) { };
 
   attoparsec = self.callPackage (./pkgs/attoparsec.nix) { };
+
+  auto-update = self.callPackage (./pkgs/auto-update.nix) { };
 
   autodocodec = self.callPackage (./pkgs/autodocodec.nix) { };
 
@@ -135,6 +139,8 @@ self: with pkgs.haskell.lib; {
 
   conduit = self.callPackage (./pkgs/conduit.nix) { };
 
+  conduit-extra = self.callPackage (./pkgs/conduit-extra.nix) { };
+
   connection = self.callPackage (./pkgs/connection.nix) { };
 
   constraints = self.callPackage (./pkgs/constraints.nix) { };
@@ -196,6 +202,8 @@ self: with pkgs.haskell.lib; {
   fin = self.callPackage (./pkgs/fin.nix) { };
 
   fingertree = self.callPackage (./pkgs/fingertree.nix) { };
+
+  fingertree-psqueue = self.callPackage (./pkgs/fingertree-psqueue.nix) { };
 
   fmlist = self.callPackage (./pkgs/fmlist.nix) { };
 
@@ -279,6 +287,8 @@ self: with pkgs.haskell.lib; {
 
   http-client-tls = self.callPackage (./pkgs/http-client-tls.nix) { };
 
+  http-conduit = self.callPackage (./pkgs/http-conduit.nix) { };
+
   http-types = self.callPackage (./pkgs/http-types.nix) { };
 
   ieee754 = self.callPackage (./pkgs/ieee754.nix) { };
@@ -306,6 +316,8 @@ self: with pkgs.haskell.lib; {
   language-nix = self.callPackage (./pkgs/language-nix.nix) { };
 
   lens = self.callPackage (./pkgs/lens.nix) { };
+
+  lens-aeson = self.callPackage (./pkgs/lens-aeson.nix) { };
 
   lens-family-core = self.callPackage (./pkgs/lens-family-core.nix) { };
 
@@ -411,7 +423,11 @@ self: with pkgs.haskell.lib; {
 
   process-extras = self.callPackage (./pkgs/process-extras.nix) { };
 
+  procex = self.callPackage (./pkgs/procex.nix) { };
+
   profunctors = self.callPackage (./pkgs/profunctors.nix) { };
+
+  psqueues = self.callPackage (./pkgs/psqueues.nix) { };
 
   quickcheck-classes = self.callPackage (./pkgs/quickcheck-classes.nix) { };
 
@@ -577,6 +593,8 @@ self: with pkgs.haskell.lib; {
 
   tls = self.callPackage (./pkgs/tls.nix) { };
 
+  tls-session-manager = self.callPackage (./pkgs/tls-session-manager.nix) { };
+
   transformers-base = self.callPackage (./pkgs/transformers-base.nix) { };
 
   transformers-compat = self.callPackage (./pkgs/transformers-compat.nix) { };
@@ -625,6 +643,8 @@ self: with pkgs.haskell.lib; {
 
   validity-vector = self.callPackage (./pkgs/validity-vector.nix) { };
 
+  vault = self.callPackage (./pkgs/vault.nix) { };
+
   vec = self.callPackage (./pkgs/vec.nix) { };
 
   vector = self.callPackage (./pkgs/vector.nix) { };
@@ -638,6 +658,12 @@ self: with pkgs.haskell.lib; {
   vector-th-unbox = self.callPackage (./pkgs/vector-th-unbox.nix) { };
 
   void = self.callPackage (./pkgs/void.nix) { };
+
+  wai = self.callPackage (./pkgs/wai.nix) { };
+
+  wai-conduit = self.callPackage (./pkgs/wai-conduit.nix) { };
+
+  warp-tls = self.callPackage (./pkgs/warp-tls.nix) { };
 
   weigh = self.callPackage (./pkgs/weigh.nix) { };
 
