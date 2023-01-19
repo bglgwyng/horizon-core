@@ -87,6 +87,8 @@ self: with pkgs.haskell.lib; {
 
   bifunctors = self.callPackage (./pkgs/bifunctors.nix) { };
 
+  bimap = self.callPackage (./pkgs/bimap.nix) { };
+
   bitvec = self.callPackage (./pkgs/bitvec.nix) { };
 
   blaze-builder = self.callPackage (./pkgs/blaze-builder.nix) { };
@@ -96,6 +98,8 @@ self: with pkgs.haskell.lib; {
   blaze-markup = self.callPackage (./pkgs/blaze-markup.nix) { };
 
   boring = self.callPackage (./pkgs/boring.nix) { };
+
+  brick = self.callPackage (./pkgs/brick.nix) { };
 
   byteable = self.callPackage (./pkgs/byteable.nix) { };
 
@@ -141,6 +145,8 @@ self: with pkgs.haskell.lib; {
 
   conduit-extra = self.callPackage (./pkgs/conduit-extra.nix) { };
 
+  config-ini = self.callPackage (./pkgs/config-ini.nix) { };
+
   connection = self.callPackage (./pkgs/connection.nix) { };
 
   constraints = self.callPackage (./pkgs/constraints.nix) { };
@@ -156,6 +162,8 @@ self: with pkgs.haskell.lib; {
   cryptohash-sha256 = self.callPackage (./pkgs/cryptohash-sha256.nix) { };
 
   cryptonite = self.callPackage (./pkgs/cryptonite.nix) { };
+
+  data-clist = self.callPackage (./pkgs/data-clist.nix) { };
 
   data-default = self.callPackage (./pkgs/data-default.nix) { };
 
@@ -299,6 +307,8 @@ self: with pkgs.haskell.lib; {
 
   infer-license = self.callPackage (./pkgs/infer-license.nix) { };
 
+  ini = self.callPackage (./pkgs/ini.nix) { };
+
   inspection-testing = self.callPackage (./pkgs/inspection-testing.nix) { };
 
   integer-logarithms = self.callPackage (./pkgs/integer-logarithms.nix) { };
@@ -342,6 +352,12 @@ self: with pkgs.haskell.lib; {
   memory = self.callPackage (./pkgs/memory.nix) { };
 
   mersenne-random = self.callPackage (./pkgs/mersenne-random.nix) { };
+
+  microlens = self.callPackage (./pkgs/microlens.nix) { };
+
+  microlens-mtl = self.callPackage (./pkgs/microlens-mtl.nix) { };
+
+  microlens-th = self.callPackage (./pkgs/microlens-th.nix) { };
 
   mime-types = self.callPackage (./pkgs/mime-types.nix) { };
 
@@ -429,6 +445,8 @@ self: with pkgs.haskell.lib; {
 
   psqueues = self.callPackage (./pkgs/psqueues.nix) { };
 
+  quickcheck-assertions = self.callPackage (./pkgs/quickcheck-assertions.nix) { };
+
   quickcheck-classes = self.callPackage (./pkgs/quickcheck-classes.nix) { };
 
   quickcheck-classes-base = self.callPackage (./pkgs/quickcheck-classes-base.nix) { };
@@ -513,6 +531,8 @@ self: with pkgs.haskell.lib; {
 
   strict = self.callPackage (./pkgs/strict.nix) { };
 
+  string-qq = self.callPackage (./pkgs/string-qq.nix) { };
+
   stringbuilder = self.callPackage (./pkgs/stringbuilder.nix) { };
 
   syb = self.callPackage (./pkgs/syb.nix) { };
@@ -561,6 +581,8 @@ self: with pkgs.haskell.lib; {
 
   test-framework-quickcheck2 = self.callPackage (./pkgs/test-framework-quickcheck2.nix) { };
 
+  test-framework-smallcheck = self.callPackage (./pkgs/test-framework-smallcheck.nix) { };
+
   test-framework-th = self.callPackage (./pkgs/test-framework-th.nix) { };
 
   text-manipulate = self.callPackage (./pkgs/text-manipulate.nix) { };
@@ -568,6 +590,8 @@ self: with pkgs.haskell.lib; {
   text-metrics = self.callPackage (./pkgs/text-metrics.nix) { };
 
   text-short = self.callPackage (./pkgs/text-short.nix) { };
+
+  text-zipper = self.callPackage (./pkgs/text-zipper.nix) { };
 
   tf-random = self.callPackage (./pkgs/tf-random.nix) { };
 
@@ -659,6 +683,8 @@ self: with pkgs.haskell.lib; {
 
   void = self.callPackage (./pkgs/void.nix) { };
 
+  vty = self.callPackage (./pkgs/vty.nix) { };
+
   wai = self.callPackage (./pkgs/wai.nix) { };
 
   wai-conduit = self.callPackage (./pkgs/wai-conduit.nix) { };
@@ -670,6 +696,8 @@ self: with pkgs.haskell.lib; {
   witherable = self.callPackage (./pkgs/witherable.nix) { };
 
   wl-pprint-annotated = self.callPackage (./pkgs/wl-pprint-annotated.nix) { };
+
+  word-wrap = self.callPackage (./pkgs/word-wrap.nix) { };
 
   x509 = self.callPackage (./pkgs/x509.nix) { };
 
