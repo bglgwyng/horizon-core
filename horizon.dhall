@@ -68,7 +68,11 @@ let packages =
       , blaze-html = H.callHackage "blaze-html" "0.9.1.2"
       , blaze-markup = H.callHackage "blaze-markup" "0.8.2.8"
       , boring = H.callHackage "boring" "0.2"
-      , brick = H.callHackage "brick" "1.3"
+      , brick =
+          H.callGit
+            "https://github.com/locallycompact/brick"
+            "0c0988f62e5e2ad6a3b3bd5ca005ec7d281c12a7"
+            (None H.Subdir)
       , byteable = H.callHackage "byteable" "0.1.1"
       , byteorder = H.callHackage "byteorder" "1.0.4"
       , bytestring-builder = H.callHackage "bytestring-builder" "0.10.8.2.0"
