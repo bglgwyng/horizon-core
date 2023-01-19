@@ -417,7 +417,11 @@ let packages =
       , vector-th-unbox = H.callHackage "vector-th-unbox" "0.2.2"
       , vector = H.callHackage "vector" "0.13.0.0"
       , void = H.callHackage "void" "0.7.3"
-      , vty = H.callHackage "vty" "5.37"
+      , vty =
+          H.callGit
+            "https://github.com/locallycompact/vty"
+            "aab852a27e4f581d6f32d62e9920792573358d80"
+            (None H.Subdir)
       , wai = H.callHackage "wai" "3.2.3"
       , wai-conduit = H.callHackage "wai-conduit" "3.0.0.4"
       , warp-tls = H.callHackage "warp-tls" "3.3.3"

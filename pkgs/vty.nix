@@ -1,7 +1,4 @@
 { mkDerivation
-, Cabal
-, HUnit
-, QuickCheck
 , ansi-terminal
 , base
 , binary
@@ -10,24 +7,16 @@
 , containers
 , deepseq
 , directory
+, fetchgit
 , filepath
-, hashable
 , lib
 , microlens
 , microlens-mtl
 , microlens-th
 , mtl
-, parallel
 , parsec
-, quickcheck-assertions
-, random
-, smallcheck
 , stm
-, string-qq
 , terminfo
-, test-framework
-, test-framework-hunit
-, test-framework-smallcheck
 , text
 , transformers
 , unix
@@ -37,7 +26,12 @@
 mkDerivation {
   pname = "vty";
   version = "5.37";
-  sha256 = "67e1376b735232c3a5e7fa3c3eff00fdc457bdd5ba7dcf3a758aee6b8b60cdf0";
+  src = fetchgit {
+    url = "https://github.com/locallycompact/vty";
+    sha256 = "1xy8vmakxlzlc59zs2jrf2jbgz9df0sk14p9jsnypaz3yziw1afv";
+    rev = "aab852a27e4f581d6f32d62e9920792573358d80";
+    fetchSubmodules = true;
+  };
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
@@ -51,12 +45,10 @@ mkDerivation {
     deepseq
     directory
     filepath
-    hashable
     microlens
     microlens-mtl
     microlens-th
     mtl
-    parallel
     parsec
     stm
     terminfo
@@ -74,32 +66,6 @@ mkDerivation {
     microlens
     microlens-mtl
     mtl
-  ];
-  testHaskellDepends = [
-    base
-    blaze-builder
-    bytestring
-    Cabal
-    containers
-    deepseq
-    HUnit
-    microlens
-    microlens-mtl
-    mtl
-    QuickCheck
-    quickcheck-assertions
-    random
-    smallcheck
-    stm
-    string-qq
-    terminfo
-    test-framework
-    test-framework-hunit
-    test-framework-smallcheck
-    text
-    unix
-    utf8-string
-    vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
