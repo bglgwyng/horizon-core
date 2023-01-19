@@ -1,8 +1,8 @@
 {
   inputs = {
     get-flake.url = "github:ursi/get-flake";
-    horizon-platform = {
-      url = "git+https://gitlab.homotopic.tech/horizon/horizon-platform";
+    horizon-core = {
+      url = "git+https://gitlab.homotopic.tech/horizon/horizon-core";
       flake = false;
     };
     lint-utils.url = "git+https://gitlab.homotopic.tech/nix/lint-utils";
@@ -14,7 +14,7 @@
     { self
     , get-flake
     , flake-utils
-    , horizon-platform
+    , horizon-core
     , lint-utils
     , nixpkgs
     , ...
@@ -29,10 +29,10 @@
       with lint-utils.writers.${system};
       let
 
-        horizon-platform-prev = get-flake horizon-platform;
+        horizon-core-prev = get-flake horizon-core;
 
         horizon-gen-nix = writeBashBin "horizon-gen-nix" ''
-          ${horizon-platform-prev.legacyPackages.${system}.horizon-gen-nix}/bin/horizon-gen-nix;
+          ${horizon-core-prev.legacyPackages.${system}.horizon-gen-nix}/bin/horizon-gen-nix;
           ${pkgs.nixpkgs-fmt}/bin/nixpkgs-fmt pkgs/*
           ${pkgs.nixpkgs-fmt}/bin/nixpkgs-fmt initial-packages.nix
         '';
@@ -77,7 +77,7 @@
           program = "${run-impure-tests}/bin/run-impure-tests";
         };
 
-        procex = import ./shell/default.nix { haskellPackages = horizon-platform-prev.legacyPackages.${system}; inherit (pkgs) runCommand writeShellScriptBin; };
+        procex = import ./shell/default.nix { haskellPackages = horizon-core-prev.legacyPackages.${system}; inherit (pkgs) runCommand writeShellScriptBin; };
       in
       {
 

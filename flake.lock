@@ -44,20 +44,20 @@
         "type": "github"
       }
     },
-    "horizon-platform": {
+    "horizon-core": {
       "flake": false,
       "locked": {
-        "lastModified": 1672428555,
-        "narHash": "sha256-+Aui0RtWnkWjSSbOrcg1zcnETuyD44YBj0WJ9fZsogI=",
+        "lastModified": 1674132588,
+        "narHash": "sha256-8RQr3fbPLS9I4rX09TOkA9ypawa6sPLQ7R6nHntQW4M=",
         "ref": "refs/heads/master",
-        "rev": "e187fb1aff7b3aad3cd81f11c5df6963d65b67ed",
-        "revCount": 804,
+        "rev": "d4d66711a46334bd4985f4f9a33a039dec65bb2a",
+        "revCount": 919,
         "type": "git",
-        "url": "https://gitlab.homotopic.tech/horizon/horizon-platform"
+        "url": "https://gitlab.homotopic.tech/horizon/horizon-core"
       },
       "original": {
         "type": "git",
-        "url": "https://gitlab.homotopic.tech/horizon/horizon-platform"
+        "url": "https://gitlab.homotopic.tech/horizon/horizon-core"
       }
     },
     "lint-utils": {
@@ -115,7 +115,7 @@
       "inputs": {
         "flake-utils": "flake-utils",
         "get-flake": "get-flake",
-        "horizon-platform": "horizon-platform",
+        "horizon-core": "horizon-core",
         "lint-utils": "lint-utils",
         "nixpkgs": "nixpkgs_2"
       }
