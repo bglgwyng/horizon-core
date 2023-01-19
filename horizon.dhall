@@ -353,7 +353,11 @@ let packages =
       , transformers-compat = H.callHackage "transformers-compat" "0.7.2"
       , tree-diff = H.callHackage "tree-diff" "0.2.2"
       , trifecta = H.callHackage "trifecta" "2.1.2"
-      , turtle = H.callGit "https://github.com/locallycompact/turtle" "9d3e12d1d235c05bc262ace0f9e68c45f5c0ab13" (None H.Subdir)
+      , turtle =
+          H.callGit
+            "https://github.com/locallycompact/turtle"
+            "9d3e12d1d235c05bc262ace0f9e68c45f5c0ab13"
+            (None H.Subdir)
       , type-equality = H.callHackage "type-equality" "1"
       , typed-process = H.callHackage "typed-process" "0.2.10.1"
       , unbounded-delays = H.callHackage "unbounded-delays" "0.1.1.1"
@@ -386,7 +390,11 @@ let packages =
       , vector-th-unbox = H.callHackage "vector-th-unbox" "0.2.2"
       , vector = H.callHackage "vector" "0.13.0.0"
       , void = H.callHackage "void" "0.7.3"
-      , weigh = H.callGit "https://github.com/locallycompact/weigh" "601a661542ae0846506642d0a10080e7b28f0c4a" (None H.Subdir)
+      , weigh =
+          H.callGit
+            "https://github.com/locallycompact/weigh"
+            "601a661542ae0846506642d0a10080e7b28f0c4a"
+            (None H.Subdir)
       , witherable = H.callHackage "witherable" "0.4.2"
       , wl-pprint-annotated = H.callHackage "wl-pprint-annotated" "0.1.0.1"
       , x509-store = H.callHackage "x509-store" "1.6.9"
