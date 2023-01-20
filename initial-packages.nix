@@ -59,6 +59,8 @@ self: with pkgs.haskell.lib; {
 
   async = self.callPackage (./pkgs/async.nix) { };
 
+  atomic-primops = self.callPackage (./pkgs/atomic-primops.nix) { };
+
   atomic-write = self.callPackage (./pkgs/atomic-write.nix) { };
 
   attoparsec = self.callPackage (./pkgs/attoparsec.nix) { };

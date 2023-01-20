@@ -48,6 +48,7 @@ let packages =
       , asn1-types = H.callHackage "asn1-types" "0.3.4"
       , assoc = H.callHackage "assoc" "1.0.2"
       , async = H.callHackage "async" "2.2.4"
+      , atomic-primops = H.callHackage "atomic-primops" "0.8.4"
       , atomic-write = H.callHackage "atomic-write" "0.2.0.7"
       , attoparsec = H.callHackage "attoparsec" "0.14.4"
       , autodocodec = H.callHackage "autodocodec" "0.2.0.2"
