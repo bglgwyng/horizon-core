@@ -4,8 +4,6 @@
 , comonad
 , containers
 , contravariant
-, criterion
-, doctest
 , hashable
 , lib
 , primitive
@@ -42,10 +40,8 @@ mkDerivation {
     unordered-containers
     vector
   ];
-  testHaskellDepends = [ base doctest ];
-  benchmarkHaskellDepends = [ base criterion ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

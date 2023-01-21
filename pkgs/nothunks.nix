@@ -3,13 +3,8 @@
 , bytestring
 , containers
 , ghc-heap
-, ghc-prim
-, hedgehog
 , lib
-, random
 , stm
-, tasty
-, tasty-hedgehog
 , text
 , time
 , vector
@@ -31,18 +26,8 @@ mkDerivation {
     time
     vector
   ];
-  testHaskellDepends = [
-    base
-    containers
-    ghc-prim
-    hedgehog
-    random
-    stm
-    tasty
-    tasty-hedgehog
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

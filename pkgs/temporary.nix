@@ -1,13 +1,10 @@
 { mkDerivation
 , base
-, base-compat
 , directory
 , exceptions
 , filepath
 , lib
 , random
-, tasty
-, tasty-hunit
 , transformers
 , unix
 }:
@@ -27,17 +24,8 @@ mkDerivation {
     transformers
     unix
   ];
-  testHaskellDepends = [
-    base
-    base-compat
-    directory
-    filepath
-    tasty
-    tasty-hunit
-    unix
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

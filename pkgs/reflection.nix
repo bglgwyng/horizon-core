@@ -1,12 +1,4 @@
-{ mkDerivation
-, QuickCheck
-, base
-, containers
-, hspec
-, hspec-discover
-, lib
-, template-haskell
-}:
+{ mkDerivation, base, lib, template-haskell }:
 mkDerivation {
   pname = "reflection";
   version = "2.1.6";
@@ -17,10 +9,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base template-haskell ];
-  testHaskellDepends = [ base containers hspec QuickCheck ];
-  testToolDepends = [ hspec-discover ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

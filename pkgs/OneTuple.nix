@@ -1,4 +1,4 @@
-{ mkDerivation, base, ghc-prim, hashable, lib, template-haskell }:
+{ mkDerivation, base, ghc-prim, lib, template-haskell }:
 mkDerivation {
   pname = "OneTuple";
   version = "0.3.1";
@@ -9,9 +9,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base ghc-prim template-haskell ];
-  testHaskellDepends = [ base hashable template-haskell ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

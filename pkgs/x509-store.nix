@@ -10,8 +10,6 @@
 , lib
 , mtl
 , pem
-, tasty
-, tasty-hunit
 , x509
 }:
 mkDerivation {
@@ -34,9 +32,8 @@ mkDerivation {
     pem
     x509
   ];
-  testHaskellDepends = [ base bytestring tasty tasty-hunit x509 ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

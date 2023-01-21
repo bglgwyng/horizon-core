@@ -7,8 +7,6 @@
 , cryptonite
 , data-default-class
 , exceptions
-, gauge
-, hspec
 , http-client
 , http-types
 , lib
@@ -44,16 +42,8 @@ mkDerivation {
     tls
     transformers
   ];
-  testHaskellDepends = [
-    base
-    connection
-    hspec
-    http-client
-    http-types
-  ];
-  benchmarkHaskellDepends = [ base gauge http-client ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

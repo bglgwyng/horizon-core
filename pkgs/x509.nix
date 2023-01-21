@@ -9,10 +9,7 @@
 , hourglass
 , lib
 , memory
-, mtl
 , pem
-, tasty
-, tasty-quickcheck
 , transformers
 }:
 mkDerivation {
@@ -35,18 +32,8 @@ mkDerivation {
     pem
     transformers
   ];
-  testHaskellDepends = [
-    asn1-types
-    base
-    bytestring
-    cryptonite
-    hourglass
-    mtl
-    tasty
-    tasty-quickcheck
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

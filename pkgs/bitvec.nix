@@ -1,17 +1,10 @@
 { mkDerivation
 , base
 , bytestring
-, containers
 , deepseq
 , ghc-bignum
 , lib
 , primitive
-, quickcheck-classes
-, quickcheck-classes-base
-, random
-, tasty
-, tasty-bench
-, tasty-quickcheck
 , vector
 }:
 mkDerivation {
@@ -29,26 +22,8 @@ mkDerivation {
     primitive
     vector
   ];
-  testHaskellDepends = [
-    base
-    ghc-bignum
-    primitive
-    quickcheck-classes
-    quickcheck-classes-base
-    tasty
-    tasty-quickcheck
-    vector
-  ];
-  benchmarkHaskellDepends = [
-    base
-    containers
-    ghc-bignum
-    random
-    tasty-bench
-    vector
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

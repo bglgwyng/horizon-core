@@ -1,13 +1,4 @@
-{ mkDerivation
-, QuickCheck
-, base
-, distributive
-, lib
-, tasty
-, tasty-hunit
-, tasty-quickcheck
-, transformers
-}:
+{ mkDerivation, base, distributive, lib, transformers }:
 mkDerivation {
   pname = "barbies";
   version = "2.0.3.1";
@@ -16,16 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base distributive transformers ];
-  testHaskellDepends = [
-    base
-    distributive
-    QuickCheck
-    tasty
-    tasty-hunit
-    tasty-quickcheck
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

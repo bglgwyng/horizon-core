@@ -5,10 +5,8 @@
 , dec
 , deepseq
 , hashable
-, inspection-testing
 , lib
 , some
-, tagged
 , universe-base
 }:
 mkDerivation {
@@ -30,9 +28,8 @@ mkDerivation {
     some
     universe-base
   ];
-  testHaskellDepends = [ base inspection-testing tagged ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

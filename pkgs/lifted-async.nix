@@ -1,18 +1,10 @@
 { mkDerivation
-, HUnit
 , async
 , base
 , constraints
-, deepseq
 , lib
 , lifted-base
 , monad-control
-, mtl
-, tasty
-, tasty-bench
-, tasty-expected-failure
-, tasty-hunit
-, tasty-th
 , transformers-base
 }:
 mkDerivation {
@@ -30,21 +22,8 @@ mkDerivation {
     monad-control
     transformers-base
   ];
-  testHaskellDepends = [
-    async
-    base
-    HUnit
-    lifted-base
-    monad-control
-    mtl
-    tasty
-    tasty-expected-failure
-    tasty-hunit
-    tasty-th
-  ];
-  benchmarkHaskellDepends = [ async base deepseq tasty-bench ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

@@ -4,7 +4,6 @@
 , bytestring
 , directory
 , filepath
-, hspec
 , lib
 , logging-facade
 , temporary
@@ -25,18 +24,8 @@ mkDerivation {
     logging-facade
     temporary
   ];
-  testHaskellDepends = [
-    base
-    base-compat
-    bytestring
-    directory
-    filepath
-    hspec
-    logging-facade
-    temporary
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

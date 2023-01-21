@@ -1,17 +1,9 @@
 { mkDerivation
-, QuickCheck
 , base
-, bytestring
-, doctest
-, gauge
 , lib
 , math-functions
-, mersenne-random
 , primitive
 , random
-, tasty
-, tasty-hunit
-, tasty-quickcheck
 , time
 , vector
 }:
@@ -32,27 +24,8 @@ mkDerivation {
     time
     vector
   ];
-  testHaskellDepends = [
-    base
-    bytestring
-    doctest
-    primitive
-    QuickCheck
-    random
-    tasty
-    tasty-hunit
-    tasty-quickcheck
-    vector
-  ];
-  benchmarkHaskellDepends = [
-    base
-    gauge
-    mersenne-random
-    random
-    vector
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

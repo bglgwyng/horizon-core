@@ -1,15 +1,11 @@
 { mkDerivation
-, QuickCheck
 , appar
 , base
 , byteorder
 , bytestring
 , containers
-, doctest
-, hspec
 , lib
 , network
-, safe
 }:
 mkDerivation {
   pname = "iproute";
@@ -26,20 +22,8 @@ mkDerivation {
     containers
     network
   ];
-  testHaskellDepends = [
-    appar
-    base
-    byteorder
-    bytestring
-    containers
-    doctest
-    hspec
-    network
-    QuickCheck
-    safe
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

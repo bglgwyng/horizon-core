@@ -1,15 +1,9 @@
 { mkDerivation
-, HUnit
-, QuickCheck
 , base
 , blaze-builder
 , blaze-markup
 , bytestring
-, containers
 , lib
-, test-framework
-, test-framework-hunit
-, test-framework-quickcheck2
 , text
 }:
 mkDerivation {
@@ -28,21 +22,8 @@ mkDerivation {
     bytestring
     text
   ];
-  testHaskellDepends = [
-    base
-    blaze-builder
-    blaze-markup
-    bytestring
-    containers
-    HUnit
-    QuickCheck
-    test-framework
-    test-framework-hunit
-    test-framework-quickcheck2
-    text
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

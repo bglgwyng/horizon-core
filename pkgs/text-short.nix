@@ -6,9 +6,6 @@
 , ghc-prim
 , hashable
 , lib
-, tasty
-, tasty-hunit
-, tasty-quickcheck
 , template-haskell
 , text
 }:
@@ -31,18 +28,8 @@ mkDerivation {
     template-haskell
     text
   ];
-  testHaskellDepends = [
-    base
-    binary
-    bytestring
-    tasty
-    tasty-hunit
-    tasty-quickcheck
-    template-haskell
-    text
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

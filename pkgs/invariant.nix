@@ -1,5 +1,4 @@
 { mkDerivation
-, QuickCheck
 , StateVar
 , array
 , base
@@ -8,8 +7,6 @@
 , containers
 , contravariant
 , ghc-prim
-, hspec
-, hspec-discover
 , lib
 , profunctors
 , stm
@@ -47,10 +44,8 @@ mkDerivation {
     transformers-compat
     unordered-containers
   ];
-  testHaskellDepends = [ base hspec QuickCheck template-haskell ];
-  testToolDepends = [ hspec-discover ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

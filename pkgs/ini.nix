@@ -1,7 +1,6 @@
 { mkDerivation
 , attoparsec
 , base
-, hspec
 , lib
 , text
 , unordered-containers
@@ -19,9 +18,8 @@ mkDerivation {
     text
     unordered-containers
   ];
-  testHaskellDepends = [ base hspec unordered-containers ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

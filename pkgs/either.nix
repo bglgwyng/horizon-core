@@ -1,13 +1,10 @@
 { mkDerivation
-, QuickCheck
 , base
 , bifunctors
 , lib
 , mtl
 , profunctors
 , semigroupoids
-, test-framework
-, test-framework-quickcheck2
 }:
 mkDerivation {
   pname = "either";
@@ -23,14 +20,8 @@ mkDerivation {
     profunctors
     semigroupoids
   ];
-  testHaskellDepends = [
-    base
-    QuickCheck
-    test-framework
-    test-framework-quickcheck2
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

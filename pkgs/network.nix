@@ -1,15 +1,4 @@
-{ mkDerivation
-, HUnit
-, QuickCheck
-, base
-, bytestring
-, deepseq
-, directory
-, hspec
-, hspec-discover
-, lib
-, temporary
-}:
+{ mkDerivation, base, bytestring, deepseq, directory, lib }:
 mkDerivation {
   pname = "network";
   version = "3.1.2.7";
@@ -18,18 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base bytestring deepseq directory ];
-  testHaskellDepends = [
-    base
-    bytestring
-    directory
-    hspec
-    HUnit
-    QuickCheck
-    temporary
-  ];
-  testToolDepends = [ hspec-discover ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

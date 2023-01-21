@@ -1,5 +1,4 @@
 { mkDerivation
-, QuickCheck
 , array
 , base
 , bytestring
@@ -9,9 +8,6 @@
 , fetchgit
 , filepath
 , lib
-, tasty
-, tasty-bench
-, tasty-quickcheck
 , time
 }:
 mkDerivation {
@@ -36,32 +32,8 @@ mkDerivation {
     filepath
     time
   ];
-  testHaskellDepends = [
-    array
-    base
-    bytestring
-    containers
-    deepseq
-    directory
-    filepath
-    QuickCheck
-    tasty
-    tasty-quickcheck
-    time
-  ];
-  benchmarkHaskellDepends = [
-    array
-    base
-    bytestring
-    containers
-    deepseq
-    directory
-    filepath
-    tasty-bench
-    time
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

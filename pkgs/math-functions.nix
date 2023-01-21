@@ -1,18 +1,10 @@
 { mkDerivation
-, QuickCheck
 , base
 , data-default-class
 , deepseq
-, erf
-, gauge
 , lib
 , primitive
-, random
-, tasty
-, tasty-hunit
-, tasty-quickcheck
 , vector
-, vector-th-unbox
 }:
 mkDerivation {
   pname = "math-functions";
@@ -28,28 +20,8 @@ mkDerivation {
     primitive
     vector
   ];
-  testHaskellDepends = [
-    base
-    data-default-class
-    deepseq
-    erf
-    primitive
-    QuickCheck
-    tasty
-    tasty-hunit
-    tasty-quickcheck
-    vector
-    vector-th-unbox
-  ];
-  benchmarkHaskellDepends = [
-    base
-    data-default-class
-    gauge
-    random
-    vector
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

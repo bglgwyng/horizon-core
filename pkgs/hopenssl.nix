@@ -1,4 +1,4 @@
-{ mkDerivation, HUnit, base, bytestring, lib, openssl }:
+{ mkDerivation, base, bytestring, lib, openssl }:
 mkDerivation {
   pname = "hopenssl";
   version = "2.2.4";
@@ -10,9 +10,8 @@ mkDerivation {
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base bytestring ];
   librarySystemDepends = [ openssl ];
-  testHaskellDepends = [ base bytestring HUnit ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

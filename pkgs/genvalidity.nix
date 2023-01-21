@@ -1,12 +1,4 @@
-{ mkDerivation
-, QuickCheck
-, base
-, hspec
-, hspec-core
-, lib
-, random
-, validity
-}:
+{ mkDerivation, QuickCheck, base, lib, random, validity }:
 mkDerivation {
   pname = "genvalidity";
   version = "1.1.0.0";
@@ -15,9 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base QuickCheck random validity ];
-  testHaskellDepends = [ base hspec hspec-core QuickCheck ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

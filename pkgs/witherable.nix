@@ -1,5 +1,4 @@
 { mkDerivation
-, QuickCheck
 , base
 , base-orphans
 , containers
@@ -7,9 +6,6 @@
 , indexed-traversable
 , indexed-traversable-instances
 , lib
-, quickcheck-instances
-, tasty
-, tasty-quickcheck
 , transformers
 , unordered-containers
 , vector
@@ -34,20 +30,8 @@ mkDerivation {
     unordered-containers
     vector
   ];
-  testHaskellDepends = [
-    base
-    containers
-    hashable
-    QuickCheck
-    quickcheck-instances
-    tasty
-    tasty-quickcheck
-    transformers
-    unordered-containers
-    vector
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

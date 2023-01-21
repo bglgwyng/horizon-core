@@ -1,4 +1,4 @@
-{ mkDerivation, base, criterion, lib, tasty, tasty-quickcheck }:
+{ mkDerivation, base, lib }:
 mkDerivation {
   pname = "clock";
   version = "0.8.3";
@@ -7,10 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base ];
-  testHaskellDepends = [ base tasty tasty-quickcheck ];
-  benchmarkHaskellDepends = [ base criterion ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

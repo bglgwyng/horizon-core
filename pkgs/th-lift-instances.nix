@@ -1,5 +1,4 @@
 { mkDerivation
-, QuickCheck
 , base
 , bytestring
 , containers
@@ -27,17 +26,8 @@ mkDerivation {
     transformers
     vector
   ];
-  testHaskellDepends = [
-    base
-    bytestring
-    containers
-    QuickCheck
-    template-haskell
-    text
-    vector
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

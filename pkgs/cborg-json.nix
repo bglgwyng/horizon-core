@@ -2,18 +2,12 @@
 , aeson
 , aeson-pretty
 , base
-, bytestring
 , cborg
-, criterion
-, deepseq
-, directory
 , lib
-, process
 , scientific
 , text
 , unordered-containers
 , vector
-, zlib
 }:
 mkDerivation {
   pname = "cborg-json";
@@ -34,19 +28,8 @@ mkDerivation {
     unordered-containers
     vector
   ];
-  benchmarkHaskellDepends = [
-    aeson
-    base
-    bytestring
-    cborg
-    criterion
-    deepseq
-    directory
-    process
-    zlib
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

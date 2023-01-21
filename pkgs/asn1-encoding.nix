@@ -1,13 +1,4 @@
-{ mkDerivation
-, asn1-types
-, base
-, bytestring
-, hourglass
-, lib
-, mtl
-, tasty
-, tasty-quickcheck
-}:
+{ mkDerivation, asn1-types, base, bytestring, hourglass, lib }:
 mkDerivation {
   pname = "asn1-encoding";
   version = "0.9.6";
@@ -18,17 +9,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ asn1-types base bytestring hourglass ];
-  testHaskellDepends = [
-    asn1-types
-    base
-    bytestring
-    hourglass
-    mtl
-    tasty
-    tasty-quickcheck
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

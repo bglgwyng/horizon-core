@@ -11,7 +11,6 @@
 , happy-tabular
 , lib
 , mtl
-, process
 }:
 mkDerivation {
   pname = "happy";
@@ -37,9 +36,8 @@ mkDerivation {
     happy-tabular
     mtl
   ];
-  testHaskellDepends = [ base process ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

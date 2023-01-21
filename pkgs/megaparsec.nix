@@ -3,7 +3,6 @@
 , bytestring
 , case-insensitive
 , containers
-, criterion
 , deepseq
 , lib
 , mtl
@@ -11,7 +10,6 @@
 , scientific
 , text
 , transformers
-, weigh
 }:
 mkDerivation {
   pname = "megaparsec";
@@ -32,17 +30,8 @@ mkDerivation {
     text
     transformers
   ];
-  benchmarkHaskellDepends = [
-    base
-    bytestring
-    containers
-    criterion
-    deepseq
-    text
-    weigh
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

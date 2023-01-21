@@ -1,28 +1,17 @@
 { mkDerivation
-, QuickCheck
 , base
 , bytestring
-, containers
-, deepseq
 , directory
 , exceptions
 , filepath
-, gauge
-, hspec
-, kan-extensions
 , lib
 , mono-traversable
 , mtl
-, mwc-random
 , primitive
 , resourcet
-, safe
-, silently
-, split
 , text
 , transformers
 , unix
-, unliftio
 , unliftio-core
 , vector
 }:
@@ -49,39 +38,8 @@ mkDerivation {
     unliftio-core
     vector
   ];
-  testHaskellDepends = [
-    base
-    bytestring
-    containers
-    directory
-    exceptions
-    filepath
-    hspec
-    mono-traversable
-    mtl
-    QuickCheck
-    resourcet
-    safe
-    silently
-    split
-    text
-    transformers
-    unliftio
-    vector
-  ];
-  benchmarkHaskellDepends = [
-    base
-    containers
-    deepseq
-    gauge
-    hspec
-    kan-extensions
-    mwc-random
-    transformers
-    vector
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

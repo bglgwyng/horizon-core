@@ -1,14 +1,4 @@
-{ mkDerivation
-, SHA
-, base
-, base16-bytestring
-, bytestring
-, criterion
-, lib
-, tasty
-, tasty-hunit
-, tasty-quickcheck
-}:
+{ mkDerivation, base, bytestring, lib }:
 mkDerivation {
   pname = "cryptohash-sha256";
   version = "0.11.102.1";
@@ -20,18 +10,8 @@ mkDerivation {
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base bytestring ];
-  testHaskellDepends = [
-    base
-    base16-bytestring
-    bytestring
-    SHA
-    tasty
-    tasty-hunit
-    tasty-quickcheck
-  ];
-  benchmarkHaskellDepends = [ base bytestring criterion SHA ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

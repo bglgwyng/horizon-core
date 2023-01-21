@@ -4,7 +4,6 @@
 , bytestring
 , containers
 , deepseq
-, hspec
 , lib
 , unix
 , utf8-string
@@ -25,9 +24,8 @@ mkDerivation {
     unix
     utf8-string
   ];
-  testHaskellDepends = [ async base bytestring hspec unix ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

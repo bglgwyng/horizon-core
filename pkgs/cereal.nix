@@ -1,13 +1,10 @@
 { mkDerivation
-, QuickCheck
 , array
 , base
 , bytestring
 , containers
 , ghc-prim
 , lib
-, test-framework
-, test-framework-quickcheck2
 }:
 mkDerivation {
   pname = "cereal";
@@ -23,15 +20,8 @@ mkDerivation {
     containers
     ghc-prim
   ];
-  testHaskellDepends = [
-    base
-    bytestring
-    QuickCheck
-    test-framework
-    test-framework-quickcheck2
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

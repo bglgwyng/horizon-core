@@ -1,16 +1,11 @@
 { mkDerivation
-, QuickCheck
 , base
 , binary
 , bytestring
 , deepseq
-, ghc-byteorder
 , hashable
 , lib
 , random
-, tasty
-, tasty-hunit
-, tasty-quickcheck
 , template-haskell
 , text
 }:
@@ -33,19 +28,8 @@ mkDerivation {
     template-haskell
     text
   ];
-  testHaskellDepends = [
-    base
-    binary
-    bytestring
-    ghc-byteorder
-    QuickCheck
-    tasty
-    tasty-hunit
-    tasty-quickcheck
-    template-haskell
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

@@ -1,11 +1,4 @@
-{ mkDerivation
-, QuickCheck
-, base
-, containers
-, lib
-, tagged
-, transformers
-}:
+{ mkDerivation, base, containers, lib, tagged, transformers }:
 mkDerivation {
   pname = "universe-base";
   version = "1.1.3";
@@ -16,9 +9,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base containers tagged transformers ];
-  testHaskellDepends = [ base containers QuickCheck ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

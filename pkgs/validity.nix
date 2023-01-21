@@ -1,4 +1,4 @@
-{ mkDerivation, base, hspec, lib }:
+{ mkDerivation, base, lib }:
 mkDerivation {
   pname = "validity";
   version = "0.12.0.1";
@@ -7,9 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base ];
-  testHaskellDepends = [ base hspec ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

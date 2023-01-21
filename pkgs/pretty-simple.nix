@@ -1,18 +1,13 @@
 { mkDerivation
 , Cabal
-, Glob
-, QuickCheck
 , base
 , cabal-doctest
 , containers
-, criterion
-, doctest
 , lib
 , mtl
 , optparse-applicative
 , prettyprinter
 , prettyprinter-ansi-terminal
-, template-haskell
 , text
 , transformers
 }:
@@ -34,16 +29,8 @@ mkDerivation {
     transformers
   ];
   executableHaskellDepends = [ base optparse-applicative text ];
-  testHaskellDepends = [
-    base
-    doctest
-    Glob
-    QuickCheck
-    template-haskell
-  ];
-  benchmarkHaskellDepends = [ base criterion text ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

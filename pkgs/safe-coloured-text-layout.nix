@@ -1,13 +1,4 @@
-{ mkDerivation
-, base
-, bytestring
-, lib
-, safe-coloured-text
-, sydtest
-, sydtest-discover
-, text
-, validity
-}:
+{ mkDerivation, base, lib, safe-coloured-text, text, validity }:
 mkDerivation {
   pname = "safe-coloured-text-layout";
   version = "0.0.0.0";
@@ -16,16 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base safe-coloured-text text validity ];
-  testHaskellDepends = [
-    base
-    bytestring
-    safe-coloured-text
-    sydtest
-    text
-  ];
-  testToolDepends = [ sydtest-discover ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

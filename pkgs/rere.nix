@@ -1,19 +1,10 @@
 { mkDerivation
 , QuickCheck
-, aeson
-, attoparsec
 , base
-, bytestring
-, clock
 , containers
-, criterion
-, derp
 , fin
 , lib
 , parsec
-, quickcheck-instances
-, tasty
-, tasty-quickcheck
 , transformers
 , vec
 }:
@@ -35,29 +26,8 @@ mkDerivation {
     transformers
     vec
   ];
-  testHaskellDepends = [
-    base
-    containers
-    QuickCheck
-    quickcheck-instances
-    tasty
-    tasty-quickcheck
-  ];
-  benchmarkHaskellDepends = [
-    aeson
-    attoparsec
-    base
-    bytestring
-    clock
-    containers
-    criterion
-    derp
-    fin
-    parsec
-    vec
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

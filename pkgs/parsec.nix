@@ -1,12 +1,4 @@
-{ mkDerivation
-, base
-, bytestring
-, lib
-, mtl
-, tasty
-, tasty-hunit
-, text
-}:
+{ mkDerivation, base, bytestring, lib, mtl, text }:
 mkDerivation {
   pname = "parsec";
   version = "3.1.15.1";
@@ -15,9 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base bytestring mtl text ];
-  testHaskellDepends = [ base mtl tasty tasty-hunit ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

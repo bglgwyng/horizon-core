@@ -5,8 +5,6 @@
 , bytestring
 , containers
 , deepseq
-, directory
-, hspec
 , language-nix
 , lens
 , lib
@@ -34,18 +32,8 @@ mkDerivation {
     pretty
     process
   ];
-  testHaskellDepends = [
-    aeson
-    base
-    Cabal
-    deepseq
-    directory
-    hspec
-    language-nix
-    lens
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

@@ -6,7 +6,6 @@
 , clock
 , containers
 , directory
-, doctest
 , exceptions
 , fetchgit
 , filepath
@@ -19,9 +18,6 @@
 , process
 , stm
 , streaming-commons
-, tasty
-, tasty-bench
-, tasty-hunit
 , temporary
 , text
 , time
@@ -66,17 +62,8 @@ mkDerivation {
     unix
     unix-compat
   ];
-  testHaskellDepends = [
-    base
-    doctest
-    filepath
-    tasty
-    tasty-hunit
-    temporary
-  ];
-  benchmarkHaskellDepends = [ base tasty-bench text ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

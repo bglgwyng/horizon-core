@@ -3,7 +3,6 @@
 , basement
 , bytestring
 , deepseq
-, foundation
 , ghc-prim
 , lib
 }:
@@ -21,9 +20,8 @@ mkDerivation {
     deepseq
     ghc-prim
   ];
-  testHaskellDepends = [ base basement bytestring foundation ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

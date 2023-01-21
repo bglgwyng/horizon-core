@@ -1,10 +1,4 @@
-{ mkDerivation
-, base
-, data-default
-, lib
-, template-haskell
-, vector
-}:
+{ mkDerivation, base, lib, template-haskell, vector }:
 mkDerivation {
   pname = "vector-th-unbox";
   version = "0.2.2";
@@ -15,9 +9,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base template-haskell vector ];
-  testHaskellDepends = [ base data-default vector ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

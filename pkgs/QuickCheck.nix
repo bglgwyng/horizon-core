@@ -3,7 +3,6 @@
 , containers
 , deepseq
 , lib
-, process
 , random
 , splitmix
 , template-haskell
@@ -25,9 +24,8 @@ mkDerivation {
     template-haskell
     transformers
   ];
-  testHaskellDepends = [ base deepseq process ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

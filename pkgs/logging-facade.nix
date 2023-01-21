@@ -1,11 +1,4 @@
-{ mkDerivation
-, base
-, call-stack
-, hspec
-, hspec-discover
-, lib
-, transformers
-}:
+{ mkDerivation, base, call-stack, lib, transformers }:
 mkDerivation {
   pname = "logging-facade";
   version = "0.3.1";
@@ -14,10 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base call-stack transformers ];
-  testHaskellDepends = [ base hspec ];
-  testToolDepends = [ hspec-discover ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

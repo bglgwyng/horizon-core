@@ -1,6 +1,5 @@
 { mkDerivation
 , QuickCheck
-, array
 , base
 , containers
 , lib
@@ -23,17 +22,8 @@ mkDerivation {
     random
     syb
   ];
-  testHaskellDepends = [
-    array
-    base
-    containers
-    mtl
-    QuickCheck
-    random
-    syb
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

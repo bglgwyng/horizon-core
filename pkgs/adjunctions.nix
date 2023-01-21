@@ -6,9 +6,6 @@
 , contravariant
 , distributive
 , free
-, generic-deriving
-, hspec
-, hspec-discover
 , lib
 , mtl
 , profunctors
@@ -43,10 +40,8 @@ mkDerivation {
     transformers-compat
     void
   ];
-  testHaskellDepends = [ base distributive generic-deriving hspec ];
-  testToolDepends = [ hspec-discover ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

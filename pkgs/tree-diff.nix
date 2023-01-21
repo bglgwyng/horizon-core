@@ -1,5 +1,4 @@
 { mkDerivation
-, Diff
 , QuickCheck
 , aeson
 , ansi-terminal
@@ -9,7 +8,6 @@
 , bytestring
 , bytestring-builder
 , containers
-, criterion
 , deepseq
 , hashable
 , lib
@@ -21,13 +19,9 @@
 , semialign
 , strict
 , tagged
-, tasty
-, tasty-golden
-, tasty-quickcheck
 , text
 , these
 , time
-, trifecta
 , unordered-containers
 , uuid-types
 , vector
@@ -66,23 +60,8 @@ mkDerivation {
     uuid-types
     vector
   ];
-  testHaskellDepends = [
-    ansi-terminal
-    ansi-wl-pprint
-    base
-    base-compat
-    parsec
-    primitive
-    QuickCheck
-    tagged
-    tasty
-    tasty-golden
-    tasty-quickcheck
-    trifecta
-  ];
-  benchmarkHaskellDepends = [ base criterion deepseq Diff ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

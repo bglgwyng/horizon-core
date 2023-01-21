@@ -1,9 +1,6 @@
 { mkDerivation
 , base
 , containers
-, directory
-, hedgehog
-, ini
 , lib
 , megaparsec
 , text
@@ -25,17 +22,8 @@ mkDerivation {
     transformers
     unordered-containers
   ];
-  testHaskellDepends = [
-    base
-    containers
-    directory
-    hedgehog
-    ini
-    text
-    unordered-containers
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

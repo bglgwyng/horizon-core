@@ -1,16 +1,13 @@
 { mkDerivation
-, QuickCheck
 , attoparsec
 , base
 , base-orphans
 , binary
-, bytestring
 , charset
 , containers
 , lib
 , mtl
 , parsec
-, quickcheck-instances
 , scientific
 , text
 , transformers
@@ -37,16 +34,8 @@ mkDerivation {
     transformers
     unordered-containers
   ];
-  testHaskellDepends = [
-    attoparsec
-    base
-    bytestring
-    parsec
-    QuickCheck
-    quickcheck-instances
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

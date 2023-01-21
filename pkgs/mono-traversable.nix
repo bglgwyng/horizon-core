@@ -1,15 +1,9 @@
 { mkDerivation
-, HUnit
-, QuickCheck
 , base
 , bytestring
 , containers
-, foldl
-, gauge
 , hashable
-, hspec
 , lib
-, mwc-random
 , split
 , text
 , transformers
@@ -36,22 +30,8 @@ mkDerivation {
     vector
     vector-algorithms
   ];
-  testHaskellDepends = [
-    base
-    bytestring
-    containers
-    foldl
-    hspec
-    HUnit
-    QuickCheck
-    text
-    transformers
-    unordered-containers
-    vector
-  ];
-  benchmarkHaskellDepends = [ base gauge mwc-random vector ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

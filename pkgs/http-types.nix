@@ -1,13 +1,9 @@
 { mkDerivation
-, QuickCheck
 , array
 , base
 , bytestring
 , case-insensitive
-, doctest
-, hspec
 , lib
-, quickcheck-instances
 , text
 }:
 mkDerivation {
@@ -24,17 +20,8 @@ mkDerivation {
     case-insensitive
     text
   ];
-  testHaskellDepends = [
-    base
-    bytestring
-    doctest
-    hspec
-    QuickCheck
-    quickcheck-instances
-    text
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

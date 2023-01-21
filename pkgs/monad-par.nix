@@ -1,6 +1,4 @@
 { mkDerivation
-, HUnit
-, QuickCheck
 , abstract-deque
 , abstract-par
 , array
@@ -13,11 +11,6 @@
 , mtl
 , mwc-random
 , parallel
-, test-framework
-, test-framework-hunit
-, test-framework-quickcheck2
-, test-framework-th
-, time
 }:
 mkDerivation {
   pname = "monad-par";
@@ -44,26 +37,8 @@ mkDerivation {
     mwc-random
     parallel
   ];
-  testHaskellDepends = [
-    abstract-deque
-    abstract-par
-    array
-    base
-    containers
-    deepseq
-    HUnit
-    monad-par-extras
-    mtl
-    mwc-random
-    QuickCheck
-    test-framework
-    test-framework-hunit
-    test-framework-quickcheck2
-    test-framework-th
-    time
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

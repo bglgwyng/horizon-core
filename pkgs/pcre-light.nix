@@ -1,12 +1,4 @@
-{ mkDerivation
-, HUnit
-, base
-, bytestring
-, containers
-, lib
-, mtl
-, pcre
-}:
+{ mkDerivation, base, bytestring, lib, pcre }:
 mkDerivation {
   pname = "pcre-light";
   version = "0.4.1.0";
@@ -16,9 +8,8 @@ mkDerivation {
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base bytestring ];
   librarySystemDepends = [ pcre ];
-  testHaskellDepends = [ base bytestring containers HUnit mtl ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

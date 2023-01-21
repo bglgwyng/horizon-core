@@ -2,7 +2,6 @@
 , base
 , directory
 , filepath
-, hspec
 , lib
 , text
 , text-metrics
@@ -21,16 +20,8 @@ mkDerivation {
     text
     text-metrics
   ];
-  testHaskellDepends = [
-    base
-    directory
-    filepath
-    hspec
-    text
-    text-metrics
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

@@ -1,7 +1,6 @@
 { mkDerivation
 , aeson
 , base
-, hspec
 , lib
 , validity
 , validity-scientific
@@ -25,9 +24,8 @@ mkDerivation {
     validity-unordered-containers
     validity-vector
   ];
-  testHaskellDepends = [ aeson base hspec validity ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

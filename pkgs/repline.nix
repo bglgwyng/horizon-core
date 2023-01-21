@@ -22,9 +22,8 @@ mkDerivation {
     mtl
     process
   ];
-  testHaskellDepends = [ base containers mtl process ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

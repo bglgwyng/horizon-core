@@ -23,8 +23,6 @@
 , pretty
 , process
 , split
-, tasty
-, tasty-golden
 , text
 , time
 , transformers
@@ -86,21 +84,8 @@ mkDerivation {
     optparse-applicative
     pretty
   ];
-  testHaskellDepends = [
-    base
-    Cabal
-    containers
-    directory
-    filepath
-    language-nix
-    lens
-    pretty
-    process
-    tasty
-    tasty-golden
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

@@ -3,11 +3,9 @@
 , base
 , lib
 , optparse-applicative
-, pcre-light
 , random
 , tagged
 , tasty
-, tasty-hunit
 }:
 mkDerivation {
   pname = "tasty-quickcheck";
@@ -24,9 +22,8 @@ mkDerivation {
     tagged
     tasty
   ];
-  testHaskellDepends = [ base pcre-light tasty tasty-hunit ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

@@ -1,21 +1,13 @@
 { mkDerivation
-, QuickCheck
 , aeson
 , base
-, bytestring
 , deepseq
 , exceptions
 , filepath
-, genvalidity
-, genvalidity-hspec
-, genvalidity-property
 , hashable
-, hspec
 , lib
-, mtl
 , template-haskell
 , text
-, validity
 }:
 mkDerivation {
   pname = "path";
@@ -34,22 +26,8 @@ mkDerivation {
     template-haskell
     text
   ];
-  testHaskellDepends = [
-    aeson
-    base
-    bytestring
-    filepath
-    genvalidity
-    genvalidity-hspec
-    genvalidity-property
-    hspec
-    mtl
-    QuickCheck
-    template-haskell
-    validity
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;
