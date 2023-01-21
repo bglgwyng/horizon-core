@@ -1,23 +1,4 @@
-{ mkDerivation
-, ChasingBottoms
-, HUnit
-, QuickCheck
-, base
-, bytestring
-, containers
-, deepseq
-, hashable
-, hashmap
-, lib
-, mtl
-, nothunks
-, random
-, tasty
-, tasty-bench
-, tasty-hunit
-, tasty-quickcheck
-, template-haskell
-}:
+{ mkDerivation, base, deepseq, hashable, lib, template-haskell }:
 mkDerivation {
   pname = "unordered-containers";
   version = "0.2.19.1";
@@ -28,32 +9,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base deepseq hashable template-haskell ];
-  testHaskellDepends = [
-    base
-    ChasingBottoms
-    containers
-    hashable
-    HUnit
-    nothunks
-    QuickCheck
-    random
-    tasty
-    tasty-hunit
-    tasty-quickcheck
-  ];
-  benchmarkHaskellDepends = [
-    base
-    bytestring
-    containers
-    deepseq
-    hashable
-    hashmap
-    mtl
-    random
-    tasty-bench
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

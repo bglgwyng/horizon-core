@@ -1,4 +1,4 @@
-{ mkDerivation, base, criterion, hspec, lib, text }:
+{ mkDerivation, base, lib, text }:
 mkDerivation {
   pname = "word-wrap";
   version = "0.5";
@@ -7,10 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base text ];
-  testHaskellDepends = [ base hspec ];
-  benchmarkHaskellDepends = [ base criterion text ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

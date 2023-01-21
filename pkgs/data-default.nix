@@ -20,8 +20,8 @@ mkDerivation {
     data-default-instances-dlist
     data-default-instances-old-locale
   ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

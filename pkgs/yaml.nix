@@ -1,24 +1,18 @@
 { mkDerivation
-, HUnit
 , aeson
 , attoparsec
 , base
-, base-compat
 , bytestring
 , conduit
 , containers
 , directory
 , filepath
-, hspec
 , lib
 , libyaml
-, mockery
 , mtl
-, raw-strings-qq
 , resourcet
 , scientific
 , template-haskell
-, temporary
 , text
 , transformers
 , unordered-containers
@@ -53,33 +47,8 @@ mkDerivation {
     unordered-containers
     vector
   ];
-  testHaskellDepends = [
-    aeson
-    attoparsec
-    base
-    base-compat
-    bytestring
-    conduit
-    containers
-    directory
-    filepath
-    hspec
-    HUnit
-    libyaml
-    mockery
-    mtl
-    raw-strings-qq
-    resourcet
-    scientific
-    template-haskell
-    temporary
-    text
-    transformers
-    unordered-containers
-    vector
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

@@ -1,4 +1,4 @@
-{ mkDerivation, async, base, lib, mtl, tasty, tasty-hunit }:
+{ mkDerivation, base, lib, mtl }:
 mkDerivation {
   pname = "logict";
   version = "0.8.0.0";
@@ -7,9 +7,8 @@ mkDerivation {
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base mtl ];
-  testHaskellDepends = [ async base mtl tasty tasty-hunit ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

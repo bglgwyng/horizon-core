@@ -1,6 +1,4 @@
 { mkDerivation
-, HUnit
-, QuickCheck
 , base
 , bytestring
 , containers
@@ -8,12 +6,7 @@
 , ghc-bignum
 , ghc-prim
 , lib
-, random
-, test-framework
-, test-framework-hunit
-, test-framework-quickcheck2
 , text
-, unix
 }:
 mkDerivation {
   pname = "hashable";
@@ -31,21 +24,8 @@ mkDerivation {
     ghc-prim
     text
   ];
-  testHaskellDepends = [
-    base
-    bytestring
-    ghc-prim
-    HUnit
-    QuickCheck
-    random
-    test-framework
-    test-framework-hunit
-    test-framework-quickcheck2
-    text
-    unix
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

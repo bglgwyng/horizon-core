@@ -1,5 +1,4 @@
 { mkDerivation
-, QuickCheck
 , base
 , bimap
 , bytestring
@@ -63,16 +62,8 @@ mkDerivation {
     vty
     word-wrap
   ];
-  testHaskellDepends = [
-    base
-    containers
-    microlens
-    QuickCheck
-    vector
-    vty
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

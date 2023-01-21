@@ -1,17 +1,4 @@
-{ mkDerivation
-, HUnit
-, QuickCheck
-, base
-, bytestring
-, deepseq
-, ghc-prim
-, lib
-, test-framework
-, test-framework-hunit
-, test-framework-quickcheck2
-, text
-, utf8-string
-}:
+{ mkDerivation, base, bytestring, deepseq, ghc-prim, lib, text }:
 mkDerivation {
   pname = "blaze-builder";
   version = "0.4.2.2";
@@ -22,19 +9,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base bytestring deepseq ghc-prim text ];
-  testHaskellDepends = [
-    base
-    bytestring
-    HUnit
-    QuickCheck
-    test-framework
-    test-framework-hunit
-    test-framework-quickcheck2
-    text
-    utf8-string
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

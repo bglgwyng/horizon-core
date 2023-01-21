@@ -1,14 +1,10 @@
 { mkDerivation
-, QuickCheck
 , async
 , base
 , bytestring
-, containers
 , deepseq
 , directory
 , filepath
-, gauge
-, hspec
 , lib
 , process
 , safe-exceptions
@@ -40,42 +36,8 @@ mkDerivation {
     unix
     unliftio-core
   ];
-  testHaskellDepends = [
-    async
-    base
-    bytestring
-    containers
-    deepseq
-    directory
-    filepath
-    hspec
-    process
-    QuickCheck
-    safe-exceptions
-    stm
-    time
-    transformers
-    unix
-    unliftio-core
-  ];
-  benchmarkHaskellDepends = [
-    async
-    base
-    bytestring
-    deepseq
-    directory
-    filepath
-    gauge
-    process
-    safe-exceptions
-    stm
-    time
-    transformers
-    unix
-    unliftio-core
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

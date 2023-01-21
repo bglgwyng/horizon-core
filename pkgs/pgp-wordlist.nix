@@ -1,15 +1,9 @@
 { mkDerivation
-, HUnit
 , base
 , bytestring
 , containers
-, deepseq
-, doctest
 , fetchgit
 , lib
-, tasty
-, tasty-hunit
-, tasty-quickcheck
 , text
 , vector
 }:
@@ -26,19 +20,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base bytestring containers text vector ];
-  testHaskellDepends = [
-    base
-    bytestring
-    deepseq
-    doctest
-    HUnit
-    tasty
-    tasty-hunit
-    tasty-quickcheck
-    text
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

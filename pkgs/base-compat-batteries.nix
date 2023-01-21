@@ -1,12 +1,4 @@
-{ mkDerivation
-, QuickCheck
-, base
-, base-compat
-, ghc-prim
-, hspec
-, hspec-discover
-, lib
-}:
+{ mkDerivation, base, base-compat, ghc-prim, lib }:
 mkDerivation {
   pname = "base-compat-batteries";
   version = "0.12.2";
@@ -15,10 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base base-compat ghc-prim ];
-  testHaskellDepends = [ base hspec QuickCheck ];
-  testToolDepends = [ hspec-discover ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

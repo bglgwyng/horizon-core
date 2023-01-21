@@ -1,4 +1,4 @@
-{ mkDerivation, base, criterion, lib, tasty, tasty-hunit, text }:
+{ mkDerivation, base, lib, text }:
 mkDerivation {
   pname = "text-manipulate";
   version = "0.3.1.0";
@@ -7,10 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base text ];
-  testHaskellDepends = [ base tasty tasty-hunit text ];
-  benchmarkHaskellDepends = [ base criterion text ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

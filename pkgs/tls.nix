@@ -1,5 +1,4 @@
 { mkDerivation
-, QuickCheck
 , asn1-encoding
 , asn1-types
 , async
@@ -8,14 +7,11 @@
 , cereal
 , cryptonite
 , data-default-class
-, gauge
 , hourglass
 , lib
 , memory
 , mtl
 , network
-, tasty
-, tasty-quickcheck
 , transformers
 , x509
 , x509-store
@@ -46,36 +42,8 @@ mkDerivation {
     x509-store
     x509-validation
   ];
-  testHaskellDepends = [
-    asn1-types
-    async
-    base
-    bytestring
-    cryptonite
-    data-default-class
-    hourglass
-    QuickCheck
-    tasty
-    tasty-quickcheck
-    x509
-    x509-validation
-  ];
-  benchmarkHaskellDepends = [
-    asn1-types
-    async
-    base
-    bytestring
-    cryptonite
-    data-default-class
-    gauge
-    hourglass
-    QuickCheck
-    tasty-quickcheck
-    x509
-    x509-validation
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

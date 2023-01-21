@@ -1,12 +1,4 @@
-{ mkDerivation
-, QuickCheck
-, base
-, deepseq
-, hspec
-, lib
-, text
-, vector
-}:
+{ mkDerivation, base, deepseq, lib, text, vector }:
 mkDerivation {
   pname = "text-zipper";
   version = "0.12";
@@ -15,9 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = true;
   libraryHaskellDepends = [ base deepseq text vector ];
-  testHaskellDepends = [ base hspec QuickCheck text ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

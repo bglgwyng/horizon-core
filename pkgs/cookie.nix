@@ -1,14 +1,9 @@
 { mkDerivation
-, HUnit
-, QuickCheck
 , base
 , bytestring
 , data-default-class
 , deepseq
 , lib
-, tasty
-, tasty-hunit
-, tasty-quickcheck
 , text
 , time
 }:
@@ -27,19 +22,8 @@ mkDerivation {
     text
     time
   ];
-  testHaskellDepends = [
-    base
-    bytestring
-    HUnit
-    QuickCheck
-    tasty
-    tasty-hunit
-    tasty-quickcheck
-    text
-    time
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

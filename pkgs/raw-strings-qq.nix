@@ -1,4 +1,4 @@
-{ mkDerivation, HUnit, base, lib, template-haskell }:
+{ mkDerivation, base, lib, template-haskell }:
 mkDerivation {
   pname = "raw-strings-qq";
   version = "1.1";
@@ -7,9 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base template-haskell ];
-  testHaskellDepends = [ base HUnit ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

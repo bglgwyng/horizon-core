@@ -1,17 +1,13 @@
 { mkDerivation
-, QuickCheck
 , base
 , base-orphans
 , comonad
 , containers
-, hspec
-, hspec-discover
 , lib
 , tagged
 , template-haskell
 , th-abstraction
 , transformers
-, transformers-compat
 }:
 mkDerivation {
   pname = "bifunctors";
@@ -30,17 +26,8 @@ mkDerivation {
     th-abstraction
     transformers
   ];
-  testHaskellDepends = [
-    base
-    hspec
-    QuickCheck
-    template-haskell
-    transformers
-    transformers-compat
-  ];
-  testToolDepends = [ hspec-discover ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

@@ -5,7 +5,6 @@
 , dlist
 , exceptions
 , filepath
-, hspec
 , lib
 , path
 , temporary
@@ -33,18 +32,8 @@ mkDerivation {
     transformers
     unix-compat
   ];
-  testHaskellDepends = [
-    base
-    directory
-    exceptions
-    filepath
-    hspec
-    path
-    transformers
-    unix-compat
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

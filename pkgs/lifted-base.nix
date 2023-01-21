@@ -1,16 +1,4 @@
-{ mkDerivation
-, HUnit
-, base
-, criterion
-, lib
-, monad-control
-, monad-peel
-, test-framework
-, test-framework-hunit
-, transformers
-, transformers-base
-, transformers-compat
-}:
+{ mkDerivation, base, lib, monad-control, transformers-base }:
 mkDerivation {
   pname = "lifted-base";
   version = "0.2.3.12";
@@ -19,25 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base monad-control transformers-base ];
-  testHaskellDepends = [
-    base
-    HUnit
-    monad-control
-    test-framework
-    test-framework-hunit
-    transformers
-    transformers-base
-    transformers-compat
-  ];
-  benchmarkHaskellDepends = [
-    base
-    criterion
-    monad-control
-    monad-peel
-    transformers
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

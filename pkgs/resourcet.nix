@@ -2,7 +2,6 @@
 , base
 , containers
 , exceptions
-, hspec
 , lib
 , mtl
 , primitive
@@ -25,9 +24,8 @@ mkDerivation {
     transformers
     unliftio-core
   ];
-  testHaskellDepends = [ base exceptions hspec transformers ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

@@ -46,11 +46,11 @@ mkDerivation {
     text
   ];
   executableHaskellDepends = [ base directory path sydtest ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
-  jailbreak = true;
-  doCheck = false;
+  jailbreak = false;
+  doCheck = true;
   doBenchmark = false;
   hyperlinkSource = false;
   description = "Generate nix expressions from horizon-spec definitions";

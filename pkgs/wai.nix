@@ -1,8 +1,6 @@
 { mkDerivation
 , base
 , bytestring
-, hspec
-, hspec-discover
 , http-types
 , lib
 , network
@@ -24,10 +22,8 @@ mkDerivation {
     text
     vault
   ];
-  testHaskellDepends = [ base bytestring hspec ];
-  testToolDepends = [ hspec-discover ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

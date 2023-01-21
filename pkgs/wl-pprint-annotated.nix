@@ -1,12 +1,4 @@
-{ mkDerivation
-, base
-, containers
-, deepseq
-, lib
-, tasty
-, tasty-hunit
-, text
-}:
+{ mkDerivation, base, containers, deepseq, lib, text }:
 mkDerivation {
   pname = "wl-pprint-annotated";
   version = "0.1.0.1";
@@ -17,16 +9,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base containers deepseq text ];
-  testHaskellDepends = [
-    base
-    containers
-    deepseq
-    tasty
-    tasty-hunit
-    text
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

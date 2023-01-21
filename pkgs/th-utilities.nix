@@ -4,7 +4,6 @@
 , containers
 , directory
 , filepath
-, hspec
 , lib
 , primitive
 , syb
@@ -12,7 +11,6 @@
 , text
 , th-abstraction
 , th-orphans
-, vector
 }:
 mkDerivation {
   pname = "th-utilities";
@@ -34,23 +32,8 @@ mkDerivation {
     th-abstraction
     th-orphans
   ];
-  testHaskellDepends = [
-    base
-    bytestring
-    containers
-    directory
-    filepath
-    hspec
-    primitive
-    syb
-    template-haskell
-    text
-    th-abstraction
-    th-orphans
-    vector
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

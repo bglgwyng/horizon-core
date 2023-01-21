@@ -1,17 +1,11 @@
 { mkDerivation
-, HUnit
-, QuickCheck
 , base
 , byteable
 , bytestring
-, criterion
 , cryptonite
 , ghc-prim
 , lib
 , memory
-, tasty
-, tasty-hunit
-, tasty-quickcheck
 }:
 mkDerivation {
   pname = "cryptohash";
@@ -28,19 +22,8 @@ mkDerivation {
     ghc-prim
     memory
   ];
-  testHaskellDepends = [
-    base
-    byteable
-    bytestring
-    HUnit
-    QuickCheck
-    tasty
-    tasty-hunit
-    tasty-quickcheck
-  ];
-  benchmarkHaskellDepends = [ base byteable bytestring criterion ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

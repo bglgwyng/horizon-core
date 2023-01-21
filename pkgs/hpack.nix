@@ -1,8 +1,6 @@
 { mkDerivation
 , Cabal
 , Glob
-, HUnit
-, QuickCheck
 , aeson
 , base
 , bifunctors
@@ -12,19 +10,13 @@
 , deepseq
 , directory
 , filepath
-, hspec
-, hspec-discover
 , http-client
 , http-client-tls
 , http-types
 , infer-license
-, interpolate
 , lib
-, mockery
 , pretty
 , scientific
-, template-haskell
-, temporary
 , text
 , transformers
 , unordered-containers
@@ -88,40 +80,8 @@ mkDerivation {
     vector
     yaml
   ];
-  testHaskellDepends = [
-    aeson
-    base
-    bifunctors
-    bytestring
-    Cabal
-    containers
-    cryptonite
-    deepseq
-    directory
-    filepath
-    Glob
-    hspec
-    http-client
-    http-client-tls
-    http-types
-    HUnit
-    infer-license
-    interpolate
-    mockery
-    pretty
-    QuickCheck
-    scientific
-    template-haskell
-    temporary
-    text
-    transformers
-    unordered-containers
-    vector
-    yaml
-  ];
-  testToolDepends = [ hspec-discover ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

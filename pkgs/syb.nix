@@ -1,4 +1,4 @@
-{ mkDerivation, base, containers, lib, mtl, tasty, tasty-hunit }:
+{ mkDerivation, base, lib }:
 mkDerivation {
   pname = "syb";
   version = "0.7.2.1";
@@ -7,9 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base ];
-  testHaskellDepends = [ base containers mtl tasty tasty-hunit ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

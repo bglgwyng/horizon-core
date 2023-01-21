@@ -1,10 +1,7 @@
 { mkDerivation
-, HUnit
-, QuickCheck
 , array
 , assoc
 , base
-, base-compat
 , base-orphans
 , bifunctors
 , bytestring
@@ -12,13 +9,10 @@
 , comonad
 , containers
 , contravariant
-, criterion
-, deepseq
 , distributive
 , exceptions
 , filepath
 , free
-, generic-deriving
 , ghc-prim
 , hashable
 , indexed-traversable
@@ -30,13 +24,9 @@
 , profunctors
 , reflection
 , semigroupoids
-, simple-reflect
 , strict
 , tagged
 , template-haskell
-, test-framework
-, test-framework-hunit
-, test-framework-quickcheck2
 , text
 , th-abstraction
 , these
@@ -88,34 +78,8 @@ mkDerivation {
     unordered-containers
     vector
   ];
-  testHaskellDepends = [
-    base
-    containers
-    deepseq
-    HUnit
-    mtl
-    QuickCheck
-    simple-reflect
-    test-framework
-    test-framework-hunit
-    test-framework-quickcheck2
-    transformers
-  ];
-  benchmarkHaskellDepends = [
-    base
-    base-compat
-    bytestring
-    comonad
-    containers
-    criterion
-    deepseq
-    generic-deriving
-    transformers
-    unordered-containers
-    vector
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

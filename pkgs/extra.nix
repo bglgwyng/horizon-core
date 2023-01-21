@@ -1,12 +1,10 @@
 { mkDerivation
-, QuickCheck
 , base
 , clock
 , directory
 , filepath
 , lib
 , process
-, quickcheck-instances
 , time
 , unix
 }:
@@ -26,16 +24,8 @@ mkDerivation {
     time
     unix
   ];
-  testHaskellDepends = [
-    base
-    directory
-    filepath
-    QuickCheck
-    quickcheck-instances
-    unix
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

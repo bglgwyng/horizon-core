@@ -1,11 +1,4 @@
-{ mkDerivation
-, QuickCheck
-, base
-, lib
-, random
-, test-framework
-, test-framework-quickcheck2
-}:
+{ mkDerivation, base, lib }:
 mkDerivation {
   pname = "colour";
   version = "2.3.6";
@@ -14,15 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = true;
   libraryHaskellDepends = [ base ];
-  testHaskellDepends = [
-    base
-    QuickCheck
-    random
-    test-framework
-    test-framework-quickcheck2
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

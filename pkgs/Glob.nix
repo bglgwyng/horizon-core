@@ -1,15 +1,10 @@
 { mkDerivation
-, HUnit
-, QuickCheck
 , base
 , containers
 , directory
 , dlist
 , filepath
 , lib
-, test-framework
-, test-framework-hunit
-, test-framework-quickcheck2
 , transformers
 , transformers-compat
 }:
@@ -31,22 +26,8 @@ mkDerivation {
     transformers
     transformers-compat
   ];
-  testHaskellDepends = [
-    base
-    containers
-    directory
-    dlist
-    filepath
-    HUnit
-    QuickCheck
-    test-framework
-    test-framework-hunit
-    test-framework-quickcheck2
-    transformers
-    transformers-compat
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

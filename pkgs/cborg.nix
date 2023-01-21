@@ -1,11 +1,6 @@
 { mkDerivation
-, QuickCheck
-, aeson
 , array
 , base
-, base-orphans
-, base16-bytestring
-, base64-bytestring
 , bytestring
 , containers
 , deepseq
@@ -14,13 +9,7 @@
 , half
 , lib
 , primitive
-, random
-, scientific
-, tasty
-, tasty-hunit
-, tasty-quickcheck
 , text
-, vector
 }:
 mkDerivation {
   pname = "cborg";
@@ -43,27 +32,8 @@ mkDerivation {
     primitive
     text
   ];
-  testHaskellDepends = [
-    aeson
-    array
-    base
-    base-orphans
-    base16-bytestring
-    base64-bytestring
-    bytestring
-    deepseq
-    half
-    QuickCheck
-    random
-    scientific
-    tasty
-    tasty-hunit
-    tasty-quickcheck
-    text
-    vector
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

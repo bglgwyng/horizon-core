@@ -3,7 +3,6 @@
 , containers
 , lib
 , microlens
-, tagged
 , template-haskell
 , th-abstraction
 , transformers
@@ -25,9 +24,8 @@ mkDerivation {
     th-abstraction
     transformers
   ];
-  testHaskellDepends = [ base microlens tagged ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

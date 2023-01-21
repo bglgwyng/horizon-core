@@ -1,4 +1,4 @@
-{ mkDerivation, base, filepath, lib, nanospec }:
+{ mkDerivation, base, lib }:
 mkDerivation {
   pname = "call-stack";
   version = "0.4.0";
@@ -7,9 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base ];
-  testHaskellDepends = [ base filepath nanospec ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

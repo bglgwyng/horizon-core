@@ -1,14 +1,8 @@
 { mkDerivation
-, HUnit
-, QuickCheck
 , base
-, criterion
 , deepseq
 , lib
 , parsec
-, tasty
-, tasty-hunit
-, tasty-quickcheck
 , template-haskell
 , th-compat
 }:
@@ -26,17 +20,8 @@ mkDerivation {
     template-haskell
     th-compat
   ];
-  testHaskellDepends = [
-    base
-    HUnit
-    QuickCheck
-    tasty
-    tasty-hunit
-    tasty-quickcheck
-  ];
-  benchmarkHaskellDepends = [ base criterion deepseq HUnit ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

@@ -1,11 +1,4 @@
-{ mkDerivation
-, base
-, deepseq
-, directory
-, lib
-, nanospec
-, temporary
-}:
+{ mkDerivation, base, deepseq, directory, lib }:
 mkDerivation {
   pname = "silently";
   version = "1.2.5.3";
@@ -14,9 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base deepseq directory ];
-  testHaskellDepends = [ base deepseq directory nanospec temporary ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

@@ -4,8 +4,6 @@
 , deepseq
 , ghc-prim
 , hashable
-, hspec
-, hspec-discover
 , lib
 , mtl
 , transformers
@@ -30,10 +28,8 @@ mkDerivation {
     transformers-compat
     type-equality
   ];
-  testHaskellDepends = [ base hspec ];
-  testToolDepends = [ hspec-discover ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

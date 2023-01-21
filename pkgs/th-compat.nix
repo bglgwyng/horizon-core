@@ -1,12 +1,4 @@
-{ mkDerivation
-, base
-, base-compat
-, hspec
-, hspec-discover
-, lib
-, mtl
-, template-haskell
-}:
+{ mkDerivation, base, lib, template-haskell }:
 mkDerivation {
   pname = "th-compat";
   version = "0.1.4";
@@ -15,16 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base template-haskell ];
-  testHaskellDepends = [
-    base
-    base-compat
-    hspec
-    mtl
-    template-haskell
-  ];
-  testToolDepends = [ hspec-discover ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

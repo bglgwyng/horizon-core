@@ -1,14 +1,4 @@
-{ mkDerivation
-, QuickCheck
-, base
-, binary
-, bytestring
-, deepseq
-, lib
-, template-haskell
-, test-framework
-, test-framework-quickcheck2
-}:
+{ mkDerivation, base, binary, deepseq, lib, template-haskell }:
 mkDerivation {
   pname = "half";
   version = "0.3.1";
@@ -17,16 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base binary deepseq template-haskell ];
-  testHaskellDepends = [
-    base
-    binary
-    bytestring
-    QuickCheck
-    test-framework
-    test-framework-quickcheck2
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

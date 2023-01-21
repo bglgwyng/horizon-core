@@ -1,15 +1,4 @@
-{ mkDerivation
-, QuickCheck
-, base
-, containers
-, criterion
-, deepseq
-, hspec
-, lib
-, text
-, vector
-, weigh
-}:
+{ mkDerivation, base, containers, lib, text, vector }:
 mkDerivation {
   pname = "text-metrics";
   version = "0.3.2";
@@ -20,10 +9,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base containers text vector ];
-  testHaskellDepends = [ base hspec QuickCheck text ];
-  benchmarkHaskellDepends = [ base criterion deepseq text weigh ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

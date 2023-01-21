@@ -1,13 +1,10 @@
 { mkDerivation
 , async
 , base
-, base64-bytestring
 , bytestring
-, hspec
 , lib
 , process
 , stm
-, temporary
 , transformers
 , unliftio-core
 }:
@@ -27,20 +24,8 @@ mkDerivation {
     transformers
     unliftio-core
   ];
-  testHaskellDepends = [
-    async
-    base
-    base64-bytestring
-    bytestring
-    hspec
-    process
-    stm
-    temporary
-    transformers
-    unliftio-core
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

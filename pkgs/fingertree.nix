@@ -1,12 +1,4 @@
-{ mkDerivation
-, HUnit
-, QuickCheck
-, base
-, lib
-, test-framework
-, test-framework-hunit
-, test-framework-quickcheck2
-}:
+{ mkDerivation, base, lib }:
 mkDerivation {
   pname = "fingertree";
   version = "0.1.5.0";
@@ -15,16 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base ];
-  testHaskellDepends = [
-    base
-    HUnit
-    QuickCheck
-    test-framework
-    test-framework-hunit
-    test-framework-quickcheck2
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

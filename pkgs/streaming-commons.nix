@@ -1,13 +1,9 @@
 { mkDerivation
-, QuickCheck
 , array
 , async
 , base
 , bytestring
-, deepseq
 , directory
-, gauge
-, hspec
 , lib
 , network
 , process
@@ -40,22 +36,8 @@ mkDerivation {
     unix
     zlib
   ];
-  testHaskellDepends = [
-    array
-    async
-    base
-    bytestring
-    deepseq
-    hspec
-    network
-    QuickCheck
-    text
-    unix
-    zlib
-  ];
-  benchmarkHaskellDepends = [ base bytestring deepseq gauge text ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

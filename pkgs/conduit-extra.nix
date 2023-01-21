@@ -1,16 +1,11 @@
 { mkDerivation
-, QuickCheck
 , async
 , attoparsec
 , base
 , bytestring
 , conduit
 , directory
-, exceptions
 , filepath
-, gauge
-, hspec
-, hspec-discover
 , lib
 , network
 , primitive
@@ -20,7 +15,6 @@
 , streaming-commons
 , text
 , transformers
-, transformers-base
 , typed-process
 , unliftio-core
 }:
@@ -50,35 +44,8 @@ mkDerivation {
     typed-process
     unliftio-core
   ];
-  testHaskellDepends = [
-    async
-    attoparsec
-    base
-    bytestring
-    conduit
-    directory
-    exceptions
-    filepath
-    hspec
-    process
-    QuickCheck
-    resourcet
-    stm
-    streaming-commons
-    text
-    transformers
-    transformers-base
-  ];
-  testToolDepends = [ hspec-discover ];
-  benchmarkHaskellDepends = [
-    base
-    bytestring
-    conduit
-    gauge
-    transformers
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

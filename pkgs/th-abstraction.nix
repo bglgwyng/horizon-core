@@ -18,9 +18,8 @@ mkDerivation {
     ghc-prim
     template-haskell
   ];
-  testHaskellDepends = [ base containers template-haskell ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

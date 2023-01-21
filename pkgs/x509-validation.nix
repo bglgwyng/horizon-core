@@ -11,8 +11,6 @@
 , memory
 , mtl
 , pem
-, tasty
-, tasty-hunit
 , x509
 , x509-store
 }:
@@ -38,22 +36,8 @@ mkDerivation {
     x509
     x509-store
   ];
-  testHaskellDepends = [
-    asn1-encoding
-    asn1-types
-    base
-    bytestring
-    cryptonite
-    data-default-class
-    hourglass
-    memory
-    tasty
-    tasty-hunit
-    x509
-    x509-store
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

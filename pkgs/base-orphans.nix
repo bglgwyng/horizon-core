@@ -1,11 +1,4 @@
-{ mkDerivation
-, QuickCheck
-, base
-, ghc-prim
-, hspec
-, hspec-discover
-, lib
-}:
+{ mkDerivation, base, ghc-prim, lib }:
 mkDerivation {
   pname = "base-orphans";
   version = "0.8.7";
@@ -14,10 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base ghc-prim ];
-  testHaskellDepends = [ base hspec QuickCheck ];
-  testToolDepends = [ hspec-discover ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

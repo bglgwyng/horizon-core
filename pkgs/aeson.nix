@@ -1,37 +1,24 @@
 { mkDerivation
-, Diff
 , OneTuple
 , QuickCheck
 , attoparsec
 , base
-, base-compat
 , base-compat-batteries
-, base-orphans
-, base16-bytestring
 , bytestring
 , containers
 , data-fix
 , deepseq
-, directory
 , dlist
-, filepath
-, generic-deriving
 , generically
 , ghc-prim
 , hashable
 , indexed-traversable
-, integer-logarithms
 , lib
 , primitive
-, quickcheck-instances
 , scientific
 , semialign
 , strict
 , tagged
-, tasty
-, tasty-golden
-, tasty-hunit
-, tasty-quickcheck
 , template-haskell
 , text
 , text-short
@@ -85,48 +72,8 @@ mkDerivation {
     vector
     witherable
   ];
-  testHaskellDepends = [
-    attoparsec
-    base
-    base-compat
-    base-orphans
-    base16-bytestring
-    bytestring
-    containers
-    data-fix
-    Diff
-    directory
-    dlist
-    filepath
-    generic-deriving
-    generically
-    ghc-prim
-    hashable
-    indexed-traversable
-    integer-logarithms
-    OneTuple
-    primitive
-    QuickCheck
-    quickcheck-instances
-    scientific
-    strict
-    tagged
-    tasty
-    tasty-golden
-    tasty-hunit
-    tasty-quickcheck
-    template-haskell
-    text
-    text-short
-    these
-    time
-    time-compat
-    unordered-containers
-    uuid-types
-    vector
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

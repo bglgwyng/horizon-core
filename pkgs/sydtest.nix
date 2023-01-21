@@ -24,7 +24,6 @@
 , safe-coloured-text
 , safe-coloured-text-terminfo
 , stm
-, sydtest-discover
 , text
 , vector
 }:
@@ -68,21 +67,8 @@ mkDerivation {
     text
     vector
   ];
-  testHaskellDepends = [
-    base
-    bytestring
-    path
-    path-io
-    QuickCheck
-    random
-    safe-coloured-text
-    stm
-    text
-    vector
-  ];
-  testToolDepends = [ sydtest-discover ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

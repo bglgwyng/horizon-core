@@ -1,6 +1,4 @@
 { mkDerivation
-, HUnit
-, QuickCheck
 , array
 , base
 , bytestring
@@ -9,7 +7,6 @@
 , dlist
 , fmlist
 , lib
-, random
 , text
 , utf8-string
 , vector
@@ -35,22 +32,8 @@ mkDerivation {
     utf8-string
     vector
   ];
-  testHaskellDepends = [
-    array
-    base
-    bytestring
-    containers
-    dlist
-    fmlist
-    HUnit
-    QuickCheck
-    random
-    text
-    utf8-string
-    vector
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

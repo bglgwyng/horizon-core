@@ -3,7 +3,6 @@
 , bytestring
 , directory
 , filepath
-, hspec
 , lib
 , temporary
 , text
@@ -25,17 +24,8 @@ mkDerivation {
     text
     unix-compat
   ];
-  testHaskellDepends = [
-    base
-    bytestring
-    filepath
-    hspec
-    temporary
-    text
-    unix-compat
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

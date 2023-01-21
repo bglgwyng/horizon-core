@@ -1,4 +1,4 @@
-{ mkDerivation, QuickCheck, base, deepseq, lib }:
+{ mkDerivation, base, lib }:
 mkDerivation {
   pname = "safe";
   version = "0.3.19";
@@ -7,9 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base ];
-  testHaskellDepends = [ base deepseq QuickCheck ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

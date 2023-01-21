@@ -2,8 +2,6 @@
 , base
 , containers
 , ghc-prim
-, hspec
-, hspec-discover
 , lib
 , template-haskell
 , th-abstraction
@@ -22,10 +20,8 @@ mkDerivation {
     template-haskell
     th-abstraction
   ];
-  testHaskellDepends = [ base hspec template-haskell ];
-  testToolDepends = [ hspec-discover ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

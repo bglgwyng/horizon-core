@@ -1,4 +1,4 @@
-{ mkDerivation, base, basement, fetchgit, gauge, ghc-prim, lib }:
+{ mkDerivation, base, basement, fetchgit, ghc-prim, lib }:
 mkDerivation {
   pname = "foundation";
   version = "0.0.29";
@@ -13,10 +13,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base basement ghc-prim ];
-  testHaskellDepends = [ base basement ];
-  benchmarkHaskellDepends = [ base basement gauge ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;

@@ -1,12 +1,4 @@
-{ mkDerivation
-, QuickCheck
-, base
-, containers
-, deepseq
-, exceptions
-, lib
-, template-haskell
-}:
+{ mkDerivation, base, containers, deepseq, exceptions, lib }:
 mkDerivation {
   pname = "bimap";
   version = "0.5.0";
@@ -15,16 +7,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base containers deepseq exceptions ];
-  testHaskellDepends = [
-    base
-    containers
-    deepseq
-    exceptions
-    QuickCheck
-    template-haskell
-  ];
-  enableLibraryProfiling = true;
-  enableExecutableProfiling = true;
+  enableLibraryProfiling = false;
+  enableExecutableProfiling = false;
   doHaddock = false;
   jailbreak = true;
   doCheck = false;
