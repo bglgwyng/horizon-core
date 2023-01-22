@@ -47,11 +47,11 @@
     "horizon-core": {
       "flake": false,
       "locked": {
-        "lastModified": 1674316785,
-        "narHash": "sha256-zhEjlb+YFjbm75DtN2ttaYtNP4ZxdxWqRe3HldmZrZk=",
+        "lastModified": 1674335191,
+        "narHash": "sha256-nJ8vCJ499RnbmO4qrvraiX+tQsE//XrWJoMDbFafDWk=",
         "ref": "refs/heads/master",
-        "rev": "626057a9c9fbdf17d8301bf1e0928779455b6a2c",
-        "revCount": 923,
+        "rev": "30b14b6953590960b2bac55a10406738bdebcf39",
+        "revCount": 926,
         "type": "git",
         "url": "https://gitlab.homotopic.tech/horizon/horizon-core"
       },
