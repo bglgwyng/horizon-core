@@ -91,11 +91,7 @@ let stage0Packages =
       , byteable = H.callHackage "byteable" "0.1.1"
       , byteorder = H.callHackage "byteorder" "1.0.4"
       , bytestring-builder = H.callHackage "bytestring-builder" "0.10.8.2.0"
-      , cabal2nix =
-          H.callGit
-            "https://github.com/NixOS/cabal2nix"
-            "8e97f51e4bd4e5b9ff79391aa599ed8547771954"
-            (Some "cabal2nix")
+      , cabal2nix = H.callHackage "cabal2nix" "2.19.1"
       , cabal-doctest = H.callHackage "cabal-doctest" "1.0.9"
       , call-stack = H.callHackage "call-stack" "0.4.0"
       , case-insensitive = H.callHackage "case-insensitive" "1.2.1.0"
