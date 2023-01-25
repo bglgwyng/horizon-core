@@ -39,6 +39,22 @@
 
         haskellLib = pkgs.haskell.lib.compose;
 
+        ghcHEADSrc = import (nixpkgs + /pkgs/development/compilers/ghc/common-hadrian.nix) {
+          version = "9.7.20221224";
+          rev = "a5bd0eb8dd1d03c54e1b0b476ebbc4cc886d6f19";
+          sha256 = "1rrds9alzpy4vyh2isan32h1zmf44nsr8552wbsn1y3fg6bnpbxi";
+        };
+
+        ghcHEAD = pkgs.callPackage ghcHEADSrc {
+          ghcFlavour = "release+profiled_ghc+no_dynamic_ghc";
+          xattr = null;
+          autoSignDarwinBinariesHook = null;
+          bootPkgs = pkgs.haskell.packages.ghc924Binary;
+          buildTargetLlvmPackages = pkgs.llvmPackages_7;
+          llvmPackages = pkgs.llvmPackages_7;
+        };
+
+
         legacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
           buildHaskellPackages = pkgs.haskell.packages.ghcHEAD;
           compilerConfig = pkgs.callPackage ./configuration-ghc.nix { inherit haskellLib; };
@@ -46,7 +62,7 @@
           configurationCommon = import ./configuration.nix;
           configurationDarwin = { pkgs, haskellLib }: self: super: { };
           configurationNix = { pkgs, haskellLib }: self: super: { };
-          ghc = pkgs.haskell.compiler.ghcHEAD;
+          ghc = ghcHEAD;
           inherit haskellLib;
           initialPackages = import ./initial-packages.nix;
           nonHackagePackages = self: super: { };
