@@ -46,8 +46,8 @@ mkDerivation {
     text
   ];
   executableHaskellDepends = [ base directory path sydtest ];
-  enableLibraryProfiling = false;
-  enableExecutableProfiling = false;
+  enableLibraryProfiling = true;
+  enableExecutableProfiling = true;
   doHaddock = false;
   jailbreak = false;
   doCheck = true;

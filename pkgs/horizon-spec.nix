@@ -31,8 +31,8 @@ mkDerivation {
     sydtest
     text
   ];
-  enableLibraryProfiling = false;
-  enableExecutableProfiling = false;
+  enableLibraryProfiling = true;
+  enableExecutableProfiling = true;
   doHaddock = false;
   jailbreak = false;
   doCheck = true;
