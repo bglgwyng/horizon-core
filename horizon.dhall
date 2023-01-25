@@ -87,11 +87,7 @@ let stage0Packages =
       , blaze-html = H.callHackage "blaze-html" "0.9.1.2"
       , blaze-markup = H.callHackage "blaze-markup" "0.8.2.8"
       , boring = H.callHackage "boring" "0.2"
-      , brick =
-          H.callGit
-            "https://github.com/locallycompact/brick"
-            "0c0988f62e5e2ad6a3b3bd5ca005ec7d281c12a7"
-            (None H.Subdir)
+      , brick = H.callHackage "brick" "1.6"
       , byteable = H.callHackage "byteable" "0.1.1"
       , byteorder = H.callHackage "byteorder" "1.0.4"
       , bytestring-builder = H.callHackage "bytestring-builder" "0.10.8.2.0"
@@ -387,11 +383,7 @@ let stage0Packages =
       , vector-th-unbox = H.callHackage "vector-th-unbox" "0.2.2"
       , vector = H.callHackage "vector" "0.13.0.0"
       , void = H.callHackage "void" "0.7.3"
-      , vty =
-          H.callGit
-            "https://github.com/locallycompact/vty"
-            "aab852a27e4f581d6f32d62e9920792573358d80"
-            (None H.Subdir)
+      , vty = H.callHackage "vty" "5.38"
       , wai = H.callHackage "wai" "3.2.3"
       , wai-conduit = H.callHackage "wai-conduit" "3.0.0.4"
       , witherable = H.callHackage "witherable" "0.4.2"

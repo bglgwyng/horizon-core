@@ -9,7 +9,6 @@
 , deepseq
 , directory
 , exceptions
-, fetchgit
 , filepath
 , lib
 , microlens
@@ -27,13 +26,8 @@
 }:
 mkDerivation {
   pname = "brick";
-  version = "1.5";
-  src = fetchgit {
-    url = "https://github.com/locallycompact/brick";
-    sha256 = "1za7bsmnxrl75rymjgf62y2rfdpz0w4r0n1gnn2dwvsy2x3ngawb";
-    rev = "0c0988f62e5e2ad6a3b3bd5ca005ec7d281c12a7";
-    fetchSubmodules = true;
-  };
+  version = "1.6";
+  sha256 = "463dfba63a279cac25398a1b36f36677d487f56efba6c6ce595d65e7d1157da3";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
