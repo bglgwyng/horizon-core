@@ -40,13 +40,13 @@
         haskellLib = pkgs.haskell.lib.compose;
 
         ghcHEADSrc = import (nixpkgs + /pkgs/development/compilers/ghc/common-hadrian.nix) {
-          version = "9.7.20221224";
-          rev = "a5bd0eb8dd1d03c54e1b0b476ebbc4cc886d6f19";
-          sha256 = "1rrds9alzpy4vyh2isan32h1zmf44nsr8552wbsn1y3fg6bnpbxi";
+          version = "9.7.20230125";
+          rev = "bc038c3bd45ee99db9fba23a823a906735740200";
+          sha256 = "sha256-Y77JNe+ekAlQTYuOzTP5iaKCb6ziH8GxltPKnGOzAoE=";
         };
 
         ghcHEAD = pkgs.callPackage ghcHEADSrc {
-          ghcFlavour = "release+profiled_ghc+no_dynamic_ghc";
+          ghcFlavour = "release+profiled_ghc+no_dynamic_ghc+no_split_sections";
           xattr = null;
           autoSignDarwinBinariesHook = null;
           bootPkgs = pkgs.haskell.packages.ghc924Binary;
