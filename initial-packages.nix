@@ -285,8 +285,6 @@ self: with pkgs.haskell.lib; {
 
   kan-extensions = self.callPackage (./pkgs/kan-extensions.nix) { };
 
-  language-haskell-extract = self.callPackage (./pkgs/language-haskell-extract.nix) { };
-
   language-nix = self.callPackage (./pkgs/language-nix.nix) { };
 
   lens = self.callPackage (./pkgs/lens.nix) { };

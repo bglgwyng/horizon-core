@@ -181,11 +181,6 @@ let stage0Packages =
       , invariant = H.callHackage "invariant" "0.6"
       , iproute = H.callHackage "iproute" "1.7.12"
       , kan-extensions = H.callHackage "kan-extensions" "5.2.5"
-      , language-haskell-extract =
-          H.callGit
-            "https://github.com/chessai/template-helper"
-            "f654f1e7ef47c591bb5ea23f1234289f99d09d05"
-            (None Text)
       , language-nix = H.callHackage "language-nix" "2.2.0"
       , lens-aeson = H.callHackage "lens-aeson" "1.2.2"
       , lens-family-core = H.callHackage "lens-family-core" "2.1.2"
