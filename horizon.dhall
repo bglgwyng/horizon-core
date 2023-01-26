@@ -326,11 +326,6 @@ let stage0Packages =
       , transformers-compat = H.callHackage "transformers-compat" "0.7.2"
       , tree-diff = H.callHackage "tree-diff" "0.2.2"
       , trifecta = H.callHackage "trifecta" "2.1.2"
-      , turtle =
-          H.callGit
-            "https://github.com/locallycompact/turtle"
-            "9d3e12d1d235c05bc262ace0f9e68c45f5c0ab13"
-            (None H.Subdir)
       , type-equality = H.callHackage "type-equality" "1"
       , typed-process = H.callHackage "typed-process" "0.2.10.1"
       , unbounded-delays = H.callHackage "unbounded-delays" "0.1.1.1"

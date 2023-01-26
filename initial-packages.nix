@@ -537,8 +537,6 @@ self: with pkgs.haskell.lib; {
 
   trifecta = self.callPackage (./pkgs/trifecta.nix) { };
 
-  turtle = self.callPackage (./pkgs/turtle.nix) { };
-
   type-equality = self.callPackage (./pkgs/type-equality.nix) { };
 
   typed-process = self.callPackage (./pkgs/typed-process.nix) { };
