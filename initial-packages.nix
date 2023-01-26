@@ -379,8 +379,6 @@ self: with pkgs.haskell.lib; {
 
   pem = self.callPackage (./pkgs/pem.nix) { };
 
-  pgp-wordlist = self.callPackage (./pkgs/pgp-wordlist.nix) { };
-
   pretty-show = self.callPackage (./pkgs/pretty-show.nix) { };
 
   pretty-simple = self.callPackage (./pkgs/pretty-simple.nix) { };

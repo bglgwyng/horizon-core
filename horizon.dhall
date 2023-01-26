@@ -232,11 +232,6 @@ let stage0Packages =
       , patience = H.callHackage "patience" "0.3"
       , pcre-light = H.callHackage "pcre-light" "0.4.1.0"
       , pem = H.callHackage "pem" "0.2.4"
-      , pgp-wordlist =
-          H.callGit
-            "https://github.com/Topsii/pgp-wordlist"
-            "214304abc2b9b1213e6ea0f4bcc6f0b8033ada22"
-            (None H.Subdir)
       , pretty-show = H.callHackage "pretty-show" "1.10"
       , pretty-simple = H.callHackage "pretty-simple" "4.1.1.0"
       , prettyprinter-ansi-terminal =
@@ -296,11 +291,7 @@ let stage0Packages =
       , sydtest-discover = H.callHackage "sydtest-discover" "0.0.0.2"
       , system-filepath = H.callHackage "system-filepath" "0.4.14"
       , tagged = H.callHackage "tagged" "0.8.6.1"
-      , tar =
-          H.callGit
-            "https://github.com/locallycompact/tar"
-            "107c0b78524acfd0e77e767b83073492008bea0c"
-            (None Text)
+      , tar = H.callHackage "tar" "0.5.1.1"
       , tasty = H.callHackage "tasty" "1.4.3"
       , tasty-quickcheck = H.callHackage "tasty-quickcheck" "0.10.2"
       , temporary = H.callHackage "temporary" "1.3"
