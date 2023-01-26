@@ -209,8 +209,6 @@ self: with pkgs.haskell.lib; {
 
   foldl = self.callPackage (./pkgs/foldl.nix) { };
 
-  foundation = self.callPackage (./pkgs/foundation.nix) { };
-
   free = self.callPackage (./pkgs/free.nix) { };
 
   generic-deriving = self.callPackage (./pkgs/generic-deriving.nix) { };

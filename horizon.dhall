@@ -144,11 +144,6 @@ let stage0Packages =
       , first-class-families = H.callHackage "first-class-families" "0.8.0.1"
       , fmlist = H.callHackage "fmlist" "0.9.4"
       , foldl = H.callHackage "foldl" "1.4.12"
-      , foundation =
-          H.callGit
-            "https://github.com/Topsii/foundation"
-            "d3136f4bb8b69e273535352620e53f2196941b35"
-            (Some "foundation")
       , free = H.callHackage "free" "5.1.9"
       , generic-deriving = H.callHackage "generic-deriving" "1.14.2"
       , generically = H.callHackage "generically" "0.1"
