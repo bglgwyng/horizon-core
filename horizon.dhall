@@ -140,11 +140,6 @@ let stage0Packages =
       , extra = H.callHackage "extra" "1.7.12"
       , fail = H.callHackage "fail" "4.9.0.0"
       , fingertree = H.callHackage "fingertree" "0.1.5.0"
-      , fingertree-psqueue =
-          H.callGit
-            "https://gitlab.homotopic.tech/horizon/adopted/fingertree-psqueue"
-            "d466b18e18d706dc1373ed2894c1e20ea2826329"
-            (None Text)
       , fin = H.callHackage "fin" "0.2.1"
       , first-class-families = H.callHackage "first-class-families" "0.8.0.1"
       , fmlist = H.callHackage "fmlist" "0.9.4"

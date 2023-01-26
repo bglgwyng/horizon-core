@@ -203,8 +203,6 @@ self: with pkgs.haskell.lib; {
 
   fingertree = self.callPackage (./pkgs/fingertree.nix) { };
 
-  fingertree-psqueue = self.callPackage (./pkgs/fingertree-psqueue.nix) { };
-
   first-class-families = self.callPackage (./pkgs/first-class-families.nix) { };
 
   fmlist = self.callPackage (./pkgs/fmlist.nix) { };
