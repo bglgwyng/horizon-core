@@ -7,7 +7,6 @@
 , containers
 , deepseq
 , directory
-, fetchgit
 , filepath
 , lib
 , microlens
@@ -25,13 +24,8 @@
 }:
 mkDerivation {
   pname = "vty";
-  version = "5.37";
-  src = fetchgit {
-    url = "https://github.com/locallycompact/vty";
-    sha256 = "1xy8vmakxlzlc59zs2jrf2jbgz9df0sk14p9jsnypaz3yziw1afv";
-    rev = "aab852a27e4f581d6f32d62e9920792573358d80";
-    fetchSubmodules = true;
-  };
+  version = "5.38";
+  sha256 = "54812f4d6f20d5c6308dd0b8279be6b94988e6a32813c1902c15b6c0722648a3";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;

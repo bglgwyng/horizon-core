@@ -87,19 +87,11 @@ let stage0Packages =
       , blaze-html = H.callHackage "blaze-html" "0.9.1.2"
       , blaze-markup = H.callHackage "blaze-markup" "0.8.2.8"
       , boring = H.callHackage "boring" "0.2"
-      , brick =
-          H.callGit
-            "https://github.com/locallycompact/brick"
-            "0c0988f62e5e2ad6a3b3bd5ca005ec7d281c12a7"
-            (None H.Subdir)
+      , brick = H.callHackage "brick" "1.6"
       , byteable = H.callHackage "byteable" "0.1.1"
       , byteorder = H.callHackage "byteorder" "1.0.4"
       , bytestring-builder = H.callHackage "bytestring-builder" "0.10.8.2.0"
-      , cabal2nix =
-          H.callGit
-            "https://github.com/NixOS/cabal2nix"
-            "8e97f51e4bd4e5b9ff79391aa599ed8547771954"
-            (Some "cabal2nix")
+      , cabal2nix = H.callHackage "cabal2nix" "2.19.1"
       , cabal-doctest = H.callHackage "cabal-doctest" "1.0.9"
       , call-stack = H.callHackage "call-stack" "0.4.0"
       , case-insensitive = H.callHackage "case-insensitive" "1.2.1.0"
@@ -148,20 +140,10 @@ let stage0Packages =
       , extra = H.callHackage "extra" "1.7.12"
       , fail = H.callHackage "fail" "4.9.0.0"
       , fingertree = H.callHackage "fingertree" "0.1.5.0"
-      , fingertree-psqueue =
-          H.callGit
-            "https://gitlab.homotopic.tech/horizon/adopted/fingertree-psqueue"
-            "d466b18e18d706dc1373ed2894c1e20ea2826329"
-            (None Text)
       , fin = H.callHackage "fin" "0.2.1"
       , first-class-families = H.callHackage "first-class-families" "0.8.0.1"
       , fmlist = H.callHackage "fmlist" "0.9.4"
       , foldl = H.callHackage "foldl" "1.4.12"
-      , foundation =
-          H.callGit
-            "https://github.com/Topsii/foundation"
-            "d3136f4bb8b69e273535352620e53f2196941b35"
-            (Some "foundation")
       , free = H.callHackage "free" "5.1.9"
       , generic-deriving = H.callHackage "generic-deriving" "1.14.2"
       , generically = H.callHackage "generically" "0.1"
@@ -199,11 +181,6 @@ let stage0Packages =
       , invariant = H.callHackage "invariant" "0.6"
       , iproute = H.callHackage "iproute" "1.7.12"
       , kan-extensions = H.callHackage "kan-extensions" "5.2.5"
-      , language-haskell-extract =
-          H.callGit
-            "https://github.com/chessai/template-helper"
-            "f654f1e7ef47c591bb5ea23f1234289f99d09d05"
-            (None Text)
       , language-nix = H.callHackage "language-nix" "2.2.0"
       , lens-aeson = H.callHackage "lens-aeson" "1.2.2"
       , lens-family-core = H.callHackage "lens-family-core" "2.1.2"
@@ -255,11 +232,6 @@ let stage0Packages =
       , patience = H.callHackage "patience" "0.3"
       , pcre-light = H.callHackage "pcre-light" "0.4.1.0"
       , pem = H.callHackage "pem" "0.2.4"
-      , pgp-wordlist =
-          H.callGit
-            "https://github.com/Topsii/pgp-wordlist"
-            "214304abc2b9b1213e6ea0f4bcc6f0b8033ada22"
-            (None H.Subdir)
       , pretty-show = H.callHackage "pretty-show" "1.10"
       , pretty-simple = H.callHackage "pretty-simple" "4.1.1.0"
       , prettyprinter-ansi-terminal =
@@ -319,11 +291,7 @@ let stage0Packages =
       , sydtest-discover = H.callHackage "sydtest-discover" "0.0.0.2"
       , system-filepath = H.callHackage "system-filepath" "0.4.14"
       , tagged = H.callHackage "tagged" "0.8.6.1"
-      , tar =
-          H.callGit
-            "https://github.com/locallycompact/tar"
-            "107c0b78524acfd0e77e767b83073492008bea0c"
-            (None Text)
+      , tar = H.callHackage "tar" "0.5.1.1"
       , tasty = H.callHackage "tasty" "1.4.3"
       , tasty-quickcheck = H.callHackage "tasty-quickcheck" "0.10.2"
       , temporary = H.callHackage "temporary" "1.3"
@@ -349,11 +317,6 @@ let stage0Packages =
       , transformers-compat = H.callHackage "transformers-compat" "0.7.2"
       , tree-diff = H.callHackage "tree-diff" "0.2.2"
       , trifecta = H.callHackage "trifecta" "2.1.2"
-      , turtle =
-          H.callGit
-            "https://github.com/locallycompact/turtle"
-            "9d3e12d1d235c05bc262ace0f9e68c45f5c0ab13"
-            (None H.Subdir)
       , type-equality = H.callHackage "type-equality" "1"
       , typed-process = H.callHackage "typed-process" "0.2.10.1"
       , unbounded-delays = H.callHackage "unbounded-delays" "0.1.1.1"
@@ -387,11 +350,7 @@ let stage0Packages =
       , vector-th-unbox = H.callHackage "vector-th-unbox" "0.2.2"
       , vector = H.callHackage "vector" "0.13.0.0"
       , void = H.callHackage "void" "0.7.3"
-      , vty =
-          H.callGit
-            "https://github.com/locallycompact/vty"
-            "aab852a27e4f581d6f32d62e9920792573358d80"
-            (None H.Subdir)
+      , vty = H.callHackage "vty" "5.38"
       , wai = H.callHackage "wai" "3.2.3"
       , wai-conduit = H.callHackage "wai-conduit" "3.0.0.4"
       , witherable = H.callHackage "witherable" "0.4.2"

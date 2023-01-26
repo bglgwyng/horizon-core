@@ -203,15 +203,11 @@ self: with pkgs.haskell.lib; {
 
   fingertree = self.callPackage (./pkgs/fingertree.nix) { };
 
-  fingertree-psqueue = self.callPackage (./pkgs/fingertree-psqueue.nix) { };
-
   first-class-families = self.callPackage (./pkgs/first-class-families.nix) { };
 
   fmlist = self.callPackage (./pkgs/fmlist.nix) { };
 
   foldl = self.callPackage (./pkgs/foldl.nix) { };
-
-  foundation = self.callPackage (./pkgs/foundation.nix) { };
 
   free = self.callPackage (./pkgs/free.nix) { };
 
@@ -288,8 +284,6 @@ self: with pkgs.haskell.lib; {
   iproute = self.callPackage (./pkgs/iproute.nix) { };
 
   kan-extensions = self.callPackage (./pkgs/kan-extensions.nix) { };
-
-  language-haskell-extract = self.callPackage (./pkgs/language-haskell-extract.nix) { };
 
   language-nix = self.callPackage (./pkgs/language-nix.nix) { };
 
@@ -384,8 +378,6 @@ self: with pkgs.haskell.lib; {
   pcre-light = self.callPackage (./pkgs/pcre-light.nix) { };
 
   pem = self.callPackage (./pkgs/pem.nix) { };
-
-  pgp-wordlist = self.callPackage (./pkgs/pgp-wordlist.nix) { };
 
   pretty-show = self.callPackage (./pkgs/pretty-show.nix) { };
 
@@ -542,8 +534,6 @@ self: with pkgs.haskell.lib; {
   tree-diff = self.callPackage (./pkgs/tree-diff.nix) { };
 
   trifecta = self.callPackage (./pkgs/trifecta.nix) { };
-
-  turtle = self.callPackage (./pkgs/turtle.nix) { };
 
   type-equality = self.callPackage (./pkgs/type-equality.nix) { };
 
