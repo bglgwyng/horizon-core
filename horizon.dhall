@@ -180,6 +180,7 @@ let stage0Packages =
       , integer-logarithms = H.callHackage "integer-logarithms" "1.0.3.1"
       , invariant = H.callHackage "invariant" "0.6"
       , iproute = H.callHackage "iproute" "1.7.12"
+      , jailbreak-cabal = H.callHackage "jailbreak-cabal" "1.3.6"
       , kan-extensions = H.callHackage "kan-extensions" "5.2.5"
       , language-nix = H.callHackage "language-nix" "2.2.0"
       , lens-aeson = H.callHackage "lens-aeson" "1.2.2"

@@ -283,6 +283,8 @@ self: with pkgs.haskell.lib; {
 
   iproute = self.callPackage (./pkgs/iproute.nix) { };
 
+  jailbreak-cabal = self.callPackage (./pkgs/jailbreak-cabal.nix) { };
+
   kan-extensions = self.callPackage (./pkgs/kan-extensions.nix) { };
 
   language-nix = self.callPackage (./pkgs/language-nix.nix) { };
