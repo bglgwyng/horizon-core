@@ -367,8 +367,8 @@ let stage0Packages =
       }
 
 let stage1Packages =
-      { horizon-gen-nix = H.callHackage "horizon-gen-nix" "0.5"
-      , horizon-spec = H.callHackage "horizon-spec" "0.5"
+      { horizon-gen-nix = H.callHackage "horizon-gen-nix" "0.6"
+      , horizon-spec = H.callHackage "horizon-spec" "0.6"
       }
 
 let corePackageList =
