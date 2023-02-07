@@ -1,6 +1,7 @@
 { mkDerivation
 , base
 , deepseq
+, fetchgit
 , lib
 , template-haskell
 , transformers
@@ -8,9 +9,12 @@
 mkDerivation {
   pname = "tagged";
   version = "0.8.6.1";
-  sha256 = "f5e0fcf95f0bb4aa63f428f2c01955a41ea1a42cfcf39145ed631f59a9616c02";
-  revision = "3";
-  editedCabalFile = "19klgkhkca9qgq2ylc41z85x7piagjh8wranriy48dcfkgraw94a";
+  src = fetchgit {
+    url = "https://github.com/locallycompact/tagged";
+    sha256 = "0ivkcvjvc5b73l235fnqa1lfcifh7d1lw63kaax3jya99jd2xbrf";
+    rev = "413d8be978c98bbe394d036217a2eb3cb2dd7a5a";
+    fetchSubmodules = true;
+  };
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

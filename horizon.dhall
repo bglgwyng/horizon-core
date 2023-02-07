@@ -291,7 +291,11 @@ let stage0Packages =
             (Some "sydtest")
       , sydtest-discover = H.callHackage "sydtest-discover" "0.0.0.2"
       , system-filepath = H.callHackage "system-filepath" "0.4.14"
-      , tagged = H.callHackage "tagged" "0.8.6.1"
+      , tagged =
+          H.callGit
+            "https://github.com/locallycompact/tagged"
+            "413d8be978c98bbe394d036217a2eb3cb2dd7a5a"
+            (None H.Subdir)
       , tar = H.callHackage "tar" "0.5.1.1"
       , tasty = H.callHackage "tasty" "1.4.3"
       , tasty-quickcheck = H.callHackage "tasty-quickcheck" "0.10.2"
