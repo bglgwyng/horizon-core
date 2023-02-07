@@ -76,6 +76,8 @@
             && v.meta.broken == false)
           legacyPackages;
 
+        devShells = mapAttrs (_: x: x.env) (filterAttrs (_: v: v.pname != "ghc") packages);
+
         run-impure-tests = writePorcelainOrDieBin {
           name = "run-impure-tests";
           src = ./.;
@@ -94,6 +96,7 @@
         };
 
         procex = import ./shell/default.nix { haskellPackages = horizon-core-prev.legacyPackages.${system}; inherit (pkgs) runCommand writeShellScriptBin; };
+
       in
       {
 
@@ -117,6 +120,8 @@
           nixpkgs-fmt = nixpkgs-fmt { src = self; };
           stylish-haskell = stylish-haskell { src = self; };
         };
+
+        inherit devShells;
 
         inherit legacyPackages;
 
