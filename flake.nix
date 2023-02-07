@@ -55,7 +55,7 @@
         };
 
 
-        legacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
+        legacyPackages' = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
           buildHaskellPackages = pkgs.haskell.packages.ghcHEAD;
           compilerConfig = pkgs.callPackage ./configuration-ghc.nix { inherit haskellLib; };
           configurationArm = { pkgs, haskellLib }: self: super: { };
@@ -67,6 +67,20 @@
           initialPackages = import ./initial-packages.nix;
           nonHackagePackages = self: super: { };
         };
+
+        legacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
+          buildHaskellPackages = legacyPackages';
+          compilerConfig = pkgs.callPackage ./configuration-ghc.nix { inherit haskellLib; };
+          configurationArm = { pkgs, haskellLib }: self: super: { };
+          configurationCommon = import ./configuration.nix;
+          configurationDarwin = { pkgs, haskellLib }: self: super: { };
+          configurationNix = { pkgs, haskellLib }: self: super: { };
+          ghc = ghcHEAD;
+          inherit haskellLib;
+          initialPackages = import ./initial-packages.nix;
+          nonHackagePackages = self: super: { };
+        };
+
 
         packages = filterAttrs
           (n: v: v != null
