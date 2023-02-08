@@ -154,6 +154,8 @@
               stylish-haskell = stylish-haskell { src = self; };
             };
 
+            inherit devShells;
+
             inherit legacyPackages;
 
             inherit packages;
