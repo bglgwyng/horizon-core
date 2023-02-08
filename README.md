@@ -28,7 +28,7 @@ afterwards.
 You can get a profiling shell like so
 
 ```
-nix run .#devShells.x86_64-linux-ghc-prof.lens
+nix develop .#devShells.x86_64-linux-ghc-prof.lens
 ```
 
 This comes equipped with a profiling enabled GHC
