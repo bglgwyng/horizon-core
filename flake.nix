@@ -24,12 +24,12 @@
 
       horizonSystemToHadrianFlavor = {
         "x86_64-linux" = "release";
-        "x86_64-linux-profiled-ghc" = "release+profiled_ghc+no_dynamic_ghc+no_split_sections";
+        "x86_64-linux-ghc-prof" = "release+profiled_ghc+no_dynamic_ghc+no_split_sections";
       };
 
       horizonSystemToRealSystem = {
         "x86_64-linux" = "x86_64-linux";
-        "x86_64-linux-profiled-ghc" = "x86_64-linux";
+        "x86_64-linux-ghc-prof" = "x86_64-linux";
       };
 
     in
@@ -37,7 +37,7 @@
       {
         systems = [
           "x86_64-linux"
-          "x86_64-linux-profiled-ghc"
+          "x86_64-linux-ghc-prof"
         ];
         perSystem = { config, system, final, inputs', ... }:
           let
@@ -153,8 +153,6 @@
               nixpkgs-fmt = nixpkgs-fmt { src = self; };
               stylish-haskell = stylish-haskell { src = self; };
             };
-
-            inherit devShells;
 
             inherit legacyPackages;
 

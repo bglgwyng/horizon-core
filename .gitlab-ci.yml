@@ -7,11 +7,11 @@ generate-flake-ci:
   stage: generate
   script:
   - nix run "git+https://gitlab.homotopic.tech/haskell/flake-to-gitlab-ci?ref=refs/tags/0.2.3.0" > flake-ci-x86_64-linux.yml
-  - nix run "git+https://gitlab.homotopic.tech/haskell/flake-to-gitlab-ci?ref=refs/tags/0.2.3.0" -- "x86_64-linux-profiled-ghc" > flake-ci-x86_64-linux-profiled-ghc.yml
+  - nix run "git+https://gitlab.homotopic.tech/haskell/flake-to-gitlab-ci?ref=refs/tags/0.2.3.0" -- "x86_64-linux-ghc-prof" > flake-ci-x86_64-linux-2.yml
   artifacts:
     paths:
       - flake-ci-x86_64-linux.yml
-      - flake-ci-x86_64-linux-profiled-ghc.yml
+      - flake-ci-x86_64-linux-2.yml
 
 x86_64-linux.ghc:
   stage: ghc
@@ -19,7 +19,7 @@ x86_64-linux.ghc:
 
 x86_64-linux-profiled-ghc:
   stage: ghc
-  script: nix build -L .#packages.x86_64-linux-profiled-ghc.ghc
+  script: nix build -L .#packages.x86_64-linux-ghc-prof.ghc
 
 x86_64-linux-ci:
   stage: packages
@@ -33,6 +33,6 @@ x86_64-linux-profiled-ghc-ci:
   stage: packages
   trigger:
     include:
-      - artifact: flake-ci-x86_64-linux-profiled-ghc.yml
+      - artifact: flake-ci-x86_64-linux-2.yml
         job: generate-flake-ci
     strategy: depend
