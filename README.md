@@ -22,3 +22,14 @@ delete the packages folder.
 If you need to do additional manual overrides to the nix code, such as
 `addPkgconfigDepends`, edit the `configuration.nix` overlay, which is applied
 afterwards.
+
+## Using the profiling shells
+
+You can get a profiling shell like so
+
+```
+nix run .#devShells.x86_64-linux-ghc-prof.lens
+```
+
+This comes equipped with a profiling enabled GHC
+and the lens dependencies.
