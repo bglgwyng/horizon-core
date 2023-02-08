@@ -1,6 +1,6 @@
 let H =
-      https://gitlab.homotopic.tech/horizon/horizon-spec/-/raw/0.5/dhall/package.dhall
-        sha256:b992d5921e5371bc80b0e7c299704d53bc52e210875d717b550e77da66821c12
+      https://gitlab.homotopic.tech/horizon/horizon-spec/-/raw/0.6/dhall/package.dhall
+        sha256:9a80164572526dc5350f105c8db0790fdf36634629b4cf03402ba14fd173d121
 
 let callGitCabal
     : H.Subdir → H.HaskellPackage.Type
@@ -137,7 +137,6 @@ let stage0Packages =
       , envparse = H.callHackage "envparse" "0.5.0"
       , erf = H.callHackage "erf" "2.0.0.0"
       , extensible-exceptions = H.callHackage "extensible-exceptions" "0.1.1.4"
-      , extra = H.callHackage "extra" "1.7.12"
       , fail = H.callHackage "fail" "4.9.0.0"
       , fingertree = H.callHackage "fingertree" "0.1.5.0"
       , fin = H.callHackage "fin" "0.2.1"
@@ -382,5 +381,5 @@ let corePackageList =
 in  H.HorizonExport.MakePackageSet
       { packagesDir = "pkgs"
       , packageSetFile = "initial-packages.nix"
-      , packageSet = { compiler = "UNUSED_FIELD", packages = corePackageList }
+      , packageSet = { compiler = "ghc-9.7", packages = corePackageList }
       }

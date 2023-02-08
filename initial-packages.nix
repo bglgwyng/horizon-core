@@ -195,8 +195,6 @@ self: with pkgs.haskell.lib; {
 
   extensible-exceptions = self.callPackage (./pkgs/extensible-exceptions.nix) { };
 
-  extra = self.callPackage (./pkgs/extra.nix) { };
-
   fail = self.callPackage (./pkgs/fail.nix) { };
 
   fin = self.callPackage (./pkgs/fin.nix) { };
