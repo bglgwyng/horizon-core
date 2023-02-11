@@ -255,6 +255,8 @@ self: with pkgs.haskell.lib; {
 
   hpack = self.callPackage (./pkgs/hpack.nix) { };
 
+  hscolour = self.callPackage (./pkgs/hscolour.nix) { };
+
   http-client = self.callPackage (./pkgs/http-client.nix) { };
 
   http-client-tls = self.callPackage (./pkgs/http-client-tls.nix) { };

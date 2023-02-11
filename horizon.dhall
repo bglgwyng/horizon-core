@@ -165,6 +165,7 @@ let stage0Packages =
       , hostname = H.callHackage "hostname" "1.0"
       , hourglass = H.callHackage "hourglass" "0.2.12"
       , hpack = H.callHackage "hpack" "0.35.0"
+      , hscolour = H.callHackage "hscolour" "1.24.4"
       , http-client-tls = H.callHackage "http-client-tls" "0.3.6.1"
       , http-client = H.callHackage "http-client" "0.7.13.1"
       , http-conduit = H.callHackage "http-conduit" "2.3.8"
