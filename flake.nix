@@ -6,6 +6,10 @@
       url = "git+https://gitlab.homotopic.tech/horizon/horizon-core";
       flake = false;
     };
+    horizon-gen-nix = {
+      url = "git+https://gitlab.homotopic.tech/horizon/horizon-gen-nix?ref=refs/tags/0.6.1";
+      flake = false;
+    };
     lint-utils.url = "git+https://gitlab.homotopic.tech/nix/lint-utils";
     nixpkgs.url = "github:nixos/nixpkgs/haskell-updates";
   };
@@ -15,7 +19,6 @@
     { self
     , get-flake
     , flake-parts
-    , horizon-core
     , lint-utils
     , nixpkgs
     , ...
@@ -49,10 +52,12 @@
           with lint-utils.writers.${realSystem};
           let
 
-            horizon-core-prev = get-flake horizon-core;
+            horizon-core-prev = get-flake inputs.horizon-core;
+
+            horizon-gen-nix-flake = get-flake inputs.horizon-gen-nix;
 
             horizon-gen-nix = writeBashBin "horizon-gen-nix" ''
-              ${horizon-core-prev.legacyPackages.${realSystem}.horizon-gen-nix}/bin/horizon-gen-nix;
+              ${horizon-gen-nix-flake.packages.${realSystem}.default}/bin/horizon-gen-nix;
               ${pkgs.nixpkgs-fmt}/bin/nixpkgs-fmt pkgs/*
               ${pkgs.nixpkgs-fmt}/bin/nixpkgs-fmt initial-packages.nix
             '';
