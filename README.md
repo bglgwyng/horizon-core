@@ -33,3 +33,9 @@ nix develop .#devShells.x86_64-linux-ghc-prof.lens
 
 This comes equipped with a profiling enabled GHC
 and the lens dependencies.
+
+Now clone the lens source from the internet and run
+
+```
+cabal build lens --ghc-options="+RTS -p -lt -RTS"
+```
