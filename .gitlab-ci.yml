@@ -2,6 +2,7 @@ stages:
 - generate
 - ghc
 - packages
+- cache
 
 generate-flake-ci:
   stage: generate
@@ -37,3 +38,11 @@ x86_64-linux-profiled-ghc-ci:
       - artifact: flake-ci-x86_64-linux-2.yml
         job: generate-flake-ci
     strategy: depend
+
+cachix:
+  stage: cache
+  only:
+    refs:
+    - master
+    - cachix
+  script: nix-shell -p jq cachix parallel --command 'dhall --file .cachix.dhall | dhall text | bash'
