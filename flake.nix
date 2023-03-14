@@ -71,9 +71,9 @@
             haskellLib = pkgs.haskell.lib.compose;
 
             ghcHEADSrc = import (nixpkgs + /pkgs/development/compilers/ghc/common-hadrian.nix) {
-              version = "9.7.20230125";
-              rev = "bc038c3bd45ee99db9fba23a823a906735740200";
-              sha256 = "sha256-Y77JNe+ekAlQTYuOzTP5iaKCb6ziH8GxltPKnGOzAoE=";
+              version = "9.7.20230314";
+              rev = "ee17001e54c3c6adccc5e3b67b629655c14da43a";
+              sha256 = "sha256-0ZMF5S98kk/0SgwsN/AhDMbLJL7K+6OsNwlESiBzCKQ=";
             };
 
             ghcHEAD = pkgs.callPackage ghcHEADSrc {
