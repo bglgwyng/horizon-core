@@ -1,15 +1,5 @@
-{ mkDerivation
-, aeson
-, attoparsec
-, base
-, bytestring
-, lens
-, lib
-, scientific
-, text
-, text-short
-, unordered-containers
-, vector
+{ mkDerivation, aeson, attoparsec, base, bytestring, lens, lib
+, scientific, text, text-short, unordered-containers, vector
 }:
 mkDerivation {
   pname = "lens-aeson";
@@ -19,16 +9,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    aeson
-    attoparsec
-    base
-    bytestring
-    lens
-    scientific
-    text
-    text-short
-    unordered-containers
-    vector
+    aeson attoparsec base bytestring lens scientific text text-short
+    unordered-containers vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

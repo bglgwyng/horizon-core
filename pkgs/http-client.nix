@@ -1,29 +1,8 @@
-{ mkDerivation
-, array
-, async
-, base
-, base64-bytestring
-, blaze-builder
-, bytestring
-, case-insensitive
-, containers
-, cookie
-, deepseq
-, exceptions
-, filepath
-, ghc-prim
-, http-types
-, iproute
-, lib
-, mime-types
-, network
-, network-uri
-, random
-, stm
-, streaming-commons
-, text
-, time
-, transformers
+{ mkDerivation, array, async, base, base64-bytestring
+, blaze-builder, bytestring, case-insensitive, containers, cookie
+, deepseq, exceptions, filepath, ghc-prim, http-types, iproute, lib
+, mime-types, network, network-uri, random, stm, streaming-commons
+, text, time, transformers
 }:
 mkDerivation {
   pname = "http-client";
@@ -35,30 +14,10 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    array
-    async
-    base
-    base64-bytestring
-    blaze-builder
-    bytestring
-    case-insensitive
-    containers
-    cookie
-    deepseq
-    exceptions
-    filepath
-    ghc-prim
-    http-types
-    iproute
-    mime-types
-    network
-    network-uri
-    random
-    stm
-    streaming-commons
-    text
-    time
-    transformers
+    array async base base64-bytestring blaze-builder bytestring
+    case-insensitive containers cookie deepseq exceptions filepath
+    ghc-prim http-types iproute mime-types network network-uri random
+    stm streaming-commons text time transformers
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

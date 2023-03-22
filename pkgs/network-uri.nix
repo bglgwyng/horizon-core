@@ -1,9 +1,4 @@
-{ mkDerivation
-, base
-, deepseq
-, lib
-, parsec
-, template-haskell
+{ mkDerivation, base, deepseq, lib, parsec, template-haskell
 , th-compat
 }:
 mkDerivation {
@@ -14,11 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    deepseq
-    parsec
-    template-haskell
-    th-compat
+    base deepseq parsec template-haskell th-compat
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

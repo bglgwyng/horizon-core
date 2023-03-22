@@ -1,21 +1,6 @@
-{ mkDerivation
-, asn1-encoding
-, asn1-types
-, async
-, base
-, bytestring
-, cereal
-, cryptonite
-, data-default-class
-, hourglass
-, lib
-, memory
-, mtl
-, network
-, transformers
-, x509
-, x509-store
-, x509-validation
+{ mkDerivation, asn1-encoding, asn1-types, async, base, bytestring
+, cereal, cryptonite, data-default-class, hourglass, lib, memory
+, mtl, network, transformers, x509, x509-store, x509-validation
 }:
 mkDerivation {
   pname = "tls";
@@ -25,22 +10,9 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    asn1-encoding
-    asn1-types
-    async
-    base
-    bytestring
-    cereal
-    cryptonite
-    data-default-class
-    hourglass
-    memory
-    mtl
-    network
-    transformers
-    x509
-    x509-store
-    x509-validation
+    asn1-encoding asn1-types async base bytestring cereal cryptonite
+    data-default-class hourglass memory mtl network transformers x509
+    x509-store x509-validation
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

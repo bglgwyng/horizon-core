@@ -1,26 +1,7 @@
-{ mkDerivation
-, Cabal
-, Glob
-, aeson
-, base
-, bifunctors
-, bytestring
-, containers
-, cryptonite
-, deepseq
-, directory
-, filepath
-, http-client
-, http-client-tls
-, http-types
-, infer-license
-, lib
-, pretty
-, scientific
-, text
-, transformers
-, unordered-containers
-, vector
+{ mkDerivation, Cabal, Glob, aeson, base, bifunctors, bytestring
+, containers, cryptonite, deepseq, directory, filepath, http-client
+, http-client-tls, http-types, infer-license, lib, pretty
+, scientific, text, transformers, unordered-containers, vector
 , yaml
 }:
 mkDerivation {
@@ -33,52 +14,16 @@ mkDerivation {
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    aeson
-    base
-    bifunctors
-    bytestring
-    Cabal
-    containers
-    cryptonite
-    deepseq
-    directory
-    filepath
-    Glob
-    http-client
-    http-client-tls
-    http-types
-    infer-license
-    pretty
-    scientific
-    text
-    transformers
-    unordered-containers
-    vector
-    yaml
+    aeson base bifunctors bytestring Cabal containers cryptonite
+    deepseq directory filepath Glob http-client http-client-tls
+    http-types infer-license pretty scientific text transformers
+    unordered-containers vector yaml
   ];
   executableHaskellDepends = [
-    aeson
-    base
-    bifunctors
-    bytestring
-    Cabal
-    containers
-    cryptonite
-    deepseq
-    directory
-    filepath
-    Glob
-    http-client
-    http-client-tls
-    http-types
-    infer-license
-    pretty
-    scientific
-    text
-    transformers
-    unordered-containers
-    vector
-    yaml
+    aeson base bifunctors bytestring Cabal containers cryptonite
+    deepseq directory filepath Glob http-client http-client-tls
+    http-types infer-license pretty scientific text transformers
+    unordered-containers vector yaml
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

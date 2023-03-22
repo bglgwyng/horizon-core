@@ -1,12 +1,5 @@
-{ mkDerivation
-, base
-, containers
-, directory
-, dlist
-, filepath
-, lib
-, transformers
-, transformers-compat
+{ mkDerivation, base, containers, directory, dlist, filepath, lib
+, transformers, transformers-compat
 }:
 mkDerivation {
   pname = "Glob";
@@ -18,12 +11,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    containers
-    directory
-    dlist
-    filepath
-    transformers
+    base containers directory dlist filepath transformers
     transformers-compat
   ];
   enableLibraryProfiling = true;

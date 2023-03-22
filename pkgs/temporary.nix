@@ -1,12 +1,5 @@
-{ mkDerivation
-, base
-, directory
-, exceptions
-, filepath
-, lib
-, random
-, transformers
-, unix
+{ mkDerivation, base, directory, exceptions, filepath, lib, random
+, transformers, unix
 }:
 mkDerivation {
   pname = "temporary";
@@ -16,13 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    directory
-    exceptions
-    filepath
-    random
-    transformers
-    unix
+    base directory exceptions filepath random transformers unix
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

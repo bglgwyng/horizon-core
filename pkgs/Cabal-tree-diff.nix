@@ -1,10 +1,4 @@
-{ mkDerivation
-, Cabal
-, Cabal-syntax
-, base
-, fetchgit
-, lib
-, tree-diff
+{ mkDerivation, Cabal, Cabal-syntax, base, fetchgit, lib, tree-diff
 }:
 mkDerivation {
   pname = "Cabal-tree-diff";

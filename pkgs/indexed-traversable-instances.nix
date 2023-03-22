@@ -1,11 +1,5 @@
-{ mkDerivation
-, OneTuple
-, base
-, indexed-traversable
-, lib
-, tagged
-, unordered-containers
-, vector
+{ mkDerivation, OneTuple, base, indexed-traversable, lib, tagged
+, unordered-containers, vector
 }:
 mkDerivation {
   pname = "indexed-traversable-instances";
@@ -15,11 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    indexed-traversable
-    OneTuple
-    tagged
-    unordered-containers
+    base indexed-traversable OneTuple tagged unordered-containers
     vector
   ];
   enableLibraryProfiling = true;

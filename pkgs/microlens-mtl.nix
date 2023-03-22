@@ -1,9 +1,4 @@
-{ mkDerivation
-, base
-, lib
-, microlens
-, mtl
-, transformers
+{ mkDerivation, base, lib, microlens, mtl, transformers
 , transformers-compat
 }:
 mkDerivation {
@@ -14,11 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    microlens
-    mtl
-    transformers
-    transformers-compat
+    base microlens mtl transformers transformers-compat
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -1,10 +1,4 @@
-{ mkDerivation
-, base
-, bytestring
-, http-types
-, lib
-, network
-, text
+{ mkDerivation, base, bytestring, http-types, lib, network, text
 , vault
 }:
 mkDerivation {
@@ -15,12 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    bytestring
-    http-types
-    network
-    text
-    vault
+    base bytestring http-types network text vault
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -1,21 +1,7 @@
-{ mkDerivation
-, base
-, bytestring
-, case-insensitive
-, connection
-, containers
-, cryptonite
-, data-default-class
-, exceptions
-, http-client
-, http-types
-, lib
-, memory
-, network
-, network-uri
-, text
-, tls
-, transformers
+{ mkDerivation, base, bytestring, case-insensitive, connection
+, containers, cryptonite, data-default-class, exceptions
+, http-client, http-types, lib, memory, network, network-uri, text
+, tls, transformers
 }:
 mkDerivation {
   pname = "http-client-tls";
@@ -25,22 +11,9 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    bytestring
-    case-insensitive
-    connection
-    containers
-    cryptonite
-    data-default-class
-    exceptions
-    http-client
-    http-types
-    memory
-    network
-    network-uri
-    text
-    tls
-    transformers
+    base bytestring case-insensitive connection containers cryptonite
+    data-default-class exceptions http-client http-types memory network
+    network-uri text tls transformers
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

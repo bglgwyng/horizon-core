@@ -1,10 +1,4 @@
-{ mkDerivation
-, base
-, containers
-, ghc
-, lib
-, mtl
-, template-haskell
+{ mkDerivation, base, containers, ghc, lib, mtl, template-haskell
 , transformers
 }:
 mkDerivation {
@@ -15,12 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    containers
-    ghc
-    mtl
-    template-haskell
-    transformers
+    base containers ghc mtl template-haskell transformers
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

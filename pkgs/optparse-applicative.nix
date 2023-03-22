@@ -1,9 +1,4 @@
-{ mkDerivation
-, ansi-wl-pprint
-, base
-, lib
-, process
-, transformers
+{ mkDerivation, ansi-wl-pprint, base, lib, process, transformers
 , transformers-compat
 }:
 mkDerivation {
@@ -14,11 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    ansi-wl-pprint
-    base
-    process
-    transformers
-    transformers-compat
+    ansi-wl-pprint base process transformers transformers-compat
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -1,39 +1,11 @@
-{ mkDerivation
-, array
-, assoc
-, base
-, base-orphans
-, bifunctors
-, bytestring
-, call-stack
-, comonad
-, containers
-, contravariant
-, distributive
-, exceptions
-, filepath
-, free
-, ghc-prim
-, hashable
-, indexed-traversable
-, indexed-traversable-instances
-, kan-extensions
-, lib
-, mtl
-, parallel
-, profunctors
-, reflection
-, semigroupoids
-, strict
-, tagged
-, template-haskell
-, text
-, th-abstraction
-, these
-, transformers
-, transformers-compat
-, unordered-containers
-, vector
+{ mkDerivation, array, assoc, base, base-orphans, bifunctors
+, bytestring, call-stack, comonad, containers, contravariant
+, distributive, exceptions, filepath, free, ghc-prim, hashable
+, indexed-traversable, indexed-traversable-instances
+, kan-extensions, lib, mtl, parallel, profunctors, reflection
+, semigroupoids, strict, tagged, template-haskell, text
+, th-abstraction, these, transformers, transformers-compat
+, unordered-containers, vector
 }:
 mkDerivation {
   pname = "lens";
@@ -43,40 +15,13 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    array
-    assoc
-    base
-    base-orphans
-    bifunctors
-    bytestring
-    call-stack
-    comonad
-    containers
-    contravariant
-    distributive
-    exceptions
-    filepath
-    free
-    ghc-prim
-    hashable
-    indexed-traversable
-    indexed-traversable-instances
-    kan-extensions
-    mtl
-    parallel
-    profunctors
-    reflection
-    semigroupoids
-    strict
-    tagged
-    template-haskell
-    text
-    th-abstraction
-    these
-    transformers
-    transformers-compat
-    unordered-containers
-    vector
+    array assoc base base-orphans bifunctors bytestring call-stack
+    comonad containers contravariant distributive exceptions filepath
+    free ghc-prim hashable indexed-traversable
+    indexed-traversable-instances kan-extensions mtl parallel
+    profunctors reflection semigroupoids strict tagged template-haskell
+    text th-abstraction these transformers transformers-compat
+    unordered-containers vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

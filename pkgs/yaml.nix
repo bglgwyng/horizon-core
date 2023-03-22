@@ -1,22 +1,7 @@
-{ mkDerivation
-, aeson
-, attoparsec
-, base
-, bytestring
-, conduit
-, containers
-, directory
-, filepath
-, lib
-, libyaml
-, mtl
-, resourcet
-, scientific
-, template-haskell
-, text
-, transformers
-, unordered-containers
-, vector
+{ mkDerivation, aeson, attoparsec, base, bytestring, conduit
+, containers, directory, filepath, lib, libyaml, mtl, resourcet
+, scientific, template-haskell, text, transformers
+, unordered-containers, vector
 }:
 mkDerivation {
   pname = "yaml";
@@ -29,23 +14,9 @@ mkDerivation {
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    aeson
-    attoparsec
-    base
-    bytestring
-    conduit
-    containers
-    directory
-    filepath
-    libyaml
-    mtl
-    resourcet
-    scientific
-    template-haskell
-    text
-    transformers
-    unordered-containers
-    vector
+    aeson attoparsec base bytestring conduit containers directory
+    filepath libyaml mtl resourcet scientific template-haskell text
+    transformers unordered-containers vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -1,13 +1,5 @@
-{ mkDerivation
-, array
-, base
-, bytestring
-, containers
-, lib
-, mtl
-, parsec
-, regex-base
-, text
+{ mkDerivation, array, base, bytestring, containers, lib, mtl
+, parsec, regex-base, text
 }:
 mkDerivation {
   pname = "regex-tdfa";
@@ -17,14 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    array
-    base
-    bytestring
-    containers
-    mtl
-    parsec
-    regex-base
-    text
+    array base bytestring containers mtl parsec regex-base text
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

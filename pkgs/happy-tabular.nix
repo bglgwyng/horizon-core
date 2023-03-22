@@ -1,9 +1,4 @@
-{ mkDerivation
-, array
-, base
-, containers
-, fetchgit
-, happy-grammar
+{ mkDerivation, array, base, containers, fetchgit, happy-grammar
 , lib
 }:
 mkDerivation {

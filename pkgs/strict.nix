@@ -1,15 +1,5 @@
-{ mkDerivation
-, assoc
-, base
-, binary
-, bytestring
-, deepseq
-, ghc-prim
-, hashable
-, lib
-, text
-, these
-, transformers
+{ mkDerivation, assoc, base, binary, bytestring, deepseq, ghc-prim
+, hashable, lib, text, these, transformers
 }:
 mkDerivation {
   pname = "strict";
@@ -21,15 +11,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    assoc
-    base
-    binary
-    bytestring
-    deepseq
-    ghc-prim
-    hashable
-    text
-    these
+    assoc base binary bytestring deepseq ghc-prim hashable text these
     transformers
   ];
   enableLibraryProfiling = true;

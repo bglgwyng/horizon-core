@@ -1,18 +1,6 @@
-{ mkDerivation
-, async
-, base
-, bytestring
-, deepseq
-, directory
-, filepath
-, lib
-, process
-, safe-exceptions
-, stm
-, time
-, transformers
-, unix
-, unliftio-core
+{ mkDerivation, async, base, bytestring, deepseq, directory
+, filepath, lib, process, safe-exceptions, stm, time, transformers
+, unix, unliftio-core
 }:
 mkDerivation {
   pname = "unliftio";
@@ -22,19 +10,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    async
-    base
-    bytestring
-    deepseq
-    directory
-    filepath
-    process
-    safe-exceptions
-    stm
-    time
-    transformers
-    unix
-    unliftio-core
+    async base bytestring deepseq directory filepath process
+    safe-exceptions stm time transformers unix unliftio-core
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

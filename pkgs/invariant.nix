@@ -1,21 +1,7 @@
-{ mkDerivation
-, StateVar
-, array
-, base
-, bifunctors
-, comonad
-, containers
-, contravariant
-, ghc-prim
-, lib
-, profunctors
-, stm
-, tagged
-, template-haskell
-, th-abstraction
-, transformers
-, transformers-compat
-, unordered-containers
+{ mkDerivation, StateVar, array, base, bifunctors, comonad
+, containers, contravariant, ghc-prim, lib, profunctors, stm
+, tagged, template-haskell, th-abstraction, transformers
+, transformers-compat, unordered-containers
 }:
 mkDerivation {
   pname = "invariant";
@@ -27,22 +13,9 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    array
-    base
-    bifunctors
-    comonad
-    containers
-    contravariant
-    ghc-prim
-    profunctors
-    StateVar
-    stm
-    tagged
-    template-haskell
-    th-abstraction
-    transformers
-    transformers-compat
-    unordered-containers
+    array base bifunctors comonad containers contravariant ghc-prim
+    profunctors StateVar stm tagged template-haskell th-abstraction
+    transformers transformers-compat unordered-containers
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -1,18 +1,6 @@
-{ mkDerivation
-, aeson
-, base
-, bytestring
-, containers
-, hashable
-, lib
-, mtl
-, scientific
-, text
-, time
-, unordered-containers
-, validity
-, validity-scientific
-, vector
+{ mkDerivation, aeson, base, bytestring, containers, hashable, lib
+, mtl, scientific, text, time, unordered-containers, validity
+, validity-scientific, vector
 }:
 mkDerivation {
   pname = "autodocodec";
@@ -22,19 +10,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    aeson
-    base
-    bytestring
-    containers
-    hashable
-    mtl
-    scientific
-    text
-    time
-    unordered-containers
-    validity
-    validity-scientific
-    vector
+    aeson base bytestring containers hashable mtl scientific text time
+    unordered-containers validity validity-scientific vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -1,16 +1,6 @@
-{ mkDerivation
-, base
-, containers
-, hashable
-, indexed-traversable
-, indexed-traversable-instances
-, lib
-, semigroupoids
-, tagged
-, these
-, transformers
-, unordered-containers
-, vector
+{ mkDerivation, base, containers, hashable, indexed-traversable
+, indexed-traversable-instances, lib, semigroupoids, tagged, these
+, transformers, unordered-containers, vector
 }:
 mkDerivation {
   pname = "semialign";
@@ -22,17 +12,9 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    containers
-    hashable
-    indexed-traversable
-    indexed-traversable-instances
-    semigroupoids
-    tagged
-    these
-    transformers
-    unordered-containers
-    vector
+    base containers hashable indexed-traversable
+    indexed-traversable-instances semigroupoids tagged these
+    transformers unordered-containers vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

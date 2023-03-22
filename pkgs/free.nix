@@ -1,18 +1,6 @@
-{ mkDerivation
-, base
-, comonad
-, containers
-, distributive
-, exceptions
-, indexed-traversable
-, lib
-, mtl
-, profunctors
-, semigroupoids
-, template-haskell
-, th-abstraction
-, transformers
-, transformers-base
+{ mkDerivation, base, comonad, containers, distributive, exceptions
+, indexed-traversable, lib, mtl, profunctors, semigroupoids
+, template-haskell, th-abstraction, transformers, transformers-base
 }:
 mkDerivation {
   pname = "free";
@@ -24,19 +12,9 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    comonad
-    containers
-    distributive
-    exceptions
-    indexed-traversable
-    mtl
-    profunctors
-    semigroupoids
-    template-haskell
-    th-abstraction
-    transformers
-    transformers-base
+    base comonad containers distributive exceptions indexed-traversable
+    mtl profunctors semigroupoids template-haskell th-abstraction
+    transformers transformers-base
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

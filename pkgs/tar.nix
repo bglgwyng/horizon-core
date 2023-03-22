@@ -1,32 +1,17 @@
-{ mkDerivation
-, array
-, base
-, bytestring
-, containers
-, deepseq
-, directory
-, filepath
-, lib
-, time
+{ mkDerivation, array, base, bytestring, containers, deepseq
+, directory, filepath, lib, time
 }:
 mkDerivation {
   pname = "tar";
   version = "0.5.1.1";
   sha256 = "b384449f62b2b0aa3e6d2cb1004b8060b01f21ec93e7b63e7af6d8fad8a9f1de";
-  revision = "5";
-  editedCabalFile = "15dqywn1lsyqb0nq1amj70mh1i079b7xwr02wbpcdzmdljg9c55w";
+  revision = "6";
+  editedCabalFile = "0c1659c2jiiibzv3r24mqjh4w7z93wxc3r332crshwvja07wpnv3";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    array
-    base
-    bytestring
-    containers
-    deepseq
-    directory
-    filepath
-    time
+    array base bytestring containers deepseq directory filepath time
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

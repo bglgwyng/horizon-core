@@ -1,19 +1,6 @@
-{ mkDerivation
-, base
-, bytestring
-, comonad
-, containers
-, contravariant
-, hashable
-, lib
-, primitive
-, profunctors
-, random
-, semigroupoids
-, text
-, transformers
-, unordered-containers
-, vector
+{ mkDerivation, base, bytestring, comonad, containers
+, contravariant, hashable, lib, primitive, profunctors, random
+, semigroupoids, text, transformers, unordered-containers, vector
 }:
 mkDerivation {
   pname = "foldl";
@@ -25,20 +12,9 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    bytestring
-    comonad
-    containers
-    contravariant
-    hashable
-    primitive
-    profunctors
-    random
-    semigroupoids
-    text
-    transformers
-    unordered-containers
-    vector
+    base bytestring comonad containers contravariant hashable primitive
+    profunctors random semigroupoids text transformers
+    unordered-containers vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

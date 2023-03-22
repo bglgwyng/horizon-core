@@ -1,15 +1,5 @@
-{ mkDerivation
-, asn1-encoding
-, asn1-parse
-, asn1-types
-, base
-, bytestring
-, containers
-, cryptonite
-, hourglass
-, lib
-, memory
-, pem
+{ mkDerivation, asn1-encoding, asn1-parse, asn1-types, base
+, bytestring, containers, cryptonite, hourglass, lib, memory, pem
 , transformers
 }:
 mkDerivation {
@@ -20,17 +10,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    asn1-encoding
-    asn1-parse
-    asn1-types
-    base
-    bytestring
-    containers
-    cryptonite
-    hourglass
-    memory
-    pem
-    transformers
+    asn1-encoding asn1-parse asn1-types base bytestring containers
+    cryptonite hourglass memory pem transformers
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -1,11 +1,5 @@
-{ mkDerivation
-, Cabal
-, Cabal-syntax
-, QuickCheck
-, base
-, bytestring
-, fetchgit
-, lib
+{ mkDerivation, Cabal, Cabal-syntax, QuickCheck, base, bytestring
+, fetchgit, lib
 }:
 mkDerivation {
   pname = "Cabal-QuickCheck";
@@ -21,11 +15,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    bytestring
-    Cabal
-    Cabal-syntax
-    QuickCheck
+    base bytestring Cabal Cabal-syntax QuickCheck
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

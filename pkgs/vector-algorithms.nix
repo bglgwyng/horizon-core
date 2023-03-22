@@ -3,17 +3,13 @@ mkDerivation {
   pname = "vector-algorithms";
   version = "0.9.0.1";
   sha256 = "2ba7c0d3a8f26ef3ada24ff4abe81609225ecbab3b5754f048f8a0a3ecc33841";
-  revision = "1";
-  editedCabalFile = "1bma0m4g7770y4xnqsinspqkgf4swpdwddfbcby81szjxd8mik1l";
+  revision = "2";
+  editedCabalFile = "081adj7krcfv2i0cmy6k59jcp2f9j7ywl5r1fvglxa99amlwdrgk";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    bitvec
-    bytestring
-    primitive
-    vector
+    base bitvec bytestring primitive vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

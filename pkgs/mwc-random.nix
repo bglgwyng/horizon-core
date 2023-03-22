@@ -1,10 +1,4 @@
-{ mkDerivation
-, base
-, lib
-, math-functions
-, primitive
-, random
-, time
+{ mkDerivation, base, lib, math-functions, primitive, random, time
 , vector
 }:
 mkDerivation {
@@ -17,12 +11,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    math-functions
-    primitive
-    random
-    time
-    vector
+    base math-functions primitive random time vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -1,14 +1,5 @@
-{ mkDerivation
-, ListLike
-, base
-, bytestring
-, data-default
-, deepseq
-, generic-deriving
-, lib
-, mtl
-, process
-, text
+{ mkDerivation, ListLike, base, bytestring, data-default, deepseq
+, generic-deriving, lib, mtl, process, text
 }:
 mkDerivation {
   pname = "process-extras";
@@ -18,15 +9,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    bytestring
-    data-default
-    deepseq
-    generic-deriving
-    ListLike
-    mtl
-    process
-    text
+    base bytestring data-default deepseq generic-deriving ListLike mtl
+    process text
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

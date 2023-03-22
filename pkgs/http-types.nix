@@ -1,9 +1,4 @@
-{ mkDerivation
-, array
-, base
-, bytestring
-, case-insensitive
-, lib
+{ mkDerivation, array, base, bytestring, case-insensitive, lib
 , text
 }:
 mkDerivation {
@@ -14,11 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    array
-    base
-    bytestring
-    case-insensitive
-    text
+    array base bytestring case-insensitive text
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

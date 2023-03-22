@@ -1,15 +1,5 @@
-{ mkDerivation
-, Cabal
-, Cabal-syntax
-, QuickCheck
-, base
-, containers
-, fetchgit
-, lib
-, pretty
-, rere
-, tasty
-, tasty-quickcheck
+{ mkDerivation, Cabal, Cabal-syntax, QuickCheck, base, containers
+, fetchgit, lib, pretty, rere, tasty, tasty-quickcheck
 , transformers
 }:
 mkDerivation {
@@ -26,16 +16,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    Cabal
-    Cabal-syntax
-    containers
-    pretty
-    QuickCheck
-    rere
-    tasty
-    tasty-quickcheck
-    transformers
+    base Cabal Cabal-syntax containers pretty QuickCheck rere tasty
+    tasty-quickcheck transformers
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

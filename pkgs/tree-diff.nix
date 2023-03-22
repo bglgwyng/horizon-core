@@ -1,30 +1,8 @@
-{ mkDerivation
-, QuickCheck
-, aeson
-, ansi-terminal
-, ansi-wl-pprint
-, base
-, base-compat
-, bytestring
-, bytestring-builder
-, containers
-, deepseq
-, hashable
-, lib
-, parsec
-, parsers
-, pretty
-, primitive
-, scientific
-, semialign
-, strict
-, tagged
-, text
-, these
-, time
-, unordered-containers
-, uuid-types
-, vector
+{ mkDerivation, QuickCheck, aeson, ansi-terminal, ansi-wl-pprint
+, base, base-compat, bytestring, bytestring-builder, containers
+, deepseq, hashable, lib, parsec, parsers, pretty, primitive
+, scientific, semialign, strict, tagged, text, these, time
+, unordered-containers, uuid-types, vector
 }:
 mkDerivation {
   pname = "tree-diff";
@@ -34,31 +12,10 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    aeson
-    ansi-terminal
-    ansi-wl-pprint
-    base
-    base-compat
-    bytestring
-    bytestring-builder
-    containers
-    deepseq
-    hashable
-    parsec
-    parsers
-    pretty
-    primitive
-    QuickCheck
-    scientific
-    semialign
-    strict
-    tagged
-    text
-    these
-    time
-    unordered-containers
-    uuid-types
-    vector
+    aeson ansi-terminal ansi-wl-pprint base base-compat bytestring
+    bytestring-builder containers deepseq hashable parsec parsers
+    pretty primitive QuickCheck scientific semialign strict tagged text
+    these time unordered-containers uuid-types vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

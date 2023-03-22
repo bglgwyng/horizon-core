@@ -1,11 +1,5 @@
-{ mkDerivation
-, base
-, bytestring
-, data-default-class
-, deepseq
-, lib
-, text
-, time
+{ mkDerivation, base, bytestring, data-default-class, deepseq, lib
+, text, time
 }:
 mkDerivation {
   pname = "cookie";
@@ -15,12 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    bytestring
-    data-default-class
-    deepseq
-    text
-    time
+    base bytestring data-default-class deepseq text time
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

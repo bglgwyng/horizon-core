@@ -1,10 +1,4 @@
-{ mkDerivation
-, array
-, base
-, bytestring
-, containers
-, ghc-prim
-, lib
+{ mkDerivation, array, base, bytestring, containers, ghc-prim, lib
 }:
 mkDerivation {
   pname = "cereal";
@@ -14,11 +8,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    array
-    base
-    bytestring
-    containers
-    ghc-prim
+    array base bytestring containers ghc-prim
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

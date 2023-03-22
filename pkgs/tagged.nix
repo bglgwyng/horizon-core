@@ -1,9 +1,4 @@
-{ mkDerivation
-, base
-, deepseq
-, fetchgit
-, lib
-, template-haskell
+{ mkDerivation, base, deepseq, fetchgit, lib, template-haskell
 , transformers
 }:
 mkDerivation {
@@ -19,10 +14,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    deepseq
-    template-haskell
-    transformers
+    base deepseq template-haskell transformers
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

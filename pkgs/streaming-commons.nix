@@ -1,18 +1,5 @@
-{ mkDerivation
-, array
-, async
-, base
-, bytestring
-, directory
-, lib
-, network
-, process
-, random
-, stm
-, text
-, transformers
-, unix
-, zlib
+{ mkDerivation, array, async, base, bytestring, directory, lib
+, network, process, random, stm, text, transformers, unix, zlib
 }:
 mkDerivation {
   pname = "streaming-commons";
@@ -22,19 +9,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    array
-    async
-    base
-    bytestring
-    directory
-    network
-    process
-    random
-    stm
-    text
-    transformers
-    unix
-    zlib
+    array async base bytestring directory network process random stm
+    text transformers unix zlib
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
