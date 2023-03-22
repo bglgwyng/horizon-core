@@ -1,31 +1,8 @@
-{ mkDerivation
-, Cabal
-, aeson
-, ansi-wl-pprint
-, base
-, bytestring
-, containers
-, deepseq
-, directory
-, distribution-nixpkgs
-, filepath
-, hackage-db
-, hopenssl
-, hpack
-, language-nix
-, lens
-, lib
-, monad-par
-, monad-par-extras
-, mtl
-, optparse-applicative
-, pretty
-, process
-, split
-, text
-, time
-, transformers
-, yaml
+{ mkDerivation, Cabal, aeson, ansi-wl-pprint, base, bytestring
+, containers, deepseq, directory, distribution-nixpkgs, filepath
+, hackage-db, hopenssl, hpack, language-nix, lens, lib, monad-par
+, monad-par-extras, mtl, optparse-applicative, pretty, process
+, split, text, time, transformers, yaml
 }:
 mkDerivation {
   pname = "cabal2nix";
@@ -35,47 +12,15 @@ mkDerivation {
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    aeson
-    ansi-wl-pprint
-    base
-    bytestring
-    Cabal
-    containers
-    deepseq
-    directory
-    distribution-nixpkgs
-    filepath
-    hackage-db
-    hopenssl
-    hpack
-    language-nix
-    lens
-    optparse-applicative
-    pretty
-    process
-    split
-    text
-    time
-    transformers
-    yaml
+    aeson ansi-wl-pprint base bytestring Cabal containers deepseq
+    directory distribution-nixpkgs filepath hackage-db hopenssl hpack
+    language-nix lens optparse-applicative pretty process split text
+    time transformers yaml
   ];
   executableHaskellDepends = [
-    aeson
-    base
-    bytestring
-    Cabal
-    containers
-    directory
-    distribution-nixpkgs
-    filepath
-    hopenssl
-    language-nix
-    lens
-    monad-par
-    monad-par-extras
-    mtl
-    optparse-applicative
-    pretty
+    aeson base bytestring Cabal containers directory
+    distribution-nixpkgs filepath hopenssl language-nix lens monad-par
+    monad-par-extras mtl optparse-applicative pretty
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

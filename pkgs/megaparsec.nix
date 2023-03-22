@@ -1,14 +1,5 @@
-{ mkDerivation
-, base
-, bytestring
-, case-insensitive
-, containers
-, deepseq
-, lib
-, mtl
-, parser-combinators
-, scientific
-, text
+{ mkDerivation, base, bytestring, case-insensitive, containers
+, deepseq, lib, mtl, parser-combinators, scientific, text
 , transformers
 }:
 mkDerivation {
@@ -19,16 +10,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    bytestring
-    case-insensitive
-    containers
-    deepseq
-    mtl
-    parser-combinators
-    scientific
-    text
-    transformers
+    base bytestring case-insensitive containers deepseq mtl
+    parser-combinators scientific text transformers
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

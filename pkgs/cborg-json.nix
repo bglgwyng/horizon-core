@@ -1,13 +1,5 @@
-{ mkDerivation
-, aeson
-, aeson-pretty
-, base
-, cborg
-, lib
-, scientific
-, text
-, unordered-containers
-, vector
+{ mkDerivation, aeson, aeson-pretty, base, cborg, lib, scientific
+, text, unordered-containers, vector
 }:
 mkDerivation {
   pname = "cborg-json";
@@ -19,13 +11,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    aeson
-    aeson-pretty
-    base
-    cborg
-    scientific
-    text
-    unordered-containers
+    aeson aeson-pretty base cborg scientific text unordered-containers
     vector
   ];
   enableLibraryProfiling = true;

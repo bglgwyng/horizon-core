@@ -1,18 +1,6 @@
-{ mkDerivation
-, aeson
-, attoparsec
-, base
-, bytestring
-, conduit
-, conduit-extra
-, http-client
-, http-client-tls
-, http-types
-, lib
-, mtl
-, resourcet
-, transformers
-, unliftio-core
+{ mkDerivation, aeson, attoparsec, base, bytestring, conduit
+, conduit-extra, http-client, http-client-tls, http-types, lib, mtl
+, resourcet, transformers, unliftio-core
 }:
 mkDerivation {
   pname = "http-conduit";
@@ -22,19 +10,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    aeson
-    attoparsec
-    base
-    bytestring
-    conduit
-    conduit-extra
-    http-client
-    http-client-tls
-    http-types
-    mtl
-    resourcet
-    transformers
-    unliftio-core
+    aeson attoparsec base bytestring conduit conduit-extra http-client
+    http-client-tls http-types mtl resourcet transformers unliftio-core
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

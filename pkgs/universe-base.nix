@@ -3,8 +3,8 @@ mkDerivation {
   pname = "universe-base";
   version = "1.1.3";
   sha256 = "c59dfe99b76435d13483eff888e020a282ae8451b7b692dc98f348dcec95db52";
-  revision = "3";
-  editedCabalFile = "0hnd5vxsncwyjsindfmsvp9jbixanhmzczhrmd8s8g6imgb0mzyk";
+  revision = "4";
+  editedCabalFile = "0vc7l71hny3hmdkbr478cs9f8g8sl0ydzwiaxki53wbvjzpahbdf";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

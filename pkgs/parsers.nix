@@ -1,16 +1,5 @@
-{ mkDerivation
-, attoparsec
-, base
-, base-orphans
-, binary
-, charset
-, containers
-, lib
-, mtl
-, parsec
-, scientific
-, text
-, transformers
+{ mkDerivation, attoparsec, base, base-orphans, binary, charset
+, containers, lib, mtl, parsec, scientific, text, transformers
 , unordered-containers
 }:
 mkDerivation {
@@ -21,18 +10,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    attoparsec
-    base
-    base-orphans
-    binary
-    charset
-    containers
-    mtl
-    parsec
-    scientific
-    text
-    transformers
-    unordered-containers
+    attoparsec base base-orphans binary charset containers mtl parsec
+    scientific text transformers unordered-containers
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

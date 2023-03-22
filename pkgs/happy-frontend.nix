@@ -1,13 +1,5 @@
-{ mkDerivation
-, array
-, base
-, containers
-, fetchgit
-, happy-codegen-common
-, happy-grammar
-, lib
-, mtl
-, transformers
+{ mkDerivation, array, base, containers, fetchgit
+, happy-codegen-common, happy-grammar, lib, mtl, transformers
 }:
 mkDerivation {
   pname = "happy-frontend";
@@ -23,12 +15,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    array
-    base
-    containers
-    happy-codegen-common
-    happy-grammar
-    mtl
+    array base containers happy-codegen-common happy-grammar mtl
     transformers
   ];
   enableLibraryProfiling = true;

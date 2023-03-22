@@ -1,13 +1,5 @@
-{ mkDerivation
-, base
-, containers
-, dhall
-, lib
-, path
-, path-dhall-instance
-, prettyprinter
-, sydtest
-, text
+{ mkDerivation, base, containers, dhall, lib, path
+, path-dhall-instance, prettyprinter, sydtest, text
 }:
 mkDerivation {
   pname = "horizon-spec";
@@ -17,19 +9,10 @@ mkDerivation {
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    containers
-    dhall
-    path
-    path-dhall-instance
-    text
+    base containers dhall path path-dhall-instance text
   ];
   executableHaskellDepends = [
-    base
-    dhall
-    prettyprinter
-    sydtest
-    text
+    base dhall prettyprinter sydtest text
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

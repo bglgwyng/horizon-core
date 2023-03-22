@@ -1,12 +1,5 @@
-{ mkDerivation
-, QuickCheck
-, base
-, containers
-, fin
-, lib
-, parsec
-, transformers
-, vec
+{ mkDerivation, QuickCheck, base, containers, fin, lib, parsec
+, transformers, vec
 }:
 mkDerivation {
   pname = "rere";
@@ -18,13 +11,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    containers
-    fin
-    parsec
-    QuickCheck
-    transformers
-    vec
+    base containers fin parsec QuickCheck transformers vec
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -1,13 +1,5 @@
-{ mkDerivation
-, aeson
-, base
-, deepseq
-, exceptions
-, filepath
-, hashable
-, lib
-, template-haskell
-, text
+{ mkDerivation, aeson, base, deepseq, exceptions, filepath
+, hashable, lib, template-haskell, text
 }:
 mkDerivation {
   pname = "path";
@@ -17,13 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    aeson
-    base
-    deepseq
-    exceptions
-    filepath
-    hashable
-    template-haskell
+    aeson base deepseq exceptions filepath hashable template-haskell
     text
   ];
   enableLibraryProfiling = true;

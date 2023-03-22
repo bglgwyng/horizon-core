@@ -1,9 +1,4 @@
-{ mkDerivation
-, base
-, blaze-builder
-, blaze-markup
-, bytestring
-, lib
+{ mkDerivation, base, blaze-builder, blaze-markup, bytestring, lib
 , text
 }:
 mkDerivation {
@@ -16,11 +11,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    blaze-builder
-    blaze-markup
-    bytestring
-    text
+    base blaze-builder blaze-markup bytestring text
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

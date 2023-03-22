@@ -1,12 +1,5 @@
-{ mkDerivation
-, base
-, bytestring
-, containers
-, deepseq
-, ghc-bignum
-, ghc-prim
-, lib
-, text
+{ mkDerivation, base, bytestring, containers, deepseq, ghc-bignum
+, ghc-prim, lib, text
 }:
 mkDerivation {
   pname = "hashable";
@@ -16,13 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    bytestring
-    containers
-    deepseq
-    ghc-bignum
-    ghc-prim
-    text
+    base bytestring containers deepseq ghc-bignum ghc-prim text
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

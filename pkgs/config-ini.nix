@@ -1,11 +1,5 @@
-{ mkDerivation
-, base
-, containers
-, lib
-, megaparsec
-, text
-, transformers
-, unordered-containers
+{ mkDerivation, base, containers, lib, megaparsec, text
+, transformers, unordered-containers
 }:
 mkDerivation {
   pname = "config-ini";
@@ -15,12 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    containers
-    megaparsec
-    text
-    transformers
-    unordered-containers
+    base containers megaparsec text transformers unordered-containers
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

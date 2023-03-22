@@ -1,28 +1,7 @@
-{ mkDerivation
-, base
-, bimap
-, bytestring
-, config-ini
-, containers
-, contravariant
-, data-clist
-, deepseq
-, directory
-, exceptions
-, filepath
-, lib
-, microlens
-, microlens-mtl
-, microlens-th
-, mtl
-, stm
-, template-haskell
-, text
-, text-zipper
-, unix
-, vector
-, vty
-, word-wrap
+{ mkDerivation, base, bimap, bytestring, config-ini, containers
+, contravariant, data-clist, deepseq, directory, exceptions
+, filepath, lib, microlens, microlens-mtl, microlens-th, mtl, stm
+, template-haskell, text, text-zipper, unix, vector, vty, word-wrap
 }:
 mkDerivation {
   pname = "brick";
@@ -32,29 +11,10 @@ mkDerivation {
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    bimap
-    bytestring
-    config-ini
-    containers
-    contravariant
-    data-clist
-    deepseq
-    directory
-    exceptions
-    filepath
-    microlens
-    microlens-mtl
-    microlens-th
-    mtl
-    stm
-    template-haskell
-    text
-    text-zipper
-    unix
-    vector
-    vty
-    word-wrap
+    base bimap bytestring config-ini containers contravariant
+    data-clist deepseq directory exceptions filepath microlens
+    microlens-mtl microlens-th mtl stm template-haskell text
+    text-zipper unix vector vty word-wrap
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

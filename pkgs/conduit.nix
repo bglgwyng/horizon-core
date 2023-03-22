@@ -1,19 +1,6 @@
-{ mkDerivation
-, base
-, bytestring
-, directory
-, exceptions
-, filepath
-, lib
-, mono-traversable
-, mtl
-, primitive
-, resourcet
-, text
-, transformers
-, unix
-, unliftio-core
-, vector
+{ mkDerivation, base, bytestring, directory, exceptions, filepath
+, lib, mono-traversable, mtl, primitive, resourcet, text
+, transformers, unix, unliftio-core, vector
 }:
 mkDerivation {
   pname = "conduit";
@@ -23,20 +10,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    bytestring
-    directory
-    exceptions
-    filepath
-    mono-traversable
-    mtl
-    primitive
-    resourcet
-    text
-    transformers
-    unix
-    unliftio-core
-    vector
+    base bytestring directory exceptions filepath mono-traversable mtl
+    primitive resourcet text transformers unix unliftio-core vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

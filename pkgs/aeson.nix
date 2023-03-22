@@ -1,35 +1,9 @@
-{ mkDerivation
-, OneTuple
-, QuickCheck
-, attoparsec
-, base
-, base-compat-batteries
-, bytestring
-, containers
-, data-fix
-, deepseq
-, dlist
-, generically
-, ghc-prim
-, hashable
-, indexed-traversable
-, lib
-, primitive
-, scientific
-, semialign
-, strict
-, tagged
-, template-haskell
-, text
-, text-short
-, th-abstraction
-, these
-, time
-, time-compat
-, unordered-containers
-, uuid-types
-, vector
-, witherable
+{ mkDerivation, OneTuple, QuickCheck, attoparsec, base
+, base-compat-batteries, bytestring, containers, data-fix, deepseq
+, dlist, generically, ghc-prim, hashable, indexed-traversable, lib
+, primitive, scientific, semialign, strict, tagged
+, template-haskell, text, text-short, th-abstraction, these, time
+, time-compat, unordered-containers, uuid-types, vector, witherable
 }:
 mkDerivation {
   pname = "aeson";
@@ -41,36 +15,12 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    attoparsec
-    base
-    base-compat-batteries
-    bytestring
-    containers
-    data-fix
-    deepseq
-    dlist
-    generically
-    ghc-prim
-    hashable
-    indexed-traversable
-    OneTuple
-    primitive
-    QuickCheck
-    scientific
-    semialign
-    strict
-    tagged
-    template-haskell
-    text
-    text-short
-    th-abstraction
-    these
-    time
-    time-compat
-    unordered-containers
-    uuid-types
-    vector
-    witherable
+    attoparsec base base-compat-batteries bytestring containers
+    data-fix deepseq dlist generically ghc-prim hashable
+    indexed-traversable OneTuple primitive QuickCheck scientific
+    semialign strict tagged template-haskell text text-short
+    th-abstraction these time time-compat unordered-containers
+    uuid-types vector witherable
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

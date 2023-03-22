@@ -1,12 +1,5 @@
-{ mkDerivation
-, async
-, base
-, bytestring
-, lib
-, process
-, stm
-, transformers
-, unliftio-core
+{ mkDerivation, async, base, bytestring, lib, process, stm
+, transformers, unliftio-core
 }:
 mkDerivation {
   pname = "typed-process";
@@ -16,13 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    async
-    base
-    bytestring
-    process
-    stm
-    transformers
-    unliftio-core
+    async base bytestring process stm transformers unliftio-core
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

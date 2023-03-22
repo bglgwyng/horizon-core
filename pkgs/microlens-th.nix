@@ -1,11 +1,5 @@
-{ mkDerivation
-, base
-, containers
-, lib
-, microlens
-, template-haskell
-, th-abstraction
-, transformers
+{ mkDerivation, base, containers, lib, microlens, template-haskell
+, th-abstraction, transformers
 }:
 mkDerivation {
   pname = "microlens-th";
@@ -17,11 +11,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    containers
-    microlens
-    template-haskell
-    th-abstraction
+    base containers microlens template-haskell th-abstraction
     transformers
   ];
   enableLibraryProfiling = true;

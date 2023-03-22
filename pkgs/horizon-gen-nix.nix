@@ -1,23 +1,7 @@
-{ mkDerivation
-, Cabal-syntax
-, base
-, cabal2nix
-, containers
-, dhall
-, directory
-, distribution-nixpkgs
-, either
-, horizon-spec
-, language-nix
-, lens
-, lib
-, optparse-applicative
-, path
-, path-dhall-instance
-, pretty
-, silently
-, sydtest
-, text
+{ mkDerivation, Cabal-syntax, base, cabal2nix, containers, dhall
+, directory, distribution-nixpkgs, either, horizon-spec
+, language-nix, lens, lib, optparse-applicative, path
+, path-dhall-instance, pretty, silently, sydtest, text
 }:
 mkDerivation {
   pname = "horizon-gen-nix";
@@ -27,23 +11,9 @@ mkDerivation {
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    Cabal-syntax
-    cabal2nix
-    containers
-    dhall
-    directory
-    distribution-nixpkgs
-    either
-    horizon-spec
-    language-nix
-    lens
-    optparse-applicative
-    path
-    path-dhall-instance
-    pretty
-    silently
-    text
+    base Cabal-syntax cabal2nix containers dhall directory
+    distribution-nixpkgs either horizon-spec language-nix lens
+    optparse-applicative path path-dhall-instance pretty silently text
   ];
   executableHaskellDepends = [ base directory path sydtest ];
   enableLibraryProfiling = true;

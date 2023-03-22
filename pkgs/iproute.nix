@@ -1,10 +1,4 @@
-{ mkDerivation
-, appar
-, base
-, byteorder
-, bytestring
-, containers
-, lib
+{ mkDerivation, appar, base, byteorder, bytestring, containers, lib
 , network
 }:
 mkDerivation {
@@ -15,12 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    appar
-    base
-    byteorder
-    bytestring
-    containers
-    network
+    appar base byteorder bytestring containers network
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

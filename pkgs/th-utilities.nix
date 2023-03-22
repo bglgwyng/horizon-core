@@ -1,15 +1,5 @@
-{ mkDerivation
-, base
-, bytestring
-, containers
-, directory
-, filepath
-, lib
-, primitive
-, syb
-, template-haskell
-, text
-, th-abstraction
+{ mkDerivation, base, bytestring, containers, directory, filepath
+, lib, primitive, syb, template-haskell, text, th-abstraction
 , th-orphans
 }:
 mkDerivation {
@@ -20,17 +10,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    bytestring
-    containers
-    directory
-    filepath
-    primitive
-    syb
-    template-haskell
-    text
-    th-abstraction
-    th-orphans
+    base bytestring containers directory filepath primitive syb
+    template-haskell text th-abstraction th-orphans
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -1,15 +1,6 @@
-{ mkDerivation
-, Cabal
-, base
-, cabal-doctest
-, containers
-, lib
-, mtl
-, optparse-applicative
-, prettyprinter
-, prettyprinter-ansi-terminal
-, text
-, transformers
+{ mkDerivation, Cabal, base, cabal-doctest, containers, lib, mtl
+, optparse-applicative, prettyprinter, prettyprinter-ansi-terminal
+, text, transformers
 }:
 mkDerivation {
   pname = "pretty-simple";
@@ -20,12 +11,7 @@ mkDerivation {
   enableSeparateDataOutput = false;
   setupHaskellDepends = [ base Cabal cabal-doctest ];
   libraryHaskellDepends = [
-    base
-    containers
-    mtl
-    prettyprinter
-    prettyprinter-ansi-terminal
-    text
+    base containers mtl prettyprinter prettyprinter-ansi-terminal text
     transformers
   ];
   executableHaskellDepends = [ base optparse-applicative text ];

@@ -1,16 +1,5 @@
-{ mkDerivation
-, ansi-terminal
-, async
-, base
-, directory
-, exceptions
-, lib
-, process
-, stm
-, terminal-size
-, text
-, transformers
-, unix
+{ mkDerivation, ansi-terminal, async, base, directory, exceptions
+, lib, process, stm, terminal-size, text, transformers, unix
 }:
 mkDerivation {
   pname = "concurrent-output";
@@ -22,17 +11,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    ansi-terminal
-    async
-    base
-    directory
-    exceptions
-    process
-    stm
-    terminal-size
-    text
-    transformers
-    unix
+    ansi-terminal async base directory exceptions process stm
+    terminal-size text transformers unix
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

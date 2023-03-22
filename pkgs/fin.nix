@@ -1,13 +1,5 @@
-{ mkDerivation
-, QuickCheck
-, base
-, boring
-, dec
-, deepseq
-, hashable
-, lib
-, some
-, universe-base
+{ mkDerivation, QuickCheck, base, boring, dec, deepseq, hashable
+, lib, some, universe-base
 }:
 mkDerivation {
   pname = "fin";
@@ -19,14 +11,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    boring
-    dec
-    deepseq
-    hashable
-    QuickCheck
-    some
-    universe-base
+    base boring dec deepseq hashable QuickCheck some universe-base
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

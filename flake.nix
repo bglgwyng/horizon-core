@@ -12,10 +12,6 @@
       url = "git+https://gitlab.homotopic.tech/horizon/horizon-core";
       flake = false;
     };
-    horizon-gen-nix = {
-      url = "git+https://gitlab.homotopic.tech/horizon/horizon-gen-nix?ref=refs/tags/0.6.1";
-      flake = false;
-    };
     lint-utils.url = "git+https://gitlab.homotopic.tech/nix/lint-utils";
     nixpkgs.url = "github:nixos/nixpkgs/haskell-updates";
   };
@@ -59,14 +55,6 @@
           let
 
             horizon-core-prev = get-flake inputs.horizon-core;
-
-            horizon-gen-nix-flake = get-flake inputs.horizon-gen-nix;
-
-            horizon-gen-nix = writeBashBin "horizon-gen-nix" ''
-              ${horizon-gen-nix-flake.packages.${realSystem}.default}/bin/horizon-gen-nix;
-              ${pkgs.nixpkgs-fmt}/bin/nixpkgs-fmt pkgs/*
-              ${pkgs.nixpkgs-fmt}/bin/nixpkgs-fmt initial-packages.nix
-            '';
 
             haskellLib = pkgs.haskell.lib.compose;
 
@@ -122,46 +110,12 @@
 
             devShells = mapAttrs (_: x: x.env) (filterAttrs (_: v: v.pname != "ghc") packages);
 
-            run-impure-tests = writePorcelainOrDieBin {
-              name = "run-impure-tests";
-              src = ./.;
-              command = ''
-                export PATH=$PATH:${pkgs.nix-prefetch-git}/bin:${pkgs.cabal-install}/bin
-                cabal update
-                rm pkgs -rf && nix run .#horizon-gen-nix;
-                nixpkgs-fmt pkgs/*
-              '';
-              advice = "Try removing the offending packages from pkgs/ and running nix run .#horizon-gen-nix";
-            };
-
-            run-impure-tests-app = {
-              type = "app";
-              program = "${run-impure-tests}/bin/run-impure-tests";
-            };
-
-            procex = import ./shell/default.nix { haskellPackages = horizon-core-prev.legacyPackages.${system}; inherit (pkgs) runCommand writeShellScriptBin; };
-
           in
           {
 
-            apps = {
-
-              horizon-gen-nix = {
-                type = "app";
-                program = "${horizon-gen-nix}/bin/horizon-gen-nix";
-              };
-
-              procex = {
-                type = "app";
-                program = "${procex}/bin/procex-shell";
-              };
-
-              run-impure-tests = run-impure-tests-app;
-            };
-
             checks = with lint-utils.linters.${realSystem}; {
               dhall-format = dhall-format { src = self; };
-              nixpkgs-fmt = nixpkgs-fmt { src = self; };
+              nixpkgs-fmt = nixpkgs-fmt { src = self; find = "flake.nix"; };
               stylish-haskell = stylish-haskell { src = self; };
             };
 

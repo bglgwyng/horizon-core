@@ -1,13 +1,5 @@
-{ mkDerivation
-, base
-, bytestring
-, containers
-, lib
-, template-haskell
-, text
-, th-lift
-, transformers
-, vector
+{ mkDerivation, base, bytestring, containers, lib, template-haskell
+, text, th-lift, transformers, vector
 }:
 mkDerivation {
   pname = "th-lift-instances";
@@ -17,14 +9,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    bytestring
-    containers
-    template-haskell
-    text
-    th-lift
-    transformers
-    vector
+    base bytestring containers template-haskell text th-lift
+    transformers vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

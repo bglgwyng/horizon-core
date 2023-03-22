@@ -1,16 +1,5 @@
-{ mkDerivation
-, base
-, containers
-, directory
-, dlist
-, exceptions
-, filepath
-, lib
-, path
-, temporary
-, time
-, transformers
-, unix-compat
+{ mkDerivation, base, containers, directory, dlist, exceptions
+, filepath, lib, path, temporary, time, transformers, unix-compat
 }:
 mkDerivation {
   pname = "path-io";
@@ -20,17 +9,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    containers
-    directory
-    dlist
-    exceptions
-    filepath
-    path
-    temporary
-    time
-    transformers
-    unix-compat
+    base containers directory dlist exceptions filepath path temporary
+    time transformers unix-compat
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

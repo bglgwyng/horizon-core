@@ -1,15 +1,5 @@
-{ mkDerivation
-, Cabal
-, aeson
-, base
-, bytestring
-, containers
-, deepseq
-, language-nix
-, lens
-, lib
-, pretty
-, process
+{ mkDerivation, Cabal, aeson, base, bytestring, containers, deepseq
+, language-nix, lens, lib, pretty, process
 }:
 mkDerivation {
   pname = "distribution-nixpkgs";
@@ -21,16 +11,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = true;
   libraryHaskellDepends = [
-    aeson
-    base
-    bytestring
-    Cabal
-    containers
-    deepseq
-    language-nix
-    lens
-    pretty
-    process
+    aeson base bytestring Cabal containers deepseq language-nix lens
+    pretty process
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

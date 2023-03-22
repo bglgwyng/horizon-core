@@ -1,9 +1,4 @@
-{ mkDerivation
-, base
-, data-default-class
-, deepseq
-, lib
-, primitive
+{ mkDerivation, base, data-default-class, deepseq, lib, primitive
 , vector
 }:
 mkDerivation {
@@ -14,11 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    data-default-class
-    deepseq
-    primitive
-    vector
+    base data-default-class deepseq primitive vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

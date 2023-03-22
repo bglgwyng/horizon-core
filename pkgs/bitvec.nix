@@ -1,11 +1,5 @@
-{ mkDerivation
-, base
-, bytestring
-, deepseq
-, ghc-bignum
-, lib
-, primitive
-, vector
+{ mkDerivation, base, bytestring, deepseq, ghc-bignum, lib
+, primitive, vector
 }:
 mkDerivation {
   pname = "bitvec";
@@ -15,12 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    bytestring
-    deepseq
-    ghc-bignum
-    primitive
-    vector
+    base bytestring deepseq ghc-bignum primitive vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

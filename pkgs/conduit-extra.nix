@@ -1,21 +1,6 @@
-{ mkDerivation
-, async
-, attoparsec
-, base
-, bytestring
-, conduit
-, directory
-, filepath
-, lib
-, network
-, primitive
-, process
-, resourcet
-, stm
-, streaming-commons
-, text
-, transformers
-, typed-process
+{ mkDerivation, async, attoparsec, base, bytestring, conduit
+, directory, filepath, lib, network, primitive, process, resourcet
+, stm, streaming-commons, text, transformers, typed-process
 , unliftio-core
 }:
 mkDerivation {
@@ -26,23 +11,9 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    async
-    attoparsec
-    base
-    bytestring
-    conduit
-    directory
-    filepath
-    network
-    primitive
-    process
-    resourcet
-    stm
-    streaming-commons
-    text
-    transformers
-    typed-process
-    unliftio-core
+    async attoparsec base bytestring conduit directory filepath network
+    primitive process resourcet stm streaming-commons text transformers
+    typed-process unliftio-core
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

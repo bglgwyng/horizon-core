@@ -1,16 +1,6 @@
-{ mkDerivation
-, QuickCheck
-, adjunctions
-, base
-, boring
-, deepseq
-, distributive
-, fin
-, hashable
-, indexed-traversable
-, lib
-, semigroupoids
-, transformers
+{ mkDerivation, QuickCheck, adjunctions, base, boring, deepseq
+, distributive, fin, hashable, indexed-traversable, lib
+, semigroupoids, transformers
 }:
 mkDerivation {
   pname = "vec";
@@ -22,17 +12,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    adjunctions
-    base
-    boring
-    deepseq
-    distributive
-    fin
-    hashable
-    indexed-traversable
-    QuickCheck
-    semigroupoids
-    transformers
+    adjunctions base boring deepseq distributive fin hashable
+    indexed-traversable QuickCheck semigroupoids transformers
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

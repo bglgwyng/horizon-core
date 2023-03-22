@@ -1,16 +1,6 @@
-{ mkDerivation
-, abstract-deque
-, abstract-par
-, array
-, base
-, containers
-, deepseq
-, fetchgit
-, lib
-, monad-par-extras
-, mtl
-, mwc-random
-, parallel
+{ mkDerivation, abstract-deque, abstract-par, array, base
+, containers, deepseq, fetchgit, lib, monad-par-extras, mtl
+, mwc-random, parallel
 }:
 mkDerivation {
   pname = "monad-par";
@@ -26,16 +16,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    abstract-deque
-    abstract-par
-    array
-    base
-    containers
-    deepseq
-    monad-par-extras
-    mtl
-    mwc-random
-    parallel
+    abstract-deque abstract-par array base containers deepseq
+    monad-par-extras mtl mwc-random parallel
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

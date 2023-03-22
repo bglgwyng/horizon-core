@@ -1,18 +1,6 @@
-{ mkDerivation
-, asn1-encoding
-, asn1-types
-, base
-, bytestring
-, containers
-, cryptonite
-, data-default-class
-, hourglass
-, lib
-, memory
-, mtl
-, pem
-, x509
-, x509-store
+{ mkDerivation, asn1-encoding, asn1-types, base, bytestring
+, containers, cryptonite, data-default-class, hourglass, lib
+, memory, mtl, pem, x509, x509-store
 }:
 mkDerivation {
   pname = "x509-validation";
@@ -22,19 +10,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    asn1-encoding
-    asn1-types
-    base
-    bytestring
-    containers
-    cryptonite
-    data-default-class
-    hourglass
-    memory
-    mtl
-    pem
-    x509
-    x509-store
+    asn1-encoding asn1-types base bytestring containers cryptonite
+    data-default-class hourglass memory mtl pem x509 x509-store
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -1,8 +1,4 @@
-{ mkDerivation
-, base
-, ghc-prim
-, lib
-, template-haskell
+{ mkDerivation, base, ghc-prim, lib, template-haskell
 , th-abstraction
 }:
 mkDerivation {
@@ -15,10 +11,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    ghc-prim
-    template-haskell
-    th-abstraction
+    base ghc-prim template-haskell th-abstraction
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

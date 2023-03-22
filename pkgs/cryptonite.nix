@@ -1,12 +1,5 @@
-{ mkDerivation
-, base
-, basement
-, bytestring
-, deepseq
-, ghc-prim
-, integer-gmp
-, lib
-, memory
+{ mkDerivation, base, basement, bytestring, deepseq, ghc-prim
+, integer-gmp, lib, memory
 }:
 mkDerivation {
   pname = "cryptonite";
@@ -16,13 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    basement
-    bytestring
-    deepseq
-    ghc-prim
-    integer-gmp
-    memory
+    base basement bytestring deepseq ghc-prim integer-gmp memory
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

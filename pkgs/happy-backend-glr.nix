@@ -1,11 +1,5 @@
-{ mkDerivation
-, array
-, base
-, fetchgit
-, happy-codegen-common
-, happy-grammar
-, happy-tabular
-, lib
+{ mkDerivation, array, base, fetchgit, happy-codegen-common
+, happy-grammar, happy-tabular, lib
 }:
 mkDerivation {
   pname = "happy-backend-glr";
@@ -21,11 +15,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = true;
   libraryHaskellDepends = [
-    array
-    base
-    happy-codegen-common
-    happy-grammar
-    happy-tabular
+    array base happy-codegen-common happy-grammar happy-tabular
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

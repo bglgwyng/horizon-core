@@ -1,26 +1,7 @@
-{ mkDerivation
-, ansi-terminal
-, base
-, binary
-, blaze-builder
-, bytestring
-, containers
-, deepseq
-, directory
-, filepath
-, lib
-, microlens
-, microlens-mtl
-, microlens-th
-, mtl
-, parsec
-, stm
-, terminfo
-, text
-, transformers
-, unix
-, utf8-string
-, vector
+{ mkDerivation, ansi-terminal, base, binary, blaze-builder
+, bytestring, containers, deepseq, directory, filepath, lib
+, microlens, microlens-mtl, microlens-th, mtl, parsec, stm
+, terminfo, text, transformers, unix, utf8-string, vector
 }:
 mkDerivation {
   pname = "vty";
@@ -30,36 +11,12 @@ mkDerivation {
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    ansi-terminal
-    base
-    binary
-    blaze-builder
-    bytestring
-    containers
-    deepseq
-    directory
-    filepath
-    microlens
-    microlens-mtl
-    microlens-th
-    mtl
-    parsec
-    stm
-    terminfo
-    text
-    transformers
-    unix
-    utf8-string
-    vector
+    ansi-terminal base binary blaze-builder bytestring containers
+    deepseq directory filepath microlens microlens-mtl microlens-th mtl
+    parsec stm terminfo text transformers unix utf8-string vector
   ];
   executableHaskellDepends = [
-    base
-    containers
-    directory
-    filepath
-    microlens
-    microlens-mtl
-    mtl
+    base containers directory filepath microlens microlens-mtl mtl
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

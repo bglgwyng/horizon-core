@@ -1,13 +1,5 @@
-{ mkDerivation
-, base
-, base-orphans
-, comonad
-, containers
-, lib
-, tagged
-, template-haskell
-, th-abstraction
-, transformers
+{ mkDerivation, base, base-orphans, comonad, containers, lib
+, tagged, template-haskell, th-abstraction, transformers
 }:
 mkDerivation {
   pname = "bifunctors";
@@ -17,14 +9,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    base-orphans
-    comonad
-    containers
-    tagged
-    template-haskell
-    th-abstraction
-    transformers
+    base base-orphans comonad containers tagged template-haskell
+    th-abstraction transformers
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

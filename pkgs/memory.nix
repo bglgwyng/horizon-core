@@ -1,10 +1,4 @@
-{ mkDerivation
-, base
-, basement
-, bytestring
-, deepseq
-, ghc-prim
-, lib
+{ mkDerivation, base, basement, bytestring, deepseq, ghc-prim, lib
 }:
 mkDerivation {
   pname = "memory";
@@ -14,11 +8,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    basement
-    bytestring
-    deepseq
-    ghc-prim
+    base basement bytestring deepseq ghc-prim
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

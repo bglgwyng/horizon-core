@@ -1,14 +1,5 @@
-{ mkDerivation
-, base
-, bytestring
-, containers
-, hashable
-, lib
-, split
-, text
-, transformers
-, unordered-containers
-, vector
+{ mkDerivation, base, bytestring, containers, hashable, lib, split
+, text, transformers, unordered-containers, vector
 , vector-algorithms
 }:
 mkDerivation {
@@ -19,16 +10,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    bytestring
-    containers
-    hashable
-    split
-    text
-    transformers
-    unordered-containers
-    vector
-    vector-algorithms
+    base bytestring containers hashable split text transformers
+    unordered-containers vector vector-algorithms
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

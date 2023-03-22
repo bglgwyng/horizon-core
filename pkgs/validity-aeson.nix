@@ -1,12 +1,5 @@
-{ mkDerivation
-, aeson
-, base
-, lib
-, validity
-, validity-scientific
-, validity-text
-, validity-unordered-containers
-, validity-vector
+{ mkDerivation, aeson, base, lib, validity, validity-scientific
+, validity-text, validity-unordered-containers, validity-vector
 }:
 mkDerivation {
   pname = "validity-aeson";
@@ -16,13 +9,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    aeson
-    base
-    validity
-    validity-scientific
-    validity-text
-    validity-unordered-containers
-    validity-vector
+    aeson base validity validity-scientific validity-text
+    validity-unordered-containers validity-vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

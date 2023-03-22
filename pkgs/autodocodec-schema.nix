@@ -1,16 +1,6 @@
-{ mkDerivation
-, aeson
-, autodocodec
-, base
-, containers
-, lib
-, mtl
-, text
-, unordered-containers
-, validity
-, validity-aeson
-, validity-containers
-, validity-text
+{ mkDerivation, aeson, autodocodec, base, containers, lib, mtl
+, text, unordered-containers, validity, validity-aeson
+, validity-containers, validity-text
 }:
 mkDerivation {
   pname = "autodocodec-schema";
@@ -20,17 +10,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    aeson
-    autodocodec
-    base
-    containers
-    mtl
-    text
-    unordered-containers
-    validity
-    validity-aeson
-    validity-containers
-    validity-text
+    aeson autodocodec base containers mtl text unordered-containers
+    validity validity-aeson validity-containers validity-text
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

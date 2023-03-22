@@ -1,15 +1,5 @@
-{ mkDerivation
-, array
-, base
-, bytestring
-, containers
-, deepseq
-, dlist
-, fmlist
-, lib
-, text
-, utf8-string
-, vector
+{ mkDerivation, array, base, bytestring, containers, deepseq, dlist
+, fmlist, lib, text, utf8-string, vector
 }:
 mkDerivation {
   pname = "ListLike";
@@ -21,16 +11,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    array
-    base
-    bytestring
-    containers
-    deepseq
-    dlist
-    fmlist
-    text
-    utf8-string
-    vector
+    array base bytestring containers deepseq dlist fmlist text
+    utf8-string vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

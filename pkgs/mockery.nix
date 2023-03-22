@@ -1,12 +1,5 @@
-{ mkDerivation
-, base
-, base-compat
-, bytestring
-, directory
-, filepath
-, lib
-, logging-facade
-, temporary
+{ mkDerivation, base, base-compat, bytestring, directory, filepath
+, lib, logging-facade, temporary
 }:
 mkDerivation {
   pname = "mockery";
@@ -16,12 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    base-compat
-    bytestring
-    directory
-    filepath
-    logging-facade
+    base base-compat bytestring directory filepath logging-facade
     temporary
   ];
   enableLibraryProfiling = true;

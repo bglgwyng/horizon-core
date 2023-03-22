@@ -1,11 +1,5 @@
-{ mkDerivation
-, base
-, byteable
-, bytestring
-, cryptonite
-, ghc-prim
-, lib
-, memory
+{ mkDerivation, base, byteable, bytestring, cryptonite, ghc-prim
+, lib, memory
 }:
 mkDerivation {
   pname = "cryptohash";
@@ -15,12 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base
-    byteable
-    bytestring
-    cryptonite
-    ghc-prim
-    memory
+    base byteable bytestring cryptonite ghc-prim memory
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
