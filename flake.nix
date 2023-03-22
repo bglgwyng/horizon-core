@@ -115,7 +115,7 @@
 
             checks = with lint-utils.linters.${realSystem}; {
               dhall-format = dhall-format { src = self; };
-              nixpkgs-fmt = nixpkgs-fmt { src = self; };
+              nixpkgs-fmt = nixpkgs-fmt { src = self; find = "flake.nix"; };
               stylish-haskell = stylish-haskell { src = self; };
             };
 
