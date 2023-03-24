@@ -99,14 +99,41 @@
               nonHackagePackages = self: super: { };
             };
 
+            profFlags = [
+              "--ghc-options=+RTS"
+              "--ghc-options=-i0.05"
+              "--ghc-options=-p"
+              "--ghc-options=-s"
+              "--ghc-options=-hc"
+              "--ghc-options=-l-agu"
+              "--ghc-options=-RTS"
+            ];
+            eventlogScript = ''
+              mkdir -p $out/eventlogs
+              cp *.eventlog $out/eventlogs
+            '';
+            packageFun = name: pkg: 
+              if name == "ghc" then pkg else 
+                pkgs.haskell.lib.overrideCabal pkg (old: {
+                  buildFlags = (old.buildFlags or []) ++ (
+                    if system == "x86_64-linux-ghc-prof"
+                      then trace "WARNING: profiling buildFlags" profFlags
+                      else []
+                    );
+                  postInstall = (old.postInstall or "") +
+                    (if system == "x86_64-linux-ghc-prof"
+                      then trace "WARNING: profiling postInstall" eventlogScript
+                      else ""
+                    );
+                });
 
-            packages = filterAttrs
+            packages = builtins.mapAttrs packageFun (filterAttrs
               (n: v: v != null
                 && builtins.typeOf v == "set"
                 && pkgs.lib.hasAttr "type" v
                 && v.type == "derivation"
                 && v.meta.broken == false)
-              legacyPackages;
+              legacyPackages);
 
             devShells = mapAttrs (_: x: x.env) (filterAttrs (_: v: v.pname != "ghc") packages);
 
