@@ -338,11 +338,7 @@ let packages =
       , sydtest = H.callHackage "sydtest" "0.13.0.3"
       , sydtest-discover = H.callHackage "sydtest-discover" "0.0.0.2"
       , system-filepath = H.callHackage "system-filepath" "0.4.14"
-      , tagged =
-          H.callGit
-            "https://github.com/locallycompact/tagged"
-            "413d8be978c98bbe394d036217a2eb3cb2dd7a5a"
-            (None H.Subdir)
+      , tagged = H.callHackage "tagged" "0.8.7"
       , tar = H.callHackage "tar" "0.5.1.1"
       , tasty = H.callHackage "tasty" "1.4.3"
       , tasty-bench = H.callHackage "tasty-bench" "0.3.3"
