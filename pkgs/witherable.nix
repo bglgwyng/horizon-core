@@ -1,6 +1,7 @@
-{ mkDerivation, base, base-orphans, containers, hashable
-, indexed-traversable, indexed-traversable-instances, lib
-, transformers, unordered-containers, vector
+{ mkDerivation, QuickCheck, base, base-orphans, containers
+, hashable, indexed-traversable, indexed-traversable-instances, lib
+, quickcheck-instances, tasty, tasty-quickcheck, transformers
+, unordered-containers, vector
 }:
 mkDerivation {
   pname = "witherable";
@@ -15,6 +16,10 @@ mkDerivation {
     base base-orphans containers hashable indexed-traversable
     indexed-traversable-instances transformers unordered-containers
     vector
+  ];
+  testHaskellDepends = [
+    base containers hashable QuickCheck quickcheck-instances tasty
+    tasty-quickcheck transformers unordered-containers vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

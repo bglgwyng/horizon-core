@@ -1,6 +1,6 @@
 { mkDerivation, array, base, containers, fetchgit
 , happy-backend-glr, happy-backend-lalr, happy-codegen-common
-, happy-frontend, happy-grammar, happy-tabular, lib, mtl
+, happy-frontend, happy-grammar, happy-tabular, lib, mtl, process
 }:
 mkDerivation {
   pname = "happy";
@@ -18,6 +18,7 @@ mkDerivation {
     array base containers happy-backend-glr happy-backend-lalr
     happy-codegen-common happy-frontend happy-grammar happy-tabular mtl
   ];
+  testHaskellDepends = [ base process ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

@@ -1,5 +1,8 @@
-{ mkDerivation, array, base, bytestring, containers, deepseq
-, ghc-prim, lib, scientific, text, transformers
+{ mkDerivation, QuickCheck, array, base, bytestring
+, case-insensitive, containers, deepseq, directory, filepath
+, ghc-prim, http-types, lib, parsec, quickcheck-unicode, scientific
+, tasty, tasty-bench, tasty-quickcheck, text, transformers
+, unordered-containers, vector
 }:
 mkDerivation {
   pname = "attoparsec";
@@ -13,6 +16,15 @@ mkDerivation {
   libraryHaskellDepends = [
     array base bytestring containers deepseq ghc-prim scientific text
     transformers
+  ];
+  testHaskellDepends = [
+    array base bytestring deepseq QuickCheck quickcheck-unicode
+    scientific tasty tasty-quickcheck text transformers vector
+  ];
+  benchmarkHaskellDepends = [
+    array base bytestring case-insensitive containers deepseq directory
+    filepath ghc-prim http-types parsec scientific tasty-bench text
+    transformers unordered-containers vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

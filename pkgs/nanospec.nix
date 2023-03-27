@@ -1,4 +1,4 @@
-{ mkDerivation, base, lib }:
+{ mkDerivation, base, hspec, lib, silently }:
 mkDerivation {
   pname = "nanospec";
   version = "0.2.2";
@@ -7,6 +7,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base ];
+  testHaskellDepends = [ base hspec silently ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

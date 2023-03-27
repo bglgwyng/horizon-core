@@ -25,7 +25,7 @@
     { self
     , get-flake
     , flake-parts
-    , horizon-shell
+    , horizon-shell-flake
     , lint-utils
     , nixpkgs
     , ...
@@ -58,6 +58,8 @@
           with pkgs.writers;
           with lint-utils.writers.${realSystem};
           let
+
+            horizon-shell = get-flake horizon-shell-flake;
 
             horizon-core-prev = get-flake inputs.horizon-core;
 

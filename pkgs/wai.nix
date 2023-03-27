@@ -1,5 +1,5 @@
-{ mkDerivation, base, bytestring, http-types, lib, network, text
-, vault
+{ mkDerivation, base, bytestring, hspec, hspec-discover, http-types
+, lib, network, text, vault
 }:
 mkDerivation {
   pname = "wai";
@@ -11,6 +11,8 @@ mkDerivation {
   libraryHaskellDepends = [
     base bytestring http-types network text vault
   ];
+  testHaskellDepends = [ base bytestring hspec ];
+  testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

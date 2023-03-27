@@ -1,5 +1,5 @@
-{ mkDerivation, base, bifunctors, lib, mtl, profunctors
-, semigroupoids
+{ mkDerivation, QuickCheck, base, bifunctors, lib, mtl, profunctors
+, semigroupoids, test-framework, test-framework-quickcheck2
 }:
 mkDerivation {
   pname = "either";
@@ -12,6 +12,9 @@ mkDerivation {
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     base bifunctors mtl profunctors semigroupoids
+  ];
+  testHaskellDepends = [
+    base QuickCheck test-framework test-framework-quickcheck2
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

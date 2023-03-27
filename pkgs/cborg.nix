@@ -1,5 +1,7 @@
-{ mkDerivation, array, base, bytestring, containers, deepseq
-, ghc-bignum, ghc-prim, half, lib, primitive, text
+{ mkDerivation, QuickCheck, aeson, array, base, base-orphans
+, base16-bytestring, base64-bytestring, bytestring, containers
+, deepseq, ghc-bignum, ghc-prim, half, lib, primitive, random
+, scientific, tasty, tasty-hunit, tasty-quickcheck, text, vector
 }:
 mkDerivation {
   pname = "cborg";
@@ -13,6 +15,11 @@ mkDerivation {
   libraryHaskellDepends = [
     array base bytestring containers deepseq ghc-bignum ghc-prim half
     primitive text
+  ];
+  testHaskellDepends = [
+    aeson array base base-orphans base16-bytestring base64-bytestring
+    bytestring deepseq half QuickCheck random scientific tasty
+    tasty-hunit tasty-quickcheck text vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

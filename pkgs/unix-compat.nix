@@ -1,4 +1,6 @@
-{ mkDerivation, base, fetchgit, lib, unix }:
+{ mkDerivation, HUnit, base, directory, extra, fetchgit, hspec, lib
+, monad-parallel, temporary, unix
+}:
 mkDerivation {
   pname = "unix-compat";
   version = "0.7";
@@ -12,6 +14,9 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base unix ];
+  testHaskellDepends = [
+    base directory extra hspec HUnit monad-parallel temporary
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

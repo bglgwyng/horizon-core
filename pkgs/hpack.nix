@@ -1,15 +1,16 @@
-{ mkDerivation, Cabal, Glob, aeson, base, bifunctors, bytestring
-, containers, cryptonite, deepseq, directory, filepath, http-client
-, http-client-tls, http-types, infer-license, lib, pretty
-, scientific, text, transformers, unordered-containers, vector
-, yaml
+{ mkDerivation, Cabal, Glob, HUnit, QuickCheck, aeson, base
+, bifunctors, bytestring, containers, cryptonite, deepseq
+, directory, filepath, hspec, hspec-discover, http-client
+, http-client-tls, http-types, infer-license, interpolate, lib
+, mockery, pretty, scientific, template-haskell, temporary, text
+, transformers, unordered-containers, vector, yaml
 }:
 mkDerivation {
   pname = "hpack";
-  version = "0.35.0";
-  sha256 = "c6bdbc2d48dac398d3c35120a11455f507639f275befc4fda0a26662db2231b2";
+  version = "0.35.2";
+  sha256 = "03b7013d18dc2280fe3d134d80a68fa95125c456e660b52ae5a873b7662b90ec";
   revision = "1";
-  editedCabalFile = "1x0rmra2fpfzmhhw090iila2drfdmb1y28ybypmgbi0asa1zl751";
+  editedCabalFile = "19vz0drrg9bgxaszr1d3xlarddmibly68bcrkj05niaw35gsdzpq";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
@@ -25,6 +26,14 @@ mkDerivation {
     http-types infer-license pretty scientific text transformers
     unordered-containers vector yaml
   ];
+  testHaskellDepends = [
+    aeson base bifunctors bytestring Cabal containers cryptonite
+    deepseq directory filepath Glob hspec http-client http-client-tls
+    http-types HUnit infer-license interpolate mockery pretty
+    QuickCheck scientific template-haskell temporary text transformers
+    unordered-containers vector yaml
+  ];
+  testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

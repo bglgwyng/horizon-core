@@ -1,5 +1,5 @@
-{ mkDerivation, ListLike, base, bytestring, data-default, deepseq
-, generic-deriving, lib, mtl, process, text
+{ mkDerivation, HUnit, ListLike, base, bytestring, data-default
+, deepseq, generic-deriving, lib, mtl, process, text
 }:
 mkDerivation {
   pname = "process-extras";
@@ -12,6 +12,7 @@ mkDerivation {
     base bytestring data-default deepseq generic-deriving ListLike mtl
     process text
   ];
+  testHaskellDepends = [ base HUnit ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

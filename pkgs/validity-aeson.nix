@@ -1,5 +1,6 @@
-{ mkDerivation, aeson, base, lib, validity, validity-scientific
-, validity-text, validity-unordered-containers, validity-vector
+{ mkDerivation, aeson, base, hspec, lib, validity
+, validity-scientific, validity-text, validity-unordered-containers
+, validity-vector
 }:
 mkDerivation {
   pname = "validity-aeson";
@@ -12,6 +13,7 @@ mkDerivation {
     aeson base validity validity-scientific validity-text
     validity-unordered-containers validity-vector
   ];
+  testHaskellDepends = [ aeson base hspec validity ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

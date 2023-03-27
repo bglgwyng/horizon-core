@@ -1,5 +1,6 @@
-{ mkDerivation, base, lib, math-functions, primitive, random, time
-, vector
+{ mkDerivation, QuickCheck, base, bytestring, doctest, gauge, lib
+, math-functions, mersenne-random, primitive, random, tasty
+, tasty-hunit, tasty-quickcheck, time, vector
 }:
 mkDerivation {
   pname = "mwc-random";
@@ -12,6 +13,13 @@ mkDerivation {
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     base math-functions primitive random time vector
+  ];
+  testHaskellDepends = [
+    base bytestring doctest primitive QuickCheck random tasty
+    tasty-hunit tasty-quickcheck vector
+  ];
+  benchmarkHaskellDepends = [
+    base gauge mersenne-random random vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

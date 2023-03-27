@@ -1,4 +1,7 @@
-{ mkDerivation, base, bytestring, lib }:
+{ mkDerivation, HUnit, QuickCheck, base, bytestring, criterion
+, deepseq, lib, test-framework, test-framework-hunit
+, test-framework-quickcheck2
+}:
 mkDerivation {
   pname = "base64-bytestring";
   version = "1.2.1.0";
@@ -7,6 +10,11 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base bytestring ];
+  testHaskellDepends = [
+    base bytestring HUnit QuickCheck test-framework
+    test-framework-hunit test-framework-quickcheck2
+  ];
+  benchmarkHaskellDepends = [ base bytestring criterion deepseq ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

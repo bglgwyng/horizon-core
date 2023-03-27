@@ -1,4 +1,5 @@
-{ mkDerivation, base, directory, filepath, lib, text, text-metrics
+{ mkDerivation, base, directory, filepath, hspec, lib, text
+, text-metrics
 }:
 mkDerivation {
   pname = "infer-license";
@@ -9,6 +10,9 @@ mkDerivation {
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     base directory filepath text text-metrics
+  ];
+  testHaskellDepends = [
+    base directory filepath hspec text text-metrics
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

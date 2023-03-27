@@ -1,5 +1,6 @@
 { mkDerivation, base, binary, bytestring, deepseq, ghc-prim
-, hashable, lib, template-haskell, text
+, hashable, lib, tasty, tasty-hunit, tasty-quickcheck
+, template-haskell, text
 }:
 mkDerivation {
   pname = "text-short";
@@ -13,6 +14,10 @@ mkDerivation {
   libraryHaskellDepends = [
     base binary bytestring deepseq ghc-prim hashable template-haskell
     text
+  ];
+  testHaskellDepends = [
+    base binary bytestring tasty tasty-hunit tasty-quickcheck
+    template-haskell text
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

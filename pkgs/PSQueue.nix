@@ -1,4 +1,4 @@
-{ mkDerivation, base, lib }:
+{ mkDerivation, QuickCheck, base, lib }:
 mkDerivation {
   pname = "PSQueue";
   version = "1.1.1";
@@ -9,6 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base ];
+  testHaskellDepends = [ base QuickCheck ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

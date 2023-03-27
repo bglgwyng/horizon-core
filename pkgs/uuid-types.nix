@@ -1,5 +1,6 @@
-{ mkDerivation, base, binary, bytestring, deepseq, hashable, lib
-, random, template-haskell, text
+{ mkDerivation, QuickCheck, base, binary, bytestring, deepseq
+, ghc-byteorder, hashable, lib, random, tasty, tasty-hunit
+, tasty-quickcheck, template-haskell, text
 }:
 mkDerivation {
   pname = "uuid-types";
@@ -13,6 +14,10 @@ mkDerivation {
   libraryHaskellDepends = [
     base binary bytestring deepseq hashable random template-haskell
     text
+  ];
+  testHaskellDepends = [
+    base binary bytestring ghc-byteorder QuickCheck tasty tasty-hunit
+    tasty-quickcheck template-haskell
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -1,5 +1,6 @@
 { mkDerivation, asn1-encoding, asn1-types, base, bytestring
-, containers, cryptonite, directory, filepath, lib, mtl, pem, x509
+, containers, cryptonite, directory, filepath, lib, mtl, pem, tasty
+, tasty-hunit, x509
 }:
 mkDerivation {
   pname = "x509-store";
@@ -12,6 +13,7 @@ mkDerivation {
     asn1-encoding asn1-types base bytestring containers cryptonite
     directory filepath mtl pem x509
   ];
+  testHaskellDepends = [ base bytestring tasty tasty-hunit x509 ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

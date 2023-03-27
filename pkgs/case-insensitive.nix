@@ -1,4 +1,6 @@
-{ mkDerivation, base, bytestring, deepseq, hashable, lib, text }:
+{ mkDerivation, HUnit, base, bytestring, criterion, deepseq
+, hashable, lib, test-framework, test-framework-hunit, text
+}:
 mkDerivation {
   pname = "case-insensitive";
   version = "1.2.1.0";
@@ -7,6 +9,10 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base bytestring deepseq hashable text ];
+  testHaskellDepends = [
+    base bytestring HUnit test-framework test-framework-hunit text
+  ];
+  benchmarkHaskellDepends = [ base bytestring criterion deepseq ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

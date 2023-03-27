@@ -1,6 +1,7 @@
 { mkDerivation, array, base, comonad, containers, contravariant
-, distributive, free, lib, mtl, profunctors, semigroupoids
-, semigroups, tagged, transformers, transformers-compat, void
+, distributive, free, generic-deriving, hspec, hspec-discover, lib
+, mtl, profunctors, semigroupoids, semigroups, tagged, transformers
+, transformers-compat, void
 }:
 mkDerivation {
   pname = "adjunctions";
@@ -16,6 +17,8 @@ mkDerivation {
     profunctors semigroupoids semigroups tagged transformers
     transformers-compat void
   ];
+  testHaskellDepends = [ base distributive generic-deriving hspec ];
+  testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

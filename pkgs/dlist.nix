@@ -1,4 +1,4 @@
-{ mkDerivation, base, deepseq, lib }:
+{ mkDerivation, QuickCheck, base, deepseq, lib }:
 mkDerivation {
   pname = "dlist";
   version = "1.0";
@@ -7,6 +7,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base deepseq ];
+  testHaskellDepends = [ base QuickCheck ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

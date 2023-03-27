@@ -1,4 +1,6 @@
-{ mkDerivation, base, bytestring, lib, zlib }:
+{ mkDerivation, QuickCheck, base, bytestring, lib, tasty
+, tasty-quickcheck, zlib
+}:
 mkDerivation {
   pname = "zlib";
   version = "0.6.3.0";
@@ -10,6 +12,9 @@ mkDerivation {
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base bytestring ];
   librarySystemDepends = [ zlib ];
+  testHaskellDepends = [
+    base bytestring QuickCheck tasty tasty-quickcheck
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

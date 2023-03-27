@@ -1,5 +1,6 @@
-{ mkDerivation, base, bytestring, containers, ghc-heap, lib, stm
-, text, time, vector
+{ mkDerivation, base, bytestring, containers, ghc-heap, ghc-prim
+, hedgehog, lib, random, stm, tasty, tasty-hedgehog, text, time
+, vector
 }:
 mkDerivation {
   pname = "nothunks";
@@ -12,6 +13,9 @@ mkDerivation {
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     base bytestring containers ghc-heap stm text time vector
+  ];
+  testHaskellDepends = [
+    base containers ghc-prim hedgehog random stm tasty tasty-hedgehog
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

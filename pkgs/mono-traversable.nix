@@ -1,6 +1,6 @@
-{ mkDerivation, base, bytestring, containers, hashable, lib, split
-, text, transformers, unordered-containers, vector
-, vector-algorithms
+{ mkDerivation, HUnit, QuickCheck, base, bytestring, containers
+, foldl, gauge, hashable, hspec, lib, mwc-random, split, text
+, transformers, unordered-containers, vector, vector-algorithms
 }:
 mkDerivation {
   pname = "mono-traversable";
@@ -13,6 +13,11 @@ mkDerivation {
     base bytestring containers hashable split text transformers
     unordered-containers vector vector-algorithms
   ];
+  testHaskellDepends = [
+    base bytestring containers foldl hspec HUnit QuickCheck text
+    transformers unordered-containers vector
+  ];
+  benchmarkHaskellDepends = [ base gauge mwc-random vector ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

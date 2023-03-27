@@ -11,6 +11,7 @@ mkDerivation {
   libraryHaskellDepends = [
     base containers ghc mtl template-haskell transformers
   ];
+  testHaskellDepends = [ base ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

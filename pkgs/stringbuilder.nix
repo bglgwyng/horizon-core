@@ -1,4 +1,4 @@
-{ mkDerivation, base, lib }:
+{ mkDerivation, QuickCheck, base, hspec, lib }:
 mkDerivation {
   pname = "stringbuilder";
   version = "0.5.1";
@@ -7,6 +7,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base ];
+  testHaskellDepends = [ base hspec QuickCheck ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

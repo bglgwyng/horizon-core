@@ -1,4 +1,7 @@
-{ mkDerivation, base, base-orphans, deepseq, hashable, lib, time }:
+{ mkDerivation, HUnit, QuickCheck, base, base-compat, base-orphans
+, deepseq, hashable, lib, tagged, tasty, tasty-hunit
+, tasty-quickcheck, time
+}:
 mkDerivation {
   pname = "time-compat";
   version = "1.9.6.1";
@@ -10,6 +13,10 @@ mkDerivation {
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     base base-orphans deepseq hashable time
+  ];
+  testHaskellDepends = [
+    base base-compat deepseq hashable HUnit QuickCheck tagged tasty
+    tasty-hunit tasty-quickcheck time
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

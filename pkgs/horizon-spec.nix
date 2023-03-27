@@ -1,24 +1,22 @@
 { mkDerivation, base, containers, dhall, lib, path
-, path-dhall-instance, prettyprinter, sydtest, text
+, path-dhall-instance, template-haskell, text, th-lift
 }:
 mkDerivation {
   pname = "horizon-spec";
-  version = "0.6";
-  sha256 = "dc69a2f7aba3221465c7e3e1de65ebc993724f246defe77a96f2ae71d371c25c";
+  version = "0.9.0";
+  sha256 = "f888104e3a1dad511a850ff16f04fc6549e9e9430773546a182f3a5c801c2870";
   isLibrary = true;
-  isExecutable = true;
+  isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base containers dhall path path-dhall-instance text
-  ];
-  executableHaskellDepends = [
-    base dhall prettyprinter sydtest text
+    base containers dhall path path-dhall-instance template-haskell
+    text th-lift
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;
-  jailbreak = false;
-  doCheck = true;
+  jailbreak = true;
+  doCheck = false;
   doBenchmark = false;
   hyperlinkSource = false;
   homepage = "https://horizon-haskell.net";

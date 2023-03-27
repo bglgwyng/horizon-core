@@ -1,5 +1,5 @@
-{ mkDerivation, QuickCheck, base, lib, optparse-applicative, random
-, tagged, tasty
+{ mkDerivation, QuickCheck, base, lib, optparse-applicative
+, pcre-light, random, tagged, tasty, tasty-hunit
 }:
 mkDerivation {
   pname = "tasty-quickcheck";
@@ -11,6 +11,7 @@ mkDerivation {
   libraryHaskellDepends = [
     base optparse-applicative QuickCheck random tagged tasty
   ];
+  testHaskellDepends = [ base pcre-light tasty tasty-hunit ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

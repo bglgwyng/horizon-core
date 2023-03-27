@@ -1,4 +1,4 @@
-{ mkDerivation, base, containers, lib }:
+{ mkDerivation, base, containers, hspec, lib, text }:
 mkDerivation {
   pname = "envparse";
   version = "0.5.0";
@@ -7,6 +7,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base containers ];
+  testHaskellDepends = [ base containers hspec text ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

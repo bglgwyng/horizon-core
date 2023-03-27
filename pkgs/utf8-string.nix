@@ -1,4 +1,4 @@
-{ mkDerivation, base, bytestring, lib }:
+{ mkDerivation, HUnit, base, bytestring, lib }:
 mkDerivation {
   pname = "utf8-string";
   version = "1.0.2";
@@ -7,6 +7,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base bytestring ];
+  testHaskellDepends = [ base HUnit ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

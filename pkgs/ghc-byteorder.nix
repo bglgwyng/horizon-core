@@ -9,6 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base ];
+  testHaskellDepends = [ base ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

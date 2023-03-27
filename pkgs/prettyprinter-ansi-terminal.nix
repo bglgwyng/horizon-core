@@ -1,4 +1,6 @@
-{ mkDerivation, ansi-terminal, base, lib, prettyprinter, text }:
+{ mkDerivation, QuickCheck, ansi-terminal, base, base-compat
+, containers, deepseq, doctest, gauge, lib, prettyprinter, text
+}:
 mkDerivation {
   pname = "prettyprinter-ansi-terminal";
   version = "1.1.3";
@@ -7,6 +9,11 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ ansi-terminal base prettyprinter text ];
+  testHaskellDepends = [ base doctest ];
+  benchmarkHaskellDepends = [
+    base base-compat containers deepseq gauge prettyprinter QuickCheck
+    text
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

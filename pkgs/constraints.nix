@@ -1,5 +1,6 @@
-{ mkDerivation, base, binary, deepseq, ghc-prim, hashable, lib, mtl
-, transformers, transformers-compat, type-equality
+{ mkDerivation, base, binary, deepseq, ghc-prim, hashable, hspec
+, hspec-discover, lib, mtl, transformers, transformers-compat
+, type-equality
 }:
 mkDerivation {
   pname = "constraints";
@@ -12,6 +13,8 @@ mkDerivation {
     base binary deepseq ghc-prim hashable mtl transformers
     transformers-compat type-equality
   ];
+  testHaskellDepends = [ base hspec ];
+  testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

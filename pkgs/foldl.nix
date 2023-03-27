@@ -1,13 +1,14 @@
 { mkDerivation, base, bytestring, comonad, containers
-, contravariant, hashable, lib, primitive, profunctors, random
-, semigroupoids, text, transformers, unordered-containers, vector
+, contravariant, criterion, doctest, hashable, lib, primitive
+, profunctors, random, semigroupoids, text, transformers
+, unordered-containers, vector
 }:
 mkDerivation {
   pname = "foldl";
-  version = "1.4.12";
-  sha256 = "4f59360d96fb9ff10861944dd8a89b2448ea2b7dedc376546f4de80125f5c47d";
-  revision = "6";
-  editedCabalFile = "1rli018i812pq294hffpd4x517fszp28hvrlh2x8vm69yh10clfa";
+  version = "1.4.14";
+  sha256 = "8c056f8eea4b598aa584b7d752221e71b380ef675b97dd5d779fa12662560e46";
+  revision = "2";
+  editedCabalFile = "1a7g9j8ds4zrpdx9qrqzbz3clhz1caky9znb8yzfsc7xcnbbgqpn";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -16,6 +17,8 @@ mkDerivation {
     profunctors random semigroupoids text transformers
     unordered-containers vector
   ];
+  testHaskellDepends = [ base doctest ];
+  benchmarkHaskellDepends = [ base criterion ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

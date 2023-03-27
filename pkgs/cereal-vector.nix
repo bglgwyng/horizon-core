@@ -1,4 +1,5 @@
-{ mkDerivation, base, bytestring, cereal, lib, vector }:
+{ mkDerivation, QuickCheck, base, bytestring, cereal, lib, vector
+}:
 mkDerivation {
   pname = "cereal-vector";
   version = "0.2.0.1";
@@ -7,6 +8,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base bytestring cereal vector ];
+  testHaskellDepends = [ base cereal QuickCheck vector ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

@@ -19,8 +19,8 @@ mkDerivation {
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;
-  jailbreak = false;
-  doCheck = true;
+  jailbreak = true;
+  doCheck = false;
   doBenchmark = false;
   hyperlinkSource = false;
   description = "Generate nix expressions from horizon-spec definitions";

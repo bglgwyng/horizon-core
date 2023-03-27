@@ -1,5 +1,5 @@
-{ mkDerivation, base, containers, deepseq, lib, random, splitmix
-, template-haskell, transformers
+{ mkDerivation, base, containers, deepseq, lib, process, random
+, splitmix, template-haskell, transformers
 }:
 mkDerivation {
   pname = "QuickCheck";
@@ -12,6 +12,7 @@ mkDerivation {
     base containers deepseq random splitmix template-haskell
     transformers
   ];
+  testHaskellDepends = [ base deepseq process ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

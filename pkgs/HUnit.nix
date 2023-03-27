@@ -1,4 +1,4 @@
-{ mkDerivation, base, call-stack, deepseq, lib }:
+{ mkDerivation, base, call-stack, deepseq, filepath, lib }:
 mkDerivation {
   pname = "HUnit";
   version = "1.6.2.0";
@@ -7,6 +7,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base call-stack deepseq ];
+  testHaskellDepends = [ base call-stack deepseq filepath ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

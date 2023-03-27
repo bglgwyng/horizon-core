@@ -1,5 +1,5 @@
-{ mkDerivation, base, containers, exceptions, lib, mtl, primitive
-, transformers, unliftio-core
+{ mkDerivation, base, containers, exceptions, hspec, lib, mtl
+, primitive, transformers, unliftio-core
 }:
 mkDerivation {
   pname = "resourcet";
@@ -11,6 +11,7 @@ mkDerivation {
   libraryHaskellDepends = [
     base containers exceptions mtl primitive transformers unliftio-core
   ];
+  testHaskellDepends = [ base exceptions hspec transformers ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

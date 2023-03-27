@@ -1,5 +1,5 @@
-{ mkDerivation, appar, base, byteorder, bytestring, containers, lib
-, network
+{ mkDerivation, QuickCheck, appar, base, byteorder, bytestring
+, containers, doctest, hspec, lib, network, safe
 }:
 mkDerivation {
   pname = "iproute";
@@ -10,6 +10,10 @@ mkDerivation {
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     appar base byteorder bytestring containers network
+  ];
+  testHaskellDepends = [
+    appar base byteorder bytestring containers doctest hspec network
+    QuickCheck safe
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

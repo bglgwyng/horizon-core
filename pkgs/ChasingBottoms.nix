@@ -1,4 +1,5 @@
-{ mkDerivation, QuickCheck, base, containers, lib, mtl, random, syb
+{ mkDerivation, QuickCheck, array, base, containers, lib, mtl
+, random, syb
 }:
 mkDerivation {
   pname = "ChasingBottoms";
@@ -11,6 +12,9 @@ mkDerivation {
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     base containers mtl QuickCheck random syb
+  ];
+  testHaskellDepends = [
+    array base containers mtl QuickCheck random syb
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

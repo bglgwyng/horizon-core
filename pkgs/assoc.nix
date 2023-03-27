@@ -1,14 +1,12 @@
-{ mkDerivation, base, bifunctors, lib, tagged }:
+{ mkDerivation, base, lib, tagged }:
 mkDerivation {
   pname = "assoc";
-  version = "1.0.2";
-  sha256 = "d8988dc6e8718c7a3456515b769c9336aeeec730cf86fc5175247969ff8f144f";
-  revision = "4";
-  editedCabalFile = "108q0in0bmyavhaabc75wa70945z6kb05kla1aj07fdn7j9x1v4x";
+  version = "1.1";
+  sha256 = "7aa2e6548b3d9d49a286ac20639479aaf6c47a1446113ed784d98737c5f60df4";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base bifunctors tagged ];
+  libraryHaskellDepends = [ base tagged ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;
