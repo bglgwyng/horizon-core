@@ -12,6 +12,10 @@
       url = "git+https://gitlab.homotopic.tech/horizon/horizon-core";
       flake = false;
     };
+    horizon-shell-flake = {
+      url = "git+https://gitlab.horizon-haskell.net/shells/horizon-shell?ref=refs/tags/0.0.8";
+      flake = false;
+    };
     lint-utils.url = "git+https://gitlab.homotopic.tech/nix/lint-utils";
     nixpkgs.url = "github:nixos/nixpkgs/haskell-updates";
   };
@@ -21,6 +25,7 @@
     { self
     , get-flake
     , flake-parts
+    , horizon-shell
     , lint-utils
     , nixpkgs
     , ...
@@ -135,8 +140,6 @@
                 && v.meta.broken == false)
               legacyPackages);
 
-            devShells = mapAttrs (_: x: x.env) (filterAttrs (_: v: v.pname != "ghc") packages);
-
           in
           {
 
@@ -146,7 +149,15 @@
               stylish-haskell = stylish-haskell { src = self; };
             };
 
-            inherit devShells;
+            devShells.default = pkgs.mkShell {
+              buildInputs = [
+                horizon-shell.packages.${system}.default
+              ];
+              shellHook = ''
+                horizon-shell
+                exit
+              '';
+            };
 
             inherit legacyPackages;
 

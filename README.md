@@ -33,7 +33,7 @@ See the in-shell help for usage.
 You can get a profiling shell like so
 
 ```
-nix develop .#devShells.x86_64-linux-ghc-prof.lens
+nix develop .#devShells.x86_64-linux-ghc-prof.lens.env
 ```
 
 This comes equipped with a profiling enabled GHC
