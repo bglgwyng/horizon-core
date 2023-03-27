@@ -695,6 +695,8 @@ self: with pkgs.haskell.lib; {
 
   wai-conduit = self.callPackage (./pkgs/wai-conduit.nix) { };
 
+  warp = self.callPackage (./pkgs/warp.nix) { };
+
   warp-tls = self.callPackage (./pkgs/warp-tls.nix) { };
 
   weigh = self.callPackage (./pkgs/weigh.nix) { };

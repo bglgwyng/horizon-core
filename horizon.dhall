@@ -414,6 +414,7 @@ let packages =
       , vty = H.callHackage "vty" "5.38"
       , wai = H.callHackage "wai" "3.2.3"
       , wai-conduit = H.callHackage "wai-conduit" "3.0.0.4"
+      , warp = H.callHackage "warp" "3.3.25"
       , warp-tls = H.callHackage "warp-tls" "3.3.6"
       , weigh = H.callHackage "weigh" "0.0.16"
       , witherable = H.callHackage "witherable" "0.4.2"
