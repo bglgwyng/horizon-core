@@ -105,6 +105,8 @@ self: with pkgs.haskell.lib; {
 
   brick = self.callPackage (./pkgs/brick.nix) { };
 
+  bsb-http-chunked = self.callPackage (./pkgs/bsb-http-chunked.nix) { };
+
   byteable = self.callPackage (./pkgs/byteable.nix) { };
 
   byteorder = self.callPackage (./pkgs/byteorder.nix) { };
@@ -303,7 +305,11 @@ self: with pkgs.haskell.lib; {
 
   http-conduit = self.callPackage (./pkgs/http-conduit.nix) { };
 
+  http-date = self.callPackage (./pkgs/http-date.nix) { };
+
   http-types = self.callPackage (./pkgs/http-types.nix) { };
+
+  http2 = self.callPackage (./pkgs/http2.nix) { };
 
   ieee754 = self.callPackage (./pkgs/ieee754.nix) { };
 
@@ -394,6 +400,10 @@ self: with pkgs.haskell.lib; {
   nats = self.callPackage (./pkgs/nats.nix) { };
 
   network = self.callPackage (./pkgs/network.nix) { };
+
+  network-byte-order = self.callPackage (./pkgs/network-byte-order.nix) { };
+
+  network-run = self.callPackage (./pkgs/network-run.nix) { };
 
   network-uri = self.callPackage (./pkgs/network-uri.nix) { };
 
@@ -517,6 +527,8 @@ self: with pkgs.haskell.lib; {
 
   simple-reflect = self.callPackage (./pkgs/simple-reflect.nix) { };
 
+  simple-sendfile = self.callPackage (./pkgs/simple-sendfile.nix) { };
+
   smallcheck = self.callPackage (./pkgs/smallcheck.nix) { };
 
   socks = self.callPackage (./pkgs/socks.nix) { };
@@ -621,6 +633,8 @@ self: with pkgs.haskell.lib; {
 
   time-compat = self.callPackage (./pkgs/time-compat.nix) { };
 
+  time-manager = self.callPackage (./pkgs/time-manager.nix) { };
+
   tls = self.callPackage (./pkgs/tls.nix) { };
 
   tls-session-manager = self.callPackage (./pkgs/tls-session-manager.nix) { };
@@ -646,6 +660,8 @@ self: with pkgs.haskell.lib; {
   universe-base = self.callPackage (./pkgs/universe-base.nix) { };
 
   unix-compat = self.callPackage (./pkgs/unix-compat.nix) { };
+
+  unix-time = self.callPackage (./pkgs/unix-time.nix) { };
 
   unliftio = self.callPackage (./pkgs/unliftio.nix) { };
 

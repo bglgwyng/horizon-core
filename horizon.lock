@@ -206,6 +206,10 @@
   , mapValue =
       "5fdaccc50d815520b5038dc6694b68e5d0e26031d4c2a8624c752f213e8fc0d5"
   }
+, { mapKey = "bsb-http-chunked"
+  , mapValue =
+      "1cf2a0a9527b56aad31dee1d3cbbe2ce8b00cd9190cdcc27483b215d5f7f5165"
+  }
 , { mapKey = "byteable"
   , mapValue =
       "b3d61e3348927ce37c80bb18ee76e495e4f1a206d75f06f675d16c2d82cda12d"
@@ -602,9 +606,17 @@
   , mapValue =
       "8bcb1b5eeb6dfc839b83dcbec50c9447fe0eaab7d1ac947c2f6f2c61e1d67f69"
   }
+, { mapKey = "http-date"
+  , mapValue =
+      "44a9368795c2d69e2704b3816b4b78d3720a0985cfcd79e69c22d4ff369cd8ae"
+  }
 , { mapKey = "http-types"
   , mapValue =
       "94ca82b2d962cf0ce989b27eceb783ca83e2ffedd48618e164a23f57625b534f"
+  }
+, { mapKey = "http2"
+  , mapValue =
+      "cfc0f61ffc6b226d3a5ad7819f9253f98a1cab9347c8465e4edd8dfad949b49c"
   }
 , { mapKey = "ieee754"
   , mapValue =
@@ -785,6 +797,14 @@
 , { mapKey = "network"
   , mapValue =
       "72879b3da66c6faa4ca94f32863189b42d23748df90db354d86315a01b5b3ee3"
+  }
+, { mapKey = "network-byte-order"
+  , mapValue =
+      "8d3bc9f714f0ddfceeab4c9be3e6be5234ee1fa739b16031c510f58856ef2b0d"
+  }
+, { mapKey = "network-run"
+  , mapValue =
+      "a8d0d8971bb0c3780c11eba1d571e97bc5a09ad5a70e4af94d87609f037926a4"
   }
 , { mapKey = "network-uri"
   , mapValue =
@@ -1030,6 +1050,10 @@
   , mapValue =
       "97280612665bcb13e2a5024e11cbcb3e9be0f15fe5bff9c57da44f2bbfe5dd6c"
   }
+, { mapKey = "simple-sendfile"
+  , mapValue =
+      "dcd3edae01cb5bf835e7ea4e8563765463546a791f0ec7178f61ba7e363f3b46"
+  }
 , { mapKey = "smallcheck"
   , mapValue =
       "397f0b2f318f98b7ea93eb10016e1b702985690ef4525f131cc7b4ff6aa0ceb8"
@@ -1238,6 +1262,10 @@
   , mapValue =
       "cd6bbe7256ac6a8564619d47f56089d416743294ff82354749c1b5dddf11b6b5"
   }
+, { mapKey = "time-manager"
+  , mapValue =
+      "575e21785f87f7b1d8d27751541bc3233a45a5fd6c6b9ff8b18ae66e5180d6dc"
+  }
 , { mapKey = "tls"
   , mapValue =
       "43d0590938747deb7230fb70bc190678c65d46f7e091e7f111848b3694c6af06"
@@ -1289,6 +1317,10 @@
 , { mapKey = "unix-compat"
   , mapValue =
       "d9fc5809ef8da26fb2f47e2a26504c9df5e999415f4c2989748faccc57e984cc"
+  }
+, { mapKey = "unix-time"
+  , mapValue =
+      "e106f78bb5dfe4e6a5703caa68d96caaff59e249e3e4c099c140097b06dca088"
   }
 , { mapKey = "unliftio"
   , mapValue =
