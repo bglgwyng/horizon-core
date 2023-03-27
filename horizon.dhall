@@ -390,11 +390,7 @@ let packages =
       , typed-process = H.callHackage "typed-process" "0.2.11.0"
       , unbounded-delays = H.callHackage "unbounded-delays" "0.1.1.1"
       , universe-base = H.callHackage "universe-base" "1.1.3.1"
-      , unix-compat =
-          H.callGit
-            "https://github.com/mitchellwrosen/fork--unix-compat"
-            "f28060acd449643d267954647c1bb7c748c35fa9"
-            (None H.Subdir)
+      , unix-compat = H.callHackage "unix-compat" "0.7"
       , unliftio = H.callHackage "unliftio" "0.2.24.0"
       , unliftio-core = H.callHackage "unliftio-core" "0.2.1.0"
       , unordered-containers = H.callHackage "unordered-containers" "0.2.19.1"

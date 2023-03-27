@@ -1284,7 +1284,7 @@
   }
 , { mapKey = "unix-compat"
   , mapValue =
-      "ba70e4f69a981fa3a190b422f01884ecb41a2a7240b44bc9428677b78d831a79"
+      "d9fc5809ef8da26fb2f47e2a26504c9df5e999415f4c2989748faccc57e984cc"
   }
 , { mapKey = "unliftio"
   , mapValue =
