@@ -1246,6 +1246,10 @@
   , mapValue =
       "6459b6a5dfe4e22b1b4f34745c34c93c33a691fbc435de0831de7867295b2312"
   }
+, { mapKey = "transformers"
+  , mapValue =
+      "799e86b05b2a80364891e971233ca3f60b5b9d03c8e5e68db1c30fbcfacbdde5"
+  }
 , { mapKey = "transformers-base"
   , mapValue =
       "9271ac840fc176dbd3955c527f319dd0a002f47dfd95f416405992305a38c310"

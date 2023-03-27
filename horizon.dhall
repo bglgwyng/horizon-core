@@ -377,6 +377,7 @@ let packages =
       , time-compat = H.callHackage "time-compat" "1.9.6.1"
       , tls = H.callHackage "tls" "1.6.0"
       , tls-session-manager = H.callHackage "tls-session-manager" "0.0.4"
+      , transformers = H.callHackage "transformers" "0.6.1.0"
       , transformers-base = H.callHackage "transformers-base" "0.4.6"
       , transformers-compat = H.callHackage "transformers-compat" "0.7.2"
       , tree-diff = H.callHackage "tree-diff" "0.3.0.1"
