@@ -676,7 +676,7 @@
   }
 , { mapKey = "language-haskell-extract"
   , mapValue =
-      "3135303b3f19de0286bed3471ae34ac92eb18d832bf0176968e8b1994f1249e1"
+      "ba4541e5f668a37698b306651d3ddaba0ac1bc3c7683da7506bedb3b227422fc"
   }
 , { mapKey = "language-nix"
   , mapValue =

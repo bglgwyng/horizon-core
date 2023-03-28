@@ -254,7 +254,10 @@ let packages =
       , jailbreak-cabal = H.callHackage "jailbreak-cabal" "1.4"
       , kan-extensions = H.callHackage "kan-extensions" "5.2.5"
       , language-haskell-extract =
-          H.callHackage "language-haskell-extract" "0.2.4"
+          H.callGit
+            "https://github.com/chessai/template-helper"
+            "f654f1e7ef47c591bb5ea23f1234289f99d09d05"
+            (None H.Subdir)
       , language-nix = H.callHackage "language-nix" "2.2.0"
       , lens = H.callHackage "lens" "5.2.2"
       , lens-aeson = H.callHackage "lens-aeson" "1.2.2"
