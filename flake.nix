@@ -66,16 +66,16 @@
             haskellLib = pkgs.haskell.lib.compose;
 
             ghcHEADSrc = import (nixpkgs + /pkgs/development/compilers/ghc/common-hadrian.nix) {
-              version = "9.7.20230125";
-              rev = "bc038c3bd45ee99db9fba23a823a906735740200";
-              sha256 = "sha256-Y77JNe+ekAlQTYuOzTP5iaKCb6ziH8GxltPKnGOzAoE=";
+              version = "9.7.20230327";
+              rev = "e1fb56b24e2fe45a6f628f651bfc12b2b9743378";
+              sha256 = "sha256-K3fpGuuubGD4lYXpkggiOpBrNQ+/9JzHb7wt2FeS7KM=";
             };
 
             ghcHEAD = pkgs.callPackage ghcHEADSrc {
               ghcFlavour = horizonSystemToHadrianFlavor.${system};
               xattr = null;
               autoSignDarwinBinariesHook = null;
-              bootPkgs = pkgs.haskell.packages.ghc924Binary;
+              bootPkgs = pkgs.haskell.packages.ghc944;
               buildTargetLlvmPackages = pkgs.llvmPackages_7;
               llvmPackages = pkgs.llvmPackages_7;
             };
