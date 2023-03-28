@@ -460,7 +460,11 @@ let packages =
       , wai-conduit = H.callHackage "wai-conduit" "3.0.0.4"
       , warp = H.callHackage "warp" "3.3.25"
       , warp-tls = H.callHackage "warp-tls" "3.3.6"
-      , weigh = H.callHackage "weigh" "0.0.16"
+      , weigh =
+          H.callGit
+            "https://github.com/locallycompact/weigh/"
+            "601a661542ae0846506642d0a10080e7b28f0c4a"
+            (None H.Subdir)
       , witherable = H.callHackage "witherable" "0.4.2"
       , wl-pprint-annotated = H.callHackage "wl-pprint-annotated" "0.1.0.1"
       , word-wrap = H.callHackage "word-wrap" "0.5"
