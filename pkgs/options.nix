@@ -1,10 +1,15 @@
-{ mkDerivation, base, chell, chell-quickcheck, containers, lib
-, monads-tf, transformers
+{ mkDerivation, base, chell, chell-quickcheck, containers, fetchgit
+, lib, monads-tf, transformers
 }:
 mkDerivation {
   pname = "options";
   version = "1.2.1.1";
-  sha256 = "283eea9ae2c539830c6c65f5c03fb00626cfd1274da0526c285c146fc3065a62";
+  src = fetchgit {
+    url = "https://gitlab.rescue.horizon-haskell.net/hackage/options";
+    sha256 = "0mxjzal4sqlldlrxwd4iqbsqga6kjg0m8pzwvq5hksv8a4jxcnpp";
+    rev = "6d98416737a3d67c1a7325b67b34ae2ac5ec2f44";
+    fetchSubmodules = true;
+  };
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

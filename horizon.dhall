@@ -294,7 +294,11 @@ let packages =
       , old-locale = H.callHackage "old-locale" "1.0.0.7"
       , old-time = H.callHackage "old-time" "1.1.0.3"
       , optional-args = H.callHackage "optional-args" "1.0.2"
-      , options = H.callHackage "options" "1.2.1.1"
+      , options =
+          H.callGit
+            "https://gitlab.rescue.horizon-haskell.net/hackage/options"
+            "6d98416737a3d67c1a7325b67b34ae2ac5ec2f44"
+            (None H.Subdir)
       , optparse-applicative = H.callHackage "optparse-applicative" "0.17.0.0"
       , parallel = H.callHackage "parallel" "3.2.2.0"
       , parsec = H.callHackage "parsec" "3.1.16.1"

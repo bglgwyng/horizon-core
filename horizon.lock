@@ -836,7 +836,7 @@
   }
 , { mapKey = "options"
   , mapValue =
-      "01e2e4880e7be5a45571361f35adfeb2bbc8c6c4c3d9e2c593d461e15226ed2d"
+      "d5c6774d513c488c7b08240132c77b633e11dcf6ee018c5ea1147967866965e7"
   }
 , { mapKey = "optparse-applicative"
   , mapValue =
