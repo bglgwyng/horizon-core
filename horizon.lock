@@ -372,7 +372,7 @@
   }
 , { mapKey = "dhall"
   , mapValue =
-      "13cd5c10aa1fb5feef06e971cf2ee7e7795dde06aac954fa547477a9616c4383"
+      "32ee2af3a0464c399df268edca81e447cef35ae84b370486e43a10d4d0653254"
   }
 , { mapKey = "distribution-nixpkgs"
   , mapValue =

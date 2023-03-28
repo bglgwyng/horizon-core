@@ -118,7 +118,11 @@ let packages =
       , data-fix = H.callHackage "data-fix" "0.3.2"
       , dec = H.callHackage "dec" "0.0.5"
       , derp = H.callHackage "derp" "0.1.6"
-      , dhall = H.callHackage "dhall" "1.41.2"
+      , dhall =
+          H.callGit
+            "https://github.com/locallycompact/dhall-haskell"
+            "b091521c90904d953db0f02f804b375df0a58c6c"
+            (Some "dhall/")
       , distribution-nixpkgs = H.callHackage "distribution-nixpkgs" "1.7.0.1"
       , distributive = H.callHackage "distributive" "0.6.2.1"
       , dlist = H.callHackage "dlist" "1.0"
