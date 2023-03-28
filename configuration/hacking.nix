@@ -4,4 +4,6 @@ final: prev: {
 
   hspec-meta = null;
 
+  rere = null;
+
 }
