@@ -163,6 +163,8 @@ self: with pkgs.haskell.lib; {
 
   cookie = self.callPackage (./pkgs/cookie.nix) { };
 
+  criterion-measurement = self.callPackage (./pkgs/criterion-measurement.nix) { };
+
   cryptohash = self.callPackage (./pkgs/cryptohash.nix) { };
 
   cryptohash-sha256 = self.callPackage (./pkgs/cryptohash-sha256.nix) { };

@@ -322,6 +322,10 @@
   , mapValue =
       "2e0e219538c20ec16364503dfb6a4024f7b726d0b3938b1c2493cd2e783a2c67"
   }
+, { mapKey = "criterion-measurement"
+  , mapValue =
+      "2e04f1d898651bfa481008409f3d381f2632c998eaa504d2e48ca6df9b5c44b3"
+  }
 , { mapKey = "cryptohash"
   , mapValue =
       "a3a2b10123b1e0e92f3cf9027500983c28b623d85a7e9b46f60291360007f285"

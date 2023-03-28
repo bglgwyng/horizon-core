@@ -103,6 +103,7 @@ let packages =
       , constraints = H.callHackage "constraints" "0.13.4"
       , contravariant = H.callHackage "contravariant" "1.5.5"
       , cookie = H.callHackage "cookie" "0.4.6"
+      , criterion-measurement = H.callHackage "criterion-measurement" "0.2.1.0"
       , cryptohash = H.callHackage "cryptohash" "0.11.9"
       , cryptohash-sha256 = H.callHackage "cryptohash-sha256" "0.11.102.1"
       , cryptonite = H.callHackage "cryptonite" "0.30"
