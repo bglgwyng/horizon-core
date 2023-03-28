@@ -203,7 +203,11 @@ let packages =
       , hpack = H.callHackage "hpack" "0.35.2"
       , hscolour = H.callHackage "hscolour" "1.24.4"
       , hspec = H.callHackage "hspec" "2.10.10"
-      , hspec-core = H.callHackage "hspec-core" "2.10.10"
+      , hspec-core =
+          H.callGit
+            "https://github.com/locallycompact/hspec"
+            "2cb2180285718f12fff3567b43c654218268f184"
+            (Some "hspec-core/")
       , hspec-discover = H.callHackage "hspec-discover" "2.10.10"
       , hspec-expectations = H.callHackage "hspec-expectations" "0.8.2"
       , hspec-meta = H.callHackage "hspec-meta" "2.10.5"

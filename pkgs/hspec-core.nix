@@ -1,5 +1,5 @@
 { mkDerivation, HUnit, QuickCheck, ansi-terminal, array, base
-, base-orphans, call-stack, deepseq, directory, filepath
+, base-orphans, call-stack, deepseq, directory, fetchgit, filepath
 , haskell-lexer, hspec-expectations, hspec-meta, lib, process
 , quickcheck-io, random, setenv, silently, stm, temporary
 , tf-random, time, transformers
@@ -7,7 +7,13 @@
 mkDerivation {
   pname = "hspec-core";
   version = "2.10.10";
-  sha256 = "644793717f2f9ee7f778e2f801ea54705bdd0abb71d7a7e40aa75bd98b8f55b6";
+  src = fetchgit {
+    url = "https://github.com/locallycompact/hspec";
+    sha256 = "1cwy2wb9d75wdx9n4jvg9l1s46hb55qlbb3rfndpwpbs04c7s1cb";
+    rev = "2cb2180285718f12fff3567b43c654218268f184";
+    fetchSubmodules = true;
+  };
+  postUnpack = "sourceRoot+=/hspec-core/; echo source root reset to $sourceRoot";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
