@@ -279,6 +279,10 @@ self: with pkgs.haskell.lib; {
 
   horizon-spec = self.callPackage (./pkgs/horizon-spec.nix) { };
 
+  horizon-spec-lens = self.callPackage (./pkgs/horizon-spec-lens.nix) { };
+
+  horizon-spec-pretty = self.callPackage (./pkgs/horizon-spec-pretty.nix) { };
+
   hostname = self.callPackage (./pkgs/hostname.nix) { };
 
   hourglass = self.callPackage (./pkgs/hourglass.nix) { };

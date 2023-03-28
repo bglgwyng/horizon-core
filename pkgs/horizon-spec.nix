@@ -1,10 +1,14 @@
-{ mkDerivation, base, containers, dhall, lib, path
+{ mkDerivation, base, containers, dhall, fetchzip, lib, path
 , path-dhall-instance, template-haskell, text, th-lift
 }:
 mkDerivation {
   pname = "horizon-spec";
-  version = "0.9.0";
-  sha256 = "f888104e3a1dad511a850ff16f04fc6549e9e9430773546a182f3a5c801c2870";
+  version = "0.11.0";
+  src = fetchzip {
+    url = "https://gitlab.horizon-haskell.net/haskell/horizon-spec/-/archive/0.11.0/horizon-spec-0.11.0.tar.gz";
+    sha256 = "0jhpivaafwg9a75qj0aq1lirhvhx4404l8bdsx794sbjqifnwnxn";
+  };
+  postUnpack = "sourceRoot+=/horizon-spec/; echo source root reset to $sourceRoot";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

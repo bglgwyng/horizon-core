@@ -548,11 +548,19 @@
   }
 , { mapKey = "horizon-gen-nix"
   , mapValue =
-      "74b3354f4e85efdca2220398e6673750a4f0cb40b1a0a308252c165358e2878c"
+      "878202c5f2fdf49cd35b3df25e14d5c1cd0e56b40ecf4071e67f117a7a1f1d28"
   }
 , { mapKey = "horizon-spec"
   , mapValue =
-      "957aa455669336ef3b6cdb98b55d437a3bff4ff538455e424189a596bfdaa01d"
+      "4c99ddb89d2ff8978abaa3b5f3a85da033fca1665225dfc51c4acf326b097144"
+  }
+, { mapKey = "horizon-spec-lens"
+  , mapValue =
+      "52d531b14e6564c238c7b9e582af6e384f4a43dfca33f4cb34daa7cee9c490f7"
+  }
+, { mapKey = "horizon-spec-pretty"
+  , mapValue =
+      "e0474a4dad8b660bdfad10636ce2a27fe6fe5464248703e849e0e91e31a9a17b"
   }
 , { mapKey = "hostname"
   , mapValue =

@@ -196,8 +196,22 @@ let packages =
       , haskell-src-meta = H.callHackage "haskell-src-meta" "0.8.12"
       , hedgehog = H.callHackage "hedgehog" "1.2"
       , hopenssl = H.callHackage "hopenssl" "2.2.5"
-      , horizon-gen-nix = H.callHackage "horizon-gen-nix" "0.6"
-      , horizon-spec = H.callHackage "horizon-spec" "0.9.0"
+      , horizon-gen-nix =
+          H.callTarball
+            "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix/-/archive/0.9.0/horizon-gen-nix-0.9.0.tar.gz"
+            (Some "horizon-gen-nix/")
+      , horizon-spec =
+          H.callTarball
+            "https://gitlab.horizon-haskell.net/haskell/horizon-spec/-/archive/0.11.0/horizon-spec-0.11.0.tar.gz"
+            (Some "horizon-spec/")
+      , horizon-spec-lens =
+          H.callTarball
+            "https://gitlab.horizon-haskell.net/haskell/horizon-spec-lens/-/archive/0.2.1/horizon-spec-lens-0.2.1.tar.gz"
+            (Some "horizon-spec-lens/")
+      , horizon-spec-pretty =
+          H.callTarball
+            "https://gitlab.horizon-haskell.net/haskell/horizon-spec-pretty/-/archive/0.1.1/horizon-spec-pretty-0.1.1.tar.gz"
+            (Some "horizon-spec-pretty/")
       , hostname = H.callHackage "hostname" "1.0"
       , hourglass = H.callHackage "hourglass" "0.2.12"
       , hpack = H.callHackage "hpack" "0.35.2"
