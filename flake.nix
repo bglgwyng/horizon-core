@@ -93,7 +93,7 @@
               nonHackagePackages = self: super: { };
             };
 
-            legacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
+            legacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
               buildHaskellPackages = legacyPackages-Stage0;
               compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
@@ -104,7 +104,7 @@
               inherit haskellLib;
               initialPackages = import ./initial-packages.nix;
               nonHackagePackages = self: super: { };
-            };
+            }).extend(import ./configuration/hacking.nix);
 
             profFlags = [
               "--ghc-options=+RTS"
