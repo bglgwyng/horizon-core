@@ -153,7 +153,7 @@
 
             devShells.default = pkgs.mkShell {
               buildInputs = [
-                horizon-shell.packages.${system}.default
+                horizon-shell.packages.${realSystem}.default
               ];
               shellHook = ''
                 horizon-shell
