@@ -202,10 +202,6 @@
   , mapValue =
       "910e9d6b7f89aba94d694bdc6a6af9e49dc139b6198baa4aaac51e0c461d1137"
   }
-, { mapKey = "brick"
-  , mapValue =
-      "5fdaccc50d815520b5038dc6694b68e5d0e26031d4c2a8624c752f213e8fc0d5"
-  }
 , { mapKey = "bsb-http-chunked"
   , mapValue =
       "1cf2a0a9527b56aad31dee1d3cbbe2ce8b00cd9190cdcc27483b215d5f7f5165"

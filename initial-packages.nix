@@ -103,8 +103,6 @@ self: with pkgs.haskell.lib; {
 
   boring = self.callPackage (./pkgs/boring.nix) { };
 
-  brick = self.callPackage (./pkgs/brick.nix) { };
-
   bsb-http-chunked = self.callPackage (./pkgs/bsb-http-chunked.nix) { };
 
   byteable = self.callPackage (./pkgs/byteable.nix) { };

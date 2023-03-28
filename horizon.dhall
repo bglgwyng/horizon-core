@@ -73,7 +73,6 @@ let packages =
       , blaze-html = H.callHackage "blaze-html" "0.9.1.2"
       , blaze-markup = H.callHackage "blaze-markup" "0.8.2.8"
       , boring = H.callHackage "boring" "0.2.1"
-      , brick = H.callHackage "brick" "1.6"
       , bsb-http-chunked = H.callHackage "bsb-http-chunked" "0.0.0.4"
       , byteable = H.callHackage "byteable" "0.1.1"
       , byteorder = H.callHackage "byteorder" "1.0.4"
