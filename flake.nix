@@ -119,20 +119,20 @@
               mkdir -p $out/eventlogs
               cp *.eventlog $out/eventlogs
             '';
-            packageFun = name: pkg: 
-              if name == "ghc" then pkg else 
-                pkgs.haskell.lib.overrideCabal pkg (old: {
-                  buildFlags = (old.buildFlags or []) ++ (
-                    if system == "x86_64-linux-ghc-prof"
-                      then trace "WARNING: profiling buildFlags" profFlags
-                      else []
-                    );
-                  postInstall = (old.postInstall or "") +
-                    (if system == "x86_64-linux-ghc-prof"
-                      then trace "WARNING: profiling postInstall" eventlogScript
-                      else ""
-                    );
-                });
+            packageFun = name: pkg:
+              if name == "ghc" then pkg else
+              pkgs.haskell.lib.overrideCabal pkg (old: {
+                buildFlags = (old.buildFlags or [ ]) ++ (
+                  if system == "x86_64-linux-ghc-prof"
+                  then trace "WARNING: profiling buildFlags" profFlags
+                  else [ ]
+                );
+                postInstall = (old.postInstall or "") +
+                  (if system == "x86_64-linux-ghc-prof"
+                  then trace "WARNING: profiling postInstall" eventlogScript
+                  else ""
+                  );
+              });
 
             packages = builtins.mapAttrs packageFun (filterAttrs
               (n: v: v != null
