@@ -780,7 +780,7 @@
   }
 , { mapKey = "monad-peel"
   , mapValue =
-      "9647242cb898520ab9a19a915bf4291adfda804752599c0f1f87225f4aada3d7"
+      "9506b00955d858ab98f379f7295b7d82cd74c42911784eb12b7f490eaf35bdfc"
   }
 , { mapKey = "monads-tf"
   , mapValue =

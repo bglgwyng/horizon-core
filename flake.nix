@@ -104,7 +104,7 @@
               inherit haskellLib;
               initialPackages = import ./initial-packages.nix;
               nonHackagePackages = self: super: { };
-            }).extend(import ./configuration/hacking.nix);
+            }).extend (import ./configuration/hacking.nix);
 
             profFlags = [
               "--ghc-options=+RTS"

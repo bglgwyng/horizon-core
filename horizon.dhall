@@ -284,7 +284,11 @@ let packages =
             (Some "monad-par/")
       , monad-par-extras = H.callHackage "monad-par-extras" "0.3.3"
       , monad-parallel = H.callHackage "monad-parallel" "0.8"
-      , monad-peel = H.callHackage "monad-peel" "0.2.1.2"
+      , monad-peel =
+          H.callGit
+            "https://gitlab.rescue.horizon-haskell.net/hackage/monad-peel"
+            "ba2b59bf74d10c3e3d460efa0009629e03e49726"
+            (None H.Subdir)
       , monads-tf =
           H.callGit
             "https://gitlab.rescue.horizon-haskell.net/hackage/monads-tf"
