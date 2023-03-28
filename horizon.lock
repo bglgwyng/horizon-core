@@ -892,7 +892,7 @@
   }
 , { mapKey = "pgp-wordlist"
   , mapValue =
-      "bff12e3c89e1dae3346cb4435c1f1427cb5019a777bf416982e228e535129cfe"
+      "036f0fa87c1cdfb940dcd05158f90023ea236989ce797d712abfb344d38b01b3"
   }
 , { mapKey = "pretty-show"
   , mapValue =

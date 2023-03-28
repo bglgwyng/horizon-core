@@ -312,7 +312,11 @@ let packages =
       , patience = H.callHackage "patience" "0.3"
       , pcre-light = H.callHackage "pcre-light" "0.4.1.0"
       , pem = H.callHackage "pem" "0.2.4"
-      , pgp-wordlist = H.callHackage "pgp-wordlist" "0.1.0.3"
+      , pgp-wordlist =
+          H.callGit
+            "https://github.com/Topsii/pgp-wordlist/"
+            "214304abc2b9b1213e6ea0f4bcc6f0b8033ada22"
+            (None H.Subdir)
       , pretty-show = H.callHackage "pretty-show" "1.10"
       , pretty-simple = H.callHackage "pretty-simple" "4.1.2.0"
       , prettyprinter = H.callHackage "prettyprinter" "1.7.1"

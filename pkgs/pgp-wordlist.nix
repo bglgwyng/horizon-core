@@ -1,10 +1,16 @@
 { mkDerivation, HUnit, base, bytestring, containers, deepseq
-, doctest, lib, tasty, tasty-hunit, tasty-quickcheck, text, vector
+, doctest, fetchgit, lib, tasty, tasty-hunit, tasty-quickcheck
+, text, vector
 }:
 mkDerivation {
   pname = "pgp-wordlist";
-  version = "0.1.0.3";
-  sha256 = "ef3b560276981def53abc01cbe3cb4d0bece8eaa8a210ee890729ee500c4e695";
+  version = "0.1.0.2";
+  src = fetchgit {
+    url = "https://github.com/Topsii/pgp-wordlist/";
+    sha256 = "1n6wf85302hv19gy4h0gpzn5cscnb10mw9fyn85yiaxasn1508aq";
+    rev = "214304abc2b9b1213e6ea0f4bcc6f0b8033ada22";
+    fetchSubmodules = true;
+  };
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
