@@ -5,27 +5,27 @@ let packages =
       { Cabal =
           H.callGit
             "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "fff7a9819a530a7cbb29dad924313b3c15a4f4be"
+            "d53b4d46c51f5162e84765fd69d9c8806eea15b1"
             (Some "Cabal/")
       , Cabal-QuickCheck =
           H.callGit
             "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "fff7a9819a530a7cbb29dad924313b3c15a4f4be"
+            "d53b4d46c51f5162e84765fd69d9c8806eea15b1"
             (Some "Cabal-QuickCheck/")
       , Cabal-described =
           H.callGit
             "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "fff7a9819a530a7cbb29dad924313b3c15a4f4be"
+            "d53b4d46c51f5162e84765fd69d9c8806eea15b1"
             (Some "Cabal-described/")
       , Cabal-syntax =
           H.callGit
             "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "fff7a9819a530a7cbb29dad924313b3c15a4f4be"
+            "d53b4d46c51f5162e84765fd69d9c8806eea15b1"
             (Some "Cabal-syntax/")
       , Cabal-tree-diff =
           H.callGit
             "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "fff7a9819a530a7cbb29dad924313b3c15a4f4be"
+            "d53b4d46c51f5162e84765fd69d9c8806eea15b1"
             (Some "Cabal-tree-diff/")
       , ChasingBottoms = H.callHackage "ChasingBottoms" "1.3.1.12"
       , Diff = H.callHackage "Diff" "0.4.1"
@@ -384,7 +384,6 @@ let packages =
       , time-manager = H.callHackage "time-manager" "0.0.0"
       , tls = H.callHackage "tls" "1.6.0"
       , tls-session-manager = H.callHackage "tls-session-manager" "0.0.4"
-      , transformers = H.callHackage "transformers" "0.6.1.0"
       , transformers-base = H.callHackage "transformers-base" "0.4.6"
       , transformers-compat = H.callHackage "transformers-compat" "0.7.2"
       , tree-diff = H.callHackage "tree-diff" "0.3.0.1"

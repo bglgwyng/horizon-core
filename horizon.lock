@@ -1,22 +1,22 @@
 [ { mapKey = "Cabal"
   , mapValue =
-      "e29e732b785109f9d93344be8532e3d9a7e98d51d3dad768a73340fc0086cf6a"
+      "45bcdff3e9d706c8af3a6102f1b4a0836ccc04d2abd912696e802bc1dbdfaaeb"
   }
 , { mapKey = "Cabal-QuickCheck"
   , mapValue =
-      "4cbec362a3a7f94709488e15d929c741c85719fcaece8ec154373f7be752fb92"
+      "94637f6465ceb83fdf5387bde8f7bcdfd7e88ea500e1a73c754aab3b602d03b1"
   }
 , { mapKey = "Cabal-described"
   , mapValue =
-      "1e6357bda944a09da3cc6af556e07219010a98ce7fd7a141fbacc48ed6f67887"
+      "766bb9664033625f28f6d444d5aea7dd00e4bbf7ab357db29418cf74d456b9c4"
   }
 , { mapKey = "Cabal-syntax"
   , mapValue =
-      "0941717fe57109ae0a6d7f5d89820b8d0cfcc1a27da177c3b4997222794aad96"
+      "b17e55ea483b8138d948c87b6a80a5a18117acb0dd6ec11efb20d77f63ad9f3d"
   }
 , { mapKey = "Cabal-tree-diff"
   , mapValue =
-      "d43812172571bebcc8e37d8e829ce670df41e0cd6b846fc30712a9dbb8803e98"
+      "8d6ac5665cbafd1e58f614ec9913fa3d0056a63c5d73c9d9ed78d801c13d6ca1"
   }
 , { mapKey = "ChasingBottoms"
   , mapValue =
@@ -1273,10 +1273,6 @@
 , { mapKey = "tls-session-manager"
   , mapValue =
       "6459b6a5dfe4e22b1b4f34745c34c93c33a691fbc435de0831de7867295b2312"
-  }
-, { mapKey = "transformers"
-  , mapValue =
-      "799e86b05b2a80364891e971233ca3f60b5b9d03c8e5e68db1c30fbcfacbdde5"
   }
 , { mapKey = "transformers-base"
   , mapValue =
