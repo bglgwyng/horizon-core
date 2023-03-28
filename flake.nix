@@ -82,9 +82,9 @@
 
             legacyPackages-Stage0 = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
               buildHaskellPackages = horizon-core-prev.legacyPackages.${realSystem};
-              compilerConfig = pkgs.callPackage ./configuration-ghc.nix { inherit haskellLib; };
+              compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
-              configurationCommon = import ./configuration.nix;
+              configurationCommon = import ./configuration/common.nix;
               configurationDarwin = { pkgs, haskellLib }: self: super: { };
               configurationNix = { pkgs, haskellLib }: self: super: { };
               ghc = ghcHEAD;
@@ -95,9 +95,9 @@
 
             legacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
               buildHaskellPackages = legacyPackages-Stage0;
-              compilerConfig = pkgs.callPackage ./configuration-ghc.nix { inherit haskellLib; };
+              compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
-              configurationCommon = import ./configuration.nix;
+              configurationCommon = import ./configuration/common.nix;
               configurationDarwin = { pkgs, haskellLib }: self: super: { };
               configurationNix = { pkgs, haskellLib }: self: super: { };
               ghc = ghcHEAD;
