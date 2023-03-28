@@ -150,38 +150,40 @@ let packages =
       , half = H.callHackage "half" "0.3.1"
       , happy =
           H.callGit
-            "https://github.com/locallycompact/happy/"
-            "af7454d189d1835ec97abd26026453ba23365fac"
+            "https://github.com/haskell/happy/"
+            "de9b68cb2982502f96a6acbca5275e2db618f0db"
             (None H.Subdir)
       , happy-backend-glr =
           H.callGit
-            "https://github.com/locallycompact/happy/"
-            "af7454d189d1835ec97abd26026453ba23365fac"
+            "https://github.com/haskell/happy"
+            "de9b68cb2982502f96a6acbca5275e2db618f0db"
             (Some "packages/backend-glr/")
       , happy-backend-lalr =
           H.callGit
-            "https://github.com/locallycompact/happy/"
-            "af7454d189d1835ec97abd26026453ba23365fac"
+            "https://github.com/haskell/happy"
+            "de9b68cb2982502f96a6acbca5275e2db618f0db"
             (Some "packages/backend-lalr/")
       , happy-codegen-common =
           H.callGit
-            "https://github.com/locallycompact/happy/"
-            "af7454d189d1835ec97abd26026453ba23365fac"
+            "https://github.com/haskell/happy"
+            "de9b68cb2982502f96a6acbca5275e2db618f0db"
             (Some "packages/codegen-common/")
       , happy-frontend =
-          H.callGit
-            "https://github.com/locallycompact/happy/"
-            "af7454d189d1835ec97abd26026453ba23365fac"
-            (Some "packages/frontend/")
+          ( H.callGit
+              "https://github.com/haskell/happy"
+              "de9b68cb2982502f96a6acbca5275e2db618f0db"
+              (Some "packages/frontend/")
+          )
+        with flags = [ H.CabalFlag.Disable "bootstrap" ]
       , happy-grammar =
           H.callGit
-            "https://github.com/locallycompact/happy/"
-            "af7454d189d1835ec97abd26026453ba23365fac"
+            "https://github.com/haskell/happy"
+            "de9b68cb2982502f96a6acbca5275e2db618f0db"
             (Some "packages/grammar/")
       , happy-tabular =
           H.callGit
-            "https://github.com/locallycompact/happy/"
-            "af7454d189d1835ec97abd26026453ba23365fac"
+            "https://github.com/haskell/happy"
+            "de9b68cb2982502f96a6acbca5275e2db618f0db"
             (Some "packages/tabular/")
       , hashable = H.callHackage "hashable" "1.4.2.0"
       , hashmap = H.callHackage "hashmap" "1.3.3"
