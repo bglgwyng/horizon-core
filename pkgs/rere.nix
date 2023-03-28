@@ -1,13 +1,18 @@
 { mkDerivation, QuickCheck, aeson, attoparsec, base, bytestring
-, clock, containers, criterion, derp, fin, lib, parsec
+, clock, containers, criterion, derp, fetchgit, fin, lib, parsec
 , quickcheck-instances, tasty, tasty-quickcheck, transformers, vec
 }:
 mkDerivation {
   pname = "rere";
   version = "0.2";
-  sha256 = "99fa400d5f3392fae6037c65e9cbf09cee837f753181f4fbf5f7f2ca20750969";
+  src = fetchgit {
+    url = "https://github.com/locallycompact/rere";
+    sha256 = "1hdrf9ray39aiijdw3qq4g8lqzldgaivy5kji6bphfpahyy2b4wa";
+    rev = "f62a29b9ca960877cf594f112be3955011824cc9";
+    fetchSubmodules = true;
+  };
   revision = "2";
-  editedCabalFile = "1gbf04s2rjs8kn1g28kd5qm8rvq6fdna88l1plw67q19v9rkxidp";
+  editedCabalFile = "0kis9dsxr6j36iyq5x85282iingdg0j053llc9vxqz0imfl8rpsb";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
