@@ -136,7 +136,11 @@ let packages =
       , fail = H.callHackage "fail" "4.9.0.0"
       , fin = H.callHackage "fin" "0.3"
       , fingertree = H.callHackage "fingertree" "0.1.5.0"
-      , fingertree-psqueue = H.callHackage "fingertree-psqueue" "0.3"
+      , fingertree-psqueue =
+          H.callGit
+            "https://gitlab.rescue.horizon-haskell.net/hackage/fingertree-psqueue"
+            "d466b18e18d706dc1373ed2894c1e20ea2826329"
+            (None H.Subdir)
       , first-class-families = H.callHackage "first-class-families" "0.8.0.1"
       , fmlist = H.callHackage "fmlist" "0.9.4"
       , foldl = H.callHackage "foldl" "1.4.14"

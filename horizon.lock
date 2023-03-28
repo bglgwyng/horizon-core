@@ -428,7 +428,7 @@
   }
 , { mapKey = "fingertree-psqueue"
   , mapValue =
-      "2ec81731a58cb44e6c2eebe90fb4e7a078cff2ead7aa766f600a677e2227d166"
+      "2a15df4a1377520bda90b6fa9b23248cb10105529db0cb3fa5ccd28485639b0d"
   }
 , { mapKey = "first-class-families"
   , mapValue =
