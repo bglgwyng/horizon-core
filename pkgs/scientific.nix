@@ -1,6 +1,7 @@
-{ mkDerivation, base, binary, bytestring, containers, deepseq
-, hashable, integer-logarithms, lib, primitive, template-haskell
-, text
+{ mkDerivation, QuickCheck, base, binary, bytestring, containers
+, criterion, deepseq, hashable, integer-logarithms, lib, primitive
+, smallcheck, tasty, tasty-hunit, tasty-quickcheck
+, tasty-smallcheck, template-haskell, text
 }:
 mkDerivation {
   pname = "scientific";
@@ -15,6 +16,11 @@ mkDerivation {
     base binary bytestring containers deepseq hashable
     integer-logarithms primitive template-haskell text
   ];
+  testHaskellDepends = [
+    base binary bytestring QuickCheck smallcheck tasty tasty-hunit
+    tasty-quickcheck tasty-smallcheck text
+  ];
+  benchmarkHaskellDepends = [ base criterion ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

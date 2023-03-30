@@ -1,4 +1,8 @@
-{ mkDerivation, base, lib, text }:
+{ mkDerivation, QuickCheck, ansi-wl-pprint, base, base-compat
+, bytestring, containers, deepseq, doctest, gauge, lib, mtl
+, pgp-wordlist, quickcheck-instances, random, tasty, tasty-hunit
+, tasty-quickcheck, text, transformers
+}:
 mkDerivation {
   pname = "prettyprinter";
   version = "1.7.1";
@@ -7,6 +11,14 @@ mkDerivation {
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base text ];
+  testHaskellDepends = [
+    base bytestring doctest pgp-wordlist QuickCheck
+    quickcheck-instances tasty tasty-hunit tasty-quickcheck text
+  ];
+  benchmarkHaskellDepends = [
+    ansi-wl-pprint base base-compat containers deepseq gauge mtl
+    QuickCheck random text transformers
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

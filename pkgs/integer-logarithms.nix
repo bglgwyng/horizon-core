@@ -1,4 +1,7 @@
-{ mkDerivation, array, base, ghc-bignum, ghc-prim, lib }:
+{ mkDerivation, QuickCheck, array, base, ghc-bignum, ghc-prim, lib
+, smallcheck, tasty, tasty-hunit, tasty-quickcheck
+, tasty-smallcheck
+}:
 mkDerivation {
   pname = "integer-logarithms";
   version = "1.0.3.1";
@@ -9,6 +12,10 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ array base ghc-bignum ghc-prim ];
+  testHaskellDepends = [
+    base QuickCheck smallcheck tasty tasty-hunit tasty-quickcheck
+    tasty-smallcheck
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

@@ -11,6 +11,7 @@ mkDerivation {
   libraryHaskellDepends = [
     base containers exceptions haskeline mtl process
   ];
+  testHaskellDepends = [ base containers mtl process ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

@@ -2,7 +2,7 @@
 , containers, deepseq, directory, distribution-nixpkgs, filepath
 , hackage-db, hopenssl, hpack, language-nix, lens, lib, monad-par
 , monad-par-extras, mtl, optparse-applicative, pretty, process
-, split, text, time, transformers, yaml
+, split, tasty, tasty-golden, text, time, transformers, yaml
 }:
 mkDerivation {
   pname = "cabal2nix";
@@ -21,6 +21,10 @@ mkDerivation {
     aeson base bytestring Cabal containers directory
     distribution-nixpkgs filepath hopenssl language-nix lens monad-par
     monad-par-extras mtl optparse-applicative pretty
+  ];
+  testHaskellDepends = [
+    base Cabal containers directory filepath language-nix lens pretty
+    process tasty tasty-golden
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

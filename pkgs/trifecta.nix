@@ -1,6 +1,6 @@
-{ mkDerivation, ansi-terminal, array, base, blaze-builder
-, blaze-html, blaze-markup, bytestring, charset, comonad
-, containers, deepseq, fingertree, ghc-prim, hashable
+{ mkDerivation, QuickCheck, ansi-terminal, array, base
+, blaze-builder, blaze-html, blaze-markup, bytestring, charset
+, comonad, containers, deepseq, fingertree, ghc-prim, hashable
 , indexed-traversable, lens, lib, mtl, parsers, prettyprinter
 , prettyprinter-ansi-terminal, profunctors, reducers, transformers
 , unordered-containers, utf8-string
@@ -21,6 +21,7 @@ mkDerivation {
     prettyprinter-ansi-terminal profunctors reducers transformers
     unordered-containers utf8-string
   ];
+  testHaskellDepends = [ base parsers QuickCheck ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

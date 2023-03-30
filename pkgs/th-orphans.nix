@@ -1,5 +1,5 @@
-{ mkDerivation, base, lib, mtl, template-haskell, th-compat
-, th-lift, th-reify-many
+{ mkDerivation, base, bytestring, ghc-prim, hspec, hspec-discover
+, lib, mtl, template-haskell, th-compat, th-lift, th-reify-many
 }:
 mkDerivation {
   pname = "th-orphans";
@@ -13,6 +13,10 @@ mkDerivation {
   libraryHaskellDepends = [
     base mtl template-haskell th-compat th-lift th-reify-many
   ];
+  testHaskellDepends = [
+    base bytestring ghc-prim hspec template-haskell th-lift
+  ];
+  testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

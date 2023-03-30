@@ -1,4 +1,4 @@
-{ mkDerivation, base, lib, template-haskell }:
+{ mkDerivation, HUnit, base, lib, template-haskell, text }:
 mkDerivation {
   pname = "string-qq";
   version = "0.0.4";
@@ -7,6 +7,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base template-haskell ];
+  testHaskellDepends = [ base HUnit text ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

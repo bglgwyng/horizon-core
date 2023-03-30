@@ -1,14 +1,13 @@
-{ mkDerivation, StateVar, array, base, bifunctors, comonad
-, containers, contravariant, ghc-prim, lib, profunctors, stm
-, tagged, template-haskell, th-abstraction, transformers
-, transformers-compat, unordered-containers
+{ mkDerivation, QuickCheck, StateVar, array, base, bifunctors
+, comonad, containers, contravariant, ghc-prim, hspec
+, hspec-discover, lib, profunctors, stm, tagged, template-haskell
+, th-abstraction, transformers, transformers-compat
+, unordered-containers
 }:
 mkDerivation {
   pname = "invariant";
-  version = "0.6";
-  sha256 = "b52b2a798c514e2f3bb37d9d629078f433745fa8a25756198c4d33751d7bce1d";
-  revision = "1";
-  editedCabalFile = "0551ll1swnrmq09j89jqnxl4qnirbbpdpsdym23adaf36qdd7v37";
+  version = "0.6.1";
+  sha256 = "fb7294ade6554e9c6e77020f065f3acb63f78e62019e4830ea509c36c8b0d4f0";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -17,6 +16,8 @@ mkDerivation {
     profunctors StateVar stm tagged template-haskell th-abstraction
     transformers transformers-compat unordered-containers
   ];
+  testHaskellDepends = [ base hspec QuickCheck template-haskell ];
+  testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

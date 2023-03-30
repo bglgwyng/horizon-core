@@ -1,4 +1,4 @@
-{ mkDerivation, base, lib }:
+{ mkDerivation, HUnit, base, exceptions, hspec, lib, retry }:
 mkDerivation {
   pname = "auto-update";
   version = "0.1.6";
@@ -7,6 +7,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base ];
+  testHaskellDepends = [ base exceptions hspec HUnit retry ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

@@ -1,5 +1,5 @@
-{ mkDerivation, array, base, bytestring, case-insensitive, lib
-, text
+{ mkDerivation, QuickCheck, array, base, bytestring
+, case-insensitive, doctest, hspec, lib, quickcheck-instances, text
 }:
 mkDerivation {
   pname = "http-types";
@@ -10,6 +10,9 @@ mkDerivation {
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     array base bytestring case-insensitive text
+  ];
+  testHaskellDepends = [
+    base bytestring doctest hspec QuickCheck quickcheck-instances text
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -5,9 +5,9 @@ mkDerivation {
   pname = "happy-tabular";
   version = "1.21.0";
   src = fetchgit {
-    url = "https://github.com/locallycompact/happy/";
-    sha256 = "0dh9sb0c1zbzqsqrsqmif6q679py07gqr2djry8fyzf821j35v1h";
-    rev = "af7454d189d1835ec97abd26026453ba23365fac";
+    url = "https://github.com/haskell/happy";
+    sha256 = "0hslv4b7pnw7g18dmaqhw94p087cy1ql9m5csaykqjl1w4k4ba6w";
+    rev = "de9b68cb2982502f96a6acbca5275e2db618f0db";
     fetchSubmodules = true;
   };
   postUnpack = "sourceRoot+=/packages/tabular/; echo source root reset to $sourceRoot";

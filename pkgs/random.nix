@@ -1,4 +1,8 @@
-{ mkDerivation, base, bytestring, deepseq, lib, mtl, splitmix }:
+{ mkDerivation, base, bytestring, containers, deepseq, doctest, lib
+, mtl, primitive, rdtsc, smallcheck, split, splitmix, stm, tasty
+, tasty-bench, tasty-hunit, tasty-inspection-testing
+, tasty-smallcheck, time, transformers
+}:
 mkDerivation {
   pname = "random";
   version = "1.2.1.1";
@@ -7,6 +11,13 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base bytestring deepseq mtl splitmix ];
+  testHaskellDepends = [
+    base bytestring containers doctest smallcheck stm tasty tasty-hunit
+    tasty-inspection-testing tasty-smallcheck transformers
+  ];
+  benchmarkHaskellDepends = [
+    base mtl primitive rdtsc split splitmix tasty-bench time
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

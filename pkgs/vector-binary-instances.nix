@@ -1,4 +1,6 @@
-{ mkDerivation, base, binary, lib, vector }:
+{ mkDerivation, base, binary, bytestring, deepseq, lib, tasty
+, tasty-bench, tasty-quickcheck, vector
+}:
 mkDerivation {
   pname = "vector-binary-instances";
   version = "0.2.5.2";
@@ -9,6 +11,10 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base binary vector ];
+  testHaskellDepends = [ base binary tasty tasty-quickcheck vector ];
+  benchmarkHaskellDepends = [
+    base binary bytestring deepseq tasty-bench vector
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

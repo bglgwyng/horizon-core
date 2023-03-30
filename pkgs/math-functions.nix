@@ -1,5 +1,6 @@
-{ mkDerivation, base, data-default-class, deepseq, lib, primitive
-, vector
+{ mkDerivation, QuickCheck, base, data-default-class, deepseq, erf
+, gauge, lib, primitive, random, tasty, tasty-hunit
+, tasty-quickcheck, vector, vector-th-unbox
 }:
 mkDerivation {
   pname = "math-functions";
@@ -10,6 +11,13 @@ mkDerivation {
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     base data-default-class deepseq primitive vector
+  ];
+  testHaskellDepends = [
+    base data-default-class deepseq erf primitive QuickCheck tasty
+    tasty-hunit tasty-quickcheck vector vector-th-unbox
+  ];
+  benchmarkHaskellDepends = [
+    base data-default-class gauge random vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -1,4 +1,6 @@
-{ mkDerivation, base, deepseq, lib }:
+{ mkDerivation, base, bytestring, deepseq, gauge, lib, mtl
+, old-locale, tasty, tasty-hunit, tasty-quickcheck, time
+}:
 mkDerivation {
   pname = "hourglass";
   version = "0.2.12";
@@ -7,6 +9,12 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base deepseq ];
+  testHaskellDepends = [
+    base deepseq mtl old-locale tasty tasty-hunit tasty-quickcheck time
+  ];
+  benchmarkHaskellDepends = [
+    base bytestring deepseq gauge mtl old-locale time
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

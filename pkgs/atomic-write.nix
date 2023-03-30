@@ -1,4 +1,4 @@
-{ mkDerivation, base, bytestring, directory, filepath, lib
+{ mkDerivation, base, bytestring, directory, filepath, hspec, lib
 , temporary, text, unix-compat
 }:
 mkDerivation {
@@ -10,6 +10,9 @@ mkDerivation {
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     base bytestring directory filepath temporary text unix-compat
+  ];
+  testHaskellDepends = [
+    base bytestring filepath hspec temporary text unix-compat
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

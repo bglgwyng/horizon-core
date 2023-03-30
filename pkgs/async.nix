@@ -1,4 +1,6 @@
-{ mkDerivation, base, hashable, lib, stm }:
+{ mkDerivation, HUnit, base, hashable, lib, stm, test-framework
+, test-framework-hunit
+}:
 mkDerivation {
   pname = "async";
   version = "2.2.4";
@@ -9,6 +11,9 @@ mkDerivation {
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base hashable stm ];
+  testHaskellDepends = [
+    base HUnit stm test-framework test-framework-hunit
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

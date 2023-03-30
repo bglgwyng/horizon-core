@@ -1,4 +1,6 @@
-{ mkDerivation, array, base, lib, pretty }:
+{ mkDerivation, QuickCheck, array, base, directory, lib, pretty
+, process, test-framework, test-framework-quickcheck2
+}:
 mkDerivation {
   pname = "Diff";
   version = "0.4.1";
@@ -7,6 +9,10 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ array base pretty ];
+  testHaskellDepends = [
+    array base directory pretty process QuickCheck test-framework
+    test-framework-quickcheck2
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

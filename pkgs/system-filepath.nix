@@ -1,4 +1,6 @@
-{ mkDerivation, Cabal, base, bytestring, deepseq, lib, text }:
+{ mkDerivation, Cabal, QuickCheck, base, bytestring, chell
+, chell-quickcheck, deepseq, lib, text
+}:
 mkDerivation {
   pname = "system-filepath";
   version = "0.4.14";
@@ -10,6 +12,9 @@ mkDerivation {
   enableSeparateDataOutput = false;
   setupHaskellDepends = [ base Cabal ];
   libraryHaskellDepends = [ base bytestring deepseq text ];
+  testHaskellDepends = [
+    base bytestring chell chell-quickcheck QuickCheck text
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

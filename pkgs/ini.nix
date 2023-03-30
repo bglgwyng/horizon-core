@@ -1,4 +1,5 @@
-{ mkDerivation, attoparsec, base, lib, text, unordered-containers
+{ mkDerivation, attoparsec, base, hspec, lib, text
+, unordered-containers
 }:
 mkDerivation {
   pname = "ini";
@@ -10,6 +11,7 @@ mkDerivation {
   libraryHaskellDepends = [
     attoparsec base text unordered-containers
   ];
+  testHaskellDepends = [ base hspec unordered-containers ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

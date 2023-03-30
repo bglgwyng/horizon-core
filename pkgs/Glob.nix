@@ -1,5 +1,6 @@
-{ mkDerivation, base, containers, directory, dlist, filepath, lib
-, transformers, transformers-compat
+{ mkDerivation, HUnit, QuickCheck, base, containers, directory
+, dlist, filepath, lib, test-framework, test-framework-hunit
+, test-framework-quickcheck2, transformers, transformers-compat
 }:
 mkDerivation {
   pname = "Glob";
@@ -13,6 +14,11 @@ mkDerivation {
   libraryHaskellDepends = [
     base containers directory dlist filepath transformers
     transformers-compat
+  ];
+  testHaskellDepends = [
+    base containers directory dlist filepath HUnit QuickCheck
+    test-framework test-framework-hunit test-framework-quickcheck2
+    transformers transformers-compat
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

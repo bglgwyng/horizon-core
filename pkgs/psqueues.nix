@@ -1,4 +1,8 @@
-{ mkDerivation, base, deepseq, ghc-prim, hashable, lib }:
+{ mkDerivation, HUnit, PSQueue, QuickCheck, array, base, containers
+, criterion, deepseq, fingertree-psqueue, ghc-prim, hashable, lib
+, mtl, random, tagged, tasty, tasty-hunit, tasty-quickcheck
+, unordered-containers
+}:
 mkDerivation {
   pname = "psqueues";
   version = "0.2.7.3";
@@ -7,6 +11,14 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base deepseq ghc-prim hashable ];
+  testHaskellDepends = [
+    array base deepseq ghc-prim hashable HUnit QuickCheck tagged tasty
+    tasty-hunit tasty-quickcheck
+  ];
+  benchmarkHaskellDepends = [
+    base containers criterion deepseq fingertree-psqueue ghc-prim
+    hashable mtl PSQueue random unordered-containers
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

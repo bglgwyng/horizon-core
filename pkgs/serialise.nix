@@ -1,6 +1,9 @@
-{ mkDerivation, array, base, bytestring, cborg, containers
-, ghc-prim, half, hashable, lib, primitive, strict, text, these
-, time, unordered-containers, vector
+{ mkDerivation, QuickCheck, aeson, array, base, binary, bytestring
+, cborg, cereal, cereal-vector, containers, criterion, deepseq
+, directory, fail, filepath, ghc-prim, half, hashable, lib, pretty
+, primitive, quickcheck-instances, semigroups, store, strict, tar
+, tasty, tasty-hunit, tasty-quickcheck, text, these, time
+, unordered-containers, vector, zlib
 }:
 mkDerivation {
   pname = "serialise";
@@ -14,6 +17,16 @@ mkDerivation {
   libraryHaskellDepends = [
     array base bytestring cborg containers ghc-prim half hashable
     primitive strict text these time unordered-containers vector
+  ];
+  testHaskellDepends = [
+    base bytestring cborg containers directory filepath primitive
+    QuickCheck quickcheck-instances tasty tasty-hunit tasty-quickcheck
+    text time unordered-containers vector
+  ];
+  benchmarkHaskellDepends = [
+    aeson array base binary bytestring cborg cereal cereal-vector
+    containers criterion deepseq directory fail filepath ghc-prim half
+    pretty semigroups store tar text time vector zlib
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

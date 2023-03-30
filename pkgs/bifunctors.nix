@@ -1,17 +1,23 @@
-{ mkDerivation, base, base-orphans, comonad, containers, lib
-, tagged, template-haskell, th-abstraction, transformers
+{ mkDerivation, QuickCheck, assoc, base, comonad, containers, hspec
+, hspec-discover, lib, tagged, template-haskell, th-abstraction
+, transformers, transformers-compat
 }:
 mkDerivation {
   pname = "bifunctors";
-  version = "5.5.14";
-  sha256 = "530116d0c47cde3b76c3b9b7d11f0599196739033f973317e876776334699264";
+  version = "5.6.1";
+  sha256 = "06381471b5be16516a1b2c4b21a5101a3d991038bface8e0cad144c0044d57fc";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base base-orphans comonad containers tagged template-haskell
+    assoc base comonad containers tagged template-haskell
     th-abstraction transformers
   ];
+  testHaskellDepends = [
+    base hspec QuickCheck template-haskell transformers
+    transformers-compat
+  ];
+  testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

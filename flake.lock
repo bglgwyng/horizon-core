@@ -5,11 +5,11 @@
         "nixpkgs-lib": "nixpkgs-lib"
       },
       "locked": {
-        "lastModified": 1675295133,
-        "narHash": "sha256-dU8fuLL98WFXG0VnRgM00bqKX6CEPBLybhiIDIgO45o=",
+        "lastModified": 1679737941,
+        "narHash": "sha256-srSD9CwsVPnUMsIZ7Kt/UegkKUEBcTyU1Rev7mO45S0=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "bf53492df08f3178ce85e0c9df8ed8d03c030c9f",
+        "rev": "3502ee99d6dade045bdeaf7b0cd8ec703484c25c",
         "type": "github"
       },
       "original": {
@@ -35,11 +35,11 @@
     },
     "get-flake": {
       "locked": {
-        "lastModified": 1644686428,
-        "narHash": "sha256-zkhYsURWFrvEZLkIoBeqFBzSu+cA2u5mo6M8vq9LN7M=",
+        "lastModified": 1673819588,
+        "narHash": "sha256-gRtwKAlu4htvS6dxyZnW3n+vMS1acqnMGVHqxUdETeY=",
         "owner": "ursi",
         "repo": "get-flake",
-        "rev": "703f15558daa56dfae19d1858bb3046afe68831a",
+        "rev": "e0917b6f564aa5acefb1484b5baf76da21746c3c",
         "type": "github"
       },
       "original": {
@@ -51,11 +51,11 @@
     "horizon-core": {
       "flake": false,
       "locked": {
-        "lastModified": 1675520422,
-        "narHash": "sha256-irHPKu12Tajj3VbpbqGgIh7c75r7sqMU2TyqG//WXH8=",
+        "lastModified": 1678106605,
+        "narHash": "sha256-Vuj97FG6l0nvAlqLNAQ89Cfh3kgCj+PYaHSIzFOt8RM=",
         "ref": "refs/heads/master",
-        "rev": "3796774d7337f91e73c38afb0d7635b4a2225936",
-        "revCount": 942,
+        "rev": "b40e6a33844b324d2f7347bd7807d81d32afb571",
+        "revCount": 961,
         "type": "git",
         "url": "https://gitlab.homotopic.tech/horizon/horizon-core"
       },
@@ -64,17 +64,34 @@
         "url": "https://gitlab.homotopic.tech/horizon/horizon-core"
       }
     },
+    "horizon-shell-flake": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1679524452,
+        "narHash": "sha256-xzNxvLVa3o0F/z4CnBDORv2Y6PfxjlGv7b7LybIyCSg=",
+        "ref": "refs/tags/0.0.8",
+        "rev": "21b8913803cefeb287bb244c7ee335638233db7f",
+        "revCount": 21,
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/shells/horizon-shell"
+      },
+      "original": {
+        "ref": "refs/tags/0.0.8",
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/shells/horizon-shell"
+      }
+    },
     "lint-utils": {
       "inputs": {
         "flake-utils": "flake-utils",
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1670623736,
-        "narHash": "sha256-CrA/yua5H0NfZ2tu1QZ2WpYi6pkWzyFxiwGk+KoF620=",
+        "lastModified": 1676204115,
+        "narHash": "sha256-cYYt6sN9t+lYYYelAbRtM/ioVJ27kMcUtR4unA8jfd4=",
         "ref": "refs/heads/master",
-        "rev": "ee76287dc9987dd01ec38d38839b788a26ee5f24",
-        "revCount": 45,
+        "rev": "cc55bca9b25e65f7060de642c99e51bd96dfc190",
+        "revCount": 47,
         "type": "git",
         "url": "https://gitlab.homotopic.tech/nix/lint-utils"
       },
@@ -102,11 +119,11 @@
     "nixpkgs-lib": {
       "locked": {
         "dir": "lib",
-        "lastModified": 1675183161,
-        "narHash": "sha256-Zq8sNgAxDckpn7tJo7V1afRSk2eoVbu3OjI1QklGLNg=",
+        "lastModified": 1678375444,
+        "narHash": "sha256-XIgHfGvjFvZQ8hrkfocanCDxMefc/77rXeHvYdzBMc8=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "e1e1b192c1a5aab2960bf0a0bd53a2e8124fa18e",
+        "rev": "130fa0baaa2b93ec45523fdcde942f6844ee9f6e",
         "type": "github"
       },
       "original": {
@@ -119,11 +136,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1675733788,
-        "narHash": "sha256-QEJiZRfkiZThgyNgm1k1nyL9hpBhu58dNZPNl1EbFmM=",
+        "lastModified": 1679962437,
+        "narHash": "sha256-aVxQw9pWzu0NKyKmmSI1Ke7oIOu4BSB1jRroz+IupiE=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "27f7c8a2423d07476fa316684bfa60f4689e03a7",
+        "rev": "7bf643e2ceee322e1d55208f879150b1681b99db",
         "type": "github"
       },
       "original": {
@@ -138,6 +155,7 @@
         "flake-parts": "flake-parts",
         "get-flake": "get-flake",
         "horizon-core": "horizon-core",
+        "horizon-shell-flake": "horizon-shell-flake",
         "lint-utils": "lint-utils",
         "nixpkgs": "nixpkgs_2"
       }

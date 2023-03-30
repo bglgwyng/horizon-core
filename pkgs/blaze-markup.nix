@@ -1,4 +1,6 @@
-{ mkDerivation, base, blaze-builder, bytestring, lib, text }:
+{ mkDerivation, HUnit, QuickCheck, base, blaze-builder, bytestring
+, containers, lib, tasty, tasty-hunit, tasty-quickcheck, text
+}:
 mkDerivation {
   pname = "blaze-markup";
   version = "0.8.2.8";
@@ -9,6 +11,10 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base blaze-builder bytestring text ];
+  testHaskellDepends = [
+    base blaze-builder bytestring containers HUnit QuickCheck tasty
+    tasty-hunit tasty-quickcheck text
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

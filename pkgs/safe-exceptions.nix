@@ -1,4 +1,6 @@
-{ mkDerivation, base, deepseq, exceptions, lib, transformers }:
+{ mkDerivation, base, deepseq, exceptions, hspec, lib, transformers
+, void
+}:
 mkDerivation {
   pname = "safe-exceptions";
   version = "0.1.7.3";
@@ -7,6 +9,7 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base deepseq exceptions transformers ];
+  testHaskellDepends = [ base hspec transformers void ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

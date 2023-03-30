@@ -1,6 +1,6 @@
 { mkDerivation, base, bytestring, containers, directory, filepath
-, lib, primitive, syb, template-haskell, text, th-abstraction
-, th-orphans
+, hspec, lib, primitive, syb, template-haskell, text
+, th-abstraction, th-orphans, vector
 }:
 mkDerivation {
   pname = "th-utilities";
@@ -12,6 +12,10 @@ mkDerivation {
   libraryHaskellDepends = [
     base bytestring containers directory filepath primitive syb
     template-haskell text th-abstraction th-orphans
+  ];
+  testHaskellDepends = [
+    base bytestring containers directory filepath hspec primitive syb
+    template-haskell text th-abstraction th-orphans vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -1,4 +1,6 @@
-{ mkDerivation, array, base, binary, bytestring, lib }:
+{ mkDerivation, QuickCheck, array, base, binary, bytestring, lib
+, test-framework, test-framework-quickcheck2
+}:
 mkDerivation {
   pname = "SHA";
   version = "1.6.4.4";
@@ -7,6 +9,10 @@ mkDerivation {
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ array base binary bytestring ];
+  testHaskellDepends = [
+    array base binary bytestring QuickCheck test-framework
+    test-framework-quickcheck2
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

@@ -11,6 +11,7 @@ mkDerivation {
   libraryHaskellDepends = [
     base containers mtl safe template-haskell th-expand-syns
   ];
+  testHaskellDepends = [ base template-haskell ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

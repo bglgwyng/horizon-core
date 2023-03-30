@@ -1,5 +1,6 @@
-{ mkDerivation, array, base, bytestring, containers, deepseq
-, directory, filepath, lib, time
+{ mkDerivation, QuickCheck, array, base, bytestring
+, bytestring-handle, containers, criterion, deepseq, directory
+, filepath, lib, tasty, tasty-quickcheck, time
 }:
 mkDerivation {
   pname = "tar";
@@ -12,6 +13,14 @@ mkDerivation {
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     array base bytestring containers deepseq directory filepath time
+  ];
+  testHaskellDepends = [
+    array base bytestring bytestring-handle containers deepseq
+    directory filepath QuickCheck tasty tasty-quickcheck time
+  ];
+  benchmarkHaskellDepends = [
+    array base bytestring containers criterion deepseq directory
+    filepath time
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

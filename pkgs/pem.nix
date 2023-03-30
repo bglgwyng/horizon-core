@@ -1,4 +1,7 @@
-{ mkDerivation, base, basement, bytestring, lib, memory }:
+{ mkDerivation, HUnit, QuickCheck, base, basement, bytestring, lib
+, memory, test-framework, test-framework-hunit
+, test-framework-quickcheck2
+}:
 mkDerivation {
   pname = "pem";
   version = "0.2.4";
@@ -7,6 +10,10 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base basement bytestring memory ];
+  testHaskellDepends = [
+    base bytestring HUnit QuickCheck test-framework
+    test-framework-hunit test-framework-quickcheck2
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

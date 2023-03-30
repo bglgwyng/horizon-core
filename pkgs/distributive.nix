@@ -1,4 +1,6 @@
-{ mkDerivation, base, base-orphans, lib, tagged, transformers }:
+{ mkDerivation, base, base-orphans, generic-deriving, hspec
+, hspec-discover, lib, tagged, transformers
+}:
 mkDerivation {
   pname = "distributive";
   version = "0.6.2.1";
@@ -9,6 +11,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base base-orphans tagged transformers ];
+  testHaskellDepends = [ base generic-deriving hspec ];
+  testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

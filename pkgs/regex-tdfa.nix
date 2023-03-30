@@ -1,5 +1,6 @@
-{ mkDerivation, array, base, bytestring, containers, lib, mtl
-, parsec, regex-base, text
+{ mkDerivation, array, base, bytestring, containers, directory
+, doctest-parallel, filepath, lib, mtl, parsec, regex-base, text
+, utf8-string
 }:
 mkDerivation {
   pname = "regex-tdfa";
@@ -10,6 +11,10 @@ mkDerivation {
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     array base bytestring containers mtl parsec regex-base text
+  ];
+  testHaskellDepends = [
+    array base bytestring containers directory doctest-parallel
+    filepath mtl regex-base text utf8-string
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

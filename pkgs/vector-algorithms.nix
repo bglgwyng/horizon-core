@@ -1,4 +1,6 @@
-{ mkDerivation, base, bitvec, bytestring, lib, primitive, vector }:
+{ mkDerivation, QuickCheck, base, bitvec, bytestring, containers
+, lib, mwc-random, primitive, vector
+}:
 mkDerivation {
   pname = "vector-algorithms";
   version = "0.9.0.1";
@@ -11,6 +13,10 @@ mkDerivation {
   libraryHaskellDepends = [
     base bitvec bytestring primitive vector
   ];
+  testHaskellDepends = [
+    base bytestring containers QuickCheck vector
+  ];
+  benchmarkHaskellDepends = [ base mwc-random vector ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

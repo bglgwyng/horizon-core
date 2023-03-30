@@ -1,8 +1,9 @@
 { mkDerivation, array, async, base, base64-bytestring
 , blaze-builder, bytestring, case-insensitive, containers, cookie
-, deepseq, exceptions, filepath, ghc-prim, http-types, iproute, lib
-, mime-types, network, network-uri, random, stm, streaming-commons
-, text, time, transformers
+, deepseq, directory, exceptions, filepath, ghc-prim, hspec
+, hspec-discover, http-types, iproute, lib, mime-types
+, monad-control, network, network-uri, random, stm
+, streaming-commons, text, time, transformers, zlib
 }:
 mkDerivation {
   pname = "http-client";
@@ -19,6 +20,12 @@ mkDerivation {
     ghc-prim http-types iproute mime-types network network-uri random
     stm streaming-commons text time transformers
   ];
+  testHaskellDepends = [
+    async base blaze-builder bytestring case-insensitive containers
+    cookie deepseq directory hspec http-types monad-control network
+    network-uri streaming-commons text time transformers zlib
+  ];
+  testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

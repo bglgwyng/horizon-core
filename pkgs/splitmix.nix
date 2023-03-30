@@ -1,4 +1,8 @@
-{ mkDerivation, base, deepseq, lib }:
+{ mkDerivation, HUnit, async, base, base-compat
+, base-compat-batteries, bytestring, clock, containers, criterion
+, deepseq, lib, math-functions, process, random, test-framework
+, test-framework-hunit, testu01, tf-random, vector
+}:
 mkDerivation {
   pname = "splitmix";
   version = "0.1.0.4";
@@ -9,6 +13,15 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base deepseq ];
+  testHaskellDepends = [
+    async base base-compat base-compat-batteries bytestring containers
+    deepseq HUnit math-functions process random test-framework
+    test-framework-hunit tf-random vector
+  ];
+  testSystemDepends = [ testu01 ];
+  benchmarkHaskellDepends = [
+    base clock containers criterion random tf-random
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

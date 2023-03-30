@@ -1,12 +1,12 @@
-{ mkDerivation, base, colour, lib }:
+{ mkDerivation, ansi-terminal-types, base, colour, lib }:
 mkDerivation {
   pname = "ansi-terminal";
-  version = "0.11.3";
-  sha256 = "f4d563ecf71fb1d304bcdcad478d97efd9f61f6d9d4797a5d56e7722a92a9e6b";
+  version = "0.11.5";
+  sha256 = "5b4acedc55eb558381f0b694c2d31a50c332856b823db44cbbf2df78e8c097cb";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base colour ];
+  libraryHaskellDepends = [ ansi-terminal-types base colour ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

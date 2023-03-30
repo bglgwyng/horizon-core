@@ -1,13 +1,12 @@
-{ mkDerivation, QuickCheck, adjunctions, base, boring, deepseq
-, distributive, fin, hashable, indexed-traversable, lib
-, semigroupoids, transformers
+{ mkDerivation, QuickCheck, adjunctions, base, base-compat, boring
+, criterion, deepseq, distributive, fin, hashable
+, indexed-traversable, inspection-testing, lib, semigroupoids
+, tagged, transformers, vector
 }:
 mkDerivation {
   pname = "vec";
-  version = "0.4.1";
-  sha256 = "0b158e65bbbf65c2b6626785ce21633b8037bcbef28f0869f5e64c4549fb6507";
-  revision = "1";
-  editedCabalFile = "156w28mz6d1gdp907j14v5xvj5y786h5pi4bfgvri592zwd2p46b";
+  version = "0.5";
+  sha256 = "0a2403f857ba10ff6f159b4ded0930d0d3cf046bef29de1d5929f9e51356209f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -15,6 +14,10 @@ mkDerivation {
     adjunctions base boring deepseq distributive fin hashable
     indexed-traversable QuickCheck semigroupoids transformers
   ];
+  testHaskellDepends = [
+    base base-compat fin inspection-testing tagged
+  ];
+  benchmarkHaskellDepends = [ base criterion fin vector ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;
