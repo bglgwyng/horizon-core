@@ -119,6 +119,7 @@
               mkdir -p $out/eventlogs
               cp *.eventlog $out/eventlogs
             '';
+
             packageFun = name: pkg:
               if name == "ghc" then pkg else
               pkgs.haskell.lib.overrideCabal pkg (old: {
@@ -134,13 +135,7 @@
                   );
               });
 
-            packages = builtins.mapAttrs packageFun (filterAttrs
-              (n: v: v != null
-                && builtins.typeOf v == "set"
-                && pkgs.lib.hasAttr "type" v
-                && v.type == "derivation"
-                && v.meta.broken == false)
-              legacyPackages);
+            packages = builtins.mapAttrs packageFun (filterAttrs (_: pkgs.lib.isDerivation) legacyPackages);
 
           in
           {
