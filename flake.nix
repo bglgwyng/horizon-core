@@ -28,6 +28,21 @@
     }:
     let
 
+      profFlags = [
+        "--ghc-options=+RTS"
+        "--ghc-options=-i0.05"
+        "--ghc-options=-p"
+        "--ghc-options=-s"
+        "--ghc-options=-hc"
+        "--ghc-options=-l-agu"
+        "--ghc-options=-RTS"
+      ];
+
+      eventlogScript = ''
+        mkdir -p $out/eventlogs
+        cp *.eventlog $out/eventlogs
+      '';
+
       horizonSystemToHadrianFlavor = {
         "x86_64-linux" = "release";
         "x86_64-linux-ghc-prof" = "release+profiled_ghc+no_dynamic_ghc+no_split_sections";
@@ -36,6 +51,14 @@
       horizonSystemToRealSystem = {
         "x86_64-linux" = "x86_64-linux";
         "x86_64-linux-ghc-prof" = "x86_64-linux";
+      };
+
+      horizonSystemToOverrideCabal = {
+        "x86_64-linux" = (_: { });
+        "x86_64-linux-ghc-prof" = (old: {
+          buildFlags = (old.buildFlags or [ ]) ++ profFlags;
+          postInstall = (old.postInstall or "") ++ eventlogScript;
+        });
       };
 
     in
@@ -86,34 +109,9 @@
               nonHackagePackages = self: super: { };
             };
 
-            profFlags = [
-              "--ghc-options=+RTS"
-              "--ghc-options=-i0.05"
-              "--ghc-options=-p"
-              "--ghc-options=-s"
-              "--ghc-options=-hc"
-              "--ghc-options=-l-agu"
-              "--ghc-options=-RTS"
-            ];
-            eventlogScript = ''
-              mkdir -p $out/eventlogs
-              cp *.eventlog $out/eventlogs
-            '';
-
             packageFun = name: pkg:
               if name == "ghc" then pkg else
-              pkgs.haskell.lib.overrideCabal (doHaddock pkg) (old: {
-                buildFlags = (old.buildFlags or [ ]) ++ (
-                  if system == "x86_64-linux-ghc-prof"
-                  then trace "WARNING: profiling buildFlags" profFlags
-                  else [ ]
-                );
-                postInstall = (old.postInstall or "") +
-                  (if system == "x86_64-linux-ghc-prof"
-                  then trace "WARNING: profiling postInstall" eventlogScript
-                  else ""
-                  );
-              });
+              overrideCabal horizonSystemToOverrideCabal.${realSystem} (doHaddock pkg);
 
             packages = builtins.mapAttrs packageFun (filterAttrs (_: isDerivation) horizonPackages);
 
