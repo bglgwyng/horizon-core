@@ -8,25 +8,14 @@ generate-flake-ci:
   stage: generate
   script:
   - nix run "git+https://gitlab.homotopic.tech/haskell/flake-to-gitlab-ci?ref=refs/tags/0.2.3.0" > flake-ci-x86_64-linux.yml
-  - nix run "git+https://gitlab.homotopic.tech/haskell/flake-to-gitlab-ci?ref=refs/tags/0.2.3.0" -- "x86_64-linux-ghc-prof" > flake-ci-x86_64-linux-2.yml
   artifacts:
     paths:
       - flake-ci-x86_64-linux.yml
-      - flake-ci-x86_64-linux-2.yml
 
 x86_64-linux.ghc:
   stage: ghc
   script:
   - nix build .#packages.x86_64-linux.ghc
-  except:
-    refs:
-    - master
-    - cachix
-
-x86_64-linux.profiled-ghc:
-  stage: ghc
-  script:
-  - nix build .#packages.x86_64-linux-ghc-prof.ghc
   except:
     refs:
     - master
@@ -41,29 +30,11 @@ x86_64-linux.ghc.cachix:
     - master
     - cachix
 
-x86_64-linux.profiled-ghc.cachix:
-  stage: ghc
-  script:
-  - nix-shell -p jq cachix --command "nix build --json .#packages.x86_64-linux-ghc-prof.ghc | jq -r '.[].outputs | to_entries[].value' | cachix push horizon"
-  only:
-    refs:
-    - master
-    - cachix
-
 x86_64-linux-ci:
   stage: packages
   trigger:
     include:
       - artifact: flake-ci-x86_64-linux.yml
-        job: generate-flake-ci
-    strategy: depend
-
-x86_64-linux-profiled-ghc-ci:
-  stage: packages
-  allow_failure: true
-  trigger:
-    include:
-      - artifact: flake-ci-x86_64-linux-2.yml
         job: generate-flake-ci
     strategy: depend
 
