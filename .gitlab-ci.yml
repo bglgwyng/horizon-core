@@ -15,7 +15,7 @@ generate-flake-ci:
 x86_64-linux.ghc:
   stage: ghc
   script:
-  - nix build .#packages.x86_64-linux.ghc
+  - nix build .#packages.x86_64-linux.ghc -L
   except:
     refs:
     - master
@@ -24,7 +24,7 @@ x86_64-linux.ghc:
 x86_64-linux.ghc.cachix:
   stage: ghc
   script:
-  - nix-shell -p jq cachix --command "nix build --json .#packages.x86_64-linux.ghc | jq -r '.[].outputs | to_entries[].value' | cachix push horizon"
+  - nix-shell -p jq cachix --command "nix build -L --json .#packages.x86_64-linux.ghc | jq -r '.[].outputs | to_entries[].value' | cachix push horizon"
   only:
     refs:
     - master
