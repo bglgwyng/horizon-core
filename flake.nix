@@ -117,9 +117,12 @@
 
             packages = builtins.mapAttrs packageFun (filterAttrs (_: isDerivation) horizonPackages);
 
-            legacyPackages = horizonPackages.extend (final: prev: {
-              all-packages-hoogle = final.ghcWithHoogle (_: packages);
-            });
+            extensions = composeManyExtensions [
+              (import ./configuration/hacking.nix)
+              (final: prev: { all-packages-hoogle = final.ghcWithHoogle (p: p); })
+            ];
+
+            legacyPackages = horizonPackages.extend extensions;
 
           in
           {
