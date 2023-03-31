@@ -81,10 +81,12 @@
 
             horizon-shell = get-flake horizon-shell-flake;
 
+            ghcData = builtins.fromJSON (builtins.readFile "${self}/ghc.json");
+
             ghcHEADSrc = import (nixpkgs + /pkgs/development/compilers/ghc/common-hadrian.nix) {
-              version = "9.7.20230327";
-              rev = "e1fb56b24e2fe45a6f628f651bfc12b2b9743378";
-              sha256 = "sha256-K3fpGuuubGD4lYXpkggiOpBrNQ+/9JzHb7wt2FeS7KM=";
+              version = "9.7";
+              rev = ghcData.rev;
+              sha256 = ghcData.sha256;
             };
 
             ghcHEAD = pkgs.callPackage ghcHEADSrc {
