@@ -122,7 +122,7 @@
 
             packageFun = name: pkg:
               if name == "ghc" then pkg else
-              pkgs.haskell.lib.overrideCabal pkg (old: {
+              pkgs.haskell.lib.overrideCabal (pkgs.haskell.lib.doHaddock pkg) (old: {
                 buildFlags = (old.buildFlags or [ ]) ++ (
                   if system == "x86_64-linux-ghc-prof"
                   then trace "WARNING: profiling buildFlags" profFlags
