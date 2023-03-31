@@ -8,10 +8,6 @@
   inputs = {
     get-flake.url = "github:ursi/get-flake";
     flake-parts.url = "github:hercules-ci/flake-parts";
-    horizon-core = {
-      url = "git+https://gitlab.homotopic.tech/horizon/horizon-core";
-      flake = false;
-    };
     horizon-shell-flake = {
       url = "git+https://gitlab.horizon-haskell.net/shells/horizon-shell?ref=refs/tags/0.0.8";
       flake = false;
@@ -53,17 +49,14 @@
           let
             realSystem = horizonSystemToRealSystem.${system};
             pkgs = import inputs.nixpkgs { system = realSystem; };
+            haskellLib = pkgs.haskell.lib.compose;
           in
+          with haskellLib;
           with pkgs.lib;
           with pkgs.writers;
-          with lint-utils.writers.${realSystem};
           let
 
             horizon-shell = get-flake horizon-shell-flake;
-
-            horizon-core-prev = get-flake inputs.horizon-core;
-
-            haskellLib = pkgs.haskell.lib.compose;
 
             ghcHEADSrc = import (nixpkgs + /pkgs/development/compilers/ghc/common-hadrian.nix) {
               version = "9.7.20230327";
@@ -80,8 +73,8 @@
               llvmPackages = pkgs.llvmPackages_7;
             };
 
-            legacyPackages-Stage0 = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
-              buildHaskellPackages = horizon-core-prev.legacyPackages.${realSystem};
+            horizonPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
+              buildHaskellPackages = pkgs.haskell.packages.ghc961;
               compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
               configurationCommon = import ./configuration/common.nix;
@@ -92,19 +85,6 @@
               initialPackages = import ./initial-packages.nix;
               nonHackagePackages = self: super: { };
             };
-
-            legacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
-              buildHaskellPackages = legacyPackages-Stage0;
-              compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
-              configurationArm = { pkgs, haskellLib }: self: super: { };
-              configurationCommon = import ./configuration/common.nix;
-              configurationDarwin = { pkgs, haskellLib }: self: super: { };
-              configurationNix = { pkgs, haskellLib }: self: super: { };
-              ghc = ghcHEAD;
-              inherit haskellLib;
-              initialPackages = import ./initial-packages.nix;
-              nonHackagePackages = self: super: { };
-            }).extend (import ./configuration/hacking.nix);
 
             profFlags = [
               "--ghc-options=+RTS"
@@ -122,7 +102,7 @@
 
             packageFun = name: pkg:
               if name == "ghc" then pkg else
-              pkgs.haskell.lib.overrideCabal (pkgs.haskell.lib.doHaddock pkg) (old: {
+              pkgs.haskell.lib.overrideCabal (doHaddock pkg) (old: {
                 buildFlags = (old.buildFlags or [ ]) ++ (
                   if system == "x86_64-linux-ghc-prof"
                   then trace "WARNING: profiling buildFlags" profFlags
@@ -135,7 +115,11 @@
                   );
               });
 
-            packages = builtins.mapAttrs packageFun (filterAttrs (_: pkgs.lib.isDerivation) legacyPackages);
+            packages = builtins.mapAttrs packageFun (filterAttrs (_: isDerivation) horizonPackages);
+
+            legacyPackages = horizonPackages.extend (final: prev: {
+              all-packages-hoogle = final.ghcWithHoogle (_: packages);
+            });
 
           in
           {

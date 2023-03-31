@@ -48,22 +48,6 @@
         "type": "github"
       }
     },
-    "horizon-core": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1678106605,
-        "narHash": "sha256-Vuj97FG6l0nvAlqLNAQ89Cfh3kgCj+PYaHSIzFOt8RM=",
-        "ref": "refs/heads/master",
-        "rev": "b40e6a33844b324d2f7347bd7807d81d32afb571",
-        "revCount": 961,
-        "type": "git",
-        "url": "https://gitlab.homotopic.tech/horizon/horizon-core"
-      },
-      "original": {
-        "type": "git",
-        "url": "https://gitlab.homotopic.tech/horizon/horizon-core"
-      }
-    },
     "horizon-shell-flake": {
       "flake": false,
       "locked": {
@@ -154,7 +138,6 @@
       "inputs": {
         "flake-parts": "flake-parts",
         "get-flake": "get-flake",
-        "horizon-core": "horizon-core",
         "horizon-shell-flake": "horizon-shell-flake",
         "lint-utils": "lint-utils",
         "nixpkgs": "nixpkgs_2"
