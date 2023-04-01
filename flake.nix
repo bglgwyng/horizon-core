@@ -8,8 +8,8 @@
   inputs = {
     get-flake.url = "github:ursi/get-flake";
     flake-parts.url = "github:hercules-ci/flake-parts";
-    horizon-shell-flake = {
-      url = "git+https://gitlab.horizon-haskell.net/shells/horizon-shell?ref=refs/tags/0.0.8";
+    horizon-shell-flake-source = {
+      url = "git+https://gitlab.horizon-haskell.net/shells/horizon-shell";
       flake = false;
     };
     lint-utils.url = "git+https://gitlab.homotopic.tech/nix/lint-utils";
@@ -21,7 +21,7 @@
     { self
     , get-flake
     , flake-parts
-    , horizon-shell-flake
+    , horizon-shell-flake-source
     , lint-utils
     , nixpkgs
     , ...
@@ -79,7 +79,7 @@
           with pkgs.writers;
           let
 
-            horizon-shell = get-flake horizon-shell-flake;
+            horizon-shell-flake = get-flake horizon-shell-flake-source;
 
             ghcData = builtins.fromJSON (builtins.readFile "${self}/ghc.json");
 
@@ -124,6 +124,30 @@
 
             legacyPackages = horizonPackages.extend extensions;
 
+           runCommandGhc = { pkgs, shell, name, script }:
+             let
+               i = pkgs.runCommand "ghci-init" { } ''
+                 cat > $out <<END
+                   ${builtins.readFile shell.passthru.ghci-init.outPath}
+                   ${script}
+               '';
+             in
+             pkgs.writers.writeBashBin name ''
+               exec env GHCRTS="-c" HOME="$home" REALHOME="$HOME" ${shell.passthru.ghc}/bin/ghc ${shell.passthru.args} -e ":script ${i}"
+             '';
+
+           horizon-shell = horizon-shell-flake.packages.${realSystem}.default;
+
+           nix-prefetch-ghc = writeBashBin "nix-prefetch-ghc" ''
+              nix-prefetch-git https://gitlab.haskell.org/ghc/ghc --fetch-submodules > ghc.json
+           '';
+
+           horizon-gen-nix = writeBashBin "horizon-gen-nix" ''
+              "${horizon-gen-nix-flake.packages.${system}.horizon-gen-nix}/bin/horizon-gen-nix https://gitlab.haskell.org/ghc/ghc --fetch-submodules > ghc.json
+           '';
+
+           tryToUpgradeEverything = runCommandGhc { inherit pkgs; shell = horizon-shell; name = "tryToUpgradeEverything"; script = "tryToUpgradeEverything"; };
+
           in
           {
 
@@ -135,12 +159,19 @@
 
             devShells.default = pkgs.mkShell {
               buildInputs = [
-                horizon-shell.packages.${realSystem}.default
+                horizon-shell
               ];
               shellHook = ''
                 horizon-shell
                 exit
               '';
+            }; 
+            devShells.alternate = pkgs.mkShell {
+              buildInputs = [
+                 horizon-gen-nix
+                 nix-prefetch-ghc
+                 tryToUpgradeEverything
+              ];
             };
 
             inherit legacyPackages;
