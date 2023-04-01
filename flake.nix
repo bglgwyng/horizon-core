@@ -98,7 +98,7 @@
               llvmPackages = pkgs.llvmPackages_7;
             };
 
-            horizonPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
+            horizonLegacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
               buildHaskellPackages = pkgs.haskell.packages.ghc961;
               compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
@@ -109,20 +109,17 @@
               inherit haskellLib;
               initialPackages = import ./initial-packages.nix;
               nonHackagePackages = self: super: { };
-            };
+            }).extend(import ./configuration/hacking.nix);
 
             packageFun = name: pkg:
               if name == "ghc" then pkg else
               overrideCabal horizonSystemToOverrideCabal.${realSystem} (doHaddock pkg);
 
-            packages = builtins.mapAttrs packageFun (filterAttrs (_: isDerivation) horizonPackages);
+            horizonPackages = builtins.mapAttrs packageFun (filterAttrs (_: isDerivation) horizonLegacyPackages);
 
-            extensions = composeManyExtensions [
-              (import ./configuration/hacking.nix)
-              (final: prev: { all-packages-hoogle = final.ghcWithHoogle (p: p); })
-            ];
+            legacyPackages = horizonLegacyPackages.extend (final: prev: { all-packages-hoogle = prev.ghcWithHoogle (p: attrValues horizonPackages); });
 
-            legacyPackages = horizonPackages.extend extensions;
+            packages = filterAttrs (_: isDerivation) legacyPackages;
 
            runCommandGhc = { pkgs, shell, name, script }:
              let
