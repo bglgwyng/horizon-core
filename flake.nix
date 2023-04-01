@@ -8,6 +8,10 @@
   inputs = {
     get-flake.url = "github:ursi/get-flake";
     flake-parts.url = "github:hercules-ci/flake-parts";
+    horizon-gen-nix-flake-source = {
+      url = "git+https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix";
+      flake = false;
+    };
     horizon-shell-flake-source = {
       url = "git+https://gitlab.horizon-haskell.net/shells/horizon-shell";
       flake = false;
@@ -21,6 +25,7 @@
     { self
     , get-flake
     , flake-parts
+    , horizon-gen-nix-flake-source
     , horizon-shell-flake-source
     , lint-utils
     , nixpkgs
@@ -79,6 +84,8 @@
           with pkgs.writers;
           let
 
+            horizon-gen-nix-flake = get-flake horizon-gen-nix-flake-source;
+
             horizon-shell-flake = get-flake horizon-shell-flake-source;
 
             ghcData = builtins.fromJSON (builtins.readFile "${self}/ghc.json");
@@ -109,7 +116,7 @@
               inherit haskellLib;
               initialPackages = import ./initial-packages.nix;
               nonHackagePackages = self: super: { };
-            }).extend(import ./configuration/hacking.nix);
+            }).extend (import ./configuration/hacking.nix);
 
             packageFun = name: pkg:
               if name == "ghc" then pkg else
@@ -121,29 +128,29 @@
 
             packages = filterAttrs (_: isDerivation) legacyPackages;
 
-           runCommandGhc = { pkgs, shell, name, script }:
-             let
-               i = pkgs.runCommand "ghci-init" { } ''
-                 cat > $out <<END
-                   ${builtins.readFile shell.passthru.ghci-init.outPath}
-                   ${script}
-               '';
-             in
-             pkgs.writers.writeBashBin name ''
-               exec env GHCRTS="-c" HOME="$home" REALHOME="$HOME" ${shell.passthru.ghc}/bin/ghc ${shell.passthru.args} -e ":script ${i}"
-             '';
+            runCommandGhc = { pkgs, shell, name, script }:
+              let
+                i = pkgs.runCommand "ghci-init" { } ''
+                  cat > $out <<END
+                    ${builtins.readFile shell.passthru.ghci-init.outPath}
+                    ${script}
+                '';
+              in
+              pkgs.writers.writeBashBin name ''
+                exec env GHCRTS="-c" HOME="$home" REALHOME="$HOME" ${shell.passthru.ghc}/bin/ghc ${shell.passthru.args} -e ":script ${i}"
+              '';
 
-           horizon-shell = horizon-shell-flake.packages.${realSystem}.default;
+            horizon-shell = horizon-shell-flake.packages.${realSystem}.default;
 
-           nix-prefetch-ghc = writeBashBin "nix-prefetch-ghc" ''
+            nix-prefetch-ghc = writeBashBin "nix-prefetch-ghc" ''
               nix-prefetch-git https://gitlab.haskell.org/ghc/ghc --fetch-submodules > ghc.json
-           '';
+            '';
 
-           horizon-gen-nix = writeBashBin "horizon-gen-nix" ''
-              "${horizon-gen-nix-flake.packages.${system}.horizon-gen-nix}/bin/horizon-gen-nix https://gitlab.haskell.org/ghc/ghc --fetch-submodules > ghc.json
-           '';
+            horizon-gen-nix = writeBashBin "horizon-gen-nix" ''
+              "${horizon-gen-nix-flake.packages.${realSystem}.default}/bin/horizon-gen-nix https://gitlab.haskell.org/ghc/ghc --fetch-submodules > ghc.json
+            '';
 
-           tryToUpgradeEverything = runCommandGhc { inherit pkgs; shell = horizon-shell; name = "tryToUpgradeEverything"; script = "tryToUpgradeEverything"; };
+            tryToUpgradeEverything = runCommandGhc { inherit pkgs; shell = horizon-shell; name = "tryToUpgradeEverything"; script = "tryToUpgradeEverything"; };
 
           in
           {
@@ -162,12 +169,12 @@
                 horizon-shell
                 exit
               '';
-            }; 
+            };
             devShells.alternate = pkgs.mkShell {
               buildInputs = [
-                 horizon-gen-nix
-                 nix-prefetch-ghc
-                 tryToUpgradeEverything
+                horizon-gen-nix
+                nix-prefetch-ghc
+                tryToUpgradeEverything
               ];
             };
 

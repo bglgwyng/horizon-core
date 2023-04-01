@@ -48,6 +48,22 @@
         "type": "github"
       }
     },
+    "horizon-gen-nix-flake-source": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1679489082,
+        "narHash": "sha256-c8n6EjjSx+qK8k85n/xLHXmGMf2IZHaXOU1bFmuZAp4=",
+        "ref": "refs/heads/master",
+        "rev": "89cec6756dbdcac614713d5700e31f110d61d003",
+        "revCount": 159,
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix"
+      }
+    },
     "horizon-shell-flake-source": {
       "flake": false,
       "locked": {
@@ -137,6 +153,7 @@
       "inputs": {
         "flake-parts": "flake-parts",
         "get-flake": "get-flake",
+        "horizon-gen-nix-flake-source": "horizon-gen-nix-flake-source",
         "horizon-shell-flake-source": "horizon-shell-flake-source",
         "lint-utils": "lint-utils",
         "nixpkgs": "nixpkgs_2"
