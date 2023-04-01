@@ -105,8 +105,22 @@
               llvmPackages = pkgs.llvmPackages_7;
             };
 
-            horizonLegacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
+            buildHorizonLegacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
               buildHaskellPackages = pkgs.haskell.packages.ghc961;
+              compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
+              configurationArm = { pkgs, haskellLib }: self: super: { };
+              configurationCommon = import ./configuration/common.nix;
+              configurationDarwin = { pkgs, haskellLib }: self: super: { };
+              configurationNix = { pkgs, haskellLib }: self: super: { };
+              ghc = ghcHEAD;
+              inherit haskellLib;
+              initialPackages = import ./initial-packages.nix;
+              nonHackagePackages = self: super: { };
+            }).extend (import ./configuration/hacking.nix);
+
+
+            horizonLegacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
+              buildHaskellPackages = buildHorizonLegacyPackages;
               compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
               configurationCommon = import ./configuration/common.nix;
