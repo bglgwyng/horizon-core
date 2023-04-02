@@ -139,7 +139,7 @@
             horizonPackages = builtins.mapAttrs packageFun (filterAttrs (_: isDerivation) horizonLegacyPackages);
 
             legacyPackages = horizonLegacyPackages.extend (final: prev: {
-              all-packages-hoogle = prev.ghcWithHoogle (p: attrValues horizonPackages);
+              # all-packages-hoogle = prev.ghcWithHoogle (p: attrValues horizonPackages);
             });
 
             packages = filterAttrs (_: isDerivation) legacyPackages;
