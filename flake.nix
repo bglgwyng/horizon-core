@@ -159,7 +159,7 @@
             horizon-shell = horizon-shell-flake.packages.${realSystem}.default;
 
             nix-prefetch-ghc = writeBashBin "nix-prefetch-ghc" ''
-              ${pkgs.nix-prefetch-git}/bin/nix-prefetech-git https://gitlab.haskell.org/ghc/ghc --fetch-submodules > ghc.json
+              ${pkgs.nix-prefetch-git}/bin/nix-prefetch-git https://gitlab.haskell.org/ghc/ghc --fetch-submodules > ghc.json
             '';
 
             horizon-gen-nix = writeBashBin "horizon-gen-nix" ''
