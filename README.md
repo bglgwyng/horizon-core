@@ -25,7 +25,7 @@ This package set has the following policy:
 
 The package set is generated from the `horizon.dhall`. You can edit this in one
 of two ways: manually using a text edit, or programatically using
-`horizon-shell`.
+`horizon-shell`. Bumping GHC is done separately.
 
 ### Manual
 
@@ -48,6 +48,12 @@ nix develop
 ```
 
 See the in-shell help for usage.
+
+### GHC
+
+```
+nix-prefetch-git https://gitlab.haskell.org/ghc/ghc --fetch-submodules > ghc.json
+```
 
 ## Using the profiling shells
 

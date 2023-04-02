@@ -17,6 +17,8 @@ self: with pkgs.haskell.lib; {
 
   Glob = self.callPackage (./pkgs/Glob.nix) { };
 
+  HTTP = self.callPackage (./pkgs/HTTP.nix) { };
+
   HUnit = self.callPackage (./pkgs/HUnit.nix) { };
 
   ListLike = self.callPackage (./pkgs/ListLike.nix) { };
@@ -163,6 +165,10 @@ self: with pkgs.haskell.lib; {
 
   criterion-measurement = self.callPackage (./pkgs/criterion-measurement.nix) { };
 
+  crypto-api = self.callPackage (./pkgs/crypto-api.nix) { };
+
+  crypto-api-tests = self.callPackage (./pkgs/crypto-api-tests.nix) { };
+
   cryptohash = self.callPackage (./pkgs/cryptohash.nix) { };
 
   cryptohash-sha256 = self.callPackage (./pkgs/cryptohash-sha256.nix) { };
@@ -195,11 +201,19 @@ self: with pkgs.haskell.lib; {
 
   dlist = self.callPackage (./pkgs/dlist.nix) { };
 
+  doctest-exitcode-stdio = self.callPackage (./pkgs/doctest-exitcode-stdio.nix) { };
+
+  doctest-lib = self.callPackage (./pkgs/doctest-lib.nix) { };
+
   doctest-parallel = self.callPackage (./pkgs/doctest-parallel.nix) { };
 
   dotgen = self.callPackage (./pkgs/dotgen.nix) { };
 
+  easy-file = self.callPackage (./pkgs/easy-file.nix) { };
+
   either = self.callPackage (./pkgs/either.nix) { };
+
+  entropy = self.callPackage (./pkgs/entropy.nix) { };
 
   envparse = self.callPackage (./pkgs/envparse.nix) { };
 
@@ -210,6 +224,8 @@ self: with pkgs.haskell.lib; {
   extra = self.callPackage (./pkgs/extra.nix) { };
 
   fail = self.callPackage (./pkgs/fail.nix) { };
+
+  fast-logger = self.callPackage (./pkgs/fast-logger.nix) { };
 
   fin = self.callPackage (./pkgs/fin.nix) { };
 
@@ -273,6 +289,8 @@ self: with pkgs.haskell.lib; {
 
   hedgehog = self.callPackage (./pkgs/hedgehog.nix) { };
 
+  hoogle = self.callPackage (./pkgs/hoogle.nix) { };
+
   hopenssl = self.callPackage (./pkgs/hopenssl.nix) { };
 
   horizon-gen-nix = self.callPackage (./pkgs/horizon-gen-nix.nix) { };
@@ -315,6 +333,8 @@ self: with pkgs.haskell.lib; {
 
   http2 = self.callPackage (./pkgs/http2.nix) { };
 
+  httpd-shed = self.callPackage (./pkgs/httpd-shed.nix) { };
+
   ieee754 = self.callPackage (./pkgs/ieee754.nix) { };
 
   indexed-traversable = self.callPackage (./pkgs/indexed-traversable.nix) { };
@@ -336,6 +356,10 @@ self: with pkgs.haskell.lib; {
   iproute = self.callPackage (./pkgs/iproute.nix) { };
 
   jailbreak-cabal = self.callPackage (./pkgs/jailbreak-cabal.nix) { };
+
+  js-flot = self.callPackage (./pkgs/js-flot.nix) { };
+
+  js-jquery = self.callPackage (./pkgs/js-jquery.nix) { };
 
   kan-extensions = self.callPackage (./pkgs/kan-extensions.nix) { };
 
@@ -379,6 +403,8 @@ self: with pkgs.haskell.lib; {
 
   mime-types = self.callPackage (./pkgs/mime-types.nix) { };
 
+  mmap = self.callPackage (./pkgs/mmap.nix) { };
+
   mmorph = self.callPackage (./pkgs/mmorph.nix) { };
 
   mockery = self.callPackage (./pkgs/mockery.nix) { };
@@ -404,6 +430,8 @@ self: with pkgs.haskell.lib; {
   nats = self.callPackage (./pkgs/nats.nix) { };
 
   network = self.callPackage (./pkgs/network.nix) { };
+
+  network-bsd = self.callPackage (./pkgs/network-bsd.nix) { };
 
   network-byte-order = self.callPackage (./pkgs/network-byte-order.nix) { };
 
@@ -447,6 +475,8 @@ self: with pkgs.haskell.lib; {
 
   pgp-wordlist = self.callPackage (./pkgs/pgp-wordlist.nix) { };
 
+  pretty-hex = self.callPackage (./pkgs/pretty-hex.nix) { };
+
   pretty-show = self.callPackage (./pkgs/pretty-show.nix) { };
 
   pretty-simple = self.callPackage (./pkgs/pretty-simple.nix) { };
@@ -466,6 +496,8 @@ self: with pkgs.haskell.lib; {
   profunctors = self.callPackage (./pkgs/profunctors.nix) { };
 
   psqueues = self.callPackage (./pkgs/psqueues.nix) { };
+
+  pureMD5 = self.callPackage (./pkgs/pureMD5.nix) { };
 
   quickcheck-classes = self.callPackage (./pkgs/quickcheck-classes.nix) { };
 
@@ -546,6 +578,10 @@ self: with pkgs.haskell.lib; {
   splitmix = self.callPackage (./pkgs/splitmix.nix) { };
 
   spoon = self.callPackage (./pkgs/spoon.nix) { };
+
+  storable-record = self.callPackage (./pkgs/storable-record.nix) { };
+
+  storable-tuple = self.callPackage (./pkgs/storable-tuple.nix) { };
 
   store = self.callPackage (./pkgs/store.nix) { };
 
@@ -659,6 +695,8 @@ self: with pkgs.haskell.lib; {
 
   unbounded-delays = self.callPackage (./pkgs/unbounded-delays.nix) { };
 
+  uniplate = self.callPackage (./pkgs/uniplate.nix) { };
+
   universe-base = self.callPackage (./pkgs/universe-base.nix) { };
 
   unix-compat = self.callPackage (./pkgs/unix-compat.nix) { };
@@ -674,6 +712,8 @@ self: with pkgs.haskell.lib; {
   uri-encode = self.callPackage (./pkgs/uri-encode.nix) { };
 
   utf8-string = self.callPackage (./pkgs/utf8-string.nix) { };
+
+  utility-ht = self.callPackage (./pkgs/utility-ht.nix) { };
 
   uuid-types = self.callPackage (./pkgs/uuid-types.nix) { };
 
@@ -714,6 +754,8 @@ self: with pkgs.haskell.lib; {
   wai = self.callPackage (./pkgs/wai.nix) { };
 
   wai-conduit = self.callPackage (./pkgs/wai-conduit.nix) { };
+
+  wai-logger = self.callPackage (./pkgs/wai-logger.nix) { };
 
   warp = self.callPackage (./pkgs/warp.nix) { };
 
