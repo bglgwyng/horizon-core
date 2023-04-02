@@ -10,6 +10,8 @@ final: prev: {
 
   haskell-src-meta = null; # depends on haskell-src-exts
 
+  hoogle = null; # depends on extra, haskell-src-exts
+
   hspec-meta = null; # needs special build
 
   interpolate = null; # depends on haskell-src-exts
