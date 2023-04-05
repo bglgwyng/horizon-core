@@ -163,7 +163,7 @@
             '';
 
             horizon-gen-nix = writeBashBin "horizon-gen-nix" ''
-              "${horizon-gen-nix-flake.packages.${realSystem}.default}/bin/horizon-gen-nix https://gitlab.haskell.org/ghc/ghc --fetch-submodules > ghc.json
+              ${horizon-gen-nix-flake.packages.${realSystem}.default}/bin/horizon-gen-nix
             '';
 
             tryToUpgradeEverything = runCommandGhc { inherit pkgs; shell = horizon-shell; name = "tryToUpgradeEverything"; script = "tryToUpgradeEverything"; };
