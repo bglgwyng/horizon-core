@@ -259,6 +259,8 @@ self: with pkgs.haskell.lib; {
 
   ghc-paths = self.callPackage (./pkgs/ghc-paths.nix) { };
 
+  gitlab-haskell = self.callPackage (./pkgs/gitlab-haskell.nix) { };
+
   hackage-db = self.callPackage (./pkgs/hackage-db.nix) { };
 
   half = self.callPackage (./pkgs/half.nix) { };

@@ -166,6 +166,7 @@ let packages =
       , genvalidity-property = H.callHackage "genvalidity-property" "1.0.0.0"
       , ghc-byteorder = H.callHackage "ghc-byteorder" "4.11.0.0.10"
       , ghc-paths = H.callHackage "ghc-paths" "0.1.0.12"
+      , gitlab-haskell = H.callHackage "gitlab-haskell" "1.0.0.1"
       , hackage-db = H.callHackage "hackage-db" "2.1.2"
       , half = H.callHackage "half" "0.3.1"
       , happy =

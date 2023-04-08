@@ -514,6 +514,10 @@
   , mapValue =
       "c5d39ed5489799f7cf6dc1e7f119a95acf098608e9dd1c0d47b4809fb5218653"
   }
+, { mapKey = "gitlab-haskell"
+  , mapValue =
+      "251f4b2dc31e5a241369773b87a3a32afe7c5def798fa29dfc6c2bcb8e099c6f"
+  }
 , { mapKey = "hackage-db"
   , mapValue =
       "96d5e823427f5729e2edfa9cc18e489dcf259a874f402110f1f8437d2d17a5df"
