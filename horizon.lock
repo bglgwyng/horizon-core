@@ -466,6 +466,14 @@
   , mapValue =
       "1d0df00564a9499523dfd73d8f50cd269e9e99f0bb615d1474782da0365eee0a"
   }
+, { mapKey = "flag"
+  , mapValue =
+      "76dc204b08e971bb586d7b29ba0f035b37523ab45b581d92d26eb420f2df83ca"
+  }
+, { mapKey = "flag-dhall-instance"
+  , mapValue =
+      "a6e8edcc9dac7d3180aa286d50c7e3bd68eccfec8ccb02c15029a10612b7a880"
+  }
 , { mapKey = "fmlist"
   , mapValue =
       "1ec8c044fb88b0ce77cbac0c10b2c6a026a2ebf9d43b7fdfa3bc16b69bc5f3d7"
@@ -513,6 +521,10 @@
 , { mapKey = "ghc-paths"
   , mapValue =
       "c5d39ed5489799f7cf6dc1e7f119a95acf098608e9dd1c0d47b4809fb5218653"
+  }
+, { mapKey = "gitlab-haskell"
+  , mapValue =
+      "251f4b2dc31e5a241369773b87a3a32afe7c5def798fa29dfc6c2bcb8e099c6f"
   }
 , { mapKey = "hackage-db"
   , mapValue =

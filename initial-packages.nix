@@ -235,6 +235,10 @@ self: with pkgs.haskell.lib; {
 
   first-class-families = self.callPackage (./pkgs/first-class-families.nix) { };
 
+  flag = self.callPackage (./pkgs/flag.nix) { };
+
+  flag-dhall-instance = self.callPackage (./pkgs/flag-dhall-instance.nix) { };
+
   fmlist = self.callPackage (./pkgs/fmlist.nix) { };
 
   foldl = self.callPackage (./pkgs/foldl.nix) { };
@@ -258,6 +262,8 @@ self: with pkgs.haskell.lib; {
   ghc-byteorder = self.callPackage (./pkgs/ghc-byteorder.nix) { };
 
   ghc-paths = self.callPackage (./pkgs/ghc-paths.nix) { };
+
+  gitlab-haskell = self.callPackage (./pkgs/gitlab-haskell.nix) { };
 
   hackage-db = self.callPackage (./pkgs/hackage-db.nix) { };
 
