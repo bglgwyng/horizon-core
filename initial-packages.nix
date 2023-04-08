@@ -237,6 +237,8 @@ self: with pkgs.haskell.lib; {
 
   flag = self.callPackage (./pkgs/flag.nix) { };
 
+  flag-dhall-instance = self.callPackage (./pkgs/flag-dhall-instance.nix) { };
+
   fmlist = self.callPackage (./pkgs/fmlist.nix) { };
 
   foldl = self.callPackage (./pkgs/foldl.nix) { };

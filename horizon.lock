@@ -470,6 +470,10 @@
   , mapValue =
       "76dc204b08e971bb586d7b29ba0f035b37523ab45b581d92d26eb420f2df83ca"
   }
+, { mapKey = "flag-dhall-instance"
+  , mapValue =
+      "a6e8edcc9dac7d3180aa286d50c7e3bd68eccfec8ccb02c15029a10612b7a880"
+  }
 , { mapKey = "fmlist"
   , mapValue =
       "1ec8c044fb88b0ce77cbac0c10b2c6a026a2ebf9d43b7fdfa3bc16b69bc5f3d7"

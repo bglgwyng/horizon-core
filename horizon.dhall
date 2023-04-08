@@ -151,6 +151,7 @@ let packages =
             (None H.Subdir)
       , first-class-families = H.callHackage "first-class-families" "0.8.0.1"
       , flag = H.callHackage "flag" "0.1.0.0"
+      , flag-dhall-instance = H.callHackage "flag-dhall-instance" "0.1.0.1"
       , fmlist = H.callHackage "fmlist" "0.9.4"
       , foldl = H.callHackage "foldl" "1.4.14"
       , foundation =
