@@ -235,6 +235,8 @@ self: with pkgs.haskell.lib; {
 
   first-class-families = self.callPackage (./pkgs/first-class-families.nix) { };
 
+  flag = self.callPackage (./pkgs/flag.nix) { };
+
   fmlist = self.callPackage (./pkgs/fmlist.nix) { };
 
   foldl = self.callPackage (./pkgs/foldl.nix) { };
