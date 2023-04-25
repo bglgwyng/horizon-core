@@ -44,4 +44,7 @@ cachix:
     refs:
     - master
     - cachix
-  script: nix-shell -p jq cachix parallel --command 'dhall --file .cachix.dhall | dhall text | bash'
+  script:
+  - nix build github:srid/devour-flake \
+      -L --no-link --print-out-paths \
+      --override-input flake . | xargs cat | cachix push horizon
