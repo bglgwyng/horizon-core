@@ -1,9 +1,9 @@
 {
   "url": "https://gitlab.haskell.org/ghc/ghc",
-  "rev": "3b7bbb39f28c926f8cfd30744253a418854bee31",
-  "date": "2023-04-01T18:28:37-04:00",
-  "path": "/nix/store/qzhn687rjy6abbkdb8cr6vrdxfapgdzq-ghc",
-  "sha256": "0pjrzyl6kvwdv5l3njjd06n4dsvvvpgrm6hjp3xad8ks61rn3brq",
+  "rev": "ebd5b0781c6e6f4642db91353fab0f0ec04af3bc",
+  "date": "2023-04-25T00:15:58-04:00",
+  "path": "/nix/store/6mjl8nxdmwmbmjwzjn0ph3dkfmsjfn5p-ghc",
+  "sha256": "0dby0l1c30w70ln901dsplgkdp279s5b1hwdp1mgs5plx5dq7dzv",
   "fetchLFS": false,
   "fetchSubmodules": true,
   "deepClone": false,
