@@ -9,19 +9,19 @@
 , network-uri, optparse-applicative, parser-combinators, parsers
 , pretty-simple, prettyprinter, prettyprinter-ansi-terminal
 , profunctors, quickcheck-instances, repline, scientific, serialise
-, special-values, spoon, system-filepath, tasty
-, tasty-expected-failure, tasty-hunit, tasty-quickcheck
-, tasty-silver, template-haskell, temporary, text, text-manipulate
-, text-short, th-lift-instances, time, transformers, turtle, unix
-, unix-compat, unordered-containers, uri-encode, vector
+, special-values, spoon, tasty, tasty-expected-failure, tasty-hunit
+, tasty-quickcheck, tasty-silver, template-haskell, temporary, text
+, text-manipulate, text-short, th-lift-instances, time
+, transformers, turtle, unix, unix-compat, unordered-containers
+, vector
 }:
 mkDerivation {
   pname = "dhall";
   version = "1.41.2";
   src = fetchgit {
     url = "https://github.com/locallycompact/dhall-haskell";
-    sha256 = "0ypk261i3z85irsx3xc03lks47m2if2m6kwrqfn088ck0p5gb60g";
-    rev = "b091521c90904d953db0f02f804b375df0a58c6c";
+    sha256 = "1amsh2lfhfd5sh3cgbzx2caqms5j7fxhqgwlnpppl97vadsvpy2w";
+    rev = "36c0919ef36844388b0f095067007adce6ad5ef1";
     fetchSubmodules = true;
   };
   postUnpack = "sourceRoot+=/dhall/; echo source root reset to $sourceRoot";
@@ -39,7 +39,7 @@ mkDerivation {
     prettyprinter prettyprinter-ansi-terminal profunctors repline
     scientific serialise template-haskell text text-manipulate
     text-short th-lift-instances time transformers unix unix-compat
-    unordered-containers uri-encode vector
+    unordered-containers vector
   ];
   executableHaskellDepends = [
     aeson aeson-pretty ansi-terminal atomic-write base
@@ -51,7 +51,7 @@ mkDerivation {
     pretty-simple prettyprinter prettyprinter-ansi-terminal profunctors
     repline scientific serialise template-haskell text text-manipulate
     text-short th-lift-instances time transformers unix unix-compat
-    unordered-containers uri-encode vector
+    unordered-containers vector
   ];
   testHaskellDepends = [
     aeson aeson-pretty ansi-terminal atomic-write base
@@ -63,10 +63,10 @@ mkDerivation {
     optparse-applicative parser-combinators parsers pretty-simple
     prettyprinter prettyprinter-ansi-terminal profunctors QuickCheck
     quickcheck-instances repline scientific serialise special-values
-    spoon system-filepath tasty tasty-expected-failure tasty-hunit
-    tasty-quickcheck tasty-silver template-haskell temporary text
-    text-manipulate text-short th-lift-instances time transformers
-    turtle unix unix-compat unordered-containers uri-encode vector
+    spoon tasty tasty-expected-failure tasty-hunit tasty-quickcheck
+    tasty-silver template-haskell temporary text text-manipulate
+    text-short th-lift-instances time transformers turtle unix
+    unix-compat unordered-containers vector
   ];
   benchmarkHaskellDepends = [
     aeson aeson-pretty ansi-terminal atomic-write base
@@ -78,7 +78,7 @@ mkDerivation {
     pretty-simple prettyprinter prettyprinter-ansi-terminal profunctors
     repline scientific serialise template-haskell text text-manipulate
     text-short th-lift-instances time transformers unix unix-compat
-    unordered-containers uri-encode vector
+    unordered-containers vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

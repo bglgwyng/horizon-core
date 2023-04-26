@@ -124,7 +124,7 @@ let packages =
       , dhall =
           H.callGit
             "https://github.com/locallycompact/dhall-haskell"
-            "b091521c90904d953db0f02f804b375df0a58c6c"
+            "36c0919ef36844388b0f095067007adce6ad5ef1"
             (Some "dhall/")
       , distribution-nixpkgs = H.callHackage "distribution-nixpkgs" "1.7.0.1"
       , distributive = H.callHackage "distributive" "0.6.2.1"
