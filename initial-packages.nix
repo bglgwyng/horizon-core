@@ -133,10 +133,6 @@ self: with pkgs.haskell.lib; {
 
   charset = self.callPackage (./pkgs/charset.nix) { };
 
-  chell = self.callPackage (./pkgs/chell.nix) { };
-
-  chell-quickcheck = self.callPackage (./pkgs/chell-quickcheck.nix) { };
-
   clock = self.callPackage (./pkgs/clock.nix) { };
 
   cmdargs = self.callPackage (./pkgs/cmdargs.nix) { };
@@ -425,8 +421,6 @@ self: with pkgs.haskell.lib; {
 
   monad-peel = self.callPackage (./pkgs/monad-peel.nix) { };
 
-  monads-tf = self.callPackage (./pkgs/monads-tf.nix) { };
-
   mono-traversable = self.callPackage (./pkgs/mono-traversable.nix) { };
 
   mwc-random = self.callPackage (./pkgs/mwc-random.nix) { };
@@ -452,8 +446,6 @@ self: with pkgs.haskell.lib; {
   old-time = self.callPackage (./pkgs/old-time.nix) { };
 
   optional-args = self.callPackage (./pkgs/optional-args.nix) { };
-
-  options = self.callPackage (./pkgs/options.nix) { };
 
   optparse-applicative = self.callPackage (./pkgs/optparse-applicative.nix) { };
 
@@ -606,8 +598,6 @@ self: with pkgs.haskell.lib; {
   sydtest = self.callPackage (./pkgs/sydtest.nix) { };
 
   sydtest-discover = self.callPackage (./pkgs/sydtest-discover.nix) { };
-
-  system-filepath = self.callPackage (./pkgs/system-filepath.nix) { };
 
   tagged = self.callPackage (./pkgs/tagged.nix) { };
 

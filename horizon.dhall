@@ -88,8 +88,6 @@ let packages =
       , cereal = H.callHackage "cereal" "0.5.8.3"
       , cereal-vector = H.callHackage "cereal-vector" "0.2.0.1"
       , charset = H.callHackage "charset" "0.3.9"
-      , chell = H.callHackage "chell" "0.5.0.1"
-      , chell-quickcheck = H.callHackage "chell-quickcheck" "0.2.5.3"
       , clock = H.callHackage "clock" "0.8.3"
       , cmdargs = H.callHackage "cmdargs" "0.10.22"
       , code-page = H.callHackage "code-page" "0.2.1"
@@ -124,7 +122,7 @@ let packages =
       , dhall =
           H.callGit
             "https://github.com/locallycompact/dhall-haskell"
-            "b091521c90904d953db0f02f804b375df0a58c6c"
+            "36c0919ef36844388b0f095067007adce6ad5ef1"
             (Some "dhall/")
       , distribution-nixpkgs = H.callHackage "distribution-nixpkgs" "1.7.0.1"
       , distributive = H.callHackage "distributive" "0.6.2.1"
@@ -308,11 +306,6 @@ let packages =
             "https://gitlab.rescue.horizon-haskell.net/hackage/monad-peel"
             "ba2b59bf74d10c3e3d460efa0009629e03e49726"
             (None H.Subdir)
-      , monads-tf =
-          H.callGit
-            "https://gitlab.rescue.horizon-haskell.net/hackage/monads-tf"
-            "136c1725fdf3db5be69dec9d4a43da6dcf6f3674"
-            (None H.Subdir)
       , mono-traversable = H.callHackage "mono-traversable" "1.0.15.3"
       , mwc-random = H.callHackage "mwc-random" "0.15.0.2"
       , nanospec = H.callHackage "nanospec" "0.2.2"
@@ -326,11 +319,6 @@ let packages =
       , old-locale = H.callHackage "old-locale" "1.0.0.7"
       , old-time = H.callHackage "old-time" "1.1.0.3"
       , optional-args = H.callHackage "optional-args" "1.0.2"
-      , options =
-          H.callGit
-            "https://gitlab.rescue.horizon-haskell.net/hackage/options"
-            "6d98416737a3d67c1a7325b67b34ae2ac5ec2f44"
-            (None H.Subdir)
       , optparse-applicative = H.callHackage "optparse-applicative" "0.17.0.0"
       , parallel = H.callHackage "parallel" "3.2.2.0"
       , parsec = H.callHackage "parsec" "3.1.16.1"
@@ -419,7 +407,6 @@ let packages =
       , syb = H.callHackage "syb" "0.7.2.3"
       , sydtest = H.callHackage "sydtest" "0.13.0.4"
       , sydtest-discover = H.callHackage "sydtest-discover" "0.0.0.2"
-      , system-filepath = H.callHackage "system-filepath" "0.4.14"
       , tagged = H.callHackage "tagged" "0.8.7"
       , tar = H.callHackage "tar" "0.5.1.1"
       , tasty = H.callHackage "tasty" "1.4.3"
