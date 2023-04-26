@@ -262,14 +262,6 @@
   , mapValue =
       "8aaa9f205f3370c348d8d9701533763ac1e577bfc70b6a717408bd61b0f07dfd"
   }
-, { mapKey = "chell"
-  , mapValue =
-      "35bb7c188e1c60cd37280fa67c6eb86e5f6820cd0503a3f1588b277a2cacf3ac"
-  }
-, { mapKey = "chell-quickcheck"
-  , mapValue =
-      "cb04cc889feb347c288eeedf47ac9aab1241df68cd65c032f7da994028708538"
-  }
 , { mapKey = "clock"
   , mapValue =
       "6cc0775be32881f5d76eb4035a3671ec3f39237044c4ef51ddb24f2d2f5feb5d"
@@ -846,10 +838,6 @@
   , mapValue =
       "9506b00955d858ab98f379f7295b7d82cd74c42911784eb12b7f490eaf35bdfc"
   }
-, { mapKey = "monads-tf"
-  , mapValue =
-      "98d28abc98f56edf1d3ad7041879e4e4dde95a8ab58b710aaea2cc4f0e189647"
-  }
 , { mapKey = "mono-traversable"
   , mapValue =
       "98a842aa5d70265993b6c029fb692e42e4679db1fde52f151ec0cd5143b6c1bd"
@@ -901,10 +889,6 @@
 , { mapKey = "optional-args"
   , mapValue =
       "9c263040a527c986bd495c3cf52a20924605474693980cb2c2f7dcdca0c2be63"
-  }
-, { mapKey = "options"
-  , mapValue =
-      "d5c6774d513c488c7b08240132c77b633e11dcf6ee018c5ea1147967866965e7"
   }
 , { mapKey = "optparse-applicative"
   , mapValue =
@@ -1209,10 +1193,6 @@
 , { mapKey = "sydtest-discover"
   , mapValue =
       "9e44726306dd8d6f1a2d34bb1acd7dcc37f98f5e9a67cd623090205576790c06"
-  }
-, { mapKey = "system-filepath"
-  , mapValue =
-      "0636b0d0bf5c93bd9a6c79a409238cf93c3b5c12f13a21993921591a4bd814bf"
   }
 , { mapKey = "tagged"
   , mapValue =
