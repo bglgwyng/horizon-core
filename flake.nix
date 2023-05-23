@@ -73,10 +73,6 @@
               ${pkgs.nix-prefetch-git}/bin/nix-prefetch-git https://gitlab.haskell.org/ghc/ghc --fetch-submodules > ghc.json
             '';
 
-            horizon-gen-nix = writeBashBin "horizon-gen-nix" ''
-              ${horizon-gen-nix-flake.packages.${system}.default}/bin/horizon-gen-nix
-            '';
-
           in
           {
 
@@ -94,12 +90,6 @@
                 horizon-shell
                 exit
               '';
-            };
-            devShells.alternate = pkgs.mkShell {
-              buildInputs = [
-                horizon-gen-nix
-                nix-prefetch-ghc
-              ];
             };
 
             inherit legacyPackages;
