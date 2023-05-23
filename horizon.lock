@@ -532,31 +532,7 @@
   }
 , { mapKey = "happy"
   , mapValue =
-      "7218c3c3fc30ccbce9e1dc9b0e846586b77668b7b5fb0078550d3ceb81e93b93"
-  }
-, { mapKey = "happy-backend-glr"
-  , mapValue =
-      "d20b0328e7d9005b5edb4010a0e8a9fed13697386da2075c0354be993e7288e3"
-  }
-, { mapKey = "happy-backend-lalr"
-  , mapValue =
-      "f0bd4caf244b7f97209aaa26dc9d8dbc1d7fce654b4f7645851785d113319d2a"
-  }
-, { mapKey = "happy-codegen-common"
-  , mapValue =
-      "cb4f4b5dc603d1751290090dd11c1b111968b04e2b3dc8f0de80f741de85ec5b"
-  }
-, { mapKey = "happy-frontend"
-  , mapValue =
-      "119da62a3d0607f8838bafc68a569c3cc91b8abeef5056ae8fb482fa5bb1fc73"
-  }
-, { mapKey = "happy-grammar"
-  , mapValue =
-      "d44d40e0c4c27ebd031a6208f1c2830d241226364edab6a0fff79af013f8f3fd"
-  }
-, { mapKey = "happy-tabular"
-  , mapValue =
-      "1f25cab8f094cc0f8787cf553a47c394630e89b499b3a88ed1eab8be9a813c37"
+      "750a6b23f911a0f7d1a039257535243d8280ce7d3ac93abe679daea0b411d740"
   }
 , { mapKey = "hashable"
   , mapValue =
