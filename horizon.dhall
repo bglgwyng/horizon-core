@@ -332,11 +332,7 @@ let packages =
       , regex-posix = H.callHackage "regex-posix" "0.96.0.1"
       , regex-tdfa = H.callHackage "regex-tdfa" "1.3.2"
       , repline = H.callHackage "repline" "0.4.2.0"
-      , rere =
-          H.callGit
-            "https://github.com/locallycompact/rere"
-            "f62a29b9ca960877cf594f112be3955011824cc9"
-            (None H.Subdir)
+      , rere = H.callHackage "rere" "0.2"
       , resourcet = H.callHackage "resourcet" "1.3.0"
       , safe = H.callHackage "safe" "0.3.19"
       , safe-coloured-text = H.callHackage "safe-coloured-text" "0.2.0.1"
