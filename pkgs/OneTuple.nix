@@ -1,4 +1,6 @@
-{ mkDerivation, base, ghc-prim, hashable, lib, template-haskell }:
+{ mkDerivation, base, foldable1-classes-compat, ghc-prim, hashable
+, lib, template-haskell
+}:
 mkDerivation {
   pname = "OneTuple";
   version = "0.4.1.1";
@@ -7,7 +9,9 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base ghc-prim template-haskell ];
-  testHaskellDepends = [ base hashable template-haskell ];
+  testHaskellDepends = [
+    base foldable1-classes-compat hashable template-haskell
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

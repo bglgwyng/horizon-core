@@ -4,7 +4,7 @@ with pkgs.haskell.lib;
 
 final: prev: {
 
-  hopenssl = prev.hopenssl.override { openssl = pkgs.openssl_1_1; };
+  hopenssl = prev.hopenssl.override { openssl = pkgs.openssl; };
 
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
 

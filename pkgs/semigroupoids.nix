@@ -1,6 +1,6 @@
 { mkDerivation, base, base-orphans, bifunctors, comonad, containers
-, contravariant, distributive, hashable, lib, tagged
-, template-haskell, transformers, transformers-compat
+, contravariant, distributive, foldable1-classes-compat, hashable
+, lib, tagged, template-haskell, transformers, transformers-compat
 , unordered-containers
 }:
 mkDerivation {
@@ -12,8 +12,9 @@ mkDerivation {
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     base base-orphans bifunctors comonad containers contravariant
-    distributive hashable tagged template-haskell transformers
-    transformers-compat unordered-containers
+    distributive foldable1-classes-compat hashable tagged
+    template-haskell transformers transformers-compat
+    unordered-containers
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

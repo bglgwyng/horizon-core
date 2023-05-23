@@ -1,5 +1,5 @@
-{ mkDerivation, QuickCheck, base, base-compat, ghc-prim, hspec
-, hspec-discover, lib
+{ mkDerivation, OneTuple, QuickCheck, base, base-compat
+, foldable1-classes-compat, ghc-prim, hspec, hspec-discover, lib
 }:
 mkDerivation {
   pname = "base-compat-batteries";
@@ -8,7 +8,9 @@ mkDerivation {
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base base-compat ghc-prim ];
+  libraryHaskellDepends = [
+    base base-compat foldable1-classes-compat ghc-prim OneTuple
+  ];
   testHaskellDepends = [ base hspec QuickCheck ];
   testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;

@@ -1,6 +1,7 @@
-{ mkDerivation, QuickCheck, assoc, base, comonad, containers, hspec
-, hspec-discover, lib, tagged, template-haskell, th-abstraction
-, transformers, transformers-compat
+{ mkDerivation, QuickCheck, assoc, base, comonad, containers
+, foldable1-classes-compat, hspec, hspec-discover, lib, tagged
+, template-haskell, th-abstraction, transformers
+, transformers-compat
 }:
 mkDerivation {
   pname = "bifunctors";
@@ -10,8 +11,8 @@ mkDerivation {
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    assoc base comonad containers tagged template-haskell
-    th-abstraction transformers
+    assoc base comonad containers foldable1-classes-compat tagged
+    template-haskell th-abstraction transformers
   ];
   testHaskellDepends = [
     base hspec QuickCheck template-haskell transformers

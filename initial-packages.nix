@@ -237,6 +237,8 @@ self: with pkgs.haskell.lib; {
 
   fmlist = self.callPackage (./pkgs/fmlist.nix) { };
 
+  foldable1-classes-compat = self.callPackage (./pkgs/foldable1-classes-compat.nix) { };
+
   foldl = self.callPackage (./pkgs/foldl.nix) { };
 
   foundation = self.callPackage (./pkgs/foundation.nix) { };

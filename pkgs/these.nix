@@ -1,4 +1,6 @@
-{ mkDerivation, assoc, base, binary, deepseq, hashable, lib }:
+{ mkDerivation, assoc, base, binary, deepseq
+, foldable1-classes-compat, hashable, lib
+}:
 mkDerivation {
   pname = "these";
   version = "1.2";
@@ -6,7 +8,9 @@ mkDerivation {
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ assoc base binary deepseq hashable ];
+  libraryHaskellDepends = [
+    assoc base binary deepseq foldable1-classes-compat hashable
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

@@ -152,6 +152,8 @@ let packages =
       , flag-dhall-instance = H.callHackage "flag-dhall-instance" "0.1.0.1"
       , fmlist = H.callHackage "fmlist" "0.9.4"
       , foldl = H.callHackage "foldl" "1.4.14"
+      , foldable1-classes-compat =
+          H.callHackage "foldable1-classes-compat" "0.1"
       , foundation =
           H.callGit
             "https://gitlab.rescue.horizon-haskell.net/hackage/foundation"
@@ -511,5 +513,5 @@ let packages =
 in  H.HorizonExport.MakePackageSet
       { packageSetFile = "initial-packages.nix"
       , packagesDir = "pkgs/"
-      , packageSet = { compiler = "ghc-9.6.1", packages = toMap packages }
+      , packageSet = { compiler = "ghc-9.4.5", packages = toMap packages }
       }

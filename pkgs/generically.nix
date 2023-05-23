@@ -1,4 +1,4 @@
-{ mkDerivation, base, lib }:
+{ mkDerivation, base, base-orphans, lib }:
 mkDerivation {
   pname = "generically";
   version = "0.1.1";
@@ -8,7 +8,7 @@ mkDerivation {
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base ];
+  libraryHaskellDepends = [ base base-orphans ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

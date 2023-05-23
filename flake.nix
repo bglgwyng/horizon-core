@@ -91,13 +91,13 @@
             ghcData = builtins.fromJSON (builtins.readFile "${self}/ghc.json");
 
             horizonLegacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
-              buildHaskellPackages = pkgs.haskell.packages.ghc961;
+              buildHaskellPackages = pkgs.haskell.packages.ghc945;
               compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
               configurationCommon = import ./configuration/common.nix;
               configurationDarwin = { pkgs, haskellLib }: self: super: { };
               configurationNix = { pkgs, haskellLib }: self: super: { };
-              ghc = pkgs.haskell.compiler.ghc961;
+              ghc = pkgs.haskell.compiler.ghc945;
               inherit haskellLib;
               initialPackages = import ./initial-packages.nix;
               nonHackagePackages = self: super: { };
