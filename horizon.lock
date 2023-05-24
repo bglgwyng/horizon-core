@@ -572,7 +572,7 @@
   }
 , { mapKey = "horizon-spec"
   , mapValue =
-      "0e2b6f479f1e59d779d67a69ed2d4d6d6a35e929bc6e40bc62293ded09436057"
+      "7563da5368b8a22899774a46f34f110af96edb3049d9185615a091231eaaeac7"
   }
 , { mapKey = "horizon-spec-lens"
   , mapValue =
@@ -1461,6 +1461,14 @@
 , { mapKey = "vector-th-unbox"
   , mapValue =
       "81c1914bdb05d2b5998721ee884e0467bd3b738cc68d7de7307f1d2c76d48141"
+  }
+, { mapKey = "version-natural"
+  , mapValue =
+      "0e3165f3d5ebb64cb0c2bdd79bca9dbd4ca5e5c9adfeab3d068f48bb368070b0"
+  }
+, { mapKey = "version-natural-dhall-instance"
+  , mapValue =
+      "11f918b43e8f3135220ebd53c906ae32672a0bb8e310aa217db5e78097c12bf5"
   }
 , { mapKey = "void"
   , mapValue =

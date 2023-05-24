@@ -733,6 +733,10 @@ self: with pkgs.haskell.lib; {
 
   vector-th-unbox = self.callPackage (./pkgs/vector-th-unbox.nix) { };
 
+  version-natural = self.callPackage (./pkgs/version-natural.nix) { };
+
+  version-natural-dhall-instance = self.callPackage (./pkgs/version-natural-dhall-instance.nix) { };
+
   void = self.callPackage (./pkgs/void.nix) { };
 
   vty = self.callPackage (./pkgs/vty.nix) { };
