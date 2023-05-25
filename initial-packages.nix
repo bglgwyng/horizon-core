@@ -613,6 +613,8 @@ self: with pkgs.haskell.lib; {
 
   stringbuilder = self.callPackage (./pkgs/stringbuilder.nix) { };
 
+  svg-builder = self.callPackage (./pkgs/svg-builder.nix) { };
+
   syb = self.callPackage (./pkgs/syb.nix) { };
 
   sydtest = self.callPackage (./pkgs/sydtest.nix) { };

@@ -1222,13 +1222,17 @@
   , mapValue =
       "75db0a74d4d511b112b8c5f0f74b4e7dfaa5ed153df82c82a76c7a79f25fef91"
   }
+, { mapKey = "svg-builder"
+  , mapValue =
+      "8db99395b481cc110e1efff2a42d58eff1828359fb5050745bad9043b3eacc0f"
+  }
 , { mapKey = "syb"
   , mapValue =
       "01e38290e00b498a2cdcb515e466bb826ba59fafec01b8327de205945cf330b1"
   }
 , { mapKey = "sydtest"
   , mapValue =
-      "7f447b82e25f8288f5cf90f44a48ef22e93cf8caf708cd8192ce16bf0182e906"
+      "d2f9dfd2d88aecd68f0b72068a95ef37e9a44e8292baf9a1a5b1623da92f9562"
   }
 , { mapKey = "sydtest-discover"
   , mapValue =

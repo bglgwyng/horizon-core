@@ -411,6 +411,7 @@ let packages =
       , strict = H.callHackage "strict" "0.5"
       , string-qq = H.callHackage "string-qq" "0.0.4"
       , stringbuilder = H.callHackage "stringbuilder" "0.5.1"
+      , svg-builder = H.callHackage "svg-builder" "0.1.1"
       , syb = H.callHackage "syb" "0.7.2.3"
       , sydtest = H.callHackage "sydtest" "0.15.0.0"
       , sydtest-discover = H.callHackage "sydtest-discover" "0.0.0.3"
