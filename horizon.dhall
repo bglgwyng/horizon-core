@@ -377,6 +377,7 @@ let packages =
             "https://github.com/locallycompact/rere"
             "f62a29b9ca960877cf594f112be3955011824cc9"
             (None H.Subdir)
+      , resolv = H.callHackage "resolv" "0.2.0.1"
       , resourcet = H.callHackage "resourcet" "1.3.0"
       , safe = H.callHackage "safe" "0.3.19"
       , safe-coloured-text = H.callHackage "safe-coloured-text" "0.2.0.1"

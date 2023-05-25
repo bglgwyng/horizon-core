@@ -1082,6 +1082,10 @@
   , mapValue =
       "74381286df7059c6883ce0e95db24f25e5724e1450d40faf84a22ad64f709024"
   }
+, { mapKey = "resolv"
+  , mapValue =
+      "65f5cba2f61ce01b0d533b6e300fee94338ed64623371b01db963919e470b8d4"
+  }
 , { mapKey = "resourcet"
   , mapValue =
       "f1f409ef2048f2896c046734c10486ddb9d1a6013760e2d20f6c7d0ae3decffe"

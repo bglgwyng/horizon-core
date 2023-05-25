@@ -543,6 +543,8 @@ self: with pkgs.haskell.lib; {
 
   rere = self.callPackage (./pkgs/rere.nix) { };
 
+  resolv = self.callPackage (./pkgs/resolv.nix) { };
+
   resourcet = self.callPackage (./pkgs/resourcet.nix) { };
 
   safe = self.callPackage (./pkgs/safe.nix) { };
