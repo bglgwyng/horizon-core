@@ -1,15 +1,13 @@
 { mkDerivation, QuickCheck, base, bytestring, containers, deepseq
-, directory, exceptions, filepath, gauge, hspec, kan-extensions
-, lib, mono-traversable, mtl, mwc-random, primitive, resourcet
-, safe, silently, split, text, transformers, unix, unliftio
+, directory, exceptions, filepath, gauge, hspec, lib
+, mono-traversable, mtl, mwc-random, primitive, resourcet, safe
+, silently, split, text, transformers, unix, unliftio
 , unliftio-core, vector
 }:
 mkDerivation {
   pname = "conduit";
-  version = "1.3.4.3";
-  sha256 = "aca2a086a6ee065a5d1f1efc0632bccf52a8f961e4134a4fb60447765987907d";
-  revision = "1";
-  editedCabalFile = "0fsvnlx8gd9d8f70f6gl68ljhmff790anrifrixcflz0j2kfxwjh";
+  version = "1.3.5";
+  sha256 = "2bb0d3e0eecc43e3d1d8cfc2125914f9175cde752be2d5908a1e120f321c782d";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -23,8 +21,7 @@ mkDerivation {
     transformers unliftio vector
   ];
   benchmarkHaskellDepends = [
-    base containers deepseq gauge hspec kan-extensions mwc-random
-    transformers vector
+    base containers deepseq gauge hspec mwc-random transformers vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

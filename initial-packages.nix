@@ -497,6 +497,8 @@ self: with pkgs.haskell.lib; {
 
   prettyprinter-ansi-terminal = self.callPackage (./pkgs/prettyprinter-ansi-terminal.nix) { };
 
+  prettyprinter-compat-ansi-wl-pprint = self.callPackage (./pkgs/prettyprinter-compat-ansi-wl-pprint.nix) { };
+
   primitive = self.callPackage (./pkgs/primitive.nix) { };
 
   primitive-addr = self.callPackage (./pkgs/primitive-addr.nix) { };

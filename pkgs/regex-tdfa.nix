@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "regex-tdfa";
-  version = "1.3.2";
-  sha256 = "2660d7dc5f00718c39454c844d354dea26d605db9864f80951efad5f7284dfd1";
+  version = "1.3.2.1";
+  sha256 = "5c8bf8b5274dd45a9afa72bb4f51602df429b4dfd2a05275da5d78c00e7b8295";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
