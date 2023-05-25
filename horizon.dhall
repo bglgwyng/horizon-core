@@ -2,11 +2,7 @@ let H =
       https://gitlab.horizon-haskell.net/dhall/horizon-spec/-/raw/0.10.0/horizon-spec/package.dhall
 
 let packages =
-      { Cabal =
-          H.callGit
-            "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "d53b4d46c51f5162e84765fd69d9c8806eea15b1"
-            (Some "Cabal/")
+      { Cabal = H.callHackage "Cabal" "3.8.1.0"
       , Cabal-QuickCheck =
           H.callGit
             "https://gitlab.haskell.org/ghc/packages/Cabal"
@@ -17,11 +13,7 @@ let packages =
             "https://gitlab.haskell.org/ghc/packages/Cabal"
             "d53b4d46c51f5162e84765fd69d9c8806eea15b1"
             (Some "Cabal-described/")
-      , Cabal-syntax =
-          H.callGit
-            "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "d53b4d46c51f5162e84765fd69d9c8806eea15b1"
-            (Some "Cabal-syntax/")
+      , Cabal-syntax = H.callHackage "Cabal-syntax" "3.8.1.0"
       , Cabal-tree-diff =
           H.callGit
             "https://gitlab.haskell.org/ghc/packages/Cabal"
@@ -182,7 +174,7 @@ let packages =
       , hopenssl = H.callHackage "hopenssl" "2.2.5"
       , horizon-gen-nix =
           H.callTarball
-            "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix/-/archive/0.9.0/horizon-gen-nix-0.9.0.tar.gz"
+            "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix/-/archive/0.10.0/horizon-gen-nix-0.10.0.tar.gz"
             (Some "horizon-gen-nix/")
       , horizon-spec =
           H.callTarball

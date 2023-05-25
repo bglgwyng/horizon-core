@@ -1,17 +1,13 @@
 { mkDerivation, array, base, binary, bytestring, containers
-, deepseq, directory, fetchgit, filepath, lib, mtl, parsec, pretty
-, text, time, transformers, unix
+, deepseq, directory, filepath, lib, mtl, parsec, pretty, text
+, time, transformers, unix
 }:
 mkDerivation {
   pname = "Cabal-syntax";
-  version = "3.11.0.0";
-  src = fetchgit {
-    url = "https://gitlab.haskell.org/ghc/packages/Cabal";
-    sha256 = "0hcmflfjiz0pv42lhvwh5096a6vbmmazihp0r9c2snrn5rzw2zm2";
-    rev = "d53b4d46c51f5162e84765fd69d9c8806eea15b1";
-    fetchSubmodules = true;
-  };
-  postUnpack = "sourceRoot+=/Cabal-syntax/; echo source root reset to $sourceRoot";
+  version = "3.8.1.0";
+  sha256 = "07e8ddb19fe01781485f1522b6afc22aba680b0ab28ebe6bbfb84a2dd698ce0f";
+  revision = "3";
+  editedCabalFile = "14zm8h7sfawysr9g37in8by8aj1p87fywj83hmshp8n6lrxr6bgd";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

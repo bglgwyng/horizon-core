@@ -1,6 +1,6 @@
 [ { mapKey = "Cabal"
   , mapValue =
-      "602375b8f8959860cdaf42f06eaaf4ba42ebaf4692ab8e83071b6c092c0c46cb"
+      "f50d961a0c6cf505c620dd3517360917660f2ccdcbc2046c48ce977eabdc505a"
   }
 , { mapKey = "Cabal-QuickCheck"
   , mapValue =
@@ -12,7 +12,7 @@
   }
 , { mapKey = "Cabal-syntax"
   , mapValue =
-      "b421fcfa437353ee7c1e68b0a4469f8cec174315d05ef32e9ccbf69c2a92b785"
+      "4b72ee9690cefd569594b7fbed69c0a7b768315f3ff7280803cab88ffc664eee"
   }
 , { mapKey = "Cabal-tree-diff"
   , mapValue =
@@ -568,7 +568,7 @@
   }
 , { mapKey = "horizon-gen-nix"
   , mapValue =
-      "1572384e8e36caac26a099001869bed70549683afd8ce448eadb1d8d61711d35"
+      "e12c4b8977cf150719dad41cb84da707645d35f185e559800a33e427e7acaf65"
   }
 , { mapKey = "horizon-spec"
   , mapValue =
