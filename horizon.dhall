@@ -284,6 +284,7 @@ let packages =
       , lifted-base = H.callHackage "lifted-base" "0.2.3.12"
       , logging-facade = H.callHackage "logging-facade" "0.3.1"
       , logict = H.callHackage "logict" "0.8.0.0"
+      , lukko = H.callHackage "lukko" "0.1.1.3"
       , managed = H.callHackage "managed" "1.0.10"
       , math-functions = H.callHackage "math-functions" "0.3.4.2"
       , megaparsec = H.callHackage "megaparsec" "9.3.0"

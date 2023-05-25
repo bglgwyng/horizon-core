@@ -393,6 +393,8 @@ self: with pkgs.haskell.lib; {
 
   logict = self.callPackage (./pkgs/logict.nix) { };
 
+  lukko = self.callPackage (./pkgs/lukko.nix) { };
+
   managed = self.callPackage (./pkgs/managed.nix) { };
 
   math-functions = self.callPackage (./pkgs/math-functions.nix) { };

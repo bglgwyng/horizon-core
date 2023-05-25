@@ -782,6 +782,10 @@
   , mapValue =
       "cd51d86dac8f8b400e619ef24a61fd206106ec699675ef18a80a3a5e2008bd30"
   }
+, { mapKey = "lukko"
+  , mapValue =
+      "2a4b407dcd441c88f3fb4e1c340a1cdf8dd544e4f53521c95da86b4b7aaf535f"
+  }
 , { mapKey = "managed"
   , mapValue =
       "baca214666c73112a47b8bf090d8fcc7f674de4917b93e2531a0338a4733450f"
