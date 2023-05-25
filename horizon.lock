@@ -230,6 +230,10 @@
   , mapValue =
       "c950061bec971debdc3f9b464a5bfa814d212fe528bedf8e71b191280891526e"
   }
+, { mapKey = "cabal-install"
+  , mapValue =
+      "c9ac22cceb451cf8e32e603953953759c031d60fd414dfd860c4ef727dcda319"
+  }
 , { mapKey = "cabal-install-solver"
   , mapValue =
       "bc9414c00c51458217c4d93f0accd376b3a4540742e81b928332e14151f15bbc"
