@@ -117,6 +117,8 @@ self: with pkgs.haskell.lib; {
 
   cabal-doctest = self.callPackage (./pkgs/cabal-doctest.nix) { };
 
+  cabal-install-solver = self.callPackage (./pkgs/cabal-install-solver.nix) { };
+
   cabal2nix = self.callPackage (./pkgs/cabal2nix.nix) { };
 
   call-stack = self.callPackage (./pkgs/call-stack.nix) { };
