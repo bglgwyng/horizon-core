@@ -538,6 +538,10 @@
   , mapValue =
       "96d5e823427f5729e2edfa9cc18e489dcf259a874f402110f1f8437d2d17a5df"
   }
+, { mapKey = "hackage-security"
+  , mapValue =
+      "d1a71d2ec41e341a16a57da7fb6d500fbc3a23b8ca95de7b19c29e562216e4ab"
+  }
 , { mapKey = "half"
   , mapValue =
       "a1a28cc0cd2b157781608793734694c994cdba4df41d33d05298ab764a3bedee"

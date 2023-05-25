@@ -172,6 +172,7 @@ let packages =
       , ghc-paths = H.callHackage "ghc-paths" "0.1.0.12"
       , gitlab-haskell = H.callHackage "gitlab-haskell" "1.0.0.1"
       , hackage-db = H.callHackage "hackage-db" "2.1.2"
+      , hackage-security = H.callHackage "hackage-security" "0.6.2.3"
       , half = H.callHackage "half" "0.3.1"
       , happy =
           H.callGit

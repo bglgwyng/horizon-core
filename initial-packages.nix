@@ -271,6 +271,8 @@ self: with pkgs.haskell.lib; {
 
   hackage-db = self.callPackage (./pkgs/hackage-db.nix) { };
 
+  hackage-security = self.callPackage (./pkgs/hackage-security.nix) { };
+
   half = self.callPackage (./pkgs/half.nix) { };
 
   happy = self.callPackage (./pkgs/happy.nix) { };
