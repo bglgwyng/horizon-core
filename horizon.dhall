@@ -392,6 +392,7 @@ let packages =
       , silently = H.callHackage "silently" "1.2.5.3"
       , simple-reflect = H.callHackage "simple-reflect" "0.3.3"
       , simple-sendfile = H.callHackage "simple-sendfile" "0.2.30"
+      , singleton-bool = H.callHackage "singleton-bool" "0.1.7"
       , smallcheck = H.callHackage "smallcheck" "1.2.1"
       , socks = H.callHackage "socks" "0.6.1"
       , some = H.callHackage "some" "1.0.5"

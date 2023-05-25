@@ -569,6 +569,8 @@ self: with pkgs.haskell.lib; {
 
   simple-sendfile = self.callPackage (./pkgs/simple-sendfile.nix) { };
 
+  singleton-bool = self.callPackage (./pkgs/singleton-bool.nix) { };
+
   smallcheck = self.callPackage (./pkgs/smallcheck.nix) { };
 
   socks = self.callPackage (./pkgs/socks.nix) { };

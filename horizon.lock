@@ -1134,6 +1134,10 @@
   , mapValue =
       "dcd3edae01cb5bf835e7ea4e8563765463546a791f0ec7178f61ba7e363f3b46"
   }
+, { mapKey = "singleton-bool"
+  , mapValue =
+      "830ff8a4abbc77b6cbe1fdd1bb03d4e4ecb02e9d41205b2645481a0a60b5eaaf"
+  }
 , { mapKey = "smallcheck"
   , mapValue =
       "397f0b2f318f98b7ea93eb10016e1b702985690ef4525f131cc7b4ff6aa0ceb8"
