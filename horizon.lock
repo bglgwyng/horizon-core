@@ -410,6 +410,10 @@
   , mapValue =
       "7e7a7a4310ddea52971f1c3e50282bb933763d61da777a6e1e094cb54e821675"
   }
+, { mapKey = "echo"
+  , mapValue =
+      "9f54c73d8de885eb38e087f3bcbd272689a26feab340a1eb4e9d577834318338"
+  }
 , { mapKey = "either"
   , mapValue =
       "2a2f814b9889d03c44d4d312a5e619e272a116eff199b08a515924892b2339b7"

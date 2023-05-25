@@ -207,6 +207,8 @@ self: with pkgs.haskell.lib; {
 
   easy-file = self.callPackage (./pkgs/easy-file.nix) { };
 
+  echo = self.callPackage (./pkgs/echo.nix) { };
+
   either = self.callPackage (./pkgs/either.nix) { };
 
   entropy = self.callPackage (./pkgs/entropy.nix) { };

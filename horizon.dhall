@@ -132,6 +132,7 @@ let packages =
       , doctest-parallel = H.callHackage "doctest-parallel" "0.3.0.1"
       , dotgen = H.callHackage "dotgen" "0.4.3"
       , easy-file = H.callHackage "easy-file" "0.2.3"
+      , echo = H.callHackage "echo" "0.1.4"
       , either = H.callHackage "either" "5.0.2"
       , entropy = H.callHackage "entropy" "0.4.1.10"
       , envparse = H.callHackage "envparse" "0.5.0"
