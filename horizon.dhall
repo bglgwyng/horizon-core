@@ -134,6 +134,7 @@ let packages =
       , dotgen = H.callHackage "dotgen" "0.4.3"
       , easy-file = H.callHackage "easy-file" "0.2.3"
       , echo = H.callHackage "echo" "0.1.4"
+      , ed25519 = H.callHackage "ed25519" "0.0.5.0"
       , edit-distance = H.callHackage "edit-distance" "0.2.2.1"
       , either = H.callHackage "either" "5.0.2"
       , entropy = H.callHackage "entropy" "0.4.1.10"
