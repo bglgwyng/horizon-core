@@ -209,6 +209,8 @@ self: with pkgs.haskell.lib; {
 
   echo = self.callPackage (./pkgs/echo.nix) { };
 
+  edit-distance = self.callPackage (./pkgs/edit-distance.nix) { };
+
   either = self.callPackage (./pkgs/either.nix) { };
 
   entropy = self.callPackage (./pkgs/entropy.nix) { };

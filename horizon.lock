@@ -414,6 +414,10 @@
   , mapValue =
       "9f54c73d8de885eb38e087f3bcbd272689a26feab340a1eb4e9d577834318338"
   }
+, { mapKey = "edit-distance"
+  , mapValue =
+      "b4a57b36685228c8548fe197ef9bbfb6912021742225388677e11581d84672c6"
+  }
 , { mapKey = "either"
   , mapValue =
       "2a2f814b9889d03c44d4d312a5e619e272a116eff199b08a515924892b2339b7"
