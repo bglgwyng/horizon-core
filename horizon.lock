@@ -648,7 +648,7 @@
   }
 , { mapKey = "hspec-core"
   , mapValue =
-      "3bd46cd0978273c31542b0560312ebd0f7e7958554c6827e0423a4807276a074"
+      "8884544a5cbe7d9487842e1e6293993176e69d3b9e834c17e9e81635e9b75979"
   }
 , { mapKey = "hspec-discover"
   , mapValue =
