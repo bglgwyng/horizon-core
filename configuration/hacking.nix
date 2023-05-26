@@ -1,7 +1,5 @@
 final: prev: {
 
-  Cabal-described = null; # depends on rere
-
   bytestring-handle = null; # fixable
 
   extra = null; # fixable
@@ -19,8 +17,6 @@ final: prev: {
   interpolate = null; # depends on haskell-src-exts
 
   monad-peel = null; # fixable
-
-  rere = null; # something wierd going on
 
   tasty-th = null; # depends on haskell-src-exts
 
