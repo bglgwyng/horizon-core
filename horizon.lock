@@ -920,7 +920,7 @@
   }
 , { mapKey = "optparse-applicative"
   , mapValue =
-      "20220d51b395bd486b1cd6bd685fa65ee3cbf63eb7c51ac3148399827dbc6b02"
+      "79af30fc999939b6443415c74a6f5e95d93fac1da681c4b7bd209428c1b37911"
   }
 , { mapKey = "parallel"
   , mapValue =

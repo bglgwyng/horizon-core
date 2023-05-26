@@ -1,17 +1,15 @@
-{ mkDerivation, QuickCheck, base, lib, prettyprinter
-, prettyprinter-ansi-terminal, process, transformers
-, transformers-compat
+{ mkDerivation, QuickCheck, ansi-wl-pprint, base, lib, process
+, transformers, transformers-compat
 }:
 mkDerivation {
   pname = "optparse-applicative";
-  version = "0.18.0.0";
-  sha256 = "d20d0b1a663bd6c7262668cf223f98c00b951c94cbd4837e3c2d9025c692b5c7";
+  version = "0.17.1.0";
+  sha256 = "d179cb740139c55e6dada3c00efaea45f6853a1974d374668323bbbd07e0a5ef";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base prettyprinter prettyprinter-ansi-terminal process transformers
-    transformers-compat
+    ansi-wl-pprint base process transformers transformers-compat
   ];
   testHaskellDepends = [ base QuickCheck ];
   enableLibraryProfiling = true;
