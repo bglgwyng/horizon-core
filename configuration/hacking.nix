@@ -20,8 +20,6 @@ final: prev: {
 
   monad-peel = null; # fixable
 
-  rere = null; # something wierd going on
-
   tasty-th = null; # depends on haskell-src-exts
 
   test-framework-th = null; # depends on haskell-src-exts
