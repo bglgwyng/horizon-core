@@ -1,6 +1,6 @@
 { mkDerivation, MonadRandom, QuickCheck, async, autodocodec
 , autodocodec-yaml, base, bytestring, containers, dlist, envparse
-, filepath, lib, mtl, optparse-applicative, path, path-io
+, fetchgit, filepath, lib, mtl, optparse-applicative, path, path-io
 , pretty-show, quickcheck-io, random, random-shuffle, safe
 , safe-coloured-text, safe-coloured-text-terminfo, stm, svg-builder
 , sydtest-discover, text, vector
@@ -8,7 +8,13 @@
 mkDerivation {
   pname = "sydtest";
   version = "0.15.0.0";
-  sha256 = "9ac6ba8cfe5b1da06ed0a10a6762f8ab24567030af9704c50afc3616db94317b";
+  src = fetchgit {
+    url = "https://github.com/locallycompact/sydtest";
+    sha256 = "0dnipb934vi2vp8d9wf48ywwpiq3p0qhd8wn6nsx55b79ycmld2j";
+    rev = "0647ef989b2341f4de6f6a8ffc634f90c9afd837";
+    fetchSubmodules = true;
+  };
+  postUnpack = "sourceRoot+=/sydtest/; echo source root reset to $sourceRoot";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
