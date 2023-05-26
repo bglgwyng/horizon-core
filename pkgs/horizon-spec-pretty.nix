@@ -3,10 +3,10 @@
 }:
 mkDerivation {
   pname = "horizon-spec-pretty";
-  version = "0.1.0";
+  version = "0.1.2";
   src = fetchzip {
     url = "https://gitlab.horizon-haskell.net/haskell/horizon-spec-pretty/-/archive/0.1.2/horizon-spec-pretty-0.1.2.tar.gz";
-    sha256 = "1dc6qxj0hkk8fs9ygi86p44x43pngxj1wz5fsxfh1k14n8v39b90";
+    sha256 = "0wx5al0qjm05nb28lffk268yb68sy9jii691crwd4mlixclvdmy3";
   };
   postUnpack = "sourceRoot+=/horizon-spec-pretty/; echo source root reset to $sourceRoot";
   isLibrary = true;

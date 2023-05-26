@@ -222,7 +222,7 @@ let packages =
       , hopenssl = H.callHackage "hopenssl" "2.2.5"
       , horizon-gen-nix =
           H.callTarball
-            "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix/-/archive/0.10.0/horizon-gen-nix-0.10.0.tar.gz"
+            "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix/-/archive/0.10.2/horizon-gen-nix-0.10.0.tar.gz"
             (Some "horizon-gen-nix/")
       , horizon-spec =
           H.callTarball
@@ -492,7 +492,8 @@ let packages =
       , vector-stream = H.callHackage "vector-stream" "0.1.0.0"
       , vector-th-unbox = H.callHackage "vector-th-unbox" "0.2.2"
       , version-natural = H.callHackage "version-natural" "0.1.0.0"
-      , version-natural-dhall-instance = H.callHackage "version-natural-dhall-instance" "0.2.0.0"
+      , version-natural-dhall-instance =
+          H.callHackage "version-natural-dhall-instance" "0.2.0.0"
       , void = H.callHackage "void" "0.7.3"
       , vty = H.callHackage "vty" "5.38"
       , wai = H.callHackage "wai" "3.2.3"
