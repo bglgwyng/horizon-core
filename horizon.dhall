@@ -491,6 +491,8 @@ let packages =
           H.callHackage "vector-binary-instances" "0.2.5.2"
       , vector-stream = H.callHackage "vector-stream" "0.1.0.0"
       , vector-th-unbox = H.callHackage "vector-th-unbox" "0.2.2"
+      , version-natural = H.callHackage "version-natural" "0.1.0.0"
+      , version-natural-dhall-instance = H.callHackage "version-natural-dhall-instance" "0.2.0.0"
       , void = H.callHackage "void" "0.7.3"
       , vty = H.callHackage "vty" "5.38"
       , wai = H.callHackage "wai" "3.2.3"

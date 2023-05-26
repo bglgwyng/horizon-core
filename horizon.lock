@@ -1526,6 +1526,14 @@
   , mapValue =
       "a13d331797512a4d0623b68c4ed1c0e3a25c2483f548e1df95c0fb91d3434a23"
   }
+, { mapKey = "version-natural"
+  , mapValue =
+      "e32f8ed7ca7aa4e2a857be2930ae88d12e6bcf5f207a3902a3039b76aaa3397f"
+  }
+, { mapKey = "version-natural-dhall-instance"
+  , mapValue =
+      "4ccd473d95237354fe6845699a791934e924feccd214cebffef1475375b5c229"
+  }
 , { mapKey = "void"
   , mapValue =
       "76dc262d2c4547dda1191ee41f9887dd1324ef7071f94190e94f7c301297189a"
