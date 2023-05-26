@@ -1,14 +1,20 @@
 { mkDerivation, MonadRandom, QuickCheck, async, autodocodec
 , autodocodec-yaml, base, bytestring, containers, dlist, envparse
-, filepath, lib, mtl, optparse-applicative, path, path-io
+, fetchgit, filepath, lib, mtl, optparse-applicative, path, path-io
 , pretty-show, quickcheck-io, random, random-shuffle, safe
-, safe-coloured-text, safe-coloured-text-terminfo, stm
+, safe-coloured-text, safe-coloured-text-terminfo, stm, svg-builder
 , sydtest-discover, text, vector
 }:
 mkDerivation {
   pname = "sydtest";
-  version = "0.13.0.4";
-  sha256 = "77bf99fd148af936cd8e30886a30644a2ff67c63464313d79e809b8ae74fe96c";
+  version = "0.15.0.0";
+  src = fetchgit {
+    url = "https://github.com/locallycompact/sydtest";
+    sha256 = "0dnipb934vi2vp8d9wf48ywwpiq3p0qhd8wn6nsx55b79ycmld2j";
+    rev = "0647ef989b2341f4de6f6a8ffc634f90c9afd837";
+    fetchSubmodules = true;
+  };
+  postUnpack = "sourceRoot+=/sydtest/; echo source root reset to $sourceRoot";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -16,7 +22,8 @@ mkDerivation {
     async autodocodec autodocodec-yaml base bytestring containers dlist
     envparse filepath MonadRandom mtl optparse-applicative path path-io
     pretty-show QuickCheck quickcheck-io random random-shuffle safe
-    safe-coloured-text safe-coloured-text-terminfo stm text vector
+    safe-coloured-text safe-coloured-text-terminfo stm svg-builder text
+    vector
   ];
   testHaskellDepends = [
     base bytestring path path-io QuickCheck random safe-coloured-text

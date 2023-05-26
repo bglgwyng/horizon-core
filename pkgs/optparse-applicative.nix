@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "optparse-applicative";
-  version = "0.17.0.0";
-  sha256 = "825b2e4d3dafe0ba64a073366a88062b3712b81f851793d9ce2327bee70af724";
+  version = "0.17.1.0";
+  sha256 = "d179cb740139c55e6dada3c00efaea45f6853a1974d374668323bbbd07e0a5ef";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

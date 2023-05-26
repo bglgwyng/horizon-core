@@ -52,7 +52,7 @@
   }
 , { mapKey = "PSQueue"
   , mapValue =
-      "cd538a8e39ad63c950828883eb6477f3d1a09eb0ac12a4166e0d0d205db973d2"
+      "3b043d176589ed8e810e3cca9b44b47fe0a33bb5b3dbc8f601e34340578e5e07"
   }
 , { mapKey = "QuickCheck"
   , mapValue =
@@ -88,7 +88,7 @@
   }
 , { mapKey = "ansi-terminal"
   , mapValue =
-      "c19ce8b303cb6ca0cd73be235d4c91491239c75d1955921c1bcb5be1ff4ec62f"
+      "62a9e5feb8c0ce2484a486120c9852b5688ea691f46d1e2f6f517ac98552f965"
   }
 , { mapKey = "ansi-terminal-types"
   , mapValue =
@@ -96,7 +96,7 @@
   }
 , { mapKey = "ansi-wl-pprint"
   , mapValue =
-      "829ba94ae59e1b5af7be65bd9cfec0d8f0684518a80aa2e536d719ef65e021a0"
+      "3fcf24cc286fbc6143ae14b6d6107333ad27a4b1a485373da67b2aafc1550e19"
   }
 , { mapKey = "appar"
   , mapValue =
@@ -230,6 +230,14 @@
   , mapValue =
       "c950061bec971debdc3f9b464a5bfa814d212fe528bedf8e71b191280891526e"
   }
+, { mapKey = "cabal-install"
+  , mapValue =
+      "c9ac22cceb451cf8e32e603953953759c031d60fd414dfd860c4ef727dcda319"
+  }
+, { mapKey = "cabal-install-solver"
+  , mapValue =
+      "bc9414c00c51458217c4d93f0accd376b3a4540742e81b928332e14151f15bbc"
+  }
 , { mapKey = "cabal2nix"
   , mapValue =
       "c327e8a48a0b3e0adde670288ec957ef6d2d21e6a3110f5a70726b0d90a03c2a"
@@ -244,7 +252,7 @@
   }
 , { mapKey = "cborg"
   , mapValue =
-      "7b2a3ef6216fc09ec3a845cbfca7ad609c2f8946fff165f41667f35080336b15"
+      "3da88fadc36244206b20d93015d65913850ce080b4765936776c229d50ac8fb7"
   }
 , { mapKey = "cborg-json"
   , mapValue =
@@ -284,11 +292,11 @@
   }
 , { mapKey = "concurrent-output"
   , mapValue =
-      "febf530372e113ef811cc20acfa231a06b3603b4269923cb3af2f4b615179fe8"
+      "16fd114dd4268449cf96c21a8e75562f4e7ee834659e78ff5975033e74de011d"
   }
 , { mapKey = "conduit"
   , mapValue =
-      "33d52440a3c647b5657ced03210900b07edaab602a9eb60271b7b2f9f63852cb"
+      "e2f97f825e068d5aa2522b2e0655574814bfd3dc49485600cf3ca6c602d14648"
   }
 , { mapKey = "conduit-extra"
   , mapValue =
@@ -408,7 +416,19 @@
   }
 , { mapKey = "easy-file"
   , mapValue =
-      "7e7a7a4310ddea52971f1c3e50282bb933763d61da777a6e1e094cb54e821675"
+      "54817959ea699493842d23790adea4997aa8a28d2123f081cdd01876a2b95e10"
+  }
+, { mapKey = "echo"
+  , mapValue =
+      "9f54c73d8de885eb38e087f3bcbd272689a26feab340a1eb4e9d577834318338"
+  }
+, { mapKey = "ed25519"
+  , mapValue =
+      "00e48a98c4498816a67e382987da5b99aff8337ecd303ff4ccf2afaef81780bb"
+  }
+, { mapKey = "edit-distance"
+  , mapValue =
+      "b4a57b36685228c8548fe197ef9bbfb6912021742225388677e11581d84672c6"
   }
 , { mapKey = "either"
   , mapValue =
@@ -432,7 +452,7 @@
   }
 , { mapKey = "extra"
   , mapValue =
-      "910258d63f7aa6976790bcd62e7ee03a8f48ad17b9baa7faf919af0716b3052d"
+      "d9311cd54a4073db504772869172012436c2982bfd6bf5a46c332d274d6710a0"
   }
 , { mapKey = "fail"
   , mapValue =
@@ -484,7 +504,7 @@
   }
 , { mapKey = "generic-deriving"
   , mapValue =
-      "d31608c89390d8afc403018205bbeef95f557dbb211b3b141f6177fc3b81e245"
+      "2d81001835699947133e7cc384c4b82b8d17dcf0549e19309209cb4555cfd104"
   }
 , { mapKey = "generic-random"
   , mapValue =
@@ -520,7 +540,11 @@
   }
 , { mapKey = "hackage-db"
   , mapValue =
-      "96d5e823427f5729e2edfa9cc18e489dcf259a874f402110f1f8437d2d17a5df"
+      "45487747c7d095084b4fd9458a033477761d1f71a94135feca029d7eb9610c84"
+  }
+, { mapKey = "hackage-security"
+  , mapValue =
+      "d1a71d2ec41e341a16a57da7fb6d500fbc3a23b8ca95de7b19c29e562216e4ab"
   }
 , { mapKey = "half"
   , mapValue =
@@ -620,15 +644,15 @@
   }
 , { mapKey = "hspec"
   , mapValue =
-      "3b323e004f49c61a5ec58d5a252e9542431964a3e6384a1aee07bef3536d9f55"
+      "4668054d7bea122c82c2810998133a0a91b57da082c426702afb804f57b59758"
   }
 , { mapKey = "hspec-core"
   , mapValue =
-      "3bd46cd0978273c31542b0560312ebd0f7e7958554c6827e0423a4807276a074"
+      "8884544a5cbe7d9487842e1e6293993176e69d3b9e834c17e9e81635e9b75979"
   }
 , { mapKey = "hspec-discover"
   , mapValue =
-      "a7cf461963882a63fb6eba3ba250161c1ee5733dd29164036168ed4ce44eb7cc"
+      "9e579f0729e72b4640b64ad8a11ce5d580e0e9ef5713b7b58832701a07737b13"
   }
 , { mapKey = "hspec-expectations"
   , mapValue =
@@ -664,7 +688,7 @@
   }
 , { mapKey = "http2"
   , mapValue =
-      "cfc0f61ffc6b226d3a5ad7819f9253f98a1cab9347c8465e4edd8dfad949b49c"
+      "ad1dff27babc6ad51c6595f052fe6dc5e124f7abe26ce71acfefb619fbf553dd"
   }
 , { mapKey = "httpd-shed"
   , mapValue =
@@ -768,7 +792,11 @@
   }
 , { mapKey = "logict"
   , mapValue =
-      "cd51d86dac8f8b400e619ef24a61fd206106ec699675ef18a80a3a5e2008bd30"
+      "9a8dfd2a6bb9550a888bfa4c8217a3034d1094ec8c14316ae84af963984e3929"
+  }
+, { mapKey = "lukko"
+  , mapValue =
+      "2a4b407dcd441c88f3fb4e1c340a1cdf8dd544e4f53521c95da86b4b7aaf535f"
   }
 , { mapKey = "managed"
   , mapValue =
@@ -780,7 +808,7 @@
   }
 , { mapKey = "megaparsec"
   , mapValue =
-      "40c1bbe7d428b6dfdb3cd09d179736321b3a46f828f4f6a10f11b7ce902bdc1b"
+      "0f3d4e1e25dac568b81f009b8bd441942c52c81e2ac47b69c9ef57f2d5a99dda"
   }
 , { mapKey = "memory"
   , mapValue =
@@ -800,7 +828,7 @@
   }
 , { mapKey = "microlens-th"
   , mapValue =
-      "045b571994a80df8b88e8ca388828ea3d26d5f637c4efc07fb76d6449a0360b4"
+      "75941f94d62be8f8510599eb83c47517699e8e5468c0c336ccecfb408e682022"
   }
 , { mapKey = "mime-types"
   , mapValue =
@@ -856,7 +884,7 @@
   }
 , { mapKey = "network"
   , mapValue =
-      "72879b3da66c6faa4ca94f32863189b42d23748df90db354d86315a01b5b3ee3"
+      "dd334c4f6ab7dfb33bb55fea7b38572a0003a5c17e8b36b4cbc29dedadc23ba5"
   }
 , { mapKey = "network-bsd"
   , mapValue =
@@ -892,7 +920,7 @@
   }
 , { mapKey = "optparse-applicative"
   , mapValue =
-      "b1449d7533ebcd60cfae40633ae3fa45fe94ef53fc04fcf0c7052dd82093c869"
+      "79af30fc999939b6443415c74a6f5e95d93fac1da681c4b7bd209428c1b37911"
   }
 , { mapKey = "parallel"
   , mapValue =
@@ -924,7 +952,7 @@
   }
 , { mapKey = "path-io"
   , mapValue =
-      "93ac1f6a3ae16d0fe90b6f752864a7234a3e8b61f3f4391ef5fa102097df3f61"
+      "98749a8b09e4c9dff7f8775d6e7932bf075170442eeadf6da78e7cb66b0b3665"
   }
 , { mapKey = "patience"
   , mapValue =
@@ -961,6 +989,10 @@
 , { mapKey = "prettyprinter-ansi-terminal"
   , mapValue =
       "352ccc0f4c38a8deed885802708837b11eec976e6861099388c1fe6544c67c77"
+  }
+, { mapKey = "prettyprinter-compat-ansi-wl-pprint"
+  , mapValue =
+      "2c31e53e25ccd91f53e87e193a515a51a822565897c50457c0f6c3aec9db6b02"
   }
 , { mapKey = "primitive"
   , mapValue =
@@ -1048,7 +1080,7 @@
   }
 , { mapKey = "regex-tdfa"
   , mapValue =
-      "977eea312a9610942b4da8a86dc5a74de2b614880ba08f7de2b89e05d3686e84"
+      "027bd158d2cff292df33688b8177896a5f060713c8fb2eb0c0a3dd8288ac85bb"
   }
 , { mapKey = "repline"
   , mapValue =
@@ -1057,6 +1089,10 @@
 , { mapKey = "rere"
   , mapValue =
       "74381286df7059c6883ce0e95db24f25e5724e1450d40faf84a22ad64f709024"
+  }
+, { mapKey = "resolv"
+  , mapValue =
+      "2e2d346564302d9902fbeab5802aa70a2a699d679e44418fcf85ede33e927ab4"
   }
 , { mapKey = "resourcet"
   , mapValue =
@@ -1120,7 +1156,11 @@
   }
 , { mapKey = "simple-sendfile"
   , mapValue =
-      "dcd3edae01cb5bf835e7ea4e8563765463546a791f0ec7178f61ba7e363f3b46"
+      "fda8b09f2a954500727a40e2bba6391ededfbf722c0e76658b1f4fc1a2bb5f6f"
+  }
+, { mapKey = "singleton-bool"
+  , mapValue =
+      "830ff8a4abbc77b6cbe1fdd1bb03d4e4ecb02e9d41205b2645481a0a60b5eaaf"
   }
 , { mapKey = "smallcheck"
   , mapValue =
@@ -1168,7 +1208,7 @@
   }
 , { mapKey = "streaming-commons"
   , mapValue =
-      "500f7eb9a6720b5ddfb96be377225c51bb3e443c1ed7377b634d41aa09b271fe"
+      "a7230d2c29f7b02711b7c23d1f66326d70372951bc3cb0417e4d7c8de8b88aad"
   }
 , { mapKey = "strict"
   , mapValue =
@@ -1182,17 +1222,21 @@
   , mapValue =
       "75db0a74d4d511b112b8c5f0f74b4e7dfaa5ed153df82c82a76c7a79f25fef91"
   }
+, { mapKey = "svg-builder"
+  , mapValue =
+      "8db99395b481cc110e1efff2a42d58eff1828359fb5050745bad9043b3eacc0f"
+  }
 , { mapKey = "syb"
   , mapValue =
       "01e38290e00b498a2cdcb515e466bb826ba59fafec01b8327de205945cf330b1"
   }
 , { mapKey = "sydtest"
   , mapValue =
-      "7f447b82e25f8288f5cf90f44a48ef22e93cf8caf708cd8192ce16bf0182e906"
+      "33a263123d70b540b867c2e7c8337fa8e5b1823f4a0eba9bdcf9bd455cf9b0d5"
   }
 , { mapKey = "sydtest-discover"
   , mapValue =
-      "9e44726306dd8d6f1a2d34bb1acd7dcc37f98f5e9a67cd623090205576790c06"
+      "82f8a3283bbd5b64e82f9092f005e995ca84d1f1134e03bfea5605a0d8660318"
   }
 , { mapKey = "tagged"
   , mapValue =
@@ -1208,7 +1252,7 @@
   }
 , { mapKey = "tasty-bench"
   , mapValue =
-      "a4956d0e3f1ab316214c4c8e8a8ad99982e78a723bfae31778015f10dea51de3"
+      "1d2815026a9197a0b81083afb9a8647d5752efe2d7507dbe8bb9a220b09a7b42"
   }
 , { mapKey = "tasty-expected-failure"
   , mapValue =
@@ -1416,7 +1460,7 @@
   }
 , { mapKey = "utility-ht"
   , mapValue =
-      "b3fee322ac324d1c67e64b2ea57c168aaf6279d3987e440b7abf461b7a1f5bfb"
+      "4bb82c8cc08aec7c334a9153e326d5a474e3a46eac0047909a8dad6ed95e61a7"
   }
 , { mapKey = "uuid-types"
   , mapValue =

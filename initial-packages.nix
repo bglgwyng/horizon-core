@@ -117,6 +117,10 @@ self: with pkgs.haskell.lib; {
 
   cabal-doctest = self.callPackage (./pkgs/cabal-doctest.nix) { };
 
+  cabal-install = self.callPackage (./pkgs/cabal-install.nix) { };
+
+  cabal-install-solver = self.callPackage (./pkgs/cabal-install-solver.nix) { };
+
   cabal2nix = self.callPackage (./pkgs/cabal2nix.nix) { };
 
   call-stack = self.callPackage (./pkgs/call-stack.nix) { };
@@ -207,6 +211,12 @@ self: with pkgs.haskell.lib; {
 
   easy-file = self.callPackage (./pkgs/easy-file.nix) { };
 
+  echo = self.callPackage (./pkgs/echo.nix) { };
+
+  ed25519 = self.callPackage (./pkgs/ed25519.nix) { };
+
+  edit-distance = self.callPackage (./pkgs/edit-distance.nix) { };
+
   either = self.callPackage (./pkgs/either.nix) { };
 
   entropy = self.callPackage (./pkgs/entropy.nix) { };
@@ -262,6 +272,8 @@ self: with pkgs.haskell.lib; {
   gitlab-haskell = self.callPackage (./pkgs/gitlab-haskell.nix) { };
 
   hackage-db = self.callPackage (./pkgs/hackage-db.nix) { };
+
+  hackage-security = self.callPackage (./pkgs/hackage-security.nix) { };
 
   half = self.callPackage (./pkgs/half.nix) { };
 
@@ -387,6 +399,8 @@ self: with pkgs.haskell.lib; {
 
   logict = self.callPackage (./pkgs/logict.nix) { };
 
+  lukko = self.callPackage (./pkgs/lukko.nix) { };
+
   managed = self.callPackage (./pkgs/managed.nix) { };
 
   math-functions = self.callPackage (./pkgs/math-functions.nix) { };
@@ -483,6 +497,8 @@ self: with pkgs.haskell.lib; {
 
   prettyprinter-ansi-terminal = self.callPackage (./pkgs/prettyprinter-ansi-terminal.nix) { };
 
+  prettyprinter-compat-ansi-wl-pprint = self.callPackage (./pkgs/prettyprinter-compat-ansi-wl-pprint.nix) { };
+
   primitive = self.callPackage (./pkgs/primitive.nix) { };
 
   primitive-addr = self.callPackage (./pkgs/primitive-addr.nix) { };
@@ -531,6 +547,8 @@ self: with pkgs.haskell.lib; {
 
   rere = self.callPackage (./pkgs/rere.nix) { };
 
+  resolv = self.callPackage (./pkgs/resolv.nix) { };
+
   resourcet = self.callPackage (./pkgs/resourcet.nix) { };
 
   safe = self.callPackage (./pkgs/safe.nix) { };
@@ -563,6 +581,8 @@ self: with pkgs.haskell.lib; {
 
   simple-sendfile = self.callPackage (./pkgs/simple-sendfile.nix) { };
 
+  singleton-bool = self.callPackage (./pkgs/singleton-bool.nix) { };
+
   smallcheck = self.callPackage (./pkgs/smallcheck.nix) { };
 
   socks = self.callPackage (./pkgs/socks.nix) { };
@@ -592,6 +612,8 @@ self: with pkgs.haskell.lib; {
   string-qq = self.callPackage (./pkgs/string-qq.nix) { };
 
   stringbuilder = self.callPackage (./pkgs/stringbuilder.nix) { };
+
+  svg-builder = self.callPackage (./pkgs/svg-builder.nix) { };
 
   syb = self.callPackage (./pkgs/syb.nix) { };
 

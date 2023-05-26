@@ -6,6 +6,8 @@ final: prev: {
 
   extra = null; # fixable
 
+  genvalidity-hspec = null;
+
   haskell-src-exts = null; # not compatible with latest happy
 
   haskell-src-meta = null; # depends on haskell-src-exts
