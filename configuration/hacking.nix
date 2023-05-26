@@ -1,7 +1,5 @@
 final: prev: {
 
-  Cabal-described = null; # depends on rere
-
   bytestring-handle = null; # fixable
 
   extra = null; # fixable
