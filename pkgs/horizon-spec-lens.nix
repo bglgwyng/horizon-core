@@ -3,8 +3,8 @@ mkDerivation {
   pname = "horizon-spec-lens";
   version = "0.2.1";
   src = fetchzip {
-    url = "https://gitlab.horizon-haskell.net/haskell/horizon-spec-lens/-/archive/0.2.1/horizon-spec-lens-0.2.1.tar.gz";
-    sha256 = "0b2y8isijbfnf8q62mp2lpc287bv5xnkm389k3bi4yd8kyj44w1n";
+    url = "https://gitlab.horizon-haskell.net/haskell/horizon-spec-lens/-/archive/0.2.2/horizon-spec-lens-0.2.2.tar.gz";
+    sha256 = "0g1czgikybg75g45my6hhzxr7h0fa782bm9m8sxnn6a1lfifhhf2";
   };
   postUnpack = "sourceRoot+=/horizon-spec-lens/; echo source root reset to $sourceRoot";
   isLibrary = true;

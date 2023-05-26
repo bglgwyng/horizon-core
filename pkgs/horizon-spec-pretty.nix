@@ -1,19 +1,19 @@
-{ mkDerivation, base, bytestring, containers, dhall, fetchzip
+{ mkDerivation, base, bytestring, containers, dhall, fetchzip, flag
 , horizon-spec, lib, path, text
 }:
 mkDerivation {
   pname = "horizon-spec-pretty";
   version = "0.1.0";
   src = fetchzip {
-    url = "https://gitlab.horizon-haskell.net/haskell/horizon-spec-pretty/-/archive/0.1.1/horizon-spec-pretty-0.1.1.tar.gz";
-    sha256 = "1prv4kykgfv2g319qbr47xs4w8hf4azn7fdykaf0zq5kbwr7j0g4";
+    url = "https://gitlab.horizon-haskell.net/haskell/horizon-spec-pretty/-/archive/0.1.2/horizon-spec-pretty-0.1.2.tar.gz";
+    sha256 = "1dc6qxj0hkk8fs9ygi86p44x43pngxj1wz5fsxfh1k14n8v39b90";
   };
   postUnpack = "sourceRoot+=/horizon-spec-pretty/; echo source root reset to $sourceRoot";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base bytestring containers dhall horizon-spec path text
+    base bytestring containers dhall flag horizon-spec path text
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
