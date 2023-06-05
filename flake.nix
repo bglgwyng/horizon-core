@@ -112,7 +112,7 @@
               configurationCommon = import ./configuration/common.nix;
               configurationDarwin = { pkgs, haskellLib }: self: super: { };
               configurationNix = { pkgs, haskellLib }: self: super: { };
-              ghc = ghcHEAD;
+              ghc = pkgs.haskell.compiler.ghc961;
               inherit haskellLib;
               initialPackages = import ./initial-packages.nix;
               nonHackagePackages = self: super: { };

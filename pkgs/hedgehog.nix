@@ -8,6 +8,8 @@ mkDerivation {
   pname = "hedgehog";
   version = "1.2";
   sha256 = "2859c7daa665250bb249614da7b55507c6315d9b80e456f1a74f33abfeaf8e7e";
+  revision = "1";
+  editedCabalFile = "1am5x5y2zzfii2zk6w8kbw6rv8c4y272vsl5213f99ypvbqv086b";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

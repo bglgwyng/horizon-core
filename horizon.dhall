@@ -2,11 +2,7 @@ let H =
       https://gitlab.horizon-haskell.net/dhall/horizon-spec/-/raw/0.10.0/horizon-spec/package.dhall
 
 let packages =
-      { Cabal =
-          H.callGit
-            "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "d53b4d46c51f5162e84765fd69d9c8806eea15b1"
-            (Some "Cabal/")
+      { Cabal = H.callHackage "Cabal" "3.10.1.0"
       , Cabal-QuickCheck =
           H.callGit
             "https://gitlab.haskell.org/ghc/packages/Cabal"
@@ -17,11 +13,7 @@ let packages =
             "https://gitlab.haskell.org/ghc/packages/Cabal"
             "d53b4d46c51f5162e84765fd69d9c8806eea15b1"
             (Some "Cabal-described/")
-      , Cabal-syntax =
-          H.callGit
-            "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "d53b4d46c51f5162e84765fd69d9c8806eea15b1"
-            (Some "Cabal-syntax/")
+      , Cabal-syntax = H.callHackage "Cabal-syntax" "3.10.1.0"
       , Cabal-tree-diff =
           H.callGit
             "https://gitlab.haskell.org/ghc/packages/Cabal"
@@ -522,5 +514,5 @@ let packages =
 in  H.HorizonExport.MakePackageSet
       { packageSetFile = "initial-packages.nix"
       , packagesDir = "pkgs/"
-      , packageSet = { compiler = "ghc-9.7", packages = toMap packages }
+      , packageSet = { compiler = "ghc-9.6.1", packages = toMap packages }
       }
