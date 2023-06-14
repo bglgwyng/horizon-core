@@ -106,7 +106,7 @@
             };
 
             buildHorizonLegacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
-              buildHaskellPackages = pkgs.haskell.packages.ghc961;
+              buildHaskellPackages = pkgs.haskell.packages.ghc962;
               compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
               configurationCommon = import ./configuration/common.nix;
