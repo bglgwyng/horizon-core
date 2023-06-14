@@ -1,10 +1,8 @@
 { mkDerivation, base, lib, logict, mtl, pretty }:
 mkDerivation {
   pname = "smallcheck";
-  version = "1.2.1";
-  sha256 = "e41f9d11b50e0526dd28c9bc6cf6dddf98cebd782911a00c3e5cbe4ce53fc869";
-  revision = "1";
-  editedCabalFile = "141lvb58hy94gywchaaf2dbh1dncnj951q5l6xkg1drvm94dvj1b";
+  version = "1.2.1.1";
+  sha256 = "e043225004071840d1a13f3a2d6fba537144188e7995a978ab82086ce158fe1f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
