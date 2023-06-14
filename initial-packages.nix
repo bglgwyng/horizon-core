@@ -155,8 +155,6 @@ self: with pkgs.haskell.lib; {
 
   config-ini = self.callPackage (./pkgs/config-ini.nix) { };
 
-  connection = self.callPackage (./pkgs/connection.nix) { };
-
   constraints = self.callPackage (./pkgs/constraints.nix) { };
 
   contravariant = self.callPackage (./pkgs/contravariant.nix) { };
@@ -172,6 +170,18 @@ self: with pkgs.haskell.lib; {
   cryptohash = self.callPackage (./pkgs/cryptohash.nix) { };
 
   cryptohash-sha256 = self.callPackage (./pkgs/cryptohash-sha256.nix) { };
+
+  crypton = self.callPackage (./pkgs/crypton.nix) { };
+
+  crypton-connection = self.callPackage (./pkgs/crypton-connection.nix) { };
+
+  crypton-x509 = self.callPackage (./pkgs/crypton-x509.nix) { };
+
+  crypton-x509-store = self.callPackage (./pkgs/crypton-x509-store.nix) { };
+
+  crypton-x509-system = self.callPackage (./pkgs/crypton-x509-system.nix) { };
+
+  crypton-x509-validation = self.callPackage (./pkgs/crypton-x509-validation.nix) { };
 
   cryptonite = self.callPackage (./pkgs/cryptonite.nix) { };
 

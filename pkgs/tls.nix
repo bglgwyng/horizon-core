@@ -1,27 +1,30 @@
 { mkDerivation, QuickCheck, asn1-encoding, asn1-types, async, base
-, bytestring, cereal, cryptonite, data-default-class, gauge
-, hourglass, lib, memory, mtl, network, tasty, tasty-quickcheck
-, transformers, x509, x509-store, x509-validation
+, bytestring, cereal, crypton, crypton-x509, crypton-x509-store
+, crypton-x509-validation, data-default-class, gauge, hourglass
+, lib, memory, mtl, network, tasty, tasty-quickcheck, transformers
+, unix-time
 }:
 mkDerivation {
   pname = "tls";
-  version = "1.6.0";
-  sha256 = "d29d20afc1c1b852a3c39b076ec853cb596ac888cf521e54144441dec689e498";
+  version = "1.7.0";
+  sha256 = "3c2a50c902d26864f6af113e59045f049f6c54fb46239ed2d1d4a82bc8524078";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    asn1-encoding asn1-types async base bytestring cereal cryptonite
-    data-default-class hourglass memory mtl network transformers x509
-    x509-store x509-validation
+    asn1-encoding asn1-types async base bytestring cereal crypton
+    crypton-x509 crypton-x509-store crypton-x509-validation
+    data-default-class memory mtl network transformers unix-time
   ];
   testHaskellDepends = [
-    asn1-types async base bytestring cryptonite data-default-class
-    hourglass QuickCheck tasty tasty-quickcheck x509 x509-validation
+    asn1-types async base bytestring crypton crypton-x509
+    crypton-x509-validation data-default-class hourglass QuickCheck
+    tasty tasty-quickcheck
   ];
   benchmarkHaskellDepends = [
-    asn1-types async base bytestring cryptonite data-default-class
-    gauge hourglass QuickCheck tasty-quickcheck x509 x509-validation
+    asn1-types async base bytestring crypton crypton-x509
+    crypton-x509-validation data-default-class gauge hourglass
+    QuickCheck tasty-quickcheck
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
