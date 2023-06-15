@@ -8,6 +8,8 @@ mkDerivation {
   pname = "yaml";
   version = "0.11.11.0";
   sha256 = "4c95c00bd2e134cd5c2a9c7032bcadac300fa2b8ed794ac61637a28431580023";
+  revision = "1";
+  editedCabalFile = "0s5m9nhhx42v5gwxnnafgymhwmqcqrirgdhh9g5937ggifkh1qij";
   configureFlags = [ "-fsystem-libyaml" ];
   isLibrary = true;
   isExecutable = true;

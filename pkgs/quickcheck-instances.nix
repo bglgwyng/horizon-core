@@ -9,8 +9,8 @@ mkDerivation {
   pname = "quickcheck-instances";
   version = "0.3.29.1";
   sha256 = "b23d8256345bd17d24c48b56e273973a12a89478a790983409b9157fbce3a24b";
-  revision = "1";
-  editedCabalFile = "0yl09mp9phfka70z0dl0lg1c0kmf1qyh3rmbc8nzakdbs77l9fj3";
+  revision = "2";
+  editedCabalFile = "118xy4z4dy4bpkzsp98daiv3l4n5j7ph9my0saca7cqjybqwkcip";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
