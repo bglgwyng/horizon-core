@@ -44,5 +44,6 @@ cachix:
     refs:
     - master
     - cachix
+    - lts/*
   script:
   - nix-shell -p cachix --command "nix build github:srid/devour-flake -L --no-link --print-out-paths --override-input flake . | xargs cat | cachix push horizon"
