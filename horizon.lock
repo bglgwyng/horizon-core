@@ -50,6 +50,10 @@
   , mapValue =
       "0b72ab2262fcdebbcbc357993c1ecad43b831860b1540115783a5d7d8c5ea0f6"
   }
+, { mapKey = "Only"
+  , mapValue =
+      "d55330b25199359a63673e83d05b5d37a06d171a85142d576d3992a360c35189"
+  }
 , { mapKey = "PSQueue"
   , mapValue =
       "f3273dbfdb0e8a3a49bf4297812d32589bfed1f19f8dc2916c1617b5c2e14fa6"
@@ -186,6 +190,10 @@
   , mapValue =
       "e49c898f6346b837319e16f101b8cce14b1d30a4e8aa5ee2b054fc6ee79beace"
   }
+, { mapKey = "binary-orphans"
+  , mapValue =
+      "1de39bb01c9402990b03fa0c92dc528816d4dcdc5115e046288470e13968dc80"
+  }
 , { mapKey = "bitvec"
   , mapValue =
       "a6e2a7da1bdacf4600b481abeac349eb0e8bfe0f20ae665bc1ea77b3d33c82d2"
@@ -249,6 +257,10 @@
 , { mapKey = "case-insensitive"
   , mapValue =
       "04514810d0e373f05c4868bff03c105d73a00f2a73172bc1ac5bf06a33fc0771"
+  }
+, { mapKey = "cassava"
+  , mapValue =
+      "9435653ab743320e72528f9ba711473504c02924a483c6bcc2e952f312cc1046"
   }
 , { mapKey = "cborg"
   , mapValue =
@@ -322,6 +334,10 @@
   , mapValue =
       "c457599fd33217b33e66e0a94bee5c2293bcac0798b39881ea884954560880a0"
   }
+, { mapKey = "criterion"
+  , mapValue =
+      "13995aa5ffb846e5afad9a9a11bd51e3efc9503c53b39c2289c84475e9889c7e"
+  }
 , { mapKey = "criterion-measurement"
   , mapValue =
       "5960505f95334b52e400ba4d03ac67c0159aced6404c2d7ffa5fbccdbbf0c3fd"
@@ -377,6 +393,10 @@
 , { mapKey = "dec"
   , mapValue =
       "e739bd6094ae43a2c90881aba22da535e1477c9fe744ff427dd2f1c0f275d566"
+  }
+, { mapKey = "dense-linear-algebra"
+  , mapValue =
+      "10bc1282b42f26cb766a7229a31e9571c3f861309f8cd7abfb1a8a7e4068156c"
   }
 , { mapKey = "derp"
   , mapValue =
@@ -738,6 +758,10 @@
   , mapValue =
       "5822e7241d6d3c049bb8352c86cb2ee8b4970b0a765adc02fa483b79dc7f9851"
   }
+, { mapKey = "js-chart"
+  , mapValue =
+      "08faf1234beb2835329952ed35bd93e4d9ffaf6d071dc2311de06777a58d5afb"
+  }
 , { mapKey = "js-flot"
   , mapValue =
       "87059c60b38c923118f11877a1b7a6fadb779854092b43c12651020c48cc87df"
@@ -829,6 +853,10 @@
 , { mapKey = "microlens-th"
   , mapValue =
       "6d2944b8e847cffc1ec459f508bca02b66e31e28c1f959db07571a2dfed7df98"
+  }
+, { mapKey = "microstache"
+  , mapValue =
+      "e07282b58194fbbe5693152e4fc0fa5726eb7c2d9fea15c2d85952b4e6732ae9"
   }
 , { mapKey = "mime-types"
   , mapValue =
@@ -1189,6 +1217,10 @@
 , { mapKey = "spoon"
   , mapValue =
       "d9a6370a65773f93142cde3c79bf8a0140af8774a08a3e979bde5e5b07da8c9d"
+  }
+, { mapKey = "statistics"
+  , mapValue =
+      "99ba1b76ec3167d18646a0c82d4c4cfd5da84d69d0969bb70ef4aed0f3496931"
   }
 , { mapKey = "storable-record"
   , mapValue =

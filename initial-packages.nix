@@ -27,6 +27,8 @@ self: with pkgs.haskell.lib; {
 
   OneTuple = self.callPackage (./pkgs/OneTuple.nix) { };
 
+  Only = self.callPackage (./pkgs/Only.nix) { };
+
   PSQueue = self.callPackage (./pkgs/PSQueue.nix) { };
 
   QuickCheck = self.callPackage (./pkgs/QuickCheck.nix) { };
@@ -95,6 +97,8 @@ self: with pkgs.haskell.lib; {
 
   bimap = self.callPackage (./pkgs/bimap.nix) { };
 
+  binary-orphans = self.callPackage (./pkgs/binary-orphans.nix) { };
+
   bitvec = self.callPackage (./pkgs/bitvec.nix) { };
 
   blaze-builder = self.callPackage (./pkgs/blaze-builder.nix) { };
@@ -126,6 +130,8 @@ self: with pkgs.haskell.lib; {
   call-stack = self.callPackage (./pkgs/call-stack.nix) { };
 
   case-insensitive = self.callPackage (./pkgs/case-insensitive.nix) { };
+
+  cassava = self.callPackage (./pkgs/cassava.nix) { };
 
   cborg = self.callPackage (./pkgs/cborg.nix) { };
 
@@ -163,6 +169,8 @@ self: with pkgs.haskell.lib; {
 
   cookie = self.callPackage (./pkgs/cookie.nix) { };
 
+  criterion = self.callPackage (./pkgs/criterion.nix) { };
+
   criterion-measurement = self.callPackage (./pkgs/criterion-measurement.nix) { };
 
   crypto-api = self.callPackage (./pkgs/crypto-api.nix) { };
@@ -190,6 +198,8 @@ self: with pkgs.haskell.lib; {
   data-fix = self.callPackage (./pkgs/data-fix.nix) { };
 
   dec = self.callPackage (./pkgs/dec.nix) { };
+
+  dense-linear-algebra = self.callPackage (./pkgs/dense-linear-algebra.nix) { };
 
   derp = self.callPackage (./pkgs/derp.nix) { };
 
@@ -371,6 +381,8 @@ self: with pkgs.haskell.lib; {
 
   jailbreak-cabal = self.callPackage (./pkgs/jailbreak-cabal.nix) { };
 
+  js-chart = self.callPackage (./pkgs/js-chart.nix) { };
+
   js-flot = self.callPackage (./pkgs/js-flot.nix) { };
 
   js-jquery = self.callPackage (./pkgs/js-jquery.nix) { };
@@ -416,6 +428,8 @@ self: with pkgs.haskell.lib; {
   microlens-mtl = self.callPackage (./pkgs/microlens-mtl.nix) { };
 
   microlens-th = self.callPackage (./pkgs/microlens-th.nix) { };
+
+  microstache = self.callPackage (./pkgs/microstache.nix) { };
 
   mime-types = self.callPackage (./pkgs/mime-types.nix) { };
 
@@ -596,6 +610,8 @@ self: with pkgs.haskell.lib; {
   splitmix = self.callPackage (./pkgs/splitmix.nix) { };
 
   spoon = self.callPackage (./pkgs/spoon.nix) { };
+
+  statistics = self.callPackage (./pkgs/statistics.nix) { };
 
   storable-record = self.callPackage (./pkgs/storable-record.nix) { };
 
