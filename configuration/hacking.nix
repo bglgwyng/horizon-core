@@ -2,8 +2,6 @@ final: prev: {
 
   bytestring-handle = null; # fixable
 
-  extra = null; # fixable
-
   genvalidity-hspec = null;
 
   haskell-src-exts = null; # not compatible with latest happy
