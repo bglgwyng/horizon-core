@@ -124,7 +124,12 @@
               ${horizon-gen-nix-flake.packages.${system}.default}/bin/horizon-gen-nix
             '';
 
-            tryToUpgradeEverything = runCommandGhc { inherit pkgs; shell = horizon-shell; name = "tryToUpgradeEverything"; script = "tryToUpgradeEverything"; };
+            tryToUpgradeEverything = runCommandGhc {
+              name = "tryToUpgradeEverything";
+              inherit pkgs;
+              shell = horizon-shell;
+              script = "tryToUpgradeEverything";
+            };
 
           in
           {
