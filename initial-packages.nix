@@ -149,6 +149,8 @@ self: with pkgs.haskell.lib; {
 
   concurrent-output = self.callPackage (./pkgs/concurrent-output.nix) { };
 
+  concurrent-split = self.callPackage (./pkgs/concurrent-split.nix) { };
+
   conduit = self.callPackage (./pkgs/conduit.nix) { };
 
   conduit-extra = self.callPackage (./pkgs/conduit-extra.nix) { };
@@ -497,6 +499,8 @@ self: with pkgs.haskell.lib; {
 
   pgp-wordlist = self.callPackage (./pkgs/pgp-wordlist.nix) { };
 
+  pooled-io = self.callPackage (./pkgs/pooled-io.nix) { };
+
   pretty-hex = self.callPackage (./pkgs/pretty-hex.nix) { };
 
   pretty-show = self.callPackage (./pkgs/pretty-show.nix) { };
@@ -736,6 +740,8 @@ self: with pkgs.haskell.lib; {
   unliftio-core = self.callPackage (./pkgs/unliftio-core.nix) { };
 
   unordered-containers = self.callPackage (./pkgs/unordered-containers.nix) { };
+
+  unsafe = self.callPackage (./pkgs/unsafe.nix) { };
 
   uri-encode = self.callPackage (./pkgs/uri-encode.nix) { };
 

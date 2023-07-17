@@ -9,8 +9,8 @@ mkDerivation {
   pname = "hpack";
   version = "0.35.2";
   sha256 = "03b7013d18dc2280fe3d134d80a68fa95125c456e660b52ae5a873b7662b90ec";
-  revision = "1";
-  editedCabalFile = "19vz0drrg9bgxaszr1d3xlarddmibly68bcrkj05niaw35gsdzpq";
+  revision = "2";
+  editedCabalFile = "0vwxfg5ixlr18q8gb1x8vz3grp339cbnhm51hfp7rk6vc0bd61k5";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;

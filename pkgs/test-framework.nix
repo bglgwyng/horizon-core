@@ -6,8 +6,8 @@ mkDerivation {
   pname = "test-framework";
   version = "0.8.2.0";
   sha256 = "f5aec7a15dbcb39e951bcf6502606fd99d751197b5510f41706899aa7e660ac2";
-  revision = "8";
-  editedCabalFile = "1sal1qqvc8c1rvsqz292bniy1kr5rx6ll7z9chwsz6j2ncw5sgmg";
+  revision = "10";
+  editedCabalFile = "087hnvbnzyw3by6ag0gk8bmk27w52iqplml9lm6wx08mrw0d2myx";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

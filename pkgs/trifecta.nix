@@ -9,8 +9,8 @@ mkDerivation {
   pname = "trifecta";
   version = "2.1.2";
   sha256 = "8a3a4e3367f6b62152dd4f75c52f9972082c31ed0c24a7e1d27cea574d457daa";
-  revision = "1";
-  editedCabalFile = "0a7cfbd04w3zbm234mmpib9mxar46ra5xvb62gcnbmixr7b343j9";
+  revision = "3";
+  editedCabalFile = "005c02rzsj83zm5ys6572af2d57lalsnkla5f312x0b7ykhnmz90";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

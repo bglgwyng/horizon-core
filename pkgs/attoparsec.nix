@@ -8,8 +8,8 @@ mkDerivation {
   pname = "attoparsec";
   version = "0.14.4";
   sha256 = "3f337fe58624565de12426f607c23e60c7b09c86b4e3adfc827ca188c9979e6c";
-  revision = "3";
-  editedCabalFile = "1ciz49yg6zcaf5dvh5wp3kv92jxa23pblggfldbmy5q54dr5nish";
+  revision = "4";
+  editedCabalFile = "07sqs9rnxyjgrz22nxsx9xwj5hkljnyw8bqcbb75kbqi6c9ky6ba";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
