@@ -294,6 +294,10 @@
   , mapValue =
       "16fd114dd4268449cf96c21a8e75562f4e7ee834659e78ff5975033e74de011d"
   }
+, { mapKey = "concurrent-split"
+  , mapValue =
+      "759bc3f0f38058924f89d001f05f2e322c96c198d3b766e09d01b4c9ec3a68eb"
+  }
 , { mapKey = "conduit"
   , mapValue =
       "e2f97f825e068d5aa2522b2e0655574814bfd3dc49485600cf3ca6c602d14648"
@@ -340,7 +344,7 @@
   }
 , { mapKey = "crypton"
   , mapValue =
-      "bc212b7c1cf8caf263146561e2a53fa0cf15a284fd907aa5bf4d7bf687579fcb"
+      "75f099f8e4e4201a199c803bb806cd5f1b62516054bd1f21fa46814136bf464a"
   }
 , { mapKey = "crypton-connection"
   , mapValue =
@@ -828,7 +832,7 @@
   }
 , { mapKey = "megaparsec"
   , mapValue =
-      "09efef01d6200ff0d3ab0d3ee86cd6d41f767c8cdbc47b42452a1a446c2dc1f2"
+      "40a14b48dbf79af48f646c7278663ee1c10d3080285fb43ead79b65312f66d0f"
   }
 , { mapKey = "memory"
   , mapValue =
@@ -989,6 +993,10 @@
 , { mapKey = "pgp-wordlist"
   , mapValue =
       "036f0fa87c1cdfb940dcd05158f90023ea236989ce797d712abfb344d38b01b3"
+  }
+, { mapKey = "pooled-io"
+  , mapValue =
+      "4f9c124bb735df1a0d18f4df7fb551e4983967475f819ff52cf4db2ee73193d6"
   }
 , { mapKey = "pretty-hex"
   , mapValue =
@@ -1469,6 +1477,10 @@
 , { mapKey = "unordered-containers"
   , mapValue =
       "9737cedc1a579ec16c8d31f1e9e008244f44cfc2fbf2b8fcc58eed4ee9928854"
+  }
+, { mapKey = "unsafe"
+  , mapValue =
+      "ddbcef25a7a58b80dc932e6f81d298c2467c6d38eb3605e28c161d4e827e3899"
   }
 , { mapKey = "uri-encode"
   , mapValue =

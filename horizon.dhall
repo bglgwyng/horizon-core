@@ -107,7 +107,7 @@ let packages =
       , crypto-api-tests = H.callHackage "crypto-api-tests" "0.3"
       , cryptohash = H.callHackage "cryptohash" "0.11.9"
       , cryptohash-sha256 = H.callHackage "cryptohash-sha256" "0.11.102.1"
-      , crypton = H.callHackage "crypton" "0.31"
+      , crypton = H.callHackage "crypton" "0.33"
       , crypton-connection = H.callHackage "crypton-connection" "0.3.1"
       , crypton-x509 = H.callHackage "crypton-x509" "1.7.6"
       , crypton-x509-store = H.callHackage "crypton-x509-store" "1.6.9"
@@ -292,7 +292,7 @@ let packages =
       , lukko = H.callHackage "lukko" "0.1.1.3"
       , managed = H.callHackage "managed" "1.0.10"
       , math-functions = H.callHackage "math-functions" "0.3.4.2"
-      , megaparsec = H.callHackage "megaparsec" "9.4.0"
+      , megaparsec = H.callHackage "megaparsec" "9.4.1"
       , memory = H.callHackage "memory" "0.18.0"
       , mersenne-random = H.callHackage "mersenne-random" "1.0.0.1"
       , microlens = H.callHackage "microlens" "0.4.13.1"
@@ -523,6 +523,9 @@ let packages =
       , xml = H.callHackage "xml" "1.3.14"
       , yaml = H.callHackage "yaml" "0.11.11.0"
       , zlib = H.callHackage "zlib" "0.6.3.0"
+      , pooled-io = H.callHackage "pooled-io" "0.0.2.3"
+      , concurrent-split = H.callHackage "concurrent-split" "0.0.1.1"
+      , unsafe = H.callHackage "unsafe" "0.0"
       }
 
 in  H.HorizonExport.MakePackageSet

@@ -6,8 +6,8 @@ mkDerivation {
   pname = "reducers";
   version = "3.12.4";
   sha256 = "c066f545df7947613217256d210ecb59ba709294e7b06dad8c4d8a9263635e43";
-  revision = "3";
-  editedCabalFile = "00xd4pyg0p4z0alyg1zy193jc3smq50y73dkafiphd73rzszxy9g";
+  revision = "4";
+  editedCabalFile = "13wxljk7mn8bna1xv2965lnbizjh6c7cz813jk8r62msskn4xkbj";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
