@@ -53,13 +53,13 @@
             horizon-shell-flake = get-flake horizon-shell-flake-source;
 
             legacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
-              buildHaskellPackages = pkgs.haskell.packages.ghc945;
+              buildHaskellPackages = pkgs.haskell.packages.ghc947;
               compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
               configurationCommon = import ./configuration/common.nix;
               configurationDarwin = { pkgs, haskellLib }: self: super: { };
               configurationNix = { pkgs, haskellLib }: self: super: { };
-              ghc = pkgs.haskell.compiler.ghc945;
+              ghc = pkgs.haskell.compiler.ghc947;
               inherit haskellLib;
               initialPackages = import ./initial-packages.nix;
               nonHackagePackages = self: super: { };
