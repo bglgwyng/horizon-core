@@ -1,36 +1,34 @@
-{ mkDerivation, Diff, OneTuple, QuickCheck, attoparsec, base
-, base-compat, base-compat-batteries, base-orphans
-, base16-bytestring, bytestring, containers, data-fix, deepseq
-, directory, dlist, exceptions, filepath, generic-deriving
+{ mkDerivation, Diff, OneTuple, QuickCheck, base, base-compat
+, base-orphans, base16-bytestring, bytestring, containers, data-fix
+, deepseq, directory, dlist, exceptions, filepath, generic-deriving
 , generically, ghc-prim, hashable, indexed-traversable
-, integer-logarithms, lib, primitive, quickcheck-instances
-, scientific, semialign, strict, tagged, tasty, tasty-golden
-, tasty-hunit, tasty-quickcheck, template-haskell, text, text-short
-, th-abstraction, these, time, time-compat, unordered-containers
-, uuid-types, vector, witherable
+, integer-conversion, integer-logarithms, lib, network-uri
+, primitive, quickcheck-instances, scientific, semialign, strict
+, tagged, tasty, tasty-golden, tasty-hunit, tasty-quickcheck
+, template-haskell, text, text-iso8601, text-short, th-abstraction
+, these, time, time-compat, unordered-containers, uuid-types
+, vector, witherable
 }:
 mkDerivation {
   pname = "aeson";
-  version = "2.1.2.1";
-  sha256 = "5d4042b903ce181ee023bbf908f37a3f55e820c5f0df102683b87f963e3522c6";
-  revision = "3";
-  editedCabalFile = "19qj4s625b34kw8ryb2ji0hs6dg2m116x913s722bab316k653av";
+  version = "2.2.1.0";
+  sha256 = "914eefd0e80d12db5c721daa2cbab427acee39795f125c5460c1fe48cf9a5d7f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    attoparsec base base-compat-batteries bytestring containers
-    data-fix deepseq dlist exceptions generically ghc-prim hashable
-    indexed-traversable OneTuple primitive QuickCheck scientific
-    semialign strict tagged template-haskell text text-short
-    th-abstraction these time time-compat unordered-containers
-    uuid-types vector witherable
+    base bytestring containers data-fix deepseq dlist exceptions
+    generically ghc-prim hashable indexed-traversable
+    integer-conversion integer-logarithms network-uri OneTuple
+    primitive QuickCheck scientific semialign strict tagged
+    template-haskell text text-iso8601 text-short th-abstraction these
+    time time-compat unordered-containers uuid-types vector witherable
   ];
   testHaskellDepends = [
-    attoparsec base base-compat base-orphans base16-bytestring
-    bytestring containers data-fix Diff directory dlist filepath
+    base base-compat base-orphans base16-bytestring bytestring
+    containers data-fix deepseq Diff directory dlist filepath
     generic-deriving generically ghc-prim hashable indexed-traversable
-    integer-logarithms OneTuple primitive QuickCheck
+    integer-logarithms network-uri OneTuple primitive QuickCheck
     quickcheck-instances scientific strict tagged tasty tasty-golden
     tasty-hunit tasty-quickcheck template-haskell text text-short these
     time time-compat unordered-containers uuid-types vector

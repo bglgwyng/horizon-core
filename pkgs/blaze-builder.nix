@@ -4,10 +4,8 @@
 }:
 mkDerivation {
   pname = "blaze-builder";
-  version = "0.4.2.2";
-  sha256 = "2cdc998c021d3a5f2a66a95138b93386271c26a117e7676d78264a90e536af67";
-  revision = "1";
-  editedCabalFile = "026vxh94h2hwncy1mn51xzfpnhj8ijp5xc8fpq7dwc63fkrps0gh";
+  version = "0.4.2.3";
+  sha256 = "66291874236b7342adab033e3cddae414a23a2865dfb44095dfc4e0b9d46703b";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

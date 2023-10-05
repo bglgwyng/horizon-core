@@ -9,6 +9,8 @@ self: super: {
   llvmPackages = lib.dontRecurseIntoAttrs self.ghc.llvmPackages;
 
   # Disable GHC core libraries.
+  Cabal = null;
+  Cabal-syntax = null;
   array = null;
   base = null;
   binary = null;
@@ -30,6 +32,7 @@ self: super: {
   integer-gmp = null;
   libiserv = null;
   mtl = null;
+  parsec = null;
   pretty = null;
   process = null;
   rts = null;

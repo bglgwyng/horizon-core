@@ -1,13 +1,11 @@
 { mkDerivation, QuickCheck, base, binary, bytestring, deepseq
-, ghc-byteorder, hashable, lib, random, tasty, tasty-hunit
-, tasty-quickcheck, template-haskell, text
+, hashable, lib, random, tasty, tasty-hunit, tasty-quickcheck
+, template-haskell, text
 }:
 mkDerivation {
   pname = "uuid-types";
-  version = "1.0.5";
-  sha256 = "ad68b89b7a64c07dd5c250a11be2033ee929318ff51ec7b4e4b54e1b4deba7dd";
-  revision = "4";
-  editedCabalFile = "08anv4hc75n1npjl4b8hrww97imgh6bsm1mfqn33n29ga84jcrp4";
+  version = "1.0.5.1";
+  sha256 = "0bec6d6982b3c92bfa5eab1d213be2d4b6696b9a2c3a1f1f05812dc3762dca2c";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -16,7 +14,7 @@ mkDerivation {
     text
   ];
   testHaskellDepends = [
-    base binary bytestring ghc-byteorder QuickCheck tasty tasty-hunit
+    base binary bytestring QuickCheck tasty tasty-hunit
     tasty-quickcheck template-haskell
   ];
   enableLibraryProfiling = true;

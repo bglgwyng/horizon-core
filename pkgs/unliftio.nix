@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "unliftio";
-  version = "0.2.24.0";
-  sha256 = "fd8ab9b84cec794570faa53e88cf83af2bf7f5566baebf6b664892178d50229b";
+  version = "0.2.25.0";
+  sha256 = "fb85a22291e78f9e58cd7f5e563a726500ad1a004b3b335b93c0975b828a112b";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

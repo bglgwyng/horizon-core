@@ -8,8 +8,8 @@
 }:
 mkDerivation {
   pname = "warp";
-  version = "3.3.27";
-  sha256 = "bb7dbc20229e87b23b6f64075686cd32af4711b1badddfc2fe71f294b5ecf818";
+  version = "3.3.29";
+  sha256 = "009329196c5daa64f877ebad107c5ded365ebc5bbb6f5a7a2c48db62234af736";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

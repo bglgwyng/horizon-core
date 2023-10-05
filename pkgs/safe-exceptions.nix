@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "safe-exceptions";
-  version = "0.1.7.3";
-  sha256 = "91ce28d8f8a6efd31788d4827ed5cdcb9a546ad4053a86c56f7947c66a30b5bf";
+  version = "0.1.7.4";
+  sha256 = "3c51d8d50c9b60ff8bf94f942fd92e3bea9e62c5afa778dfc9f707b79da41ef6";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

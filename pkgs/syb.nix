@@ -1,8 +1,8 @@
 { mkDerivation, base, containers, lib, mtl, tasty, tasty-hunit }:
 mkDerivation {
   pname = "syb";
-  version = "0.7.2.3";
-  sha256 = "d0b72daf16a947c4d9cb2d5774072f2153433224a04fd60fad60be9ffac8d91a";
+  version = "0.7.2.4";
+  sha256 = "ec7c1e8822d62ab910386361cdcee40a22a26cd344c34741fadd982302291e60";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -15,7 +15,7 @@ mkDerivation {
   doCheck = false;
   doBenchmark = false;
   hyperlinkSource = false;
-  homepage = "http://www.cs.uu.nl/wiki/GenericProgramming/SYB";
+  homepage = "https://github.com/dreixel/syb";
   description = "Scrap Your Boilerplate";
   license = lib.licenses.bsd3;
   broken = false;

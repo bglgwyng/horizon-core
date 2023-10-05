@@ -5,8 +5,8 @@
 }:
 mkDerivation {
   pname = "http-client-tls";
-  version = "0.3.6.2";
-  sha256 = "28438ebeee2b97b2354c9cf6d3cb1fb73ac7ebc6cb1f4d54aedf10980394aba6";
+  version = "0.3.6.3";
+  sha256 = "38dcfc3d772eb6898b4a8856d6159824d13f65eb291733619f625a802dad9095";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -15,7 +15,9 @@ mkDerivation {
     crypton-connection data-default-class exceptions http-client
     http-types memory network network-uri text tls transformers
   ];
-  testHaskellDepends = [ base hspec http-client http-types ];
+  testHaskellDepends = [
+    base crypton-connection hspec http-client http-types
+  ];
   benchmarkHaskellDepends = [ base gauge http-client ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
