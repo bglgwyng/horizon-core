@@ -1,12 +1,11 @@
-{ mkDerivation, aeson, attoparsec, base, base-compat, bytestring
-, cmdargs, lib, scientific, text, unordered-containers, vector
+{ mkDerivation, aeson, attoparsec, attoparsec-aeson, base
+, base-compat, bytestring, cmdargs, lib, scientific, text
+, unordered-containers, vector
 }:
 mkDerivation {
   pname = "aeson-pretty";
-  version = "0.8.9";
-  sha256 = "5dbc4f451dfa1e667b2c6ec5170714fed1905dc9cae6a1134b3376f355fa2a08";
-  revision = "2";
-  editedCabalFile = "1895w56jl4c06wfhv5zf8ayqpzkxgva2rz5xxz8fvfdiza781cgp";
+  version = "0.8.10";
+  sha256 = "2a21f2cd78adcb149ceba770239ed664519552911e7680172b18ff695cfa7ae5";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
@@ -15,7 +14,7 @@ mkDerivation {
     unordered-containers vector
   ];
   executableHaskellDepends = [
-    aeson attoparsec base bytestring cmdargs
+    aeson attoparsec attoparsec-aeson base bytestring cmdargs
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

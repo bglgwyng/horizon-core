@@ -1,13 +1,9 @@
 { pkgs, lib, callPackage, ... }:
 
 self: with pkgs.haskell.lib; {
-  Cabal = self.callPackage (./pkgs/Cabal.nix) { };
-
   Cabal-QuickCheck = self.callPackage (./pkgs/Cabal-QuickCheck.nix) { };
 
   Cabal-described = self.callPackage (./pkgs/Cabal-described.nix) { };
-
-  Cabal-syntax = self.callPackage (./pkgs/Cabal-syntax.nix) { };
 
   Cabal-tree-diff = self.callPackage (./pkgs/Cabal-tree-diff.nix) { };
 
@@ -68,6 +64,10 @@ self: with pkgs.haskell.lib; {
   atomic-write = self.callPackage (./pkgs/atomic-write.nix) { };
 
   attoparsec = self.callPackage (./pkgs/attoparsec.nix) { };
+
+  attoparsec-aeson = self.callPackage (./pkgs/attoparsec-aeson.nix) { };
+
+  attoparsec-iso8601 = self.callPackage (./pkgs/attoparsec-iso8601.nix) { };
 
   auto-update = self.callPackage (./pkgs/auto-update.nix) { };
 
@@ -245,6 +245,8 @@ self: with pkgs.haskell.lib; {
 
   fast-logger = self.callPackage (./pkgs/fast-logger.nix) { };
 
+  fast-myers-diff = self.callPackage (./pkgs/fast-myers-diff.nix) { };
+
   fin = self.callPackage (./pkgs/fin.nix) { };
 
   fingertree = self.callPackage (./pkgs/fingertree.nix) { };
@@ -373,6 +375,8 @@ self: with pkgs.haskell.lib; {
 
   inspection-testing = self.callPackage (./pkgs/inspection-testing.nix) { };
 
+  integer-conversion = self.callPackage (./pkgs/integer-conversion.nix) { };
+
   integer-logarithms = self.callPackage (./pkgs/integer-logarithms.nix) { };
 
   interpolate = self.callPackage (./pkgs/interpolate.nix) { };
@@ -476,8 +480,6 @@ self: with pkgs.haskell.lib; {
   optparse-applicative = self.callPackage (./pkgs/optparse-applicative.nix) { };
 
   parallel = self.callPackage (./pkgs/parallel.nix) { };
-
-  parsec = self.callPackage (./pkgs/parsec.nix) { };
 
   parsec-class = self.callPackage (./pkgs/parsec-class.nix) { };
 
@@ -674,6 +676,8 @@ self: with pkgs.haskell.lib; {
   test-framework-quickcheck2 = self.callPackage (./pkgs/test-framework-quickcheck2.nix) { };
 
   test-framework-th = self.callPackage (./pkgs/test-framework-th.nix) { };
+
+  text-iso8601 = self.callPackage (./pkgs/text-iso8601.nix) { };
 
   text-manipulate = self.callPackage (./pkgs/text-manipulate.nix) { };
 

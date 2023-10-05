@@ -1,12 +1,12 @@
-{ mkDerivation, base, bytestring, lib, network }:
+{ mkDerivation, base, bytestring, lib, network, time-manager }:
 mkDerivation {
   pname = "network-run";
-  version = "0.2.5";
-  sha256 = "91cfe87b11ad09ada0ae52a9da2a68f36bd66de74acdc81d518427250f17c620";
+  version = "0.2.6";
+  sha256 = "ca481195dc17b489cec3d7f86b67a04ce89023942a73e59689ae31363fca7c60";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base bytestring network ];
+  libraryHaskellDepends = [ base bytestring network time-manager ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

@@ -6,8 +6,8 @@ mkDerivation {
   version = "3.11.0.0";
   src = fetchgit {
     url = "https://gitlab.haskell.org/ghc/packages/Cabal";
-    sha256 = "0hcmflfjiz0pv42lhvwh5096a6vbmmazihp0r9c2snrn5rzw2zm2";
-    rev = "d53b4d46c51f5162e84765fd69d9c8806eea15b1";
+    sha256 = "15ghyhsxhbhw92qq76qwfqkvmr4v2nzw5f965wl3s8cimi0cr1mz";
+    rev = "bf52f18d9cf03e725158263b7d3ec5f7bef0bddb";
     fetchSubmodules = true;
   };
   postUnpack = "sourceRoot+=/Cabal-QuickCheck/; echo source root reset to $sourceRoot";

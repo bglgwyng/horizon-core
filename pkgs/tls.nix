@@ -6,8 +6,8 @@
 }:
 mkDerivation {
   pname = "tls";
-  version = "1.7.0";
-  sha256 = "3c2a50c902d26864f6af113e59045f049f6c54fb46239ed2d1d4a82bc8524078";
+  version = "1.9.0";
+  sha256 = "5605b9cbe0903b100e9de72800641453f74bf5dade6176dbe10b34ac9353433e";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -33,7 +33,7 @@ mkDerivation {
   doCheck = false;
   doBenchmark = false;
   hyperlinkSource = false;
-  homepage = "http://github.com/vincenthz/hs-tls";
+  homepage = "https://github.com/haskell-tls/hs-tls";
   description = "TLS/SSL protocol native implementation (Server and Client)";
   license = lib.licenses.bsd3;
   broken = false;

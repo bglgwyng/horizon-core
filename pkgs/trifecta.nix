@@ -7,10 +7,10 @@
 }:
 mkDerivation {
   pname = "trifecta";
-  version = "2.1.2";
-  sha256 = "8a3a4e3367f6b62152dd4f75c52f9972082c31ed0c24a7e1d27cea574d457daa";
-  revision = "3";
-  editedCabalFile = "005c02rzsj83zm5ys6572af2d57lalsnkla5f312x0b7ykhnmz90";
+  version = "2.1.3";
+  sha256 = "2eaf0bdf62f35657ad07ebdf8bb69f75f87b253dbda5677ada90c523b0c05616";
+  revision = "1";
+  editedCabalFile = "1rgx5415y996vbpfpnkjf48hgfjvid6wbzhfq88zqf0j4kbi7m75";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
