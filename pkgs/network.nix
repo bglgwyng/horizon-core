@@ -5,6 +5,8 @@ mkDerivation {
   pname = "network";
   version = "3.1.4.0";
   sha256 = "b452a2afac95d9207357eb3820c719c7c7d27871ef4b6ed7bfcd03a036b9158e";
+  revision = "1";
+  editedCabalFile = "1vwxy5zj4bizgg2g0hk3dy52kjh5d7lzn33lphmvbbs36aqcslp1";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

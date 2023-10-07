@@ -7,8 +7,8 @@ mkDerivation {
   pname = "adjunctions";
   version = "4.4.2";
   sha256 = "147b5f8db810bca0ea8952ef974982ffc447cecd21f01e1ea1121df77e276518";
-  revision = "1";
-  editedCabalFile = "0ii8818fr1h3wpyaqwa44gn1kv7lafbw9b4qdj7r86w5k5q00ypp";
+  revision = "2";
+  editedCabalFile = "07bqjrmlhz67y2jnflphqd521yji9gw40dpp5wy54gcdnzk6l81h";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -53,7 +53,7 @@
             ghcData = builtins.fromJSON (builtins.readFile "${self}/ghc.json");
 
             ghcHEADSrc = import (nixpkgs + /pkgs/development/compilers/ghc/common-hadrian.nix) {
-              version = "9.7";
+              version = "9.8";
               rev = ghcData.rev;
               sha256 = ghcData.sha256;
             };

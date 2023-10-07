@@ -6,8 +6,8 @@ mkDerivation {
   pname = "time-compat";
   version = "1.9.6.1";
   sha256 = "ad07bb00eb9678c2136d3680752b00acc4cbc522654bb3199bf31c61ef1e6b80";
-  revision = "5";
-  editedCabalFile = "0ryv5p2hgq5a6iyvh2r30sdlr7jn70cw8ypw5sc0hwbb1pxf2kfx";
+  revision = "6";
+  editedCabalFile = "0lpv1x3q4j7h0rn9pjdcf8armvkdgzw905hkprgzb9h33bq1wqqp";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
