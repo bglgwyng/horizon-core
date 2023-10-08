@@ -170,11 +170,7 @@ let packages =
       , flag-dhall-instance = H.callHackage "flag-dhall-instance" "0.1.0.1"
       , fmlist = H.callHackage "fmlist" "0.9.4"
       , foldl = H.callHackage "foldl" "1.4.15"
-      , foundation =
-          H.callGit
-            "https://gitlab.rescue.horizon-haskell.net/hackage/foundation"
-            "d3136f4bb8b69e273535352620e53f2196941b35"
-            (Some "foundation/")
+      , foundation = H.callHackage "foundation" "0.0.30"
       , free = H.callHackage "free" "5.2"
       , generic-deriving = H.callHackage "generic-deriving" "1.14.5"
       , generic-random = H.callHackage "generic-random" "1.5.0.1"
