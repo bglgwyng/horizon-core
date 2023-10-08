@@ -521,11 +521,7 @@ let packages =
       , wai-logger = H.callHackage "wai-logger" "2.4.0"
       , warp = H.callHackage "warp" "3.3.29"
       , warp-tls = H.callHackage "warp-tls" "3.4.3"
-      , weigh =
-          H.callGit
-            "https://github.com/locallycompact/weigh/"
-            "601a661542ae0846506642d0a10080e7b28f0c4a"
-            (None H.Subdir)
+      , weigh = H.callHackage "weigh" "0.0.17"
       , witherable = H.callHackage "witherable" "0.4.2"
       , wl-pprint-annotated = H.callHackage "wl-pprint-annotated" "0.1.0.1"
       , word-wrap = H.callHackage "word-wrap" "0.5"
