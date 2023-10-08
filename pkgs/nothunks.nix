@@ -7,8 +7,8 @@ mkDerivation {
   version = "0.1.4";
   src = fetchgit {
     url = "https://github.com/locallycompact/nothunks";
-    sha256 = "0ia4zysnz4vq8cajcq7zk6jwwf4ywzj2nk5qmkrrms8mf40ym5fl";
-    rev = "ba109a2572943bb218f4e247d1b320c0af6cf426";
+    sha256 = "10nw64rckvlnd5b53585an1ywr8mnf27zwj8rzakabmsy1i11g32";
+    rev = "98d5169f85cf74d65ca5705538cf9e7685d7536b";
     fetchSubmodules = true;
   };
   isLibrary = true;

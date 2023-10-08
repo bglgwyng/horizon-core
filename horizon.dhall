@@ -335,7 +335,7 @@ let packages =
       , nothunks =
           H.callGit
             "https://github.com/locallycompact/nothunks"
-            "ba109a2572943bb218f4e247d1b320c0af6cf426"
+            "98d5169f85cf74d65ca5705538cf9e7685d7536b"
             (None H.Subdir)
       , old-locale = H.callHackage "old-locale" "1.0.0.7"
       , old-time = H.callHackage "old-time" "1.1.0.3"
