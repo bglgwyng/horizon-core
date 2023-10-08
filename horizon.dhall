@@ -81,7 +81,8 @@ let packages =
             "https://github.com/haskell/cabal"
             "15a0010461c3d181f30fbbf5980bf75945d6df2a"
             (Some "cabal-install/")
-      , cabal-install-solver = H.callGit
+      , cabal-install-solver =
+          H.callGit
             "https://github.com/haskell/cabal"
             "15a0010461c3d181f30fbbf5980bf75945d6df2a"
             (Some "cabal-install-solver/")
@@ -331,7 +332,11 @@ let packages =
       , network-byte-order = H.callHackage "network-byte-order" "0.1.6"
       , network-run = H.callHackage "network-run" "0.2.6"
       , network-uri = H.callHackage "network-uri" "2.6.4.2"
-      , nothunks = H.callHackage "nothunks" "0.1.4"
+      , nothunks =
+          H.callGit
+            "https://github.com/locallycompact/nothunks"
+            "ba109a2572943bb218f4e247d1b320c0af6cf426"
+            (None H.Subdir)
       , old-locale = H.callHackage "old-locale" "1.0.0.7"
       , old-time = H.callHackage "old-time" "1.1.0.3"
       , optional-args = H.callHackage "optional-args" "1.0.2"

@@ -1,11 +1,16 @@
-{ mkDerivation, base, bytestring, containers, ghc-heap, ghc-prim
-, hedgehog, lib, random, stm, tasty, tasty-hedgehog, text, time
-, vector
+{ mkDerivation, base, bytestring, containers, fetchgit, ghc-heap
+, ghc-prim, hedgehog, lib, random, stm, tasty, tasty-hedgehog, text
+, time, vector
 }:
 mkDerivation {
   pname = "nothunks";
   version = "0.1.4";
-  sha256 = "888a02eb74d70b39372421020420924cf746afcffd370b99535ada562faa1375";
+  src = fetchgit {
+    url = "https://github.com/locallycompact/nothunks";
+    sha256 = "0ia4zysnz4vq8cajcq7zk6jwwf4ywzj2nk5qmkrrms8mf40ym5fl";
+    rev = "ba109a2572943bb218f4e247d1b320c0af6cf426";
+    fetchSubmodules = true;
+  };
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
