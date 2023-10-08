@@ -1,14 +1,14 @@
 [ { mapKey = "Cabal-QuickCheck"
   , mapValue =
-      "00fd49b47585915c2cb8b8f43b03ea3433a1282ca3f7eca9efaba39751e34caf"
+      "62533fb7ad8d7788933a911ea68e2f0016f14f0a940526ab8c05581d8fb076e5"
   }
 , { mapKey = "Cabal-described"
   , mapValue =
-      "99147c6c4cbe6decd27c53a2a5690b13f0dfc6493fff05e78d717e6dc6fe0560"
+      "b4ed1fc02756466adcdd6d9e1d7e276b130dbb6759d6753849c5b479222cc210"
   }
 , { mapKey = "Cabal-tree-diff"
   , mapValue =
-      "8f23909334eacde63a80fe2923d168dd73e01789d97863383a2d9fbadd790772"
+      "5449b4ae2dc0cff6c595d2b724df858218f67c188d899f47a32a71c648bd7296"
   }
 , { mapKey = "ChasingBottoms"
   , mapValue =
@@ -232,11 +232,11 @@
   }
 , { mapKey = "cabal-install"
   , mapValue =
-      "018ef68898a6c62ece95a59b37c84fcdfce1bd5402e3b334c66b0e9b069fdc99"
+      "169eaa531d928fe87dd7cbb7f7d66bd4b952ec4b0b099d80f988e3656c64a5ef"
   }
 , { mapKey = "cabal-install-solver"
   , mapValue =
-      "32216a4369067fac876eb43b49078df0c33c5e2fbe6604364017d883c3c8c949"
+      "fe0305e9af6c75418feed2d05f63a795f91e046d3e0656be4d8f0f8cb3509e3f"
   }
 , { mapKey = "cabal2nix"
   , mapValue =

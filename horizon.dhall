@@ -5,17 +5,17 @@ let packages =
       { Cabal-QuickCheck =
           H.callGit
             "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "bf52f18d9cf03e725158263b7d3ec5f7bef0bddb"
+            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
             (Some "Cabal-QuickCheck/")
       , Cabal-described =
           H.callGit
             "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "bf52f18d9cf03e725158263b7d3ec5f7bef0bddb"
+            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
             (Some "Cabal-described/")
       , Cabal-tree-diff =
           H.callGit
             "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "bf52f18d9cf03e725158263b7d3ec5f7bef0bddb"
+            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
             (Some "Cabal-tree-diff/")
       , ChasingBottoms = H.callHackage "ChasingBottoms" "1.3.1.12"
       , Diff = H.callHackage "Diff" "0.4.1"
@@ -76,8 +76,15 @@ let packages =
       , bytestring-builder = H.callHackage "bytestring-builder" "0.10.8.2.0"
       , bytestring-handle = H.callHackage "bytestring-handle" "0.1.0.6"
       , cabal-doctest = H.callHackage "cabal-doctest" "1.0.9"
-      , cabal-install = H.callHackage "cabal-install" "3.10.1.0"
-      , cabal-install-solver = H.callHackage "cabal-install-solver" "3.10.1.0"
+      , cabal-install =
+          H.callGit
+            "https://github.com/haskell/cabal"
+            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
+            (Some "cabal-install/")
+      , cabal-install-solver = H.callGit
+            "https://github.com/haskell/cabal"
+            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
+            (Some "cabal-install-solver/")
       , cabal2nix = H.callHackage "cabal2nix" "2.19.1"
       , call-stack = H.callHackage "call-stack" "0.4.0"
       , case-insensitive = H.callHackage "case-insensitive" "1.2.1.0"
