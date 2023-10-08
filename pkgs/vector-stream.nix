@@ -3,8 +3,8 @@ mkDerivation {
   pname = "vector-stream";
   version = "0.1.0.0";
   sha256 = "a888210f6467f155090653734be5cc920406a07227e0d3adb59096716fdb806c";
-  revision = "2";
-  editedCabalFile = "1jldm2bh9d0y7vmyv3l85ilps4n8ypqr6da0cgqg5dfi3hlxbmpm";
+  revision = "3";
+  editedCabalFile = "1bp859ly11xqipgr29d70kl2day7raibmm79qprdjm7c9ffraxw9";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

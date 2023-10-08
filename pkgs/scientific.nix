@@ -7,8 +7,8 @@ mkDerivation {
   pname = "scientific";
   version = "0.3.7.0";
   sha256 = "a3a121c4b3d68fb8b9f8c709ab012e48f090ed553609247a805ad070d6b343a9";
-  revision = "5";
-  editedCabalFile = "149d776lnss2ggsv3qpsdbx1vvi57m2q2401d19k8fln0s8i1n16";
+  revision = "6";
+  editedCabalFile = "1clrcp8a20zg7iqrrg4agk5sblmz87fr4wq45v54n1inbf2ls508";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

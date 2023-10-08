@@ -5,17 +5,17 @@ let packages =
       { Cabal-QuickCheck =
           H.callGit
             "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "bf52f18d9cf03e725158263b7d3ec5f7bef0bddb"
+            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
             (Some "Cabal-QuickCheck/")
       , Cabal-described =
           H.callGit
             "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "bf52f18d9cf03e725158263b7d3ec5f7bef0bddb"
+            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
             (Some "Cabal-described/")
       , Cabal-tree-diff =
           H.callGit
             "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "bf52f18d9cf03e725158263b7d3ec5f7bef0bddb"
+            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
             (Some "Cabal-tree-diff/")
       , ChasingBottoms = H.callHackage "ChasingBottoms" "1.3.1.12"
       , Diff = H.callHackage "Diff" "0.4.1"
@@ -46,10 +46,14 @@ let packages =
       , atomic-primops = H.callHackage "atomic-primops" "0.8.4"
       , atomic-write = H.callHackage "atomic-write" "0.2.0.7"
       , attoparsec = H.callHackage "attoparsec" "0.14.4"
-      , attoparsec-aeson = H.callHackage "attoparsec-aeson" "2.2.0.0"
+      , attoparsec-aeson =
+          H.callGit
+            "https://github.com/haskell/aeson"
+            "397b9893cab8d298a537abbe49b436af704cebde"
+            (Some "attoparsec-aeson/")
       , attoparsec-iso8601 = H.callHackage "attoparsec-iso8601" "1.1.0.0"
       , auto-update = H.callHackage "auto-update" "0.1.6"
-      , autodocodec = H.callHackage "autodocodec" "0.2.0.6"
+      , autodocodec = H.callHackage "autodocodec" "0.2.1.0"
       , autodocodec-schema = H.callHackage "autodocodec-schema" "0.1.0.3"
       , autodocodec-yaml = H.callHackage "autodocodec-yaml" "0.2.0.3"
       , barbies = H.callHackage "barbies" "2.0.4.0"
@@ -72,8 +76,16 @@ let packages =
       , bytestring-builder = H.callHackage "bytestring-builder" "0.10.8.2.0"
       , bytestring-handle = H.callHackage "bytestring-handle" "0.1.0.6"
       , cabal-doctest = H.callHackage "cabal-doctest" "1.0.9"
-      , cabal-install = H.callHackage "cabal-install" "3.10.1.0"
-      , cabal-install-solver = H.callHackage "cabal-install-solver" "3.10.1.0"
+      , cabal-install =
+          H.callGit
+            "https://github.com/haskell/cabal"
+            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
+            (Some "cabal-install/")
+      , cabal-install-solver =
+          H.callGit
+            "https://github.com/haskell/cabal"
+            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
+            (Some "cabal-install-solver/")
       , cabal2nix = H.callHackage "cabal2nix" "2.19.1"
       , call-stack = H.callHackage "call-stack" "0.4.0"
       , case-insensitive = H.callHackage "case-insensitive" "1.2.1.0"
@@ -99,6 +111,7 @@ let packages =
       , crypto-api = H.callHackage "crypto-api" "0.13.3"
       , crypto-api-tests = H.callHackage "crypto-api-tests" "0.3"
       , cryptohash = H.callHackage "cryptohash" "0.11.9"
+      , cryptohash-sha1 = H.callHackage "cryptohash-sha1" "0.11.101.0"
       , cryptohash-sha256 = H.callHackage "cryptohash-sha256" "0.11.102.1"
       , crypton = H.callHackage "crypton" "0.33"
       , crypton-connection = H.callHackage "crypton-connection" "0.3.1"
@@ -319,13 +332,21 @@ let packages =
       , network-byte-order = H.callHackage "network-byte-order" "0.1.6"
       , network-run = H.callHackage "network-run" "0.2.6"
       , network-uri = H.callHackage "network-uri" "2.6.4.2"
-      , nothunks = H.callHackage "nothunks" "0.1.4"
+      , nothunks =
+          H.callGit
+            "https://github.com/locallycompact/nothunks"
+            "98d5169f85cf74d65ca5705538cf9e7685d7536b"
+            (None H.Subdir)
       , old-locale = H.callHackage "old-locale" "1.0.0.7"
       , old-time = H.callHackage "old-time" "1.1.0.3"
       , optional-args = H.callHackage "optional-args" "1.0.2"
       , optparse-applicative = H.callHackage "optparse-applicative" "0.18.1.0"
       , parallel = H.callHackage "parallel" "3.2.2.0"
-      , parsec-class = H.callHackage "parsec-class" "1.0.0.0"
+      , parsec-class =
+          H.callGit
+            "https://github.com/locallycompact/parsec-class"
+            "ae32d466afd6760828ccd2d53fe99de10d704903"
+            (None H.Subdir)
       , parser-combinators = H.callHackage "parser-combinators" "1.3.0"
       , parsers = H.callHackage "parsers" "0.12.11"
       , path = H.callHackage "path" "0.9.2"
@@ -348,7 +369,7 @@ let packages =
           H.callHackage "prettyprinter-ansi-terminal" "1.1.3"
       , prettyprinter-compat-ansi-wl-pprint =
           H.callHackage "prettyprinter-compat-ansi-wl-pprint" "1.0.2"
-      , primitive = H.callHackage "primitive" "0.8.0.0"
+      , primitive = H.callHackage "primitive" "0.9.0.0"
       , primitive-addr = H.callHackage "primitive-addr" "0.1.0.2"
       , process-extras = H.callHackage "process-extras" "0.7.4"
       , procex = H.callHackage "procex" "0.3.3"
@@ -373,7 +394,7 @@ let packages =
       , regex-tdfa = H.callHackage "regex-tdfa" "1.3.2.2"
       , repline = H.callHackage "repline" "0.4.2.0"
       , rere = H.callHackage "rere" "0.2"
-      , resolv = H.callHackage "resolv" "0.1.2.0"
+      , resolv = H.callHackage "resolv" "0.2.0.2"
       , resourcet = H.callHackage "resourcet" "1.3.0"
       , safe = H.callHackage "safe" "0.3.19"
       , safe-coloured-text = H.callHackage "safe-coloured-text" "0.2.0.1"
@@ -402,8 +423,8 @@ let packages =
       , spoon = H.callHackage "spoon" "0.3.1"
       , storable-record = H.callHackage "storable-record" "0.0.7"
       , storable-tuple = H.callHackage "storable-tuple" "0.1"
-      , store = H.callHackage "store" "0.7.16"
-      , store-core = H.callHackage "store-core" "0.4.4.4"
+      , store = H.callHackage "store" "0.7.18"
+      , store-core = H.callHackage "store-core" "0.4.4.6"
       , streaming-commons = H.callHackage "streaming-commons" "0.2.2.6"
       , strict = H.callHackage "strict" "0.5"
       , string-qq = H.callHackage "string-qq" "0.0.5"
@@ -440,7 +461,7 @@ let packages =
       , text-short = H.callHackage "text-short" "0.1.5"
       , text-zipper = H.callHackage "text-zipper" "0.13"
       , tf-random = H.callHackage "tf-random" "0.5"
-      , th-abstraction = H.callHackage "th-abstraction" "0.5.0.0"
+      , th-abstraction = H.callHackage "th-abstraction" "0.6.0.0"
       , th-compat = H.callHackage "th-compat" "0.1.4"
       , th-expand-syns = H.callHackage "th-expand-syns" "0.4.11.0"
       , th-lift = H.callHackage "th-lift" "0.8.4"
@@ -484,7 +505,7 @@ let packages =
       , validity-vector = H.callHackage "validity-vector" "0.2.0.3"
       , vault = H.callHackage "vault" "0.3.1.5"
       , vec = H.callHackage "vec" "0.5"
-      , vector = H.callHackage "vector" "0.13.0.0"
+      , vector = H.callHackage "vector" "0.13.1.0"
       , vector-algorithms = H.callHackage "vector-algorithms" "0.9.0.1"
       , vector-binary-instances =
           H.callHackage "vector-binary-instances" "0.2.5.2"
@@ -521,5 +542,5 @@ let packages =
 in  H.HorizonExport.MakePackageSet
       { packageSetFile = "initial-packages.nix"
       , packagesDir = "pkgs/"
-      , packageSet = { compiler = "ghc-9.7", packages = toMap packages }
+      , packageSet = { compiler = "ghc-9.8", packages = toMap packages }
       }

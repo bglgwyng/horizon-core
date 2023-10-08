@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "autodocodec";
-  version = "0.2.0.6";
-  sha256 = "dc4cc0278e2cbadca9471225f024e3fea11b0ad4676d75f4a3312d8731678d4d";
+  version = "0.2.1.0";
+  sha256 = "9e878e21d258b477623ce7e0514efe07d950b93b440b4f8c3ffef99c1bedc544";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

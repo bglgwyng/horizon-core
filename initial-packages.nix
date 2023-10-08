@@ -171,6 +171,8 @@ self: with pkgs.haskell.lib; {
 
   cryptohash = self.callPackage (./pkgs/cryptohash.nix) { };
 
+  cryptohash-sha1 = self.callPackage (./pkgs/cryptohash-sha1.nix) { };
+
   cryptohash-sha256 = self.callPackage (./pkgs/cryptohash-sha256.nix) { };
 
   crypton = self.callPackage (./pkgs/crypton.nix) { };

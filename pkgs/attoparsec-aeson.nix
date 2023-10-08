@@ -1,10 +1,16 @@
-{ mkDerivation, aeson, attoparsec, base, bytestring
+{ mkDerivation, aeson, attoparsec, base, bytestring, fetchgit
 , integer-conversion, lib, primitive, scientific, text, vector
 }:
 mkDerivation {
   pname = "attoparsec-aeson";
-  version = "2.2.0.0";
-  sha256 = "fa08fe3359914059fd74c10d35122e38382ef95aea16a6192ae688e62f4342e4";
+  version = "2.2.0.1";
+  src = fetchgit {
+    url = "https://github.com/haskell/aeson";
+    sha256 = "0agmd141dspccvvl0rwwsal5bbpdq5bh77x87lx0gy1p1k6sx7q0";
+    rev = "397b9893cab8d298a537abbe49b436af704cebde";
+    fetchSubmodules = true;
+  };
+  postUnpack = "sourceRoot+=/attoparsec-aeson/; echo source root reset to $sourceRoot";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

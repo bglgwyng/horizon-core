@@ -2,11 +2,11 @@
 }:
 mkDerivation {
   pname = "Cabal-tree-diff";
-  version = "3.11.0.0";
+  version = "3.10.1.0";
   src = fetchgit {
     url = "https://gitlab.haskell.org/ghc/packages/Cabal";
-    sha256 = "15ghyhsxhbhw92qq76qwfqkvmr4v2nzw5f965wl3s8cimi0cr1mz";
-    rev = "bf52f18d9cf03e725158263b7d3ec5f7bef0bddb";
+    sha256 = "19fy5sviph8gdsis0hjvw7blk23h1qm49397m5z22bbrhfjp0w97";
+    rev = "15a0010461c3d181f30fbbf5980bf75945d6df2a";
     fetchSubmodules = true;
   };
   postUnpack = "sourceRoot+=/Cabal-tree-diff/; echo source root reset to $sourceRoot";

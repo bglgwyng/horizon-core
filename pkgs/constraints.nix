@@ -6,6 +6,8 @@ mkDerivation {
   pname = "constraints";
   version = "0.13.4";
   sha256 = "4186946df4b88c5d7cae3a42aa426f30fd5d249835ea1d290e139cebbf464434";
+  revision = "1";
+  editedCabalFile = "0dpxj110kl9msci5czqlvysp3mi6bhah0p4m6z4qlydngcq3920d";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

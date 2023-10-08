@@ -1,6 +1,6 @@
 { mkDerivation, array, async, base, base-orphans, base64-bytestring
 , bifunctors, bytestring, cereal, cereal-vector, clock, containers
-, contravariant, criterion, cryptohash, deepseq, directory
+, contravariant, criterion, cryptohash-sha1, deepseq, directory
 , filepath, free, ghc-prim, hashable, hspec, hspec-discover
 , hspec-smallcheck, integer-gmp, lib, lifted-base, monad-control
 , mono-traversable, nats, network, primitive, resourcet, safe
@@ -11,23 +11,23 @@
 }:
 mkDerivation {
   pname = "store";
-  version = "0.7.16";
-  sha256 = "4f7fc5853e17f0703165d0c3dc28b24fd7e09b7720123faf3fd33389994cb688";
+  version = "0.7.18";
+  sha256 = "e0a35b5143514a55bfa2ed4fe74132a9d842a29bc5d2bd289deea119e4816ee3";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     array async base base-orphans base64-bytestring bifunctors
-    bytestring containers contravariant cryptohash deepseq directory
-    filepath free ghc-prim hashable hspec hspec-smallcheck integer-gmp
-    lifted-base monad-control mono-traversable nats network primitive
-    resourcet safe smallcheck store-core syb template-haskell text
-    th-lift th-lift-instances th-orphans th-reify-many th-utilities
-    time transformers unordered-containers vector void
+    bytestring containers contravariant cryptohash-sha1 deepseq
+    directory filepath free ghc-prim hashable hspec hspec-smallcheck
+    integer-gmp lifted-base monad-control mono-traversable nats network
+    primitive resourcet safe smallcheck store-core syb template-haskell
+    text th-lift th-lift-instances th-orphans th-reify-many
+    th-utilities time transformers unordered-containers vector void
   ];
   testHaskellDepends = [
     array async base base-orphans base64-bytestring bifunctors
-    bytestring clock containers contravariant cryptohash deepseq
+    bytestring clock containers contravariant cryptohash-sha1 deepseq
     directory filepath free ghc-prim hashable hspec hspec-smallcheck
     integer-gmp lifted-base monad-control mono-traversable nats network
     primitive resourcet safe smallcheck store-core syb template-haskell
@@ -38,8 +38,8 @@ mkDerivation {
   benchmarkHaskellDepends = [
     array async base base-orphans base64-bytestring bifunctors
     bytestring cereal cereal-vector containers contravariant criterion
-    cryptohash deepseq directory filepath free ghc-prim hashable hspec
-    hspec-smallcheck integer-gmp lifted-base monad-control
+    cryptohash-sha1 deepseq directory filepath free ghc-prim hashable
+    hspec hspec-smallcheck integer-gmp lifted-base monad-control
     mono-traversable nats network primitive resourcet safe smallcheck
     store-core syb template-haskell text th-lift th-lift-instances
     th-orphans th-reify-many th-utilities time transformers
