@@ -46,7 +46,11 @@ let packages =
       , atomic-primops = H.callHackage "atomic-primops" "0.8.4"
       , atomic-write = H.callHackage "atomic-write" "0.2.0.7"
       , attoparsec = H.callHackage "attoparsec" "0.14.4"
-      , attoparsec-aeson = H.callHackage "attoparsec-aeson" "2.2.0.0"
+      , attoparsec-aeson =
+          H.callGit
+            "https://github.com/haskell/aeson"
+            "397b9893cab8d298a537abbe49b436af704cebde"
+            (Some "attoparsec-aeson/")
       , attoparsec-iso8601 = H.callHackage "attoparsec-iso8601" "1.1.0.0"
       , auto-update = H.callHackage "auto-update" "0.1.6"
       , autodocodec = H.callHackage "autodocodec" "0.2.1.0"
