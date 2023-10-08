@@ -888,7 +888,7 @@
   }
 , { mapKey = "monad-par"
   , mapValue =
-      "7b182c740fa19ef1f1dca3afb6bf1715f0aa70074188c92699955e3cd1164abb"
+      "ccd6a7ff8cbbb06fbc4915c18f106ac7d27a4f5ea5652142dda3cdb3eb43356c"
   }
 , { mapKey = "monad-par-extras"
   , mapValue =

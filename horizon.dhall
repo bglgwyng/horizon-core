@@ -311,11 +311,7 @@ let packages =
       , mmorph = H.callHackage "mmorph" "1.2.0"
       , mockery = H.callHackage "mockery" "0.3.5"
       , monad-control = H.callHackage "monad-control" "1.0.3.1"
-      , monad-par =
-          H.callGit
-            "https://github.com/locallycompact/monad-par"
-            "4f5b44fc85095e08cc159e4fc54a7d78dc41eccf"
-            (Some "monad-par/")
+      , monad-par = H.callHackage "monad-par" "0.3.6"
       , monad-par-extras = H.callHackage "monad-par-extras" "0.3.3"
       , monad-parallel = H.callHackage "monad-parallel" "0.8"
       , monad-peel =
