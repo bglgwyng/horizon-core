@@ -900,7 +900,7 @@
   }
 , { mapKey = "monad-peel"
   , mapValue =
-      "48aa47a1cb0afb07a410feea6bd37b7ae2922abd36330ffb2a2751afc71a3f41"
+      "fbb0ff9b902fe556c2e7d49ddfb909bbe4a132da4d687f481a9e1ebb6a09fd02"
   }
 , { mapKey = "mono-traversable"
   , mapValue =

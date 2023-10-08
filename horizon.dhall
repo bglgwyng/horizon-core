@@ -314,11 +314,7 @@ let packages =
       , monad-par = H.callHackage "monad-par" "0.3.6"
       , monad-par-extras = H.callHackage "monad-par-extras" "0.3.3"
       , monad-parallel = H.callHackage "monad-parallel" "0.8"
-      , monad-peel =
-          H.callGit
-            "https://gitlab.rescue.horizon-haskell.net/hackage/monad-peel"
-            "ba2b59bf74d10c3e3d460efa0009629e03e49726"
-            (None H.Subdir)
+      , monad-peel = H.callHackage "monad-peel" "0.3"
       , mono-traversable = H.callHackage "mono-traversable" "1.0.15.3"
       , mwc-random = H.callHackage "mwc-random" "0.15.0.2"
       , nanospec = H.callHackage "nanospec" "0.2.2"
