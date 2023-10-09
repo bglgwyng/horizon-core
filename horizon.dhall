@@ -170,11 +170,7 @@ let packages =
       , flag-dhall-instance = H.callHackage "flag-dhall-instance" "0.1.0.1"
       , fmlist = H.callHackage "fmlist" "0.9.4"
       , foldl = H.callHackage "foldl" "1.4.15"
-      , foundation =
-          H.callGit
-            "https://gitlab.rescue.horizon-haskell.net/hackage/foundation"
-            "d3136f4bb8b69e273535352620e53f2196941b35"
-            (Some "foundation/")
+      , foundation = H.callHackage "foundation" "0.0.30"
       , free = H.callHackage "free" "5.2"
       , generic-deriving = H.callHackage "generic-deriving" "1.14.5"
       , generic-random = H.callHackage "generic-random" "1.5.0.1"
@@ -311,18 +307,10 @@ let packages =
       , mmorph = H.callHackage "mmorph" "1.2.0"
       , mockery = H.callHackage "mockery" "0.3.5"
       , monad-control = H.callHackage "monad-control" "1.0.3.1"
-      , monad-par =
-          H.callGit
-            "https://github.com/locallycompact/monad-par"
-            "4f5b44fc85095e08cc159e4fc54a7d78dc41eccf"
-            (Some "monad-par/")
+      , monad-par = H.callHackage "monad-par" "0.3.6"
       , monad-par-extras = H.callHackage "monad-par-extras" "0.3.3"
       , monad-parallel = H.callHackage "monad-parallel" "0.8"
-      , monad-peel =
-          H.callGit
-            "https://gitlab.rescue.horizon-haskell.net/hackage/monad-peel"
-            "ba2b59bf74d10c3e3d460efa0009629e03e49726"
-            (None H.Subdir)
+      , monad-peel = H.callHackage "monad-peel" "0.3"
       , mono-traversable = H.callHackage "mono-traversable" "1.0.15.3"
       , mwc-random = H.callHackage "mwc-random" "0.15.0.2"
       , nanospec = H.callHackage "nanospec" "0.2.2"
@@ -521,11 +509,7 @@ let packages =
       , wai-logger = H.callHackage "wai-logger" "2.4.0"
       , warp = H.callHackage "warp" "3.3.29"
       , warp-tls = H.callHackage "warp-tls" "3.4.3"
-      , weigh =
-          H.callGit
-            "https://github.com/locallycompact/weigh/"
-            "601a661542ae0846506642d0a10080e7b28f0c4a"
-            (None H.Subdir)
+      , weigh = H.callHackage "weigh" "0.0.17"
       , witherable = H.callHackage "witherable" "0.4.2"
       , wl-pprint-annotated = H.callHackage "wl-pprint-annotated" "0.1.0.1"
       , word-wrap = H.callHackage "word-wrap" "0.5"

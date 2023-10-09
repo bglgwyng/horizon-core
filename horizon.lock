@@ -528,7 +528,7 @@
   }
 , { mapKey = "foundation"
   , mapValue =
-      "bf7fe175d97e8fb5f1629fa90c225f360de5b6429076970d457b0a27219ca173"
+      "d714f24cc4817e649ff69e0b8744d6510e165055a0fe78a9519080babed98c29"
   }
 , { mapKey = "free"
   , mapValue =
@@ -888,7 +888,7 @@
   }
 , { mapKey = "monad-par"
   , mapValue =
-      "7b182c740fa19ef1f1dca3afb6bf1715f0aa70074188c92699955e3cd1164abb"
+      "ccd6a7ff8cbbb06fbc4915c18f106ac7d27a4f5ea5652142dda3cdb3eb43356c"
   }
 , { mapKey = "monad-par-extras"
   , mapValue =
@@ -900,7 +900,7 @@
   }
 , { mapKey = "monad-peel"
   , mapValue =
-      "48aa47a1cb0afb07a410feea6bd37b7ae2922abd36330ffb2a2751afc71a3f41"
+      "fbb0ff9b902fe556c2e7d49ddfb909bbe4a132da4d687f481a9e1ebb6a09fd02"
   }
 , { mapKey = "mono-traversable"
   , mapValue =
@@ -1608,7 +1608,7 @@
   }
 , { mapKey = "weigh"
   , mapValue =
-      "4d9e67dc11591855240be0db8d35c581106b2d1af552bcf60a8caf7d8d48c2f2"
+      "156d87d3790e2f3dea05312797ce239777a1c8da3e5b3c69e49dfb2fcdda981d"
   }
 , { mapKey = "witherable"
   , mapValue =

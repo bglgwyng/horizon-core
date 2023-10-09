@@ -1,18 +1,14 @@
 { mkDerivation, HUnit, QuickCheck, abstract-deque, abstract-par
-, array, base, containers, deepseq, fetchgit, lib, monad-par-extras
-, mtl, mwc-random, parallel, test-framework, test-framework-hunit
+, array, base, containers, deepseq, lib, monad-par-extras, mtl
+, mwc-random, parallel, test-framework, test-framework-hunit
 , test-framework-quickcheck2, test-framework-th, time
 }:
 mkDerivation {
   pname = "monad-par";
-  version = "0.3.5";
-  src = fetchgit {
-    url = "https://github.com/locallycompact/monad-par";
-    sha256 = "0907kpzgvmv98pbn8pvbgccwkgx3fv5lypjlr3xlqp6ghy0yprym";
-    rev = "4f5b44fc85095e08cc159e4fc54a7d78dc41eccf";
-    fetchSubmodules = true;
-  };
-  postUnpack = "sourceRoot+=/monad-par/; echo source root reset to $sourceRoot";
+  version = "0.3.6";
+  sha256 = "4ea6ae36d093d31d29611cf9f77b7582ba24d09e5fa136dc3bf99e7772e46281";
+  revision = "1";
+  editedCabalFile = "0n329g47a5bfx21fd2j1w2y0ngka87mpfsy1c6yxw57s5x0wda77";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
