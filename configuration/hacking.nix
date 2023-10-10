@@ -18,8 +18,6 @@ final: prev: {
 
   interpolate = null; # depends on haskell-src-exts
 
-  monad-peel = null; # fixable
-
   tasty-th = null; # depends on haskell-src-exts
 
   test-framework-th = null; # depends on haskell-src-exts
