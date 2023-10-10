@@ -38,7 +38,7 @@
         ];
         perSystem = { config, system, final, inputs', ... }:
           let
-            pkgs = import inputs.nixpkgs { inherit system; allowUnfree = true; };
+            pkgs = import inputs.nixpkgs { inherit system; config.allowUnfree = true; };
             haskellLib = pkgs.haskell.lib.compose;
           in
           with haskellLib;
