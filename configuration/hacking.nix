@@ -2,8 +2,6 @@ final: prev: {
 
   bytestring-handle = null; # fixable
 
-  extra = null; # fixable
-
   genvalidity-hspec = null;
 
   gitlab-haskell = null; # switch connection for crypton-connection
