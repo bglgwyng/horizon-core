@@ -1,8 +1,8 @@
 { mkDerivation, base, ghc-prim, lib, unix }:
 mkDerivation {
   pname = "base-compat";
-  version = "0.13.0";
-  sha256 = "8bf66075da849a037974a7feb9d7ecd81ce57e4522a0df40daf11db14fcea30d";
+  version = "0.13.1";
+  sha256 = "db1d9e8d56c8bb0066d313a3b5bc4143c021698d377f4c51b3ba010cff1e8421";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
