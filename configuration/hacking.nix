@@ -2,8 +2,6 @@ final: prev: {
 
   bytestring-handle = null; # fixable
 
-  extra = null; # fixable
-
   genvalidity-hspec = null;
 
   gitlab-haskell = null; # switch connection for crypton-connection
@@ -17,8 +15,6 @@ final: prev: {
   hspec-meta = null; # needs special build
 
   interpolate = null; # depends on haskell-src-exts
-
-  monad-peel = null; # fixable
 
   tasty-th = null; # depends on haskell-src-exts
 
