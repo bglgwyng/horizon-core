@@ -8,14 +8,6 @@
   inputs = {
     get-flake.url = "github:ursi/get-flake";
     flake-parts.url = "github:hercules-ci/flake-parts";
-    horizon-gen-nix-flake-source = {
-      url = "git+https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix";
-      flake = false;
-    };
-    horizon-shell-flake-source = {
-      url = "git+https://gitlab.horizon-haskell.net/shells/horizon-shell";
-      flake = false;
-    };
     lint-utils.url = "git+https://gitlab.nixica.dev/nix/lint-utils";
     nixpkgs.url = "github:nixos/nixpkgs/haskell-updates";
   };
@@ -25,8 +17,6 @@
     { self
     , get-flake
     , flake-parts
-    , horizon-gen-nix-flake-source
-    , horizon-shell-flake-source
     , lint-utils
     , nixpkgs
     , ...
@@ -45,10 +35,6 @@
           with pkgs.lib;
           with pkgs.writers;
           let
-
-            horizon-gen-nix-flake = get-flake horizon-gen-nix-flake-source;
-
-            horizon-shell-flake = get-flake horizon-shell-flake-source;
 
             ghcData = builtins.fromJSON (builtins.readFile "${self}/ghc.json");
 
@@ -81,7 +67,7 @@
             }).extend (import ./configuration/hacking.nix);
 
 
-            horizonLegacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
+            legacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
               buildHaskellPackages = buildHorizonLegacyPackages;
               compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
@@ -94,42 +80,7 @@
               nonHackagePackages = self: super: { };
             }).extend (import ./configuration/hacking.nix);
 
-            horizonPackages = filterAttrs (_: isDerivation) horizonLegacyPackages;
-
-            legacyPackages = horizonLegacyPackages.extend (final: prev: {
-              # all-packages-hoogle = prev.ghcWithHoogle (p: attrValues horizonPackages);
-            });
-
             packages = filterAttrs (_: isDerivation) legacyPackages;
-
-            runCommandGhc = { pkgs, shell, name, script }:
-              let
-                i = pkgs.runCommand "ghci-init" { } ''
-                  cat > $out <<END
-                    ${builtins.readFile shell.passthru.ghci-init.outPath}
-                    ${script}
-                '';
-              in
-              pkgs.writers.writeBashBin name ''
-                exec env GHCRTS="-c" HOME="$home" REALHOME="$HOME" ${shell.passthru.ghc}/bin/ghc ${shell.passthru.args} -e ":script ${i}"
-              '';
-
-            horizon-shell = horizon-shell-flake.packages.${system}.default;
-
-            nix-prefetch-ghc = writeBashBin "nix-prefetch-ghc" ''
-              ${pkgs.nix-prefetch-git}/bin/nix-prefetch-git https://gitlab.haskell.org/ghc/ghc --fetch-submodules > ghc.json
-            '';
-
-            horizon-gen-nix = writeBashBin "horizon-gen-nix" ''
-              ${horizon-gen-nix-flake.packages.${system}.default}/bin/horizon-gen-nix
-            '';
-
-            tryToUpgradeEverything = runCommandGhc {
-              name = "tryToUpgradeEverything";
-              inherit pkgs;
-              shell = horizon-shell;
-              script = "tryToUpgradeEverything";
-            };
 
           in
           {
@@ -138,23 +89,6 @@
               dhall-format = dhall-format { src = self; };
               nixpkgs-fmt = nixpkgs-fmt { src = self; find = "flake.nix"; };
               stylish-haskell = stylish-haskell { src = self; };
-            };
-
-            devShells.default = pkgs.mkShell {
-              buildInputs = [
-                horizon-shell
-              ];
-              shellHook = ''
-                horizon-shell
-                exit
-              '';
-            };
-            devShells.alternate = pkgs.mkShell {
-              buildInputs = [
-                horizon-gen-nix
-                nix-prefetch-ghc
-                tryToUpgradeEverything
-              ];
             };
 
             inherit legacyPackages;
