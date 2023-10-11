@@ -24,9 +24,9 @@
         systems = [
           "x86_64-linux"
         ];
-        perSystem = { config, system, final, inputs', ... }:
+        perSystem = { system, ... }:
           let
-            pkgs = import inputs.nixpkgs { inherit system; config.allowUnfree = true; };
+            pkgs = import nixpkgs { inherit system; config.allowUnfree = true; };
 
             haskellLib = pkgs.haskell.lib.compose;
 
