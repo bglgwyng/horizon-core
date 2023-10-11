@@ -4,10 +4,8 @@
 }:
 mkDerivation {
   pname = "ListLike";
-  version = "4.7.8.1";
-  sha256 = "7e1105435765067f912b7d02a85d648db5e20bd8802735018fd53a059df52182";
-  revision = "2";
-  editedCabalFile = "0bdj0m0wjxzkrhdjdmaazgh7hwgvdjmnjsawyn83pjl6l36ygmxh";
+  version = "4.7.8.2";
+  sha256 = "ad637af1a0241934e33e6b43ad5b3f1c4a96f84be392a7aa6066f989d1aff9d4";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
