@@ -6,7 +6,6 @@
   };
 
   inputs = {
-    get-flake.url = "github:ursi/get-flake";
     flake-parts.url = "github:hercules-ci/flake-parts";
     lint-utils.url = "git+https://gitlab.nixica.dev/nix/lint-utils";
     nixpkgs.url = "github:nixos/nixpkgs/haskell-updates";
@@ -15,7 +14,6 @@
   outputs =
     inputs@
     { self
-    , get-flake
     , flake-parts
     , lint-utils
     , nixpkgs
