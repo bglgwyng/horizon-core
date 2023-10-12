@@ -330,7 +330,11 @@ let packages =
       , optional-args = H.callHackage "optional-args" "1.0.2"
       , optparse-applicative = H.callHackage "optparse-applicative" "0.18.1.0"
       , parallel = H.callHackage "parallel" "3.2.2.0"
-      , parsec-class = H.callHackage "parsec-class" "1.0.0.0"
+      , parsec-class =
+          H.callGit
+            "https://github.com/locallycompact/parsec-class"
+            "ae32d466afd6760828ccd2d53fe99de10d704903"
+            (None H.Subdir)
       , parser-combinators = H.callHackage "parser-combinators" "1.3.0"
       , parsers = H.callHackage "parsers" "0.12.11"
       , path = H.callHackage "path" "0.9.2"
