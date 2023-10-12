@@ -22,6 +22,8 @@
     flake-parts.lib.mkFlake { inherit inputs; }
       {
         systems = [
+          "aarch64-darwin"
+          "x86_64-darwin"
           "x86_64-linux"
         ];
         perSystem = { system, ... }:
@@ -43,8 +45,8 @@
               xattr = null;
               autoSignDarwinBinariesHook = null;
               bootPkgs = pkgs.haskell.packages.ghc947;
-              buildTargetLlvmPackages = pkgs.llvmPackages_7;
-              llvmPackages = pkgs.llvmPackages_7;
+              buildTargetLlvmPackages = pkgs.llvmPackages_16;
+              llvmPackages = pkgs.llvmPackages_16;
             };
 
             legacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
