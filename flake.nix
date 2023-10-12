@@ -45,8 +45,8 @@
               xattr = null;
               autoSignDarwinBinariesHook = null;
               bootPkgs = pkgs.haskell.packages.ghc947;
-              buildTargetLlvmPackages = pkgs.llvmPackages_7;
-              llvmPackages = pkgs.llvmPackages_7;
+              buildTargetLlvmPackages = pkgs.llvmPackages_16;
+              llvmPackages = pkgs.llvmPackages_16;
             };
 
             legacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
