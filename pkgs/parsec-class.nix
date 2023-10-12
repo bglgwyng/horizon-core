@@ -1,8 +1,13 @@
-{ mkDerivation, base, lib, parsec }:
+{ mkDerivation, base, fetchgit, lib, parsec }:
 mkDerivation {
   pname = "parsec-class";
   version = "1.0.0.0";
-  sha256 = "029c4ec5e6b0efd0505f1051c29c02060ddab3018b9aef4c4ae96a99f58e1773";
+  src = fetchgit {
+    url = "https://github.com/locallycompact/parsec-class";
+    sha256 = "0hr6abqb2dy9qr0q7vxrr0kyyf7sp0kw5p93dazw0gqsxcnlljh6";
+    rev = "ae32d466afd6760828ccd2d53fe99de10d704903";
+    fetchSubmodules = true;
+  };
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

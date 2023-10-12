@@ -29,13 +29,16 @@
         perSystem = { system, ... }:
           let
             pkgs = import nixpkgs { inherit system; config.allowUnfree = true; };
-
             haskellLib = pkgs.haskell.lib.compose;
+          in
+          with haskellLib;
+          with pkgs.lib;
+          let
 
             ghcData = builtins.fromJSON (builtins.readFile "${self}/ghc.json");
 
             ghcHEADSrc = import (nixpkgs + /pkgs/development/compilers/ghc/common-hadrian.nix) {
-              version = "9.8.1";
+              version = "9.8";
               rev = ghcData.rev;
               sha256 = ghcData.sha256;
             };
@@ -49,7 +52,7 @@
               llvmPackages = pkgs.llvmPackages_16;
             };
 
-            legacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
+            buildLegacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
               buildHaskellPackages = pkgs.haskell.packages.ghc963;
               compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
@@ -62,7 +65,20 @@
               nonHackagePackages = self: super: { };
             }).extend (import ./configuration/hacking.nix);
 
-            packages = pkgs.lib.filterAttrs (_: pkgs.lib.isDerivation) legacyPackages;
+            legacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
+              buildHaskellPackages = buildLegacyPackages;
+              compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
+              configurationArm = { pkgs, haskellLib }: self: super: { };
+              configurationCommon = import ./configuration/common.nix;
+              configurationDarwin = { pkgs, haskellLib }: self: super: { };
+              configurationNix = { pkgs, haskellLib }: self: super: { };
+              ghc = ghcHEAD;
+              inherit haskellLib;
+              initialPackages = import ./initial-packages.nix;
+              nonHackagePackages = self: super: { };
+            }).extend (import ./configuration/hacking.nix);
+
+            packages = filterAttrs (_: isDerivation) legacyPackages;
 
           in
           {
