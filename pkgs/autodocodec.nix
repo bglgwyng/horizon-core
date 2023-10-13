@@ -1,11 +1,11 @@
-{ mkDerivation, aeson, base, bytestring, containers, hashable, lib
-, mtl, scientific, text, time, unordered-containers, validity
-, validity-scientific, vector
+{ mkDerivation, aeson, base, bytestring, containers, doctest
+, hashable, lib, mtl, scientific, text, time, unordered-containers
+, validity, validity-scientific, vector
 }:
 mkDerivation {
   pname = "autodocodec";
-  version = "0.2.0.3";
-  sha256 = "060fabff7c641d0c7cc4f9b22c4b03a08d1c7d0e615b7ebe38612e4a64f71ec6";
+  version = "0.2.1.0";
+  sha256 = "9e878e21d258b477623ce7e0514efe07d950b93b440b4f8c3ffef99c1bedc544";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -13,6 +13,7 @@ mkDerivation {
     aeson base bytestring containers hashable mtl scientific text time
     unordered-containers validity validity-scientific vector
   ];
+  testHaskellDepends = [ base doctest ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

@@ -1,18 +1,18 @@
 { mkDerivation, HUnit, base, bytestring, conduit, conduit-extra
-, directory, hspec, hspec-discover, lib, network, process
-, resourcet, unix
+, directory, easy-file, hspec, hspec-discover, lib, network
+, process, resourcet, unix
 }:
 mkDerivation {
   pname = "simple-sendfile";
-  version = "0.2.31";
-  sha256 = "66076e220e3ae707bc5c6df727b3279000e2fdd1c3a4f1e0bf9b715eb76dc560";
+  version = "0.2.32";
+  sha256 = "9f28d0a67ac3d956d2dd78eb19ea922c0a9192bbbeeeead20d39f561636828a3";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base bytestring network unix ];
   testHaskellDepends = [
-    base bytestring conduit conduit-extra directory hspec HUnit network
-    process resourcet unix
+    base bytestring conduit conduit-extra directory easy-file hspec
+    HUnit network process resourcet
   ];
   testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;

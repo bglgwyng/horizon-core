@@ -1,10 +1,11 @@
 { mkDerivation, async, base, base64-bytestring, bytestring, hspec
-, lib, process, stm, temporary, transformers, unliftio-core
+, hspec-discover, lib, process, stm, temporary, transformers
+, unliftio-core
 }:
 mkDerivation {
   pname = "typed-process";
-  version = "0.2.11.0";
-  sha256 = "948c59540675d85f35c99e285cdb8686713ec1689f530d5d21813239ea91f625";
+  version = "0.2.11.1";
+  sha256 = "d5c5dda091d61bac35de4ed6d9ddb530e4eb2564ca3c0b93e577762b63d94148";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -15,6 +16,7 @@ mkDerivation {
     async base base64-bytestring bytestring hspec process stm temporary
     transformers unliftio-core
   ];
+  testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;

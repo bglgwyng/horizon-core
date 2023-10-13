@@ -1,16 +1,17 @@
 { mkDerivation, QuickCheck, base, binary, bytestring, hspec
-, hspec-discover, lib, old-locale, old-time, time
+, hspec-discover, lib, old-locale, old-time, template-haskell, time
 }:
 mkDerivation {
   pname = "unix-time";
-  version = "0.4.9";
-  sha256 = "490734d4860e065aa92fb3f54dc07ba5fa61b4a0c6fb9989f38d5713bcac8b08";
+  version = "0.4.11";
+  sha256 = "abd719178c4cf3fc3dae9135904472223743f7930e00919f90a1e3f946fff090";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base binary bytestring old-time ];
   testHaskellDepends = [
-    base bytestring hspec old-locale old-time QuickCheck time
+    base bytestring hspec old-locale old-time QuickCheck
+    template-haskell time
   ];
   testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;

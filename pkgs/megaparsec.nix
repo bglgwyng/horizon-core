@@ -4,8 +4,10 @@
 }:
 mkDerivation {
   pname = "megaparsec";
-  version = "9.3.1";
-  sha256 = "e3f0689b5c103f5b54c3f399d09ccabf2762259ef0fea5014f522cad753ab701";
+  version = "9.5.0";
+  sha256 = "687008d6ddcadfd6603c805067f005067f0e428856fc83eceed68d0c6fc3da52";
+  revision = "1";
+  editedCabalFile = "05ld0hqm7v8mlqrlk81x0j7q41623gjfyakmb4bvswll3f4wdxvv";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

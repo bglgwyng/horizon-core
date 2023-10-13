@@ -3,10 +3,10 @@
 }:
 mkDerivation {
   pname = "blaze-markup";
-  version = "0.8.2.8";
-  sha256 = "43fc3f6872dc8d1be8d0fe091bd4775139b42179987f33d6490a7c5f1e07a349";
-  revision = "4";
-  editedCabalFile = "1vlyk6nw2i9bbrvzdq42cd2583lfc8i9rcgmqcvdz5rkp47hbzm8";
+  version = "0.8.3.0";
+  sha256 = "8606ac8b4a1f7f8f1bbc0770b2752e9b6f88ccc9fbdcbb33aa20577d0e5930e8";
+  revision = "1";
+  editedCabalFile = "1f97jb8xz7i713jsisnibixfpfmhv6y2ss3751f0cf47p745ldm8";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

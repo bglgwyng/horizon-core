@@ -1,33 +1,36 @@
 { mkDerivation, Cabal, Cabal-QuickCheck, Cabal-described
 , Cabal-syntax, Cabal-tree-diff, HTTP, QuickCheck, array, async
-, base, base16-bytestring, binary, bytestring, cabal-install-solver
-, containers, cryptohash-sha256, directory, echo, edit-distance
-, exceptions, filepath, hackage-security, hashable, lib, lukko, mtl
-, network-uri, parsec, pretty, pretty-show, process, random
-, regex-base, regex-posix, resolv, safe-exceptions, stm, tagged
-, tar, tasty, tasty-expected-failure, tasty-golden, tasty-hunit
+, base, base16-bytestring, base64-bytestring, binary, bytestring
+, cabal-install-solver, containers, cryptohash-sha256, directory
+, echo, edit-distance, exceptions, fetchgit, filepath
+, hackage-security, hashable, lib, lukko, mtl, network-uri, parsec
+, pretty, pretty-show, process, random, regex-base, regex-posix
+, resolv, safe-exceptions, stm, tagged, tar, tasty
+, tasty-expected-failure, tasty-golden, tasty-hunit
 , tasty-quickcheck, text, time, tree-diff, unix, zlib
 }:
 mkDerivation {
   pname = "cabal-install";
-  version = "3.10.1.0";
-  sha256 = "995de368555449230e0762b259377ed720798717f4dd26a4fa711e8e41c7838d";
-  revision = "1";
-  editedCabalFile = "0h1ra9kw7mk70202whiphbdyvknm7jbhqhkgw4h8abb1sgffhs3n";
+  version = "3.10.2.0";
+  src = fetchgit {
+    url = "https://github.com/haskell/cabal";
+    sha256 = "19fy5sviph8gdsis0hjvw7blk23h1qm49397m5z22bbrhfjp0w97";
+    rev = "15a0010461c3d181f30fbbf5980bf75945d6df2a";
+    fetchSubmodules = true;
+  };
+  postUnpack = "sourceRoot+=/cabal-install/; echo source root reset to $sourceRoot";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    array async base base16-bytestring binary bytestring Cabal
-    cabal-install-solver Cabal-syntax containers cryptohash-sha256
-    directory echo edit-distance exceptions filepath hackage-security
-    hashable HTTP lukko mtl network-uri parsec pretty process random
-    regex-base regex-posix resolv safe-exceptions stm tar text time
-    unix zlib
+    array async base base16-bytestring base64-bytestring binary
+    bytestring Cabal cabal-install-solver Cabal-syntax containers
+    cryptohash-sha256 directory echo edit-distance exceptions filepath
+    hackage-security hashable HTTP lukko mtl network-uri parsec pretty
+    process random regex-base regex-posix resolv safe-exceptions stm
+    tar text time unix zlib
   ];
-  executableHaskellDepends = [
-    base Cabal Cabal-syntax directory filepath
-  ];
+  executableHaskellDepends = [ base ];
   testHaskellDepends = [
     array base bytestring Cabal Cabal-described cabal-install-solver
     Cabal-QuickCheck Cabal-syntax Cabal-tree-diff containers directory

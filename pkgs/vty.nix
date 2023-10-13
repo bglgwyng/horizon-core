@@ -5,8 +5,8 @@
 }:
 mkDerivation {
   pname = "vty";
-  version = "5.38";
-  sha256 = "54812f4d6f20d5c6308dd0b8279be6b94988e6a32813c1902c15b6c0722648a3";
+  version = "5.39";
+  sha256 = "e5febb7ed7c4553b3e0926dfde2646c9cb1d924ba41a1e8ae1cda1fe52253274";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;

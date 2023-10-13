@@ -7,6 +7,8 @@ mkDerivation {
   pname = "parsers";
   version = "0.12.11";
   sha256 = "91ff5067208bb9c618b9d41850c3bcdf76865922813937a7047f040daa3b1319";
+  revision = "2";
+  editedCabalFile = "1wx06q6hkib00brrf4rpvbgrcipjmb1g3xhwdqjhkh31skhlimii";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
