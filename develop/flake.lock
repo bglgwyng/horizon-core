@@ -345,15 +345,16 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1697044360,
-        "narHash": "sha256-+0kuvQp34A6h+AvZ1+AIKoDOfWaGNjuP3yebPExJN4s=",
-        "ref": "refs/heads/master",
-        "rev": "7ed16cff2708f6fb75d3bb3b024b8e4c42ad4fbf",
-        "revCount": 174,
+        "lastModified": 1697280312,
+        "narHash": "sha256-GXjT8XYd0OvyKKnDJjK1w8ler2tN41lvK/dHCeELhGY=",
+        "ref": "refs/tags/0.10.4",
+        "rev": "d57f6cd65403e0b8a404088384fd646ac85fb713",
+        "revCount": 181,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix"
       },
       "original": {
+        "ref": "refs/tags/0.10.4",
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix"
       }
