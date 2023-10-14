@@ -32,15 +32,7 @@
 
             apps = {
               horizon-gen-nix = inputs.horizon-gen-nix.apps.${system}.default;
-            };
-
-            devShells.default = pkgs.mkShell {
-              buildInputs = [
-                inputs.horizon-shell.packages.${system}.default
-              ];
-              shellHook = ''
-                exec horizon-shell
-              '';
+              horizon-shell = inputs.horizon-shell.apps.${system}.default;
             };
 
           };

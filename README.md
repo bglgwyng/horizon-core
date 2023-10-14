@@ -41,7 +41,7 @@ nix run develop/#horizon-gen-nix
 To use `horizon-shell`.
 
 ```
-nix develop develop/
+nix run develop/#horizon-shell
 ```
 
 See the in-shell help for usage.
