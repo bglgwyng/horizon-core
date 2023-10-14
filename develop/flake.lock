@@ -390,15 +390,16 @@
         "nixpkgs": "nixpkgs_9"
       },
       "locked": {
-        "lastModified": 1697046127,
-        "narHash": "sha256-GvNo2VkdBJlcW4nAqWopJOl8VFLlONVOI5VMwnAo/cM=",
-        "ref": "refs/heads/master",
-        "rev": "4a0bb73862a287a74ef68059ce3ba22d994c19c1",
-        "revCount": 28,
+        "lastModified": 1697281965,
+        "narHash": "sha256-VWAJWUyI3PI/7UKVJ9hkQNrC/NMcUHsqzMayAbfbXZc=",
+        "ref": "refs/tags/0.0.9",
+        "rev": "3201b990c51f924838c244cb5d8c5b1ba7b134c8",
+        "revCount": 36,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/shells/horizon-shell"
       },
       "original": {
+        "ref": "refs/tags/0.0.9",
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/shells/horizon-shell"
       }

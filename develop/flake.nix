@@ -8,7 +8,7 @@
   inputs = {
     flake-parts.url = "github:hercules-ci/flake-parts";
     horizon-gen-nix.url = "git+https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix?ref=refs/tags/0.10.4";
-    horizon-shell.url = "git+https://gitlab.horizon-haskell.net/shells/horizon-shell";
+    horizon-shell.url = "git+https://gitlab.horizon-haskell.net/shells/horizon-shell?ref=refs/tags/0.0.9";
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
   };
 
