@@ -231,11 +231,11 @@ let packages =
       , hopenssl = H.callHackage "hopenssl" "2.2.5"
       , horizon-gen-nix =
           H.callTarball
-            "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix/-/archive/0.10.2/horizon-gen-nix-0.10.0.tar.gz"
+            "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix/-/archive/0.10.4/horizon-gen-nix-0.10.4.tar.gz"
             (Some "horizon-gen-nix/")
       , horizon-spec =
           H.callTarball
-            "https://gitlab.horizon-haskell.net/haskell/horizon-spec/-/archive/0.12.1/horizon-spec-0.12.1.tar.gz"
+            "https://gitlab.horizon-haskell.net/haskell/horizon-spec/-/archive/0.12.4/horizon-spec-0.12.4.tar.gz"
             (Some "horizon-spec/")
       , horizon-spec-lens =
           H.callTarball
