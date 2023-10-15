@@ -24,10 +24,7 @@
         systems = [
           "x86_64-linux"
         ];
-        perSystem = { system, ... }:
-          let
-            pkgs = import inputs.nixpkgs { inherit system; };
-          in
+        perSystem = { system, pkgs, ... }:
           {
 
             apps = {
