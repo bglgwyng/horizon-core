@@ -16,6 +16,15 @@ final: prev: {
       })
     prev.lifted-async;
 
+  nothunks = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/nothunks-01.patch
+        ];
+      })
+   prev.nothunks;
+
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
 
   zlib = prev.callPackage ../pkgs/zlib.nix { inherit (pkgs) zlib; };

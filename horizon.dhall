@@ -320,11 +320,7 @@ let packages =
       , network-byte-order = H.callHackage "network-byte-order" "0.1.7"
       , network-run = H.callHackage "network-run" "0.2.6"
       , network-uri = H.callHackage "network-uri" "2.6.4.2"
-      , nothunks =
-          H.callGit
-            "https://github.com/locallycompact/nothunks"
-            "98d5169f85cf74d65ca5705538cf9e7685d7536b"
-            (None H.Subdir)
+      , nothunks = H.callHackage "nothunks" "0.1.4"
       , old-locale = H.callHackage "old-locale" "1.0.0.7"
       , old-time = H.callHackage "old-time" "1.1.0.3"
       , optional-args = H.callHackage "optional-args" "1.0.2"
