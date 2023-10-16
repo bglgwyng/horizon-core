@@ -13,16 +13,6 @@ final: prev: {
       })
     prev.language-haskell-extract;
 
-  lifted-async = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/lifted-async-01.patch
-          ./patches/lifted-async-02.patch
-        ];
-      })
-    prev.lifted-async;
-
   nothunks = overrideCabal
     (_:
       {
