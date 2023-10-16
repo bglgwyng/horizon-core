@@ -279,10 +279,7 @@ let packages =
       , js-jquery = H.callHackage "js-jquery" "3.3.1"
       , kan-extensions = H.callHackage "kan-extensions" "5.2.5"
       , language-haskell-extract =
-          H.callGit
-            "https://github.com/chessai/template-helper"
-            "f654f1e7ef47c591bb5ea23f1234289f99d09d05"
-            (None H.Subdir)
+          H.callHackage "language-haskell-extract" "0.2.4"
       , language-nix = H.callHackage "language-nix" "2.2.0"
       , lens = H.callHackage "lens" "5.2.3"
       , lens-aeson = H.callHackage "lens-aeson" "1.2.3"

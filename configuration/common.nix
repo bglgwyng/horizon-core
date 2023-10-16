@@ -6,6 +6,15 @@ final: prev: {
 
   hopenssl = prev.hopenssl.override { inherit (pkgs) openssl; };
 
+  language-haskell-extract = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/language-haskell-extract-01.patch
+        ];
+      })
+    prev.language-haskell-extract;
+
   lifted-async = overrideCabal
     (_:
       {
@@ -23,7 +32,7 @@ final: prev: {
           ./patches/nothunks-01.patch
         ];
       })
-   prev.nothunks;
+    prev.nothunks;
 
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
 
