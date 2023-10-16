@@ -1,10 +1,20 @@
 { pkgs, haskellLib }:
 
-with pkgs.haskell.lib;
+with pkgs.haskell.lib.compose;
 
 final: prev: {
 
   hopenssl = prev.hopenssl.override { inherit (pkgs) openssl; };
+
+  lifted-async = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/lifted-async-01.patch
+          ./patches/lifted-async-02.patch
+        ];
+      })
+    prev.lifted-async;
 
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
 

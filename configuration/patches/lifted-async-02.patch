@@ -1,0 +1,27 @@
+commit 31ca065d4d724cfbacec0f82023f325228049ad6
+Author: Andreas Abel <andreas.abel@ifi.lmu.de>
+Date:   Wed Oct 11 17:40:28 2023 +0200
+
+    v0.10.2.4-r2: allow constraints-0.14
+
+diff --git a/lifted-async.cabal b/lifted-async.cabal
+index 077f8e1..7ad36ed 100644
+--- a/lifted-async.cabal
++++ b/lifted-async.cabal
+@@ -1,6 +1,7 @@
+ cabal-version:       1.24
+ name:                lifted-async
+ version:             0.10.2.4
++x-revision:          2
+ synopsis:            Run lifted IO operations asynchronously and wait for their results
+ homepage:            https://github.com/maoe/lifted-async
+ bug-reports:         https://github.com/maoe/lifted-async/issues
+@@ -44,7 +45,7 @@ library
+     , transformers-base >= 0.4 && < 0.5
+     , monad-control == 1.0.*
+   if impl(ghc >= 7.8)
+-    build-depends: constraints >= 0.2 && < 0.14
++    build-depends: constraints >= 0.2 && < 0.15
+   else
+     build-depends: constraints >= 0.2 && < 0.6
+   ghc-options: -Wall

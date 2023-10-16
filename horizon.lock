@@ -292,7 +292,7 @@
   }
 , { mapKey = "concurrent-output"
   , mapValue =
-      "2159e7f1687dda587663a07f4913d95cc94479fd1965cf769835790f4499a13c"
+      "1de7e5ce17f7d170cc848b7d9c620b522b7c6dc6113de714943b2e9b69e130de"
   }
 , { mapKey = "concurrent-split"
   , mapValue =
@@ -312,7 +312,7 @@
   }
 , { mapKey = "constraints"
   , mapValue =
-      "150eb08b490ecde11fd7773a4c0b8ce4f5e65ca9f5c6fe71ade2fc7779805349"
+      "e6c461855a57b77d271fe6f92c95f383d3c03b058157bcd52d567de0b2efc3ba"
   }
 , { mapKey = "contravariant"
   , mapValue =
@@ -436,7 +436,7 @@
   }
 , { mapKey = "doctest-parallel"
   , mapValue =
-      "8998438c6d9aa0b2a9c3e0382e5f09cb212c940862b10cdb7499438576ddc8d4"
+      "c8b2f4f0e5813822f928a31ffa04e4603364cd8ad9a6bdbe909143d338baae6a"
   }
 , { mapKey = "dotgen"
   , mapValue =
@@ -928,7 +928,7 @@
   }
 , { mapKey = "network-byte-order"
   , mapValue =
-      "416d1411793602426d4082568f941f02a4aaa1bbac3a38c14abb7a5c89b3db46"
+      "a5f51b8bd7f330939821b3860aa56eef3f5d67487f64d274706693acac82c25a"
   }
 , { mapKey = "network-run"
   , mapValue =
@@ -1448,7 +1448,7 @@
   }
 , { mapKey = "turtle"
   , mapValue =
-      "70999fda9b0f082a481c1019ebc86f08ce8463aaf5b65fe20ddf680f9a5377b7"
+      "0a3e755373bf549122149f8388e71d2d4952b6ed2b1c9c304625a6204dc7ee9a"
   }
 , { mapKey = "type-equality"
   , mapValue =
