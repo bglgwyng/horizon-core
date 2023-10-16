@@ -184,43 +184,7 @@ let packages =
       , hackage-db = H.callHackage "hackage-db" "2.1.3"
       , hackage-security = H.callHackage "hackage-security" "0.6.2.3"
       , half = H.callHackage "half" "0.3.1"
-      , happy =
-          H.callGit
-            "https://github.com/haskell/happy/"
-            "de9b68cb2982502f96a6acbca5275e2db618f0db"
-            (None H.Subdir)
-      , happy-backend-glr =
-          H.callGit
-            "https://github.com/haskell/happy"
-            "de9b68cb2982502f96a6acbca5275e2db618f0db"
-            (Some "packages/backend-glr/")
-      , happy-backend-lalr =
-          H.callGit
-            "https://github.com/haskell/happy"
-            "de9b68cb2982502f96a6acbca5275e2db618f0db"
-            (Some "packages/backend-lalr/")
-      , happy-codegen-common =
-          H.callGit
-            "https://github.com/haskell/happy"
-            "de9b68cb2982502f96a6acbca5275e2db618f0db"
-            (Some "packages/codegen-common/")
-      , happy-frontend =
-          ( H.callGit
-              "https://github.com/haskell/happy"
-              "de9b68cb2982502f96a6acbca5275e2db618f0db"
-              (Some "packages/frontend/")
-          )
-        with flags = [ H.CabalFlag.Disable "bootstrap" ]
-      , happy-grammar =
-          H.callGit
-            "https://github.com/haskell/happy"
-            "de9b68cb2982502f96a6acbca5275e2db618f0db"
-            (Some "packages/grammar/")
-      , happy-tabular =
-          H.callGit
-            "https://github.com/haskell/happy"
-            "de9b68cb2982502f96a6acbca5275e2db618f0db"
-            (Some "packages/tabular/")
+      , happy = H.callHackage "happy" "1.20.1.1"
       , hashable = H.callHackage "hashable" "1.4.3.0"
       , hashmap = H.callHackage "hashmap" "1.3.3"
       , haskell-lexer = H.callHackage "haskell-lexer" "1.1.1"
