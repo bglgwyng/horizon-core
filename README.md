@@ -11,15 +11,21 @@ This is the core subset required to bootstrap horizon-gen-nix.
 This package set has the following policy:
 
 * GHC will advance as often as possible.
+
 * Nonversioned locations (git, unversioned tarballs) are permitted to allow
   GHC to advance.
-* The following packages must always build:
+
+* The following applications must always build:
+  * cabal-install
+  * cabal2nix
   * horizon-gen-nix
-  * horizon-spec
-  * horizon-spec-lens
-  * horizon-spec-pretty
+  * hpack
   * jailbreak-cabal
   * sydtest
+
+* The following applications are scheduled to be added as requirements to this set.
+  * flake-to-gitlab-ci
+  * feedback
 
 ## Updating the Package Set
 
