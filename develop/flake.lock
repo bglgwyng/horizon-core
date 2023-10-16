@@ -1077,22 +1077,6 @@
         "type": "github"
       }
     },
-    "nixpkgs_15": {
-      "locked": {
-        "lastModified": 1696879762,
-        "narHash": "sha256-Ud6bH4DMcYHUDKavNMxAhcIpDGgHMyL/yaDEAVSImQY=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "f99e5f03cc0aa231ab5950a15ed02afec45ed51a",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "nixpkgs_2": {
       "locked": {
         "lastModified": 1689261696,
@@ -1249,8 +1233,7 @@
         "flake-parts": "flake-parts",
         "flake-to-gitlab-ci": "flake-to-gitlab-ci",
         "horizon-gen-nix": "horizon-gen-nix",
-        "horizon-shell": "horizon-shell",
-        "nixpkgs": "nixpkgs_15"
+        "horizon-shell": "horizon-shell"
       }
     },
     "safe-coloured-text": {

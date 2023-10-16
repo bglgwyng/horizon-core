@@ -11,14 +11,12 @@
     flake-to-gitlab-ci.url = "git+https://gitlab.nixica.dev/haskell/flake-to-gitlab-ci?ref=refs/tags/0.2.4.2";
     horizon-gen-nix.url = "git+https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix?ref=refs/tags/0.10.4";
     horizon-shell.url = "git+https://gitlab.horizon-haskell.net/shells/horizon-shell?ref=refs/tags/0.0.9";
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
   };
 
   outputs =
     inputs@
     { self
     , flake-parts
-    , nixpkgs
     , ...
     }:
     flake-parts.lib.mkFlake { inherit inputs; }
@@ -26,7 +24,7 @@
         systems = [
           "x86_64-linux"
         ];
-        perSystem = { system, pkgs, ... }:
+        perSystem = { system, ... }:
           let
             feedback-app = {
               type = "app";
