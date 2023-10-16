@@ -17,11 +17,11 @@
 }:
 mkDerivation {
   pname = "dhall";
-  version = "1.41.2";
+  version = "1.42.1";
   src = fetchgit {
     url = "https://github.com/locallycompact/dhall-haskell";
-    sha256 = "1amsh2lfhfd5sh3cgbzx2caqms5j7fxhqgwlnpppl97vadsvpy2w";
-    rev = "36c0919ef36844388b0f095067007adce6ad5ef1";
+    sha256 = "18575z31s74gwng6iqmak3xd7hj0s254laswqlziyh38xkjvvxxn";
+    rev = "d5e6455237022dad5863733ff76341aa5d340e6f";
     fetchSubmodules = true;
   };
   postUnpack = "sourceRoot+=/dhall/; echo source root reset to $sourceRoot";

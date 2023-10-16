@@ -5,8 +5,8 @@ mkDerivation {
   pname = "wl-pprint-annotated";
   version = "0.1.0.1";
   sha256 = "6b662b244b2e318a2923dc7057d707369a29ea4a0e721b4710eac7239cc727af";
-  revision = "2";
-  editedCabalFile = "19l3d82cpw14ph253xhapvcm1f3pzik2nkrrvpizp3yx6hw049gn";
+  revision = "3";
+  editedCabalFile = "1g6qbs7lc6ng873ql5gflg62acn3pzy17dvck2hbxj02fdnjxlbr";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
