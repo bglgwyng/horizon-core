@@ -4,8 +4,6 @@ with pkgs.haskell.lib.compose;
 
 final: prev: {
 
-  hopenssl = prev.hopenssl.override { inherit (pkgs) openssl; };
-
   language-haskell-extract = overrideCabal
     (_:
       {
