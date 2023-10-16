@@ -41,7 +41,7 @@ nix run develop/#horizon-gen-nix
 To use `horizon-shell`.
 
 ```
-nix develop develop/
+nix run develop/#horizon-shell
 ```
 
 See the in-shell help for usage.
@@ -60,3 +60,11 @@ applied over the generated derivations.
 
 If you need to nullify libraries, use the `configuration/hacking.nix` overlay.
 Try to leave a note as to why this library has been nullified.
+
+## Feedback
+
+To build all packages, run
+
+```
+nix run develop/#feedback -- build
+```
