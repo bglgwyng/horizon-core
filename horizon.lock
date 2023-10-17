@@ -984,7 +984,7 @@
   }
 , { mapKey = "parsec-class"
   , mapValue =
-      "50282bbe6a068112f1a609d4a95dd4038b3f9e76876a59e86ca1b36aaccb7eff"
+      "5e138d489a5aca899670e45cb5fa6f903c96577435cab13c7a4672c0f931e12e"
   }
 , { mapKey = "parser-combinators"
   , mapValue =

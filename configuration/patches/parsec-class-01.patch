@@ -1,0 +1,45 @@
+commit ae32d466afd6760828ccd2d53fe99de10d704903
+Author: Daniel Firth <dan.firth@homotopic.tech>
+Date:   Sun Oct 8 07:26:02 2023 +0000
+
+    Remove Text.Parsec.Class.Orphans
+
+diff --git a/parsec-class.cabal b/parsec-class.cabal
+index 8f25f33..7213c6b 100644
+--- a/parsec-class.cabal
++++ b/parsec-class.cabal
+@@ -21,7 +21,6 @@ source-repository head
+ 
+ library
+   exposed-modules:  Text.Parsec.Class
+-                    Text.Parsec.Class.Orphans
+   hs-source-dirs:   src
+   build-depends:    base >= 4.9 && < 5, parsec >= 3
+   default-language: Haskell2010
+diff --git a/src/Text/Parsec/Class.hs b/src/Text/Parsec/Class.hs
+index 2a4e37c..f4393ea 100644
+--- a/src/Text/Parsec/Class.hs
++++ b/src/Text/Parsec/Class.hs
+@@ -18,8 +18,6 @@ module Text.Parsec.Class
+ 
+ import Prelude hiding ( fail )
+ 
+-import Text.Parsec.Class.Orphans ( )   -- TODO: This is unnecessary.
+-
+ import Control.Exception ( throw )
+ import Control.Monad.Fail
+ import Data.Functor.Identity
+diff --git a/src/Text/Parsec/Class/Orphans.hs b/src/Text/Parsec/Class/Orphans.hs
+deleted file mode 100644
+index 842a92b..0000000
+--- a/src/Text/Parsec/Class/Orphans.hs
++++ /dev/null
+@@ -1,8 +0,0 @@
+-{-# OPTIONS_GHC -fno-warn-orphans #-}
+-
+-module Text.Parsec.Class.Orphans where
+-
+-import Control.Exception
+-import Text.Parsec.Error
+-
+-instance Exception ParseError
