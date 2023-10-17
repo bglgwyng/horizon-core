@@ -18,6 +18,8 @@ This package set has the following policy:
 * The following applications must always build:
   * cabal-install
   * cabal2nix
+  * dhall
+  * dhall-nixpkgs
   * foliage
   * horizon-gen-nix
   * hpack
