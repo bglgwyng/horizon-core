@@ -18,6 +18,7 @@ This package set has the following policy:
 * The following applications must always build:
   * cabal-install
   * cabal2nix
+  * foliage
   * horizon-gen-nix
   * hpack
   * jailbreak-cabal
