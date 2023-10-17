@@ -4,6 +4,15 @@ with pkgs.haskell.lib.compose;
 
 final: prev: {
 
+  fingertree-psqueue = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/fingertree-psqueue-01.patch
+        ];
+      })
+    prev.fingertree-psqueue;
+
   language-haskell-extract = overrideCabal
     (_:
       {
@@ -21,6 +30,25 @@ final: prev: {
         ];
       })
     prev.nothunks;
+
+  parsec-class = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/parsec-class-01.patch
+        ];
+      })
+    prev.parsec-class;
+
+  pgp-wordlist = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/pgp-wordlist-01.patch
+        ];
+      })
+    prev.pgp-wordlist;
+
 
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
 

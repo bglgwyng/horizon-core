@@ -128,11 +128,11 @@
   }
 , { mapKey = "attoparsec-aeson"
   , mapValue =
-      "0e3da1af1f0d419e0a3c1a21283f412cbefb4d97158e662a2005be834202c341"
+      "df3ad968b4c7d7ccb8093c7bc3ce82f7f7f4ac32cde479f76909570e2007c434"
   }
 , { mapKey = "attoparsec-iso8601"
   , mapValue =
-      "1c2186c8885c2f14ace74aabc5b07c25c5dcd41f602614d1ea15a8c424685226"
+      "14712b38e8608cc8643a9114a7e436afc1db976df1e4e8de6c5d6d4a489ef58b"
   }
 , { mapKey = "auto-update"
   , mapValue =
@@ -516,7 +516,7 @@
   }
 , { mapKey = "fingertree-psqueue"
   , mapValue =
-      "18db074230da339913a93655deee7fe2481251f6c82275e4a3cc165d3422d62d"
+      "2a8b44392a6facad4c258f242ee59b58fc62c36232c8a8df8ed379a435762de2"
   }
 , { mapKey = "first-class-families"
   , mapValue =
@@ -984,7 +984,7 @@
   }
 , { mapKey = "parsec-class"
   , mapValue =
-      "50282bbe6a068112f1a609d4a95dd4038b3f9e76876a59e86ca1b36aaccb7eff"
+      "5e138d489a5aca899670e45cb5fa6f903c96577435cab13c7a4672c0f931e12e"
   }
 , { mapKey = "parser-combinators"
   , mapValue =
@@ -1024,7 +1024,7 @@
   }
 , { mapKey = "pgp-wordlist"
   , mapValue =
-      "7cea3858b8a30f39413d0ae2064ba22876783f3ab7cfccdff0b7b87ac0cf5659"
+      "dbf621c2562b48fb8593805b9fa9cd4cc582615e51c7319054fe15131cf02b80"
   }
 , { mapKey = "pooled-io"
   , mapValue =

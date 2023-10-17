@@ -46,12 +46,8 @@ let packages =
       , atomic-primops = H.callHackage "atomic-primops" "0.8.4"
       , atomic-write = H.callHackage "atomic-write" "0.2.0.7"
       , attoparsec = H.callHackage "attoparsec" "0.14.4"
-      , attoparsec-aeson =
-          H.callGit
-            "https://github.com/haskell/aeson"
-            "397b9893cab8d298a537abbe49b436af704cebde"
-            (Some "attoparsec-aeson/")
-      , attoparsec-iso8601 = H.callHackage "attoparsec-iso8601" "1.1.0.0"
+      , attoparsec-aeson = H.callHackage "attoparsec-aeson" "2.2.0.1"
+      , attoparsec-iso8601 = H.callHackage "attoparsec-iso8601" "1.1.0.1"
       , auto-update = H.callHackage "auto-update" "0.1.6"
       , autodocodec = H.callHackage "autodocodec" "0.2.1.0"
       , autodocodec-schema = H.callHackage "autodocodec-schema" "0.1.0.3"
@@ -163,11 +159,7 @@ let packages =
       , filepattern = H.callHackage "filepattern" "0.1.3"
       , fin = H.callHackage "fin" "0.3"
       , fingertree = H.callHackage "fingertree" "0.1.5.0"
-      , fingertree-psqueue =
-          H.callGit
-            "https://gitlab.rescue.horizon-haskell.net/hackage/fingertree-psqueue"
-            "d466b18e18d706dc1373ed2894c1e20ea2826329"
-            (None H.Subdir)
+      , fingertree-psqueue = H.callHackage "fingertree-psqueue" "0.3"
       , first-class-families = H.callHackage "first-class-families" "0.8.0.1"
       , flag = H.callHackage "flag" "0.1.0.0"
       , flag-dhall-instance = H.callHackage "flag-dhall-instance" "0.1.0.1"
@@ -302,11 +294,7 @@ let packages =
       , optional-args = H.callHackage "optional-args" "1.0.2"
       , optparse-applicative = H.callHackage "optparse-applicative" "0.18.1.0"
       , parallel = H.callHackage "parallel" "3.2.2.0"
-      , parsec-class =
-          H.callGit
-            "https://github.com/locallycompact/parsec-class"
-            "ae32d466afd6760828ccd2d53fe99de10d704903"
-            (None H.Subdir)
+      , parsec-class = H.callHackage "parsec-class" "1.0.0.0"
       , parser-combinators = H.callHackage "parser-combinators" "1.3.0"
       , parsers = H.callHackage "parsers" "0.12.11"
       , path = H.callHackage "path" "0.9.2"
@@ -316,11 +304,7 @@ let packages =
       , pcg-random = H.callHackage "pcg-random" "0.1.4.0"
       , pcre-light = H.callHackage "pcre-light" "0.4.1.2"
       , pem = H.callHackage "pem" "0.2.4"
-      , pgp-wordlist =
-          H.callGit
-            "https://github.com/Topsii/pgp-wordlist/"
-            "214304abc2b9b1213e6ea0f4bcc6f0b8033ada22"
-            (None H.Subdir)
+      , pgp-wordlist = H.callHackage "pgp-wordlist" "0.1.0.3"
       , pooled-io = H.callHackage "pooled-io" "0.0.2.3"
       , pretty-hex = H.callHackage "pretty-hex" "1.1"
       , pretty-show = H.callHackage "pretty-show" "1.10"
