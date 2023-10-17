@@ -163,11 +163,7 @@ let packages =
       , filepattern = H.callHackage "filepattern" "0.1.3"
       , fin = H.callHackage "fin" "0.3"
       , fingertree = H.callHackage "fingertree" "0.1.5.0"
-      , fingertree-psqueue =
-          H.callGit
-            "https://gitlab.rescue.horizon-haskell.net/hackage/fingertree-psqueue"
-            "d466b18e18d706dc1373ed2894c1e20ea2826329"
-            (None H.Subdir)
+      , fingertree-psqueue = H.callHackage "fingertree-psqueue" "0.3"
       , first-class-families = H.callHackage "first-class-families" "0.8.0.1"
       , flag = H.callHackage "flag" "0.1.0.0"
       , flag-dhall-instance = H.callHackage "flag-dhall-instance" "0.1.0.1"

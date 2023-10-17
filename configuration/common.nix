@@ -4,6 +4,15 @@ with pkgs.haskell.lib.compose;
 
 final: prev: {
 
+  fingertree-psqueue = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/fingertree-psqueue-01.patch
+        ];
+      })
+    prev.fingertree-psqueue;
+
   language-haskell-extract = overrideCabal
     (_:
       {
