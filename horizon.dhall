@@ -308,11 +308,7 @@ let packages =
       , pcg-random = H.callHackage "pcg-random" "0.1.4.0"
       , pcre-light = H.callHackage "pcre-light" "0.4.1.2"
       , pem = H.callHackage "pem" "0.2.4"
-      , pgp-wordlist =
-          H.callGit
-            "https://github.com/Topsii/pgp-wordlist/"
-            "214304abc2b9b1213e6ea0f4bcc6f0b8033ada22"
-            (None H.Subdir)
+      , pgp-wordlist = H.callHackage "pgp-wordlist" "0.1.0.3"
       , pooled-io = H.callHackage "pooled-io" "0.0.2.3"
       , pretty-hex = H.callHackage "pretty-hex" "1.1"
       , pretty-show = H.callHackage "pretty-show" "1.10"

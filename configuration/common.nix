@@ -40,6 +40,16 @@ final: prev: {
       })
     prev.parsec-class;
 
+  pgp-wordlist = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/pgp-wordlist-01.patch
+        ];
+      })
+    prev.pgp-wordlist;
+
+
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
 
   zlib = prev.callPackage ../pkgs/zlib.nix { inherit (pkgs) zlib; };
