@@ -132,7 +132,7 @@
   }
 , { mapKey = "attoparsec-iso8601"
   , mapValue =
-      "1c2186c8885c2f14ace74aabc5b07c25c5dcd41f602614d1ea15a8c424685226"
+      "14712b38e8608cc8643a9114a7e436afc1db976df1e4e8de6c5d6d4a489ef58b"
   }
 , { mapKey = "auto-update"
   , mapValue =
