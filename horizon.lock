@@ -128,7 +128,7 @@
   }
 , { mapKey = "attoparsec-aeson"
   , mapValue =
-      "0e3da1af1f0d419e0a3c1a21283f412cbefb4d97158e662a2005be834202c341"
+      "df3ad968b4c7d7ccb8093c7bc3ce82f7f7f4ac32cde479f76909570e2007c434"
   }
 , { mapKey = "attoparsec-iso8601"
   , mapValue =
