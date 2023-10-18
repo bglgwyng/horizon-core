@@ -888,7 +888,7 @@
   }
 , { mapKey = "mime-types"
   , mapValue =
-      "545c505c47195e5b38a55ffe905ce8be6203bfe77ac1a119d32b2bd36dccfc72"
+      "58fababc226efa332f8df80c759ba8ebc4ff97a99d17e936bd8b5686ea07d034"
   }
 , { mapKey = "mmap"
   , mapValue =
@@ -996,7 +996,7 @@
   }
 , { mapKey = "path"
   , mapValue =
-      "c1febf853c355e33878559c5b6fd032860aad6f024cab80a7763cb10d2cfb0a3"
+      "4171dfa73b262b7f8fc6c4b7fe221462ab167027729cbe9bcaf8ad26088c14a3"
   }
 , { mapKey = "path-dhall-instance"
   , mapValue =
