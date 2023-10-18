@@ -1,11 +1,11 @@
 { mkDerivation, base, lib }:
 mkDerivation {
-  pname = "transformers";
-  version = "0.6.1.0";
-  sha256 = "e7abcbed7b59510db575cff30b75e0bb1b9672bdf981c393cc064c9bf9d9a4d8";
+  pname = "unsafe";
+  version = "0.0";
+  sha256 = "df0a74ccf7b43956c1b5decd5580e235317d1f96a1bbd75e117fc21143ee8641";
   isLibrary = true;
   isExecutable = false;
-  enableSeparateDataOutput = false;
+  enableSeparateDataOutput = true;
   libraryHaskellDepends = [ base ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
@@ -14,7 +14,8 @@ mkDerivation {
   doCheck = false;
   doBenchmark = false;
   hyperlinkSource = false;
-  description = "Concrete functor and monad transformers";
+  homepage = "http://code.haskell.org/~thielema/unsafe/";
+  description = "Unified interface to unsafe functions";
   license = lib.licenses.bsd3;
   broken = false;
 }

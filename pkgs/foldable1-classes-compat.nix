@@ -6,8 +6,8 @@ mkDerivation {
   pname = "foldable1-classes-compat";
   version = "0.1";
   sha256 = "d057c3f358e1a6b72c73519bc64ba6aa959f066c08fed69f73258555ef95ff12";
-  revision = "2";
-  editedCabalFile = "05sdpi0c503xgrgg2cg4922r5ja5154lfwzi9mgcmxncsk02a4l5";
+  revision = "4";
+  editedCabalFile = "0kpsp659y563h2vanhrdnbza9skq1j9sm6y3fg2j4p1xsgnkqjzv";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

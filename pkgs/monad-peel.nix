@@ -1,15 +1,10 @@
-{ mkDerivation, HUnit, base, extensible-exceptions, fetchgit, lib
+{ mkDerivation, HUnit, base, extensible-exceptions, lib
 , test-framework, test-framework-hunit, transformers
 }:
 mkDerivation {
   pname = "monad-peel";
-  version = "0.2.1.2";
-  src = fetchgit {
-    url = "https://gitlab.rescue.horizon-haskell.net/hackage/monad-peel";
-    sha256 = "0nq9jmwlik4lllrgdv9jbwcmanhzs4fzrlwxivpp11k4wqyc0fn0";
-    rev = "ba2b59bf74d10c3e3d460efa0009629e03e49726";
-    fetchSubmodules = true;
-  };
+  version = "0.3";
+  sha256 = "7eed7d4f80a4f19576aa7b4b75aceee557fdf5666c17ceb078c9eb79af7860ee";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -7,6 +7,8 @@ mkDerivation {
   pname = "semigroupoids";
   version = "6.0.0.1";
   sha256 = "7da38a9891bdf8205fd6522cdb712956b8c0bf5c52983da60295c8e057d77934";
+  revision = "1";
+  editedCabalFile = "1ia31jmv4m228j7mwcl58ala7z18d3iqygki3qv6akhi3i2kp8j7";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

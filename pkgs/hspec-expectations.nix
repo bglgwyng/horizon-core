@@ -1,8 +1,10 @@
 { mkDerivation, HUnit, base, call-stack, lib, nanospec }:
 mkDerivation {
   pname = "hspec-expectations";
-  version = "0.8.2";
-  sha256 = "819607ea1faf35ce5be34be61c6f50f3389ea43892d56fb28c57a9f5d54fb4ef";
+  version = "0.8.4";
+  sha256 = "7b8dde7e230ecfda90c95fd80478b244a45e68602fb3dd4a76f4710619be21ff";
+  revision = "2";
+  editedCabalFile = "14zzsjqcz1zbnvi50i82lx84nc8b5da7ar5cazzh44lklyag0ds2";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

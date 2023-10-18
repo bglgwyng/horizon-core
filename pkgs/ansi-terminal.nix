@@ -1,8 +1,8 @@
 { mkDerivation, ansi-terminal-types, base, colour, lib }:
 mkDerivation {
   pname = "ansi-terminal";
-  version = "0.11.5";
-  sha256 = "5b4acedc55eb558381f0b694c2d31a50c332856b823db44cbbf2df78e8c097cb";
+  version = "1.0";
+  sha256 = "0798a98f79189e62b5ff0aa247ba95fc3845f0f6f1e14ecceb37facfbdd5cfc9";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
@@ -15,7 +15,7 @@ mkDerivation {
   doBenchmark = false;
   hyperlinkSource = false;
   homepage = "https://github.com/UnkindPartition/ansi-terminal";
-  description = "Simple ANSI terminal support, with Windows compatibility";
+  description = "Simple ANSI terminal support";
   license = lib.licenses.bsd3;
   broken = false;
 }

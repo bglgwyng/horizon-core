@@ -1,15 +1,17 @@
-{ mkDerivation, aeson, attoparsec, base, bytestring, lens, lib
-, scientific, text, text-short, unordered-containers, vector
+{ mkDerivation, aeson, base, bytestring, lens, lib, scientific
+, text, text-short, unordered-containers, vector
 }:
 mkDerivation {
   pname = "lens-aeson";
-  version = "1.2.2";
-  sha256 = "14d13885b47fd9448a8f2019eda600b4556c784b02d1b86a6dc114b13f789573";
+  version = "1.2.3";
+  sha256 = "7bbc6affe248c84dfda13576636ecb52e575ee0e796d8c29a76a28c3ad424c01";
+  revision = "2";
+  editedCabalFile = "1mw2ijrdkkpazgnfb1msahgf1dlygrcl2i3hi4g7vqf8b95knwss";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    aeson attoparsec base bytestring lens scientific text text-short
+    aeson base bytestring lens scientific text text-short
     unordered-containers vector
   ];
   enableLibraryProfiling = true;

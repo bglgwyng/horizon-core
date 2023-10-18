@@ -6,6 +6,8 @@ mkDerivation {
   pname = "lifted-async";
   version = "0.10.2.4";
   sha256 = "9bed4dee15f40c35a4d92a2d8ca29e4a9fe7904a5b773486dfef58040a3ebe5d";
+  revision = "2";
+  editedCabalFile = "0bg2qmg6lav4zizki1cvqpvd3wqjhfjff7zz17wg5hzlm5318gky";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

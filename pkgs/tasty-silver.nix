@@ -5,8 +5,8 @@
 }:
 mkDerivation {
   pname = "tasty-silver";
-  version = "3.3.1.1";
-  sha256 = "35fde58705e5041671fd1009c1fa79823ffdd60bca326b054e5bc6c880fe408e";
+  version = "3.3.1.2";
+  sha256 = "2474f71cae3df41c0abfa47f5bca95079ea00d643409313ba984a3cce7f05587";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

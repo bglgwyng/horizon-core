@@ -7,10 +7,10 @@
 }:
 mkDerivation {
   pname = "quickcheck-instances";
-  version = "0.3.29.1";
-  sha256 = "b23d8256345bd17d24c48b56e273973a12a89478a790983409b9157fbce3a24b";
+  version = "0.3.30";
+  sha256 = "bd6e9ad3af52454f3e095b636fc4cbc30b14e0203ec725fa100893a6f58d841d";
   revision = "1";
-  editedCabalFile = "0yl09mp9phfka70z0dl0lg1c0kmf1qyh3rmbc8nzakdbs77l9fj3";
+  editedCabalFile = "0khr8jyxb0kxqmpi8sn7f0i89cwj4fq2chsygl4f02kflkji53dp";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

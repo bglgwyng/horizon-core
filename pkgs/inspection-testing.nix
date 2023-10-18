@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "inspection-testing";
-  version = "0.5.0.1";
-  sha256 = "29750b73c578346659c89a146436e2f582fb0f28d1292b8cf0631873278b077f";
+  version = "0.5.0.2";
+  sha256 = "7c9a096c3503cfe25226c3816d27b7e6dcb07df4e7867f073f3645e423ec66ca";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "microlens-th";
-  version = "0.4.3.11";
-  sha256 = "f21aaadea14a90fef53fa661eb375ac492c88c3bf023592fdd13e4ee285352ee";
+  version = "0.4.3.14";
+  sha256 = "92f9c96bfdb2e7a6714af18869e1399f5d5249a4b1c8b66eedae64c5b8ff5b6a";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -20,7 +20,7 @@ mkDerivation {
   doCheck = false;
   doBenchmark = false;
   hyperlinkSource = false;
-  homepage = "http://github.com/monadfix/microlens";
+  homepage = "http://github.com/stevenfontanella/microlens";
   description = "Automatic generation of record lenses for microlens";
   license = lib.licenses.bsd3;
   broken = false;

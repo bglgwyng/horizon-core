@@ -7,10 +7,10 @@
 }:
 mkDerivation {
   pname = "http-client";
-  version = "0.7.13.1";
-  sha256 = "c98e86a0382fa877e320d83dbbd173c41c966a60a32c9bc597058929a7aa0e27";
+  version = "0.7.14";
+  sha256 = "222e36f880170e6c68960780941613aae68b3c42675341cf8d3b5a5f80fff941";
   revision = "1";
-  editedCabalFile = "168nbb80kcxyz59sz4mnaydpag5flq32y9ikfxa1jygj8j8p9034";
+  editedCabalFile = "1w1blf2r8riwibv79rcfxij7j60x0sdiqyf7nr5i5rjqbb0sh2k1";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

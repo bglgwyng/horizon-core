@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "sydtest-discover";
-  version = "0.0.0.2";
-  sha256 = "fbc0b1a7bae9a40e9aec7bda706c11f6bb6cbefc840ad2ee350380cb925459d9";
+  version = "0.0.0.4";
+  sha256 = "9bc17370bf1afa99e8ebf8b1c296d6971241e48e42b04880ee8e6e170a292fab";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;

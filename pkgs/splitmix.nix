@@ -5,10 +5,8 @@
 }:
 mkDerivation {
   pname = "splitmix";
-  version = "0.1.0.4";
-  sha256 = "6d065402394e7a9117093dbb4530a21342c9b1e2ec509516c8a8d0ffed98ecaa";
-  revision = "2";
-  editedCabalFile = "13ixb8qfll9x26v0zdk2kajlqd1zpab1p2xb8rh6pak7g7hw49fv";
+  version = "0.1.0.5";
+  sha256 = "9df07a9611ef45f1b1258a0b412f4d02c920248f69d2e2ce8ccda328f7e13002";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

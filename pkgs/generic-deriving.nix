@@ -3,8 +3,10 @@
 }:
 mkDerivation {
   pname = "generic-deriving";
-  version = "1.14.3";
-  sha256 = "9e4fa5082b36685db2e79f34ebc835c30ba9032a9b04673e21089742d28fbc40";
+  version = "1.14.5";
+  sha256 = "ea9f74049bdfae8159738e42beed07ca7ecd7483192407fd29afdde11a339449";
+  revision = "1";
+  editedCabalFile = "1fv2fy6f0wmsxghyn1ywl3zqvdlcv6sd6hqw02pgvhjjzavsysc0";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

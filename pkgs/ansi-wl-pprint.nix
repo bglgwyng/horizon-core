@@ -1,14 +1,14 @@
-{ mkDerivation, ansi-terminal, base, lib }:
+{ mkDerivation, base, lib, prettyprinter-compat-ansi-wl-pprint }:
 mkDerivation {
   pname = "ansi-wl-pprint";
-  version = "0.6.9";
-  sha256 = "a7b2e8e7cd3f02f2954e8b17dc60a0ccd889f49e2068ebb15abfa1d42f7a4eac";
-  revision = "4";
-  editedCabalFile = "04ljsk64bzwsczh0zc5w3r98qr1zlzbwwm2xb6nk9vradv4pnwzv";
+  version = "1.0.2";
+  sha256 = "234e1813a178e5466d121635e190e6ff33ea6f09c45120138824d5de76af2747";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ ansi-terminal base ];
+  libraryHaskellDepends = [
+    base prettyprinter-compat-ansi-wl-pprint
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = false;
