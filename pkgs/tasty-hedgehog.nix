@@ -5,8 +5,8 @@ mkDerivation {
   pname = "tasty-hedgehog";
   version = "1.4.0.2";
   sha256 = "453484d732712525a9c74a07db5f18b5f80f867a98958e67031d8d0bfe007152";
-  revision = "1";
-  editedCabalFile = "1mwg576azkwzv13rk72cnbag4823hwpr8zgcfcrvx8wx5ha2r55p";
+  revision = "2";
+  editedCabalFile = "0im9603m995svkb3bvdrr7w1k2xz34hlw3dyam1123264ff1ka7x";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

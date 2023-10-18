@@ -1,8 +1,8 @@
 { mkDerivation, base, lib }:
 mkDerivation {
-  pname = "js-chart";
-  version = "2.9.4.1";
-  sha256 = "0a08efdd35bd1b8f293f9163f59305f31835304b74c3e3a1a840fc94bbc9bd0e";
+  pname = "js-dgtable";
+  version = "0.5.2";
+  sha256 = "e28dd65bee8083b17210134e22e01c6349dc33c3b7bd17705973cd014e9f20ac";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = true;
@@ -15,8 +15,8 @@ mkDerivation {
   doCheck = false;
   doBenchmark = false;
   hyperlinkSource = false;
-  homepage = "https://github.com/jonascarpay/js-chart#readme";
-  description = "Obtain minified chart.js code";
+  homepage = "https://github.com/ndmitchell/js-dgtable#readme";
+  description = "Obtain minified jquery.dgtable code";
   license = lib.licenses.mit;
   broken = false;
 }

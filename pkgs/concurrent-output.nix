@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "concurrent-output";
-  version = "1.10.19";
-  sha256 = "4226b304609915ece499ae01be5f02f9a4d89084e3a789bbb1e0620d5f22e799";
+  version = "1.10.20";
+  sha256 = "8e23b5aa95fb9ed5224173f2587a9e4af244322c40249fe24e948bd6007421ca";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

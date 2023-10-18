@@ -46,12 +46,8 @@ let packages =
       , atomic-primops = H.callHackage "atomic-primops" "0.8.4"
       , atomic-write = H.callHackage "atomic-write" "0.2.0.7"
       , attoparsec = H.callHackage "attoparsec" "0.14.4"
-      , attoparsec-aeson =
-          H.callGit
-            "https://github.com/haskell/aeson"
-            "397b9893cab8d298a537abbe49b436af704cebde"
-            (Some "attoparsec-aeson/")
-      , attoparsec-iso8601 = H.callHackage "attoparsec-iso8601" "1.1.0.0"
+      , attoparsec-aeson = H.callHackage "attoparsec-aeson" "2.2.0.1"
+      , attoparsec-iso8601 = H.callHackage "attoparsec-iso8601" "1.1.0.1"
       , auto-update = H.callHackage "auto-update" "0.1.6"
       , autodocodec = H.callHackage "autodocodec" "0.2.1.0"
       , autodocodec-schema = H.callHackage "autodocodec-schema" "0.1.0.3"
@@ -60,6 +56,7 @@ let packages =
       , base-compat = H.callHackage "base-compat" "0.13.1"
       , base-compat-batteries = H.callHackage "base-compat-batteries" "0.13.1"
       , base-orphans = H.callHackage "base-orphans" "0.9.1"
+      , base16 = H.callHackage "base16" "1.0"
       , base16-bytestring = H.callHackage "base16-bytestring" "1.0.2.0"
       , base64-bytestring = H.callHackage "base64-bytestring" "1.2.1.0"
       , basement = H.callHackage "basement" "0.0.16"
@@ -99,12 +96,12 @@ let packages =
       , code-page = H.callHackage "code-page" "0.2.1"
       , colour = H.callHackage "colour" "2.3.6"
       , comonad = H.callHackage "comonad" "5.0.8"
-      , concurrent-output = H.callHackage "concurrent-output" "1.10.19"
+      , concurrent-output = H.callHackage "concurrent-output" "1.10.20"
       , concurrent-split = H.callHackage "concurrent-split" "0.0.1.1"
       , conduit = H.callHackage "conduit" "1.3.5"
       , conduit-extra = H.callHackage "conduit-extra" "1.3.6"
       , config-ini = H.callHackage "config-ini" "0.2.6.0"
-      , constraints = H.callHackage "constraints" "0.13.4"
+      , constraints = H.callHackage "constraints" "0.14"
       , contravariant = H.callHackage "contravariant" "1.5.5"
       , cookie = H.callHackage "cookie" "0.4.6"
       , criterion-measurement = H.callHackage "criterion-measurement" "0.2.1.0"
@@ -136,14 +133,14 @@ let packages =
       , dhall =
           H.callGit
             "https://github.com/locallycompact/dhall-haskell"
-            "36c0919ef36844388b0f095067007adce6ad5ef1"
+            "d5e6455237022dad5863733ff76341aa5d340e6f"
             (Some "dhall/")
       , distribution-nixpkgs = H.callHackage "distribution-nixpkgs" "1.7.0.1"
       , distributive = H.callHackage "distributive" "0.6.2.1"
       , dlist = H.callHackage "dlist" "1.0"
       , doctest-exitcode-stdio = H.callHackage "doctest-exitcode-stdio" "0.0"
       , doctest-lib = H.callHackage "doctest-lib" "0.1"
-      , doctest-parallel = H.callHackage "doctest-parallel" "0.3.0.1"
+      , doctest-parallel = H.callHackage "doctest-parallel" "0.3.1"
       , dotgen = H.callHackage "dotgen" "0.4.3"
       , easy-file = H.callHackage "easy-file" "0.2.5"
       , echo = H.callHackage "echo" "0.1.4"
@@ -158,18 +155,21 @@ let packages =
       , fail = H.callHackage "fail" "4.9.0.0"
       , fast-logger = H.callHackage "fast-logger" "3.2.2"
       , fast-myers-diff = H.callHackage "fast-myers-diff" "0.0.0"
+      , file-embed = H.callHackage "file-embed" "0.0.15.0"
+      , filepattern = H.callHackage "filepattern" "0.1.3"
       , fin = H.callHackage "fin" "0.3"
       , fingertree = H.callHackage "fingertree" "0.1.5.0"
-      , fingertree-psqueue =
-          H.callGit
-            "https://gitlab.rescue.horizon-haskell.net/hackage/fingertree-psqueue"
-            "d466b18e18d706dc1373ed2894c1e20ea2826329"
-            (None H.Subdir)
+      , fingertree-psqueue = H.callHackage "fingertree-psqueue" "0.3"
       , first-class-families = H.callHackage "first-class-families" "0.8.0.1"
       , flag = H.callHackage "flag" "0.1.0.0"
       , flag-dhall-instance = H.callHackage "flag-dhall-instance" "0.1.0.1"
       , fmlist = H.callHackage "fmlist" "0.9.4"
       , foldl = H.callHackage "foldl" "1.4.15"
+      , foliage =
+          H.callGit
+            "https://github.com/input-output-hk/foliage"
+            "18171512a901cefac84c3a02fc850022cfacb9f5"
+            (None H.Subdir)
       , foundation = H.callHackage "foundation" "0.0.30"
       , free = H.callHackage "free" "5.2"
       , generic-deriving = H.callHackage "generic-deriving" "1.14.5"
@@ -181,61 +181,27 @@ let packages =
       , ghc-byteorder = H.callHackage "ghc-byteorder" "4.11.0.0.10"
       , ghc-paths = H.callHackage "ghc-paths" "0.1.0.12"
       , gitlab-haskell = H.callHackage "gitlab-haskell" "1.0.0.1"
+      , gitrev = H.callHackage "gitrev" "1.3.1"
       , hackage-db = H.callHackage "hackage-db" "2.1.3"
       , hackage-security = H.callHackage "hackage-security" "0.6.2.3"
       , half = H.callHackage "half" "0.3.1"
-      , happy =
-          H.callGit
-            "https://github.com/haskell/happy/"
-            "de9b68cb2982502f96a6acbca5275e2db618f0db"
-            (None H.Subdir)
-      , happy-backend-glr =
-          H.callGit
-            "https://github.com/haskell/happy"
-            "de9b68cb2982502f96a6acbca5275e2db618f0db"
-            (Some "packages/backend-glr/")
-      , happy-backend-lalr =
-          H.callGit
-            "https://github.com/haskell/happy"
-            "de9b68cb2982502f96a6acbca5275e2db618f0db"
-            (Some "packages/backend-lalr/")
-      , happy-codegen-common =
-          H.callGit
-            "https://github.com/haskell/happy"
-            "de9b68cb2982502f96a6acbca5275e2db618f0db"
-            (Some "packages/codegen-common/")
-      , happy-frontend =
-          ( H.callGit
-              "https://github.com/haskell/happy"
-              "de9b68cb2982502f96a6acbca5275e2db618f0db"
-              (Some "packages/frontend/")
-          )
-        with flags = [ H.CabalFlag.Disable "bootstrap" ]
-      , happy-grammar =
-          H.callGit
-            "https://github.com/haskell/happy"
-            "de9b68cb2982502f96a6acbca5275e2db618f0db"
-            (Some "packages/grammar/")
-      , happy-tabular =
-          H.callGit
-            "https://github.com/haskell/happy"
-            "de9b68cb2982502f96a6acbca5275e2db618f0db"
-            (Some "packages/tabular/")
+      , happy = H.callHackage "happy" "1.20.1.1"
       , hashable = H.callHackage "hashable" "1.4.3.0"
       , hashmap = H.callHackage "hashmap" "1.3.3"
       , haskell-lexer = H.callHackage "haskell-lexer" "1.1.1"
       , haskell-src-exts = H.callHackage "haskell-src-exts" "1.23.1"
       , haskell-src-meta = H.callHackage "haskell-src-meta" "0.8.12"
+      , heaps = H.callHackage "heaps" "0.4"
       , hedgehog = H.callHackage "hedgehog" "1.4"
       , hoogle = H.callHackage "hoogle" "5.0.18.3"
       , hopenssl = H.callHackage "hopenssl" "2.2.5"
       , horizon-gen-nix =
           H.callTarball
-            "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix/-/archive/0.10.2/horizon-gen-nix-0.10.0.tar.gz"
+            "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix/-/archive/0.10.4/horizon-gen-nix-0.10.4.tar.gz"
             (Some "horizon-gen-nix/")
       , horizon-spec =
           H.callTarball
-            "https://gitlab.horizon-haskell.net/haskell/horizon-spec/-/archive/0.12.1/horizon-spec-0.12.1.tar.gz"
+            "https://gitlab.horizon-haskell.net/haskell/horizon-spec/-/archive/0.12.4/horizon-spec-0.12.4.tar.gz"
             (Some "horizon-spec/")
       , horizon-spec-lens =
           H.callTarball
@@ -250,9 +216,12 @@ let packages =
       , hpack = H.callHackage "hpack" "0.36.0"
       , hscolour = H.callHackage "hscolour" "1.25"
       , hspec = H.callHackage "hspec" "2.11.6"
+      , hspec-api = H.callHackage "hspec-api" "2.11.6"
       , hspec-core = H.callHackage "hspec-core" "2.11.6"
       , hspec-discover = H.callHackage "hspec-discover" "2.11.6"
       , hspec-expectations = H.callHackage "hspec-expectations" "0.8.4"
+      , hspec-hedgehog = H.callHackage "hspec-hedgehog" "0.1.0.0"
+      , hspec-megaparsec = H.callHackage "hspec-megaparsec" "2.2.0"
       , hspec-meta = H.callHackage "hspec-meta" "2.11.6"
       , hspec-smallcheck = H.callHackage "hspec-smallcheck" "0.5.3"
       , http-client = H.callHackage "http-client" "0.7.14"
@@ -275,14 +244,12 @@ let packages =
       , invariant = H.callHackage "invariant" "0.6.2"
       , iproute = H.callHackage "iproute" "1.7.12"
       , jailbreak-cabal = H.callHackage "jailbreak-cabal" "1.4"
+      , js-dgtable = H.callHackage "js-dgtable" "0.5.2"
       , js-flot = H.callHackage "js-flot" "0.8.3"
       , js-jquery = H.callHackage "js-jquery" "3.3.1"
       , kan-extensions = H.callHackage "kan-extensions" "5.2.5"
       , language-haskell-extract =
-          H.callGit
-            "https://github.com/chessai/template-helper"
-            "f654f1e7ef47c591bb5ea23f1234289f99d09d05"
-            (None H.Subdir)
+          H.callHackage "language-haskell-extract" "0.2.4"
       , language-nix = H.callHackage "language-nix" "2.2.0"
       , lens = H.callHackage "lens" "5.2.3"
       , lens-aeson = H.callHackage "lens-aeson" "1.2.3"
@@ -295,6 +262,7 @@ let packages =
       , logict = H.callHackage "logict" "0.8.1.0"
       , lukko = H.callHackage "lukko" "0.1.1.3"
       , managed = H.callHackage "managed" "1.0.10"
+      , markdown-unlit = H.callHackage "markdown-unlit" "0.6.0"
       , math-functions = H.callHackage "math-functions" "0.3.4.2"
       , megaparsec = H.callHackage "megaparsec" "9.5.0"
       , memory = H.callHackage "memory" "0.18.0"
@@ -302,7 +270,7 @@ let packages =
       , microlens = H.callHackage "microlens" "0.4.13.1"
       , microlens-mtl = H.callHackage "microlens-mtl" "0.2.0.3"
       , microlens-th = H.callHackage "microlens-th" "0.4.3.14"
-      , mime-types = H.callHackage "mime-types" "0.1.1.0"
+      , mime-types = H.callHackage "mime-types" "0.1.2.0"
       , mmap = H.callHackage "mmap" "0.5.9"
       , mmorph = H.callHackage "mmorph" "1.2.0"
       , mockery = H.callHackage "mockery" "0.3.5"
@@ -317,37 +285,26 @@ let packages =
       , nats = H.callHackage "nats" "1.1.2"
       , network = H.callHackage "network" "3.1.4.0"
       , network-bsd = H.callHackage "network-bsd" "2.8.1.0"
-      , network-byte-order = H.callHackage "network-byte-order" "0.1.6"
+      , network-byte-order = H.callHackage "network-byte-order" "0.1.7"
       , network-run = H.callHackage "network-run" "0.2.6"
       , network-uri = H.callHackage "network-uri" "2.6.4.2"
-      , nothunks =
-          H.callGit
-            "https://github.com/locallycompact/nothunks"
-            "98d5169f85cf74d65ca5705538cf9e7685d7536b"
-            (None H.Subdir)
+      , nothunks = H.callHackage "nothunks" "0.1.4"
       , old-locale = H.callHackage "old-locale" "1.0.0.7"
       , old-time = H.callHackage "old-time" "1.1.0.3"
       , optional-args = H.callHackage "optional-args" "1.0.2"
       , optparse-applicative = H.callHackage "optparse-applicative" "0.18.1.0"
       , parallel = H.callHackage "parallel" "3.2.2.0"
-      , parsec-class =
-          H.callGit
-            "https://github.com/locallycompact/parsec-class"
-            "ae32d466afd6760828ccd2d53fe99de10d704903"
-            (None H.Subdir)
+      , parsec-class = H.callHackage "parsec-class" "1.0.0.0"
       , parser-combinators = H.callHackage "parser-combinators" "1.3.0"
       , parsers = H.callHackage "parsers" "0.12.11"
-      , path = H.callHackage "path" "0.9.2"
+      , path = H.callHackage "path" "0.9.5"
       , path-dhall-instance = H.callHackage "path-dhall-instance" "0.2.1.0"
       , path-io = H.callHackage "path-io" "1.8.1"
       , patience = H.callHackage "patience" "0.3"
+      , pcg-random = H.callHackage "pcg-random" "0.1.4.0"
       , pcre-light = H.callHackage "pcre-light" "0.4.1.2"
       , pem = H.callHackage "pem" "0.2.4"
-      , pgp-wordlist =
-          H.callGit
-            "https://github.com/Topsii/pgp-wordlist/"
-            "214304abc2b9b1213e6ea0f4bcc6f0b8033ada22"
-            (None H.Subdir)
+      , pgp-wordlist = H.callHackage "pgp-wordlist" "0.1.0.3"
       , pooled-io = H.callHackage "pooled-io" "0.0.2.3"
       , pretty-hex = H.callHackage "pretty-hex" "1.1"
       , pretty-show = H.callHackage "pretty-show" "1.10"
@@ -371,6 +328,7 @@ let packages =
       , quickcheck-io = H.callHackage "quickcheck-io" "0.2.0"
       , quickcheck-unicode = H.callHackage "quickcheck-unicode" "1.0.1.0"
       , random = H.callHackage "random" "1.2.1.1"
+      , random-bytestring = H.callHackage "random-bytestring" "0.1.4"
       , random-shuffle = H.callHackage "random-shuffle" "0.0.4"
       , raw-strings-qq = H.callHackage "raw-strings-qq" "1.1"
       , rdtsc = H.callHackage "rdtsc" "1.3.0.1"
@@ -392,12 +350,14 @@ let packages =
           H.callHackage "safe-coloured-text-terminfo" "0.1.0.0"
       , safe-exceptions = H.callHackage "safe-exceptions" "0.1.7.4"
       , scientific = H.callHackage "scientific" "0.3.7.0"
+      , selective = H.callHackage "selective" "0.7"
       , semialign = H.callHackage "semialign" "1.3"
       , semigroupoids = H.callHackage "semigroupoids" "6.0.0.1"
       , semigroups = H.callHackage "semigroups" "0.20"
       , semirings = H.callHackage "semirings" "0.6"
       , serialise = H.callHackage "serialise" "0.2.6.0"
       , setenv = H.callHackage "setenv" "0.1.1.3"
+      , shake = H.callHackage "shake" "0.19.7"
       , silently = H.callHackage "silently" "1.2.5.3"
       , simple-reflect = H.callHackage "simple-reflect" "0.3.3"
       , simple-sendfile = H.callHackage "simple-sendfile" "0.2.32"
@@ -409,6 +369,7 @@ let packages =
       , split = H.callHackage "split" "0.2.4"
       , splitmix = H.callHackage "splitmix" "0.1.0.5"
       , spoon = H.callHackage "spoon" "0.3.1"
+      , stache = H.callHackage "stache" "2.3.4"
       , storable-record = H.callHackage "storable-record" "0.0.7"
       , storable-tuple = H.callHackage "storable-tuple" "0.1"
       , store = H.callHackage "store" "0.7.18"
@@ -425,9 +386,11 @@ let packages =
       , tar = H.callHackage "tar" "0.5.1.1"
       , tasty = H.callHackage "tasty" "1.5"
       , tasty-bench = H.callHackage "tasty-bench" "0.3.5"
+      , tasty-discover = H.callHackage "tasty-discover" "5.0.0"
       , tasty-expected-failure = H.callHackage "tasty-expected-failure" "0.12.3"
       , tasty-golden = H.callHackage "tasty-golden" "2.3.5"
       , tasty-hedgehog = H.callHackage "tasty-hedgehog" "1.4.0.2"
+      , tasty-hspec = H.callHackage "tasty-hspec" "1.2.0.4"
       , tasty-hunit = H.callHackage "tasty-hunit" "0.10.1"
       , tasty-inspection-testing =
           H.callHackage "tasty-inspection-testing" "0.2"
@@ -451,6 +414,7 @@ let packages =
       , tf-random = H.callHackage "tf-random" "0.5"
       , th-abstraction = H.callHackage "th-abstraction" "0.6.0.0"
       , th-compat = H.callHackage "th-compat" "0.1.4"
+      , th-env = H.callHackage "th-env" "0.1.1"
       , th-expand-syns = H.callHackage "th-expand-syns" "0.4.11.0"
       , th-lift = H.callHackage "th-lift" "0.8.4"
       , th-lift-instances = H.callHackage "th-lift-instances" "0.1.20"
@@ -462,11 +426,12 @@ let packages =
       , time-manager = H.callHackage "time-manager" "0.0.1"
       , tls = H.callHackage "tls" "1.9.0"
       , tls-session-manager = H.callHackage "tls-session-manager" "0.0.4"
+      , tomland = H.callHackage "tomland" "1.3.3.2"
       , transformers-base = H.callHackage "transformers-base" "0.4.6"
       , transformers-compat = H.callHackage "transformers-compat" "0.7.2"
       , tree-diff = H.callHackage "tree-diff" "0.3.0.1"
       , trifecta = H.callHackage "trifecta" "2.1.3"
-      , turtle = H.callHackage "turtle" "1.6.1"
+      , turtle = H.callHackage "turtle" "1.6.2"
       , type-equality = H.callHackage "type-equality" "1"
       , typed-process = H.callHackage "typed-process" "0.2.11.1"
       , unbounded-delays = H.callHackage "unbounded-delays" "0.1.1.1"
@@ -482,6 +447,7 @@ let packages =
       , utf8-string = H.callHackage "utf8-string" "1.0.2"
       , utility-ht = H.callHackage "utility-ht" "0.0.17"
       , uuid-types = H.callHackage "uuid-types" "1.0.5.1"
+      , validation-selective = H.callHackage "validation-selective" "0.2.0.0"
       , validity = H.callHackage "validity" "0.12.0.2"
       , validity-aeson = H.callHackage "validity-aeson" "0.2.0.5"
       , validity-bytestring = H.callHackage "validity-bytestring" "0.4.1.1"
@@ -510,6 +476,7 @@ let packages =
       , warp = H.callHackage "warp" "3.3.29"
       , warp-tls = H.callHackage "warp-tls" "3.4.3"
       , weigh = H.callHackage "weigh" "0.0.17"
+      , with-utf8 = H.callHackage "with-utf8" "1.0.2.4"
       , witherable = H.callHackage "witherable" "0.4.2"
       , wl-pprint-annotated = H.callHackage "wl-pprint-annotated" "0.1.0.1"
       , word-wrap = H.callHackage "word-wrap" "0.5"

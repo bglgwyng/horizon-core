@@ -1,5 +1,7 @@
 {
 
+  description = "A Haskell package set for the Horizon Haskell toolchain.";
+
   nixConfig = {
     extra-substituters = "https://horizon.cachix.org";
     extra-trusted-public-keys = "horizon.cachix.org-1:MeEEDRhRZTgv/FFGCv3479/dmJDfJ82G6kfUDxMSAw0=";

@@ -1,15 +1,15 @@
 { mkDerivation, Cabal-syntax, base, bytestring, cabal2nix
 , containers, dhall, directory, distribution-nixpkgs, either
 , fetchzip, flag, horizon-spec, language-nix, lens, lib
-, optparse-applicative, path, path-dhall-instance, pretty
-, raw-strings-qq, silently, sydtest, text
+, optparse-applicative, path, path-dhall-instance, pretty, silently
+, sydtest, text, unliftio
 }:
 mkDerivation {
   pname = "horizon-gen-nix";
-  version = "0.10.2";
+  version = "0.10.4";
   src = fetchzip {
-    url = "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix/-/archive/0.10.2/horizon-gen-nix-0.10.0.tar.gz";
-    sha256 = "1wjmf9jq9rj8287q4qq2w3bgjv0sks0pvfly83hlygw02kgbpsgr";
+    url = "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix/-/archive/0.10.4/horizon-gen-nix-0.10.4.tar.gz";
+    sha256 = "0rl41ghhjizp5dpmkqsddfpmxjf3nlr2dhx953rfpl0xfvqx6y0r";
   };
   postUnpack = "sourceRoot+=/horizon-gen-nix/; echo source root reset to $sourceRoot";
   isLibrary = true;
@@ -18,8 +18,8 @@ mkDerivation {
   libraryHaskellDepends = [
     base bytestring Cabal-syntax cabal2nix containers dhall directory
     distribution-nixpkgs either flag horizon-spec language-nix lens
-    optparse-applicative path path-dhall-instance pretty raw-strings-qq
-    silently text
+    optparse-applicative path path-dhall-instance pretty silently text
+    unliftio
   ];
   executableHaskellDepends = [ base directory path sydtest ];
   enableLibraryProfiling = true;

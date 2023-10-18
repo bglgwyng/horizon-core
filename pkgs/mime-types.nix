@@ -1,8 +1,8 @@
 { mkDerivation, base, bytestring, containers, lib, text }:
 mkDerivation {
   pname = "mime-types";
-  version = "0.1.1.0";
-  sha256 = "ebd01ed4e37142cb3233d4ffe55fe879b64d4a0b5802c8bc6afa1c7670f9e11b";
+  version = "0.1.2.0";
+  sha256 = "013ae48a4c1726a4f91a64e882f3fe1fb903a7d4b8c14da51286fe5e4b974f61";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
