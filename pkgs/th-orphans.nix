@@ -5,8 +5,8 @@ mkDerivation {
   pname = "th-orphans";
   version = "0.13.14";
   sha256 = "9ddb2a1a0f6afeb8b6697256bfa5930f1f75e99624e370931c4b48bd16c3077c";
-  revision = "1";
-  editedCabalFile = "1lb3gi32gzy6ml8jxzyj6jp9gglgg2737aqc128gqz4g7wvbnasy";
+  revision = "2";
+  editedCabalFile = "1kjb7ik4js6bpsdb32sna8xcxamia02fhx1wcbg831mnf2qfpp6w";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

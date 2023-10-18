@@ -6,8 +6,8 @@ mkDerivation {
   pname = "indexed-traversable-instances";
   version = "0.1.1.2";
   sha256 = "0f9b4e895ccc819f74d15f913c93613cc74cab74dbb05d7e305aa387bdbe374a";
-  revision = "1";
-  editedCabalFile = "1vyfs8xwxm2ipgiinzrp41pl0cy2xrmx7a9iim4vlz1sca1yv4xl";
+  revision = "2";
+  editedCabalFile = "0yrww1y9zrnqwymik9kkdqkx81n3jhr0kq27lpvy1gp297hy7m80";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

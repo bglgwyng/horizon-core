@@ -1,8 +1,8 @@
 { mkDerivation, base, ghc-prim, lib }:
 mkDerivation {
   pname = "basement";
-  version = "0.0.15";
-  sha256 = "56c2afb6754e8d16a627331a8a5d473b3d26fd04ba5c9e0fb3475f595b915db4";
+  version = "0.0.16";
+  sha256 = "7fb77e249aef76ba5aed3059d556800ce02b614597c488ba01f0a16449146300";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

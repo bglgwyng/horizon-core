@@ -4,11 +4,11 @@
 }:
 mkDerivation {
   pname = "Cabal-described";
-  version = "3.11.0.0";
+  version = "3.10.1.0";
   src = fetchgit {
     url = "https://gitlab.haskell.org/ghc/packages/Cabal";
-    sha256 = "0hcmflfjiz0pv42lhvwh5096a6vbmmazihp0r9c2snrn5rzw2zm2";
-    rev = "d53b4d46c51f5162e84765fd69d9c8806eea15b1";
+    sha256 = "19fy5sviph8gdsis0hjvw7blk23h1qm49397m5z22bbrhfjp0w97";
+    rev = "15a0010461c3d181f30fbbf5980bf75945d6df2a";
     fetchSubmodules = true;
   };
   postUnpack = "sourceRoot+=/Cabal-described/; echo source root reset to $sourceRoot";

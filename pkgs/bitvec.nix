@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "bitvec";
-  version = "1.1.4.0";
-  sha256 = "68f0b1e01604ca8bdeaef47b3621faec456d6f76d6820a321eccd4d3749454a8";
+  version = "1.1.5.0";
+  sha256 = "83d27cee5be1d5342ddbf39999d0c8ea54cb433d0891eea5471fbfaa29f8dec5";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

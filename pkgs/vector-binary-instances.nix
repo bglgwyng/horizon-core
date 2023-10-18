@@ -5,8 +5,8 @@ mkDerivation {
   pname = "vector-binary-instances";
   version = "0.2.5.2";
   sha256 = "b72e3b2109a02c75cb8f07ef0aabba0dba6ec0148e21321a0a2b2197c9a2f54d";
-  revision = "3";
-  editedCabalFile = "0av0k2gn90mf5ai74575bd368x73ljnr7xlkwsqmrs6zdzkw0i83";
+  revision = "5";
+  editedCabalFile = "1svw25aid1vby7288b36d2mbqcvmggfr3ndv8ymj2y2jm72z5a4v";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -22,7 +22,7 @@ mkDerivation {
   doCheck = false;
   doBenchmark = false;
   hyperlinkSource = false;
-  homepage = "https://github.com/bos/vector-binary-instances";
+  homepage = "https://github.com/haskell/vector-binary-instances";
   description = "Instances of Data.Binary for vector";
   license = lib.licenses.bsd3;
   broken = false;

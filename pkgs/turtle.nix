@@ -6,10 +6,8 @@
 }:
 mkDerivation {
   pname = "turtle";
-  version = "1.6.1";
-  sha256 = "2795445c93a4b646dd02b68ebf4006f8ec3588c85ccfe9d47810597e638e3b9c";
-  revision = "3";
-  editedCabalFile = "00jxvvpffllwcaw2sg0rymj66963ihifpjn4m94mgscqwl25cfqs";
+  version = "1.6.2";
+  sha256 = "1a0166b11566e956bcec6f37cfcfc4d0647d4540479545d4858d2ff8c43a5b2d";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

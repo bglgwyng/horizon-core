@@ -1,10 +1,44 @@
 { pkgs, haskellLib }:
 
-with pkgs.haskell.lib;
+with pkgs.haskell.lib.compose;
 
 final: prev: {
 
-  hopenssl = prev.hopenssl.override { openssl = pkgs.openssl; };
+  fingertree-psqueue = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/fingertree-psqueue-01.patch
+        ];
+      })
+    prev.fingertree-psqueue;
+
+  language-haskell-extract = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/language-haskell-extract-01.patch
+        ];
+      })
+    prev.language-haskell-extract;
+
+  nothunks = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/nothunks-01.patch
+        ];
+      })
+    prev.nothunks;
+
+  pgp-wordlist = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/pgp-wordlist-01.patch
+        ];
+      })
+    prev.pgp-wordlist;
 
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
 

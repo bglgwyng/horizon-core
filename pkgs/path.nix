@@ -5,8 +5,8 @@
 }:
 mkDerivation {
   pname = "path";
-  version = "0.9.2";
-  sha256 = "0e64d6307fd8a609a16994b457e88b62360a7d5bf9421c8180b6e3de9bd4bd97";
+  version = "0.9.5";
+  sha256 = "2d3fd700915feefa74a86fafb1a2bcf24bf8e3f6536c029d2d117e5869dcc433";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

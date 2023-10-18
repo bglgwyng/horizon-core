@@ -2,8 +2,8 @@
 }:
 mkDerivation {
   pname = "tagged";
-  version = "0.8.7";
-  sha256 = "6414eeac27a1633f49e2f78199ced99ce8ce3d70b658cf6d55b1d81ff60cb961";
+  version = "0.8.8";
+  sha256 = "a083fa7835516203c168433a1c8dfc0290a94b05fedab566ad0640fc9137a6a7";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

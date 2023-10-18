@@ -33,53 +33,6 @@
         "type": "github"
       }
     },
-    "get-flake": {
-      "locked": {
-        "lastModified": 1694475786,
-        "narHash": "sha256-s5wDmPooMUNIAAsxxCMMh9g68AueGg63DYk2hVZJbc8=",
-        "owner": "ursi",
-        "repo": "get-flake",
-        "rev": "ac54750e3b95dab6ec0726d77f440efe6045bec1",
-        "type": "github"
-      },
-      "original": {
-        "owner": "ursi",
-        "repo": "get-flake",
-        "type": "github"
-      }
-    },
-    "horizon-gen-nix-flake-source": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1688505244,
-        "narHash": "sha256-DQgbq94sle9/Rx/0xjIVJpEM+f63GJuCxQDvgo7Op0Y=",
-        "ref": "refs/heads/master",
-        "rev": "ae0a79ec8d152e4d939646cc47e12b94e1e49451",
-        "revCount": 167,
-        "type": "git",
-        "url": "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix"
-      },
-      "original": {
-        "type": "git",
-        "url": "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix"
-      }
-    },
-    "horizon-shell-flake-source": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1680415280,
-        "narHash": "sha256-33DGfEUJP56lSAjXMPUdfR8OpL1PFri/Tnwr9EsDb9Q=",
-        "ref": "refs/heads/master",
-        "rev": "1eadace0dfaab411ad43d874116fa65d4e6aab70",
-        "revCount": 26,
-        "type": "git",
-        "url": "https://gitlab.horizon-haskell.net/shells/horizon-shell"
-      },
-      "original": {
-        "type": "git",
-        "url": "https://gitlab.horizon-haskell.net/shells/horizon-shell"
-      }
-    },
     "lint-utils": {
       "inputs": {
         "flake-utils": "flake-utils",
@@ -135,11 +88,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1696489403,
-        "narHash": "sha256-uFDlKc7izG3akRKX8Cz3Bk5mWgHDJNJkgY1yxuOr1mo=",
+        "lastModified": 1697639652,
+        "narHash": "sha256-QTcDmq9FRRT78Hmam06MGehLy7/fAhn/qGjU2A13qvU=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "3ed175e9138978632d4573f369f760785532a7ff",
+        "rev": "4a9619c1e951ccbb016abfeda1f61f0d62496ed1",
         "type": "github"
       },
       "original": {
@@ -152,9 +105,6 @@
     "root": {
       "inputs": {
         "flake-parts": "flake-parts",
-        "get-flake": "get-flake",
-        "horizon-gen-nix-flake-source": "horizon-gen-nix-flake-source",
-        "horizon-shell-flake-source": "horizon-shell-flake-source",
         "lint-utils": "lint-utils",
         "nixpkgs": "nixpkgs_2"
       }

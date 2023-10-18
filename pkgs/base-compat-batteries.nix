@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "base-compat-batteries";
-  version = "0.13.0";
-  sha256 = "3768af40d1d64f9b0845a8ddb18e63ba3a4c765d0d96db9dc28b5b66d1232f98";
+  version = "0.13.1";
+  sha256 = "3e525b51a1db32a0d5d826ee3000e8436aa142505f24467737b9519545a7a802";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -1,15 +1,10 @@
-{ mkDerivation, base, criterion-measurement, deepseq, fetchgit, ghc
-, lib, mtl, process, split, temporary
+{ mkDerivation, base, criterion-measurement, deepseq, ghc, lib, mtl
+, process, split, temporary
 }:
 mkDerivation {
   pname = "weigh";
   version = "0.0.17";
-  src = fetchgit {
-    url = "https://github.com/locallycompact/weigh/";
-    sha256 = "1ljv0437q13z1mwg5kp7srw6xwgfy0ljxrrk5pgq3jwzw8k8r512";
-    rev = "601a661542ae0846506642d0a10080e7b28f0c4a";
-    fetchSubmodules = true;
-  };
+  sha256 = "623185b2c96d578893fb308fe491ec424f5cc056b7efd3abf0981179abc9e8f2";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
