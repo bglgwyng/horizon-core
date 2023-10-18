@@ -85,6 +85,8 @@ self: with pkgs.haskell.lib; {
 
   base-orphans = self.callPackage (./pkgs/base-orphans.nix) { };
 
+  base16 = self.callPackage (./pkgs/base16.nix) { };
+
   base16-bytestring = self.callPackage (./pkgs/base16-bytestring.nix) { };
 
   base64-bytestring = self.callPackage (./pkgs/base64-bytestring.nix) { };
@@ -249,6 +251,10 @@ self: with pkgs.haskell.lib; {
 
   fast-myers-diff = self.callPackage (./pkgs/fast-myers-diff.nix) { };
 
+  file-embed = self.callPackage (./pkgs/file-embed.nix) { };
+
+  filepattern = self.callPackage (./pkgs/filepattern.nix) { };
+
   fin = self.callPackage (./pkgs/fin.nix) { };
 
   fingertree = self.callPackage (./pkgs/fingertree.nix) { };
@@ -264,6 +270,8 @@ self: with pkgs.haskell.lib; {
   fmlist = self.callPackage (./pkgs/fmlist.nix) { };
 
   foldl = self.callPackage (./pkgs/foldl.nix) { };
+
+  foliage = self.callPackage (./pkgs/foliage.nix) { };
 
   foundation = self.callPackage (./pkgs/foundation.nix) { };
 
@@ -287,6 +295,8 @@ self: with pkgs.haskell.lib; {
 
   gitlab-haskell = self.callPackage (./pkgs/gitlab-haskell.nix) { };
 
+  gitrev = self.callPackage (./pkgs/gitrev.nix) { };
+
   hackage-db = self.callPackage (./pkgs/hackage-db.nix) { };
 
   hackage-security = self.callPackage (./pkgs/hackage-security.nix) { };
@@ -294,18 +304,6 @@ self: with pkgs.haskell.lib; {
   half = self.callPackage (./pkgs/half.nix) { };
 
   happy = self.callPackage (./pkgs/happy.nix) { };
-
-  happy-backend-glr = self.callPackage (./pkgs/happy-backend-glr.nix) { };
-
-  happy-backend-lalr = self.callPackage (./pkgs/happy-backend-lalr.nix) { };
-
-  happy-codegen-common = self.callPackage (./pkgs/happy-codegen-common.nix) { };
-
-  happy-frontend = self.callPackage (./pkgs/happy-frontend.nix) { };
-
-  happy-grammar = self.callPackage (./pkgs/happy-grammar.nix) { };
-
-  happy-tabular = self.callPackage (./pkgs/happy-tabular.nix) { };
 
   hashable = self.callPackage (./pkgs/hashable.nix) { };
 
@@ -316,6 +314,8 @@ self: with pkgs.haskell.lib; {
   haskell-src-exts = self.callPackage (./pkgs/haskell-src-exts.nix) { };
 
   haskell-src-meta = self.callPackage (./pkgs/haskell-src-meta.nix) { };
+
+  heaps = self.callPackage (./pkgs/heaps.nix) { };
 
   hedgehog = self.callPackage (./pkgs/hedgehog.nix) { };
 
@@ -341,11 +341,17 @@ self: with pkgs.haskell.lib; {
 
   hspec = self.callPackage (./pkgs/hspec.nix) { };
 
+  hspec-api = self.callPackage (./pkgs/hspec-api.nix) { };
+
   hspec-core = self.callPackage (./pkgs/hspec-core.nix) { };
 
   hspec-discover = self.callPackage (./pkgs/hspec-discover.nix) { };
 
   hspec-expectations = self.callPackage (./pkgs/hspec-expectations.nix) { };
+
+  hspec-hedgehog = self.callPackage (./pkgs/hspec-hedgehog.nix) { };
+
+  hspec-megaparsec = self.callPackage (./pkgs/hspec-megaparsec.nix) { };
 
   hspec-meta = self.callPackage (./pkgs/hspec-meta.nix) { };
 
@@ -389,6 +395,8 @@ self: with pkgs.haskell.lib; {
 
   jailbreak-cabal = self.callPackage (./pkgs/jailbreak-cabal.nix) { };
 
+  js-dgtable = self.callPackage (./pkgs/js-dgtable.nix) { };
+
   js-flot = self.callPackage (./pkgs/js-flot.nix) { };
 
   js-jquery = self.callPackage (./pkgs/js-jquery.nix) { };
@@ -420,6 +428,8 @@ self: with pkgs.haskell.lib; {
   lukko = self.callPackage (./pkgs/lukko.nix) { };
 
   managed = self.callPackage (./pkgs/managed.nix) { };
+
+  markdown-unlit = self.callPackage (./pkgs/markdown-unlit.nix) { };
 
   math-functions = self.callPackage (./pkgs/math-functions.nix) { };
 
@@ -497,6 +507,8 @@ self: with pkgs.haskell.lib; {
 
   patience = self.callPackage (./pkgs/patience.nix) { };
 
+  pcg-random = self.callPackage (./pkgs/pcg-random.nix) { };
+
   pcre-light = self.callPackage (./pkgs/pcre-light.nix) { };
 
   pem = self.callPackage (./pkgs/pem.nix) { };
@@ -543,6 +555,8 @@ self: with pkgs.haskell.lib; {
 
   random = self.callPackage (./pkgs/random.nix) { };
 
+  random-bytestring = self.callPackage (./pkgs/random-bytestring.nix) { };
+
   random-shuffle = self.callPackage (./pkgs/random-shuffle.nix) { };
 
   raw-strings-qq = self.callPackage (./pkgs/raw-strings-qq.nix) { };
@@ -581,6 +595,8 @@ self: with pkgs.haskell.lib; {
 
   scientific = self.callPackage (./pkgs/scientific.nix) { };
 
+  selective = self.callPackage (./pkgs/selective.nix) { };
+
   semialign = self.callPackage (./pkgs/semialign.nix) { };
 
   semigroupoids = self.callPackage (./pkgs/semigroupoids.nix) { };
@@ -592,6 +608,8 @@ self: with pkgs.haskell.lib; {
   serialise = self.callPackage (./pkgs/serialise.nix) { };
 
   setenv = self.callPackage (./pkgs/setenv.nix) { };
+
+  shake = self.callPackage (./pkgs/shake.nix) { };
 
   silently = self.callPackage (./pkgs/silently.nix) { };
 
@@ -614,6 +632,8 @@ self: with pkgs.haskell.lib; {
   splitmix = self.callPackage (./pkgs/splitmix.nix) { };
 
   spoon = self.callPackage (./pkgs/spoon.nix) { };
+
+  stache = self.callPackage (./pkgs/stache.nix) { };
 
   storable-record = self.callPackage (./pkgs/storable-record.nix) { };
 
@@ -647,11 +667,15 @@ self: with pkgs.haskell.lib; {
 
   tasty-bench = self.callPackage (./pkgs/tasty-bench.nix) { };
 
+  tasty-discover = self.callPackage (./pkgs/tasty-discover.nix) { };
+
   tasty-expected-failure = self.callPackage (./pkgs/tasty-expected-failure.nix) { };
 
   tasty-golden = self.callPackage (./pkgs/tasty-golden.nix) { };
 
   tasty-hedgehog = self.callPackage (./pkgs/tasty-hedgehog.nix) { };
+
+  tasty-hspec = self.callPackage (./pkgs/tasty-hspec.nix) { };
 
   tasty-hunit = self.callPackage (./pkgs/tasty-hunit.nix) { };
 
@@ -695,6 +719,8 @@ self: with pkgs.haskell.lib; {
 
   th-compat = self.callPackage (./pkgs/th-compat.nix) { };
 
+  th-env = self.callPackage (./pkgs/th-env.nix) { };
+
   th-expand-syns = self.callPackage (./pkgs/th-expand-syns.nix) { };
 
   th-lift = self.callPackage (./pkgs/th-lift.nix) { };
@@ -716,6 +742,8 @@ self: with pkgs.haskell.lib; {
   tls = self.callPackage (./pkgs/tls.nix) { };
 
   tls-session-manager = self.callPackage (./pkgs/tls-session-manager.nix) { };
+
+  tomland = self.callPackage (./pkgs/tomland.nix) { };
 
   transformers-base = self.callPackage (./pkgs/transformers-base.nix) { };
 
@@ -756,6 +784,8 @@ self: with pkgs.haskell.lib; {
   utility-ht = self.callPackage (./pkgs/utility-ht.nix) { };
 
   uuid-types = self.callPackage (./pkgs/uuid-types.nix) { };
+
+  validation-selective = self.callPackage (./pkgs/validation-selective.nix) { };
 
   validity = self.callPackage (./pkgs/validity.nix) { };
 
@@ -806,6 +836,8 @@ self: with pkgs.haskell.lib; {
   warp-tls = self.callPackage (./pkgs/warp-tls.nix) { };
 
   weigh = self.callPackage (./pkgs/weigh.nix) { };
+
+  with-utf8 = self.callPackage (./pkgs/with-utf8.nix) { };
 
   witherable = self.callPackage (./pkgs/witherable.nix) { };
 
