@@ -2,6 +2,7 @@ stages:
 - generate
 - ghc
 - packages
+- templates
 - cache
 
 generate-flake-ci:
@@ -37,6 +38,11 @@ x86_64-linux-ci:
       - artifact: flake-ci-x86_64-linux.yml
         job: generate-flake-ci
     strategy: depend
+
+template:
+  stage: templates
+  script:
+  - nix run develop/#test-template
 
 cachix:
   stage: cache
