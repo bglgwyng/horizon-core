@@ -5,8 +5,8 @@
 }:
 mkDerivation {
   pname = "hspec-meta";
-  version = "2.11.6";
-  sha256 = "15ff42861fc385e2310128a9c7511a69c3e85f291869ca698f48862cd4c1c06e";
+  version = "2.11.7";
+  sha256 = "dd58e2778c979fd9ded305381132f1f2f09aebafdaef276115abf9985e66dc6d";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
@@ -22,7 +22,7 @@ mkDerivation {
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
-  doHaddock = false;
+  doHaddock = true;
   jailbreak = true;
   doCheck = false;
   doBenchmark = false;

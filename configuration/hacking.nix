@@ -6,11 +6,7 @@ final: prev: {
 
   gitlab-haskell = null; # switch connection for crypton-connection
 
-  haskell-src-exts = null; # not compatible with latest happy
-
   haskell-src-meta = null; # depends on haskell-src-exts
-
-  hoogle = null; # depends on extra, haskell-src-exts, connection
 
   hspec-meta = null; # needs special build
 

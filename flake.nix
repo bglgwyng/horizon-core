@@ -82,8 +82,19 @@
 
             packages = filterAttrs (_: isDerivation) legacyPackages;
 
+            horizon-core-hoogle = pkgs.writers.writeBashBin "horizon-core-hoogle" ''
+              ${legacyPackages.ghcWithHoogle (p: attrValues (packages // { hoogle = null; }))}/bin/hoogle server --local
+            '';
+
           in
           {
+
+            apps = {
+              run-hoogle = {
+                type = "app";
+                program = "${horizon-core-hoogle}/bin/horizon-core-hoogle";
+              };
+            };
 
             checks = with lint-utils.linters.${system}; {
               dhall-format = dhall-format { src = self; };

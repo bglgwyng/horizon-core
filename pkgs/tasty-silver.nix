@@ -5,8 +5,8 @@
 }:
 mkDerivation {
   pname = "tasty-silver";
-  version = "3.3.1.2";
-  sha256 = "2474f71cae3df41c0abfa47f5bca95079ea00d643409313ba984a3cce7f05587";
+  version = "3.3.1.3";
+  sha256 = "9bc431b34ced3b0fe03fe12a6f7d9e39b4d7a9873a01be06e1b10ff6d894e4bd";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -21,7 +21,7 @@ mkDerivation {
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
-  doHaddock = false;
+  doHaddock = true;
   jailbreak = true;
   doCheck = false;
   doBenchmark = false;
