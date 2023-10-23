@@ -16,7 +16,7 @@ mkDerivation {
   testHaskellDepends = [ base inspection-testing tagged ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
-  doHaddock = false;
+  doHaddock = true;
   jailbreak = true;
   doCheck = false;
   doBenchmark = false;

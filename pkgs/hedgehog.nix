@@ -9,6 +9,8 @@ mkDerivation {
   pname = "hedgehog";
   version = "1.4";
   sha256 = "f54afb31552e0f809030becad349cbfe19a65753a778771dc7314b2a6c41e6eb";
+  revision = "1";
+  editedCabalFile = "1gk52hz1ssib7cbam7nk8nws9322rsgkn7ym45dgwjbvqbz3wqs7";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -24,7 +26,7 @@ mkDerivation {
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
-  doHaddock = false;
+  doHaddock = true;
   jailbreak = true;
   doCheck = false;
   doBenchmark = false;

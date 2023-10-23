@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "barbies";
-  version = "2.0.4.0";
-  sha256 = "e2a01762041ff15ab7a33d85d1fe15e95c0e4018ad8718dcc3d3a112fb640b6d";
+  version = "2.0.5.0";
+  sha256 = "d522ca55fb46587efcda07e0b5293be9120fbcb788594c084f71a71e66210cc9";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -14,7 +14,7 @@ mkDerivation {
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
-  doHaddock = false;
+  doHaddock = true;
   jailbreak = true;
   doCheck = false;
   doBenchmark = false;

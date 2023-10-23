@@ -16,7 +16,7 @@
   }
 , { mapKey = "Diff"
   , mapValue =
-      "114def525e7693b580dda3de6b3787c2540162982b3bc3fd19e5fe970f7fe656"
+      "0d6c7440dd9ce8d1642ce9555c2a500f98596988f3aa5a6044190769da08eeb8"
   }
 , { mapKey = "Glob"
   , mapValue =
@@ -152,7 +152,7 @@
   }
 , { mapKey = "barbies"
   , mapValue =
-      "550013b3ede959bd62101e5279454438e3a4cdd37fb12498ee985f8fe1b060d1"
+      "e45479a7582075961fe8ce7e27bbbe6b9c3a16946427d04a867f45dc03a37436"
   }
 , { mapKey = "base-compat"
   , mapValue =
@@ -584,7 +584,7 @@
   }
 , { mapKey = "gitlab-haskell"
   , mapValue =
-      "307495861ecea2f2e45b42ccbfa474b35431fa542719ec9b47b8c201808a24ae"
+      "6cf11562a8363d967add1f7479c7be3de15eab6c4971177cec058927566fa434"
   }
 , { mapKey = "gitrev"
   , mapValue =
@@ -636,7 +636,7 @@
   }
 , { mapKey = "hoogle"
   , mapValue =
-      "1378fc6dc7a0bf0eb1792c2ad75d203ef4c4716bdc256222177aa532e0d99db6"
+      "73e3f142655944308de30474914f287176d53b8a9972cd4e92542a20e9004a96"
   }
 , { mapKey = "hopenssl"
   , mapValue =
@@ -676,19 +676,19 @@
   }
 , { mapKey = "hspec"
   , mapValue =
-      "de732fa108885bcf71440f1294da54344d40d31c046862b966b3b673dfd86abb"
+      "a5cead9343ce689b4139559724b5fd36ce6139787106eda1086b6a6ae970b3be"
   }
 , { mapKey = "hspec-api"
   , mapValue =
-      "cf254e2228dade84000760209c5b72758315d3bd6e35f54c177ba5d3f9065a2d"
+      "ac1dec5a08b5544b68664ca3bc186f4991557bc14638ae0a11850b99d69b3dc8"
   }
 , { mapKey = "hspec-core"
   , mapValue =
-      "8d9680607261391eeb998633a3bc37ac7e6e819727db4343fa99dd32b0153368"
+      "43d29f4d0d92173697a723159ab6b8dd016013d9f893ac3f1863986385870ebe"
   }
 , { mapKey = "hspec-discover"
   , mapValue =
-      "ed0069102939297ab466ea646389f54b4674c80b28c5a234f657d0b5c63761ea"
+      "025280d8ab8d26dce4100d23fce478cd17df1de91f402544150e3fa7c3da9864"
   }
 , { mapKey = "hspec-expectations"
   , mapValue =
@@ -704,7 +704,7 @@
   }
 , { mapKey = "hspec-meta"
   , mapValue =
-      "f1f0769b80eb4ff753ecfd553664243b330bec525443462c8a2ae8392b0f2eef"
+      "b289f812ccfd1c9dd53b26f779069356f2e2ca1f8f00efae259207ac53e2d6ec"
   }
 , { mapKey = "hspec-smallcheck"
   , mapValue =
@@ -860,7 +860,7 @@
   }
 , { mapKey = "math-functions"
   , mapValue =
-      "219dbd2b74cde174a1683181123f0ac27365a67584a0cb015c47ea14978bcdec"
+      "e3889dde307b1ae33a047902175ebca65abd1bb796705fe93644b1370c3e00b0"
   }
 , { mapKey = "megaparsec"
   , mapValue =
@@ -1368,7 +1368,7 @@
   }
 , { mapKey = "tasty-silver"
   , mapValue =
-      "6b8c3b9ed1c0f9a650805189089cd8e737e4c54d6309c6d875a8c798c635076b"
+      "31534c7955eb4a262fb24c8f735b66d6acb862bb59241055dedc5c37461334d7"
   }
 , { mapKey = "tasty-smallcheck"
   , mapValue =
