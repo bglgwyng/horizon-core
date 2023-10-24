@@ -41,6 +41,8 @@ self: with pkgs.haskell.lib; {
 
   aeson-pretty = self.callPackage (./pkgs/aeson-pretty.nix) { };
 
+  algebraic-graphs = self.callPackage (./pkgs/algebraic-graphs.nix) { };
+
   ansi-terminal = self.callPackage (./pkgs/ansi-terminal.nix) { };
 
   ansi-terminal-types = self.callPackage (./pkgs/ansi-terminal-types.nix) { };
@@ -207,9 +209,13 @@ self: with pkgs.haskell.lib; {
 
   dec = self.callPackage (./pkgs/dec.nix) { };
 
+  deriving-compat = self.callPackage (./pkgs/deriving-compat.nix) { };
+
   derp = self.callPackage (./pkgs/derp.nix) { };
 
   dhall = self.callPackage (./pkgs/dhall.nix) { };
+
+  dhall-nixpkgs = self.callPackage (./pkgs/dhall-nixpkgs.nix) { };
 
   distribution-nixpkgs = self.callPackage (./pkgs/distribution-nixpkgs.nix) { };
 
@@ -297,6 +303,8 @@ self: with pkgs.haskell.lib; {
 
   gitrev = self.callPackage (./pkgs/gitrev.nix) { };
 
+  groups = self.callPackage (./pkgs/groups.nix) { };
+
   hackage-db = self.callPackage (./pkgs/hackage-db.nix) { };
 
   hackage-security = self.callPackage (./pkgs/hackage-security.nix) { };
@@ -306,6 +314,8 @@ self: with pkgs.haskell.lib; {
   happy = self.callPackage (./pkgs/happy.nix) { };
 
   hashable = self.callPackage (./pkgs/hashable.nix) { };
+
+  hashing = self.callPackage (./pkgs/hashing.nix) { };
 
   hashmap = self.callPackage (./pkgs/hashmap.nix) { };
 
@@ -318,6 +328,12 @@ self: with pkgs.haskell.lib; {
   heaps = self.callPackage (./pkgs/heaps.nix) { };
 
   hedgehog = self.callPackage (./pkgs/hedgehog.nix) { };
+
+  hnix = self.callPackage (./pkgs/hnix.nix) { };
+
+  hnix-store-core = self.callPackage (./pkgs/hnix-store-core.nix) { };
+
+  hnix-store-remote = self.callPackage (./pkgs/hnix-store-remote.nix) { };
 
   hoogle = self.callPackage (./pkgs/hoogle.nix) { };
 
@@ -403,6 +419,8 @@ self: with pkgs.haskell.lib; {
 
   kan-extensions = self.callPackage (./pkgs/kan-extensions.nix) { };
 
+  keys = self.callPackage (./pkgs/keys.nix) { };
+
   language-haskell-extract = self.callPackage (./pkgs/language-haskell-extract.nix) { };
 
   language-nix = self.callPackage (./pkgs/language-nix.nix) { };
@@ -411,7 +429,11 @@ self: with pkgs.haskell.lib; {
 
   lens-aeson = self.callPackage (./pkgs/lens-aeson.nix) { };
 
+  lens-family = self.callPackage (./pkgs/lens-family.nix) { };
+
   lens-family-core = self.callPackage (./pkgs/lens-family-core.nix) { };
+
+  lens-family-th = self.callPackage (./pkgs/lens-family-th.nix) { };
 
   libxml = self.callPackage (./pkgs/libxml.nix) { };
 
@@ -463,6 +485,8 @@ self: with pkgs.haskell.lib; {
 
   monad-peel = self.callPackage (./pkgs/monad-peel.nix) { };
 
+  monadlist = self.callPackage (./pkgs/monadlist.nix) { };
+
   mono-traversable = self.callPackage (./pkgs/mono-traversable.nix) { };
 
   mwc-random = self.callPackage (./pkgs/mwc-random.nix) { };
@@ -470,6 +494,8 @@ self: with pkgs.haskell.lib; {
   nanospec = self.callPackage (./pkgs/nanospec.nix) { };
 
   nats = self.callPackage (./pkgs/nats.nix) { };
+
+  neat-interpolation = self.callPackage (./pkgs/neat-interpolation.nix) { };
 
   network = self.callPackage (./pkgs/network.nix) { };
 
@@ -480,6 +506,8 @@ self: with pkgs.haskell.lib; {
   network-run = self.callPackage (./pkgs/network-run.nix) { };
 
   network-uri = self.callPackage (./pkgs/network-uri.nix) { };
+
+  nix-derivation = self.callPackage (./pkgs/nix-derivation.nix) { };
 
   nothunks = self.callPackage (./pkgs/nothunks.nix) { };
 
@@ -514,6 +542,8 @@ self: with pkgs.haskell.lib; {
   pem = self.callPackage (./pkgs/pem.nix) { };
 
   pgp-wordlist = self.callPackage (./pkgs/pgp-wordlist.nix) { };
+
+  pointed = self.callPackage (./pkgs/pointed.nix) { };
 
   pooled-io = self.callPackage (./pkgs/pooled-io.nix) { };
 
@@ -563,9 +593,13 @@ self: with pkgs.haskell.lib; {
 
   rdtsc = self.callPackage (./pkgs/rdtsc.nix) { };
 
+  rebase = self.callPackage (./pkgs/rebase.nix) { };
+
   recv = self.callPackage (./pkgs/recv.nix) { };
 
   reducers = self.callPackage (./pkgs/reducers.nix) { };
+
+  ref-tf = self.callPackage (./pkgs/ref-tf.nix) { };
 
   reflection = self.callPackage (./pkgs/reflection.nix) { };
 
@@ -575,9 +609,13 @@ self: with pkgs.haskell.lib; {
 
   regex-tdfa = self.callPackage (./pkgs/regex-tdfa.nix) { };
 
+  relude = self.callPackage (./pkgs/relude.nix) { };
+
   repline = self.callPackage (./pkgs/repline.nix) { };
 
   rere = self.callPackage (./pkgs/rere.nix) { };
+
+  rerebase = self.callPackage (./pkgs/rerebase.nix) { };
 
   resolv = self.callPackage (./pkgs/resolv.nix) { };
 
@@ -592,6 +630,8 @@ self: with pkgs.haskell.lib; {
   safe-coloured-text-terminfo = self.callPackage (./pkgs/safe-coloured-text-terminfo.nix) { };
 
   safe-exceptions = self.callPackage (./pkgs/safe-exceptions.nix) { };
+
+  saltine = self.callPackage (./pkgs/saltine.nix) { };
 
   scientific = self.callPackage (./pkgs/scientific.nix) { };
 
@@ -812,6 +852,8 @@ self: with pkgs.haskell.lib; {
   vector-algorithms = self.callPackage (./pkgs/vector-algorithms.nix) { };
 
   vector-binary-instances = self.callPackage (./pkgs/vector-binary-instances.nix) { };
+
+  vector-instances = self.callPackage (./pkgs/vector-instances.nix) { };
 
   vector-stream = self.callPackage (./pkgs/vector-stream.nix) { };
 

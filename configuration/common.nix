@@ -13,6 +13,15 @@ final: prev: {
       })
     prev.fingertree-psqueue;
 
+  hnix = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/hnix-01.patch
+        ];
+      })
+    prev.hnix;
+
   language-haskell-extract = overrideCabal
     (_:
       {
@@ -21,6 +30,15 @@ final: prev: {
         ];
       })
     prev.language-haskell-extract;
+
+  lens-family-th = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/lens-family-th-01.patch
+        ];
+      })
+    prev.lens-family-th;
 
   nothunks = overrideCabal
     (_:
