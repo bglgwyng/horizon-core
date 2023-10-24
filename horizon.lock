@@ -426,6 +426,10 @@
   , mapValue =
       "51055a10cdaa8971da0b0310bf09381356bc592bfbdde0c117a0102a2cd26ed8"
   }
+, { mapKey = "dhall-docs"
+  , mapValue =
+      "bde79c36059b3d57891c1eac556482bbcc702b4a615ec31cc707218fb1c19fe5"
+  }
 , { mapKey = "dhall-nixpkgs"
   , mapValue =
       "b79353af50d183757f4b294495c12634db0c5e9825fe9fc46c5af4a1da93217a"
@@ -477,6 +481,10 @@
 , { mapKey = "either"
   , mapValue =
       "bfc8756d2d47f4a7a8684d775e945ba3ec77c526b8dadef0b2703ee1f5bbf24b"
+  }
+, { mapKey = "email-validate"
+  , mapValue =
+      "bb7b4de49a9b16974ecd0b307928612fdcfad595155578ea450212452a916d2e"
   }
 , { mapKey = "entropy"
   , mapValue =
@@ -742,6 +750,10 @@
   , mapValue =
       "13eb81ba75de37cec3331b2d8c608a78ffe11827f3a38599f8175074a33427ad"
   }
+, { mapKey = "html-entity-map"
+  , mapValue =
+      "8d49d8337362008705a76b43b7dc67e43bace3bdd4fbe8e35b960009c833677c"
+  }
 , { mapKey = "http-client"
   , mapValue =
       "8504d7b2e64683f85ddb876ebed6ec6b9751e059941cc1f0e8c28fc834ae4ec5"
@@ -890,6 +902,10 @@
   , mapValue =
       "c8824c9e76287d02be1a38c5955a944317d1622c263dac4689142e844e484018"
   }
+, { mapKey = "lucid"
+  , mapValue =
+      "754e251ad63dca5d3a93223179e6c5f859b6d33719b22de0555f588dd18982cf"
+  }
 , { mapKey = "lukko"
   , mapValue =
       "55d886ba3d0eba6be6b2ca3a1b72f8dc5c8855f8729d19fe0ef42e360ec45c82"
@@ -938,6 +954,10 @@
   , mapValue =
       "3277971beff3038234d088a2b645d1813994d9b59643c63a716c71901ed9df99"
   }
+, { mapKey = "mmark"
+  , mapValue =
+      "79ee54a808c3bb9229d108faf159aa19174d7796b24b4a9e7edd6c2044da3668"
+  }
 , { mapKey = "mmorph"
   , mapValue =
       "8d4b96cc7f9932faad6e7f801fd1896a751dd6a76d431d46510a1e5c8e46d1e0"
@@ -945,6 +965,10 @@
 , { mapKey = "mockery"
   , mapValue =
       "779c407e2ff011c0a3856c19d0fcfeb0b9a8d12423bec46ed31f821f06b593a1"
+  }
+, { mapKey = "modern-uri"
+  , mapValue =
+      "e6e780627758a508c7fd651562bbc9caa662c50b6a13fd7c8f78e70ab5f3c428"
   }
 , { mapKey = "monad-control"
   , mapValue =

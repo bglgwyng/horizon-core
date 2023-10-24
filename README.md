@@ -19,6 +19,7 @@ This package set has the following policy:
   * cabal-install
   * cabal2nix
   * dhall
+  * dhall-docs
   * dhall-nixpkgs
   * foliage
   * horizon-gen-nix

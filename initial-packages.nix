@@ -215,6 +215,8 @@ self: with pkgs.haskell.lib; {
 
   dhall = self.callPackage (./pkgs/dhall.nix) { };
 
+  dhall-docs = self.callPackage (./pkgs/dhall-docs.nix) { };
+
   dhall-nixpkgs = self.callPackage (./pkgs/dhall-nixpkgs.nix) { };
 
   distribution-nixpkgs = self.callPackage (./pkgs/distribution-nixpkgs.nix) { };
@@ -240,6 +242,8 @@ self: with pkgs.haskell.lib; {
   edit-distance = self.callPackage (./pkgs/edit-distance.nix) { };
 
   either = self.callPackage (./pkgs/either.nix) { };
+
+  email-validate = self.callPackage (./pkgs/email-validate.nix) { };
 
   entropy = self.callPackage (./pkgs/entropy.nix) { };
 
@@ -373,6 +377,8 @@ self: with pkgs.haskell.lib; {
 
   hspec-smallcheck = self.callPackage (./pkgs/hspec-smallcheck.nix) { };
 
+  html-entity-map = self.callPackage (./pkgs/html-entity-map.nix) { };
+
   http-client = self.callPackage (./pkgs/http-client.nix) { };
 
   http-client-tls = self.callPackage (./pkgs/http-client-tls.nix) { };
@@ -447,6 +453,8 @@ self: with pkgs.haskell.lib; {
 
   logict = self.callPackage (./pkgs/logict.nix) { };
 
+  lucid = self.callPackage (./pkgs/lucid.nix) { };
+
   lukko = self.callPackage (./pkgs/lukko.nix) { };
 
   managed = self.callPackage (./pkgs/managed.nix) { };
@@ -471,9 +479,13 @@ self: with pkgs.haskell.lib; {
 
   mmap = self.callPackage (./pkgs/mmap.nix) { };
 
+  mmark = self.callPackage (./pkgs/mmark.nix) { };
+
   mmorph = self.callPackage (./pkgs/mmorph.nix) { };
 
   mockery = self.callPackage (./pkgs/mockery.nix) { };
+
+  modern-uri = self.callPackage (./pkgs/modern-uri.nix) { };
 
   monad-control = self.callPackage (./pkgs/monad-control.nix) { };
 
