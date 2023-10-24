@@ -137,6 +137,7 @@ let packages =
             "https://github.com/locallycompact/dhall-haskell"
             "d5e6455237022dad5863733ff76341aa5d340e6f"
             (Some "dhall/")
+      , dhall-docs = H.callHackage "dhall-docs" "1.0.11"
       , dhall-nixpkgs = H.callHackage "dhall-nixpkgs" "1.0.10"
       , distribution-nixpkgs = H.callHackage "distribution-nixpkgs" "1.7.0.1"
       , distributive = H.callHackage "distributive" "0.6.2.1"
@@ -150,6 +151,7 @@ let packages =
       , ed25519 = H.callHackage "ed25519" "0.0.5.0"
       , edit-distance = H.callHackage "edit-distance" "0.2.2.1"
       , either = H.callHackage "either" "5.0.2"
+      , email-validate = H.callHackage "email-validate" "2.3.2.19"
       , entropy = H.callHackage "entropy" "0.4.1.10"
       , envparse = H.callHackage "envparse" "0.5.0"
       , erf = H.callHackage "erf" "2.0.0.0"
@@ -198,11 +200,6 @@ let packages =
       , haskell-src-meta = H.callHackage "haskell-src-meta" "0.8.12"
       , heaps = H.callHackage "heaps" "0.4"
       , hedgehog = H.callHackage "hedgehog" "1.4"
-      , hoogle =
-          H.callGit
-            "https://github.com/ndmitchell/hoogle"
-            "0be38ee5e078e31ef7eabeaba255aed12ce7055d"
-            (None H.Subdir)
       , hnix =
           H.callGit
             "https://github.com/haskell-nix/hnix"
@@ -210,6 +207,11 @@ let packages =
             (None H.Subdir)
       , hnix-store-core = H.callHackage "hnix-store-core" "0.6.1.0"
       , hnix-store-remote = H.callHackage "hnix-store-remote" "0.6.0.0"
+      , hoogle =
+          H.callGit
+            "https://github.com/ndmitchell/hoogle"
+            "0be38ee5e078e31ef7eabeaba255aed12ce7055d"
+            (None H.Subdir)
       , hopenssl = H.callHackage "hopenssl" "2.2.5"
       , horizon-gen-nix =
           H.callTarball
@@ -240,6 +242,7 @@ let packages =
       , hspec-megaparsec = H.callHackage "hspec-megaparsec" "2.2.0"
       , hspec-meta = H.callHackage "hspec-meta" "2.11.7"
       , hspec-smallcheck = H.callHackage "hspec-smallcheck" "0.5.3"
+      , html-entity-map = H.callHackage "html-entity-map" "0.1.0.0"
       , http-client = H.callHackage "http-client" "0.7.14"
       , http-client-tls = H.callHackage "http-client-tls" "0.3.6.3"
       , http-conduit = H.callHackage "http-conduit" "2.3.8.3"
@@ -279,6 +282,7 @@ let packages =
       , lifted-base = H.callHackage "lifted-base" "0.2.3.12"
       , logging-facade = H.callHackage "logging-facade" "0.3.1"
       , logict = H.callHackage "logict" "0.8.1.0"
+      , lucid = H.callHackage "lucid" "2.11.20230408"
       , lukko = H.callHackage "lukko" "0.1.1.3"
       , managed = H.callHackage "managed" "1.0.10"
       , markdown-unlit = H.callHackage "markdown-unlit" "0.6.0"
@@ -291,8 +295,10 @@ let packages =
       , microlens-th = H.callHackage "microlens-th" "0.4.3.14"
       , mime-types = H.callHackage "mime-types" "0.1.2.0"
       , mmap = H.callHackage "mmap" "0.5.9"
+      , mmark = H.callHackage "mmark" "0.0.7.6"
       , mmorph = H.callHackage "mmorph" "1.2.0"
       , mockery = H.callHackage "mockery" "0.3.5"
+      , modern-uri = H.callHackage "modern-uri" "0.3.6.1"
       , monad-control = H.callHackage "monad-control" "1.0.3.1"
       , monad-par = H.callHackage "monad-par" "0.3.6"
       , monad-par-extras = H.callHackage "monad-par-extras" "0.3.3"
