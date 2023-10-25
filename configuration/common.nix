@@ -4,6 +4,8 @@ with pkgs.haskell.lib.compose;
 
 final: prev: {
 
+  bytestring-handle = null; # fixable
+
   fingertree-psqueue = overrideCabal
     (_:
       {
@@ -13,6 +15,17 @@ final: prev: {
       })
     prev.fingertree-psqueue;
 
+  gitlab-haskell = null; # switch connection for crypton-connection
+
+  haskell-src-meta = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/haskell-src-meta-01.patch
+        ];
+      })
+    prev.haskell-src-meta;
+
   hnix = overrideCabal
     (_:
       {
@@ -21,6 +34,8 @@ final: prev: {
         ];
       })
     prev.hnix;
+
+  hspec-meta = null; # needs special build
 
   language-haskell-extract = overrideCabal
     (_:
@@ -66,7 +81,6 @@ final: prev: {
         ];
       })
     prev.pgp-wordlist;
-
 
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
 
