@@ -34,6 +34,15 @@
               type = "app";
               program = "${inputs.feedback.packages.${system}.default}/bin/feedback";
             };
+
+            cachix-push-horizon-ghc-only = pkgs.writers.writeBashBin "cachix-push-horizon-ghc-only" ''
+              nix build -L --json .#packages.x86_64-linux.ghc | ${pkgs.jq}/bin/jq -r '.[].outputs | to_entries[].value' | ${pkgs.cachix}/bin/cachix push horizon
+            '';
+
+            cachix-push-horizon-devour = pkgs.writers.writeBashBin "cachix-push-horizon-devour" ''
+              nix build github:srid/devour-flake -L --no-link --print-out-paths --override-input flake . | xargs cat | ${pkgs.cachix}/bin/cachix push horizon
+            '';
+
             test-template = pkgs.writers.writeBashBin "test-template" ''
               mkdir temp
               cd temp
@@ -48,6 +57,14 @@
           {
 
             apps = {
+              cachix-push-horizon-devour = {
+                type = "app";
+                program = "${cachix-push-horizon-devour}/bin/cachix-push-horizon-devour";
+              };
+              cachix-push-horizon-ghc-only = {
+                type = "app";
+                program = "${cachix-push-horizon-ghc-only}/bin/cachix-push-horizon-ghc-only";
+              };
               feedback = feedback-app;
               flake-to-gitlab-ci = inputs.flake-to-gitlab-ci.apps.${system}.default;
               horizon-gen-nix = inputs.horizon-gen-nix.apps.${system}.default;
