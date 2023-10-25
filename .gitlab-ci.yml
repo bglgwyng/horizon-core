@@ -26,7 +26,7 @@ x86_64-linux.ghc:
 x86_64-linux.ghc.cachix:
   stage: ghc
   script:
-  - nix-shell -p jq cachix --command "nix build -L --json .#packages.x86_64-linux.ghc | jq -r '.[].outputs | to_entries[].value' | cachix push horizon"
+  - nix run develop/#cachix-push-horizon-ghc-only
   only:
     refs:
     - master
@@ -54,4 +54,4 @@ cachix:
     - cachix
     - lts/*
   script:
-  - nix-shell -p cachix --command "nix build github:srid/devour-flake -L --no-link --print-out-paths --override-input flake . | xargs cat | cachix push horizon"
+  - nix run develop/#cachix-push-horizon-devour
