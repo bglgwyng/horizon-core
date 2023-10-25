@@ -30,17 +30,16 @@
         ];
         perSystem = { system, pkgs, ... }:
           let
-            feedback-app = {
-              type = "app";
-              program = "${inputs.feedback.packages.${system}.default}/bin/feedback";
-            };
-
             cachix-push-horizon-ghc-only = pkgs.writers.writeBashBin "cachix-push-horizon-ghc-only" ''
               nix build -L --json .#packages.x86_64-linux.ghc | ${pkgs.jq}/bin/jq -r '.[].outputs | to_entries[].value' | ${pkgs.cachix}/bin/cachix push horizon
             '';
 
             cachix-push-horizon-devour = pkgs.writers.writeBashBin "cachix-push-horizon-devour" ''
               nix build github:srid/devour-flake -L --no-link --print-out-paths --override-input flake . | xargs cat | ${pkgs.cachix}/bin/cachix push horizon
+            '';
+
+            devour-flake = pkgs.writers.writeBashBin "devour-flake" ''
+              nix build github:srid/devour-flake -L --no-link --print-out-paths --override-input flake . --keep-going
             '';
 
             test-template = pkgs.writers.writeBashBin "test-template" ''
@@ -71,7 +70,14 @@
                 type = "app";
                 program = "${cachix-push-horizon-ghc-only}/bin/cachix-push-horizon-ghc-only";
               };
-              feedback = feedback-app;
+              devour-flake = {
+                type = "app";
+                program = "${devour-flake}/bin/devour-flake";
+              };
+              feedback-app = {
+                type = "app";
+                program = "${inputs.feedback.packages.${system}.default}/bin/feedback";
+              };
               flake-to-gitlab-ci = inputs.flake-to-gitlab-ci.apps.${system}.default;
               horizon-gen-nix = inputs.horizon-gen-nix.apps.${system}.default;
               horizon-shell = inputs.horizon-shell.apps.${system}.default;
