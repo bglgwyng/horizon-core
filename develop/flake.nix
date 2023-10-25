@@ -53,6 +53,12 @@
               cd ..
               rm temp -rf
             '';
+
+            run-horizon-gen-nix = pkgs.writers.writeBashBin "run-horizon-gen-nix" ''
+              ${pkgs.cabal-install}/bin/cabal update
+              ${inputs.horizon-gen-nix.packages.${system}.default}/bin/horizon-gen-nix $@;
+            '';
+
           in
           {
 
@@ -69,6 +75,10 @@
               flake-to-gitlab-ci = inputs.flake-to-gitlab-ci.apps.${system}.default;
               horizon-gen-nix = inputs.horizon-gen-nix.apps.${system}.default;
               horizon-shell = inputs.horizon-shell.apps.${system}.default;
+              run-horizon-gen-nix = {
+                program = "${run-horizon-gen-nix}/bin/run-horizon-gen-nix";
+                type = "app";
+              };
               test-template = {
                 type = "app";
                 program = "${test-template}/bin/test-template";
