@@ -134,8 +134,8 @@ let packages =
       , derp = H.callHackage "derp" "0.1.6"
       , dhall =
           H.callGit
-            "https://github.com/locallycompact/dhall-haskell"
-            "d5e6455237022dad5863733ff76341aa5d340e6f"
+            "https://github.com/dhall-lang/dhall-haskell"
+            "df8ff09bec285e34eef77942a26df68e0cab234f"
             (Some "dhall/")
       , dhall-docs = H.callHackage "dhall-docs" "1.0.11"
       , dhall-nixpkgs = H.callHackage "dhall-nixpkgs" "1.0.10"

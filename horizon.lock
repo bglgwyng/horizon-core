@@ -424,7 +424,7 @@
   }
 , { mapKey = "dhall"
   , mapValue =
-      "51055a10cdaa8971da0b0310bf09381356bc592bfbdde0c117a0102a2cd26ed8"
+      "3f52bfaf729c05eec13d7831867cdb18dc06a7382e87e46fb497a6e7cd8aceaa"
   }
 , { mapKey = "dhall-docs"
   , mapValue =
