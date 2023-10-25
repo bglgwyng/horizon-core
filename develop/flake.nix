@@ -30,11 +30,6 @@
         ];
         perSystem = { system, pkgs, ... }:
           let
-            feedback-app = {
-              type = "app";
-              program = "${inputs.feedback.packages.${system}.default}/bin/feedback";
-            };
-
             cachix-push-horizon-ghc-only = pkgs.writers.writeBashBin "cachix-push-horizon-ghc-only" ''
               nix build -L --json .#packages.x86_64-linux.ghc | ${pkgs.jq}/bin/jq -r '.[].outputs | to_entries[].value' | ${pkgs.cachix}/bin/cachix push horizon
             '';
@@ -79,7 +74,10 @@
                 type = "app";
                 program = "${devour-flake}/bin/devour-flake";
               };
-              feedback = feedback-app;
+              feedback-app = {
+                type = "app";
+                program = "${inputs.feedback.packages.${system}.default}/bin/feedback";
+              };
               flake-to-gitlab-ci = inputs.flake-to-gitlab-ci.apps.${system}.default;
               horizon-gen-nix = inputs.horizon-gen-nix.apps.${system}.default;
               horizon-shell = inputs.horizon-shell.apps.${system}.default;
