@@ -35,8 +35,6 @@ final: prev: {
       })
     prev.hnix;
 
-  hspec-meta = null; # needs special build
-
   language-haskell-extract = overrideCabal
     (_:
       {
