@@ -740,7 +740,7 @@
   }
 , { mapKey = "hspec-megaparsec"
   , mapValue =
-      "96513861d551b4a09f098064f0313e833aac24be156f05c4fd4b2b9a9eaf9fad"
+      "fe66549ea176144eccda64c003f5dc010d046789245a857a80c02ae41152536b"
   }
 , { mapKey = "hspec-meta"
   , mapValue =
@@ -924,7 +924,7 @@
   }
 , { mapKey = "megaparsec"
   , mapValue =
-      "3b3b5b18b0171f6980ec48ee95e84cd702c766c92d61e3aa0aa4c7ca545be1fb"
+      "880c781c1f5d2d9eba6ea0bdd82e75e5273fefcda691a21cc345775e72bbe7dc"
   }
 , { mapKey = "memory"
   , mapValue =
@@ -1348,7 +1348,7 @@
   }
 , { mapKey = "some"
   , mapValue =
-      "a688e2e2ca5f7df85144a250d7231cdadf08146e80bffad58ca23dd458228313"
+      "60077064f3ee9f7360ca9e49fdcd3bb9e90dac73689b2ee7e58f45dda8635eaa"
   }
 , { mapKey = "special-values"
   , mapValue =
@@ -1768,7 +1768,7 @@
   }
 , { mapKey = "warp"
   , mapValue =
-      "a3facc81b39b41326d880a7935b70f27003472ad229e4c990a5bce20fad2fcd6"
+      "f9f1aa72a4e214250c216ec2985751757becd555653e7c625a52829c183f9b66"
   }
 , { mapKey = "warp-tls"
   , mapValue =
