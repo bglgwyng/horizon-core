@@ -43,6 +43,10 @@
               nix build github:srid/devour-flake -L --no-link --print-out-paths --override-input flake . | xargs cat | ${pkgs.cachix}/bin/cachix push horizon
             '';
 
+            devour-flake = pkgs.writers.writeBashBin "devour-flake" ''
+              nix build github:srid/devour-flake -L --no-link --print-out-paths --override-input flake . --keep-going
+            '';
+
             test-template = pkgs.writers.writeBashBin "test-template" ''
               mkdir temp
               cd temp
@@ -70,6 +74,10 @@
               cachix-push-horizon-ghc-only = {
                 type = "app";
                 program = "${cachix-push-horizon-ghc-only}/bin/cachix-push-horizon-ghc-only";
+              };
+              devour-flake = {
+                type = "app";
+                program = "${devour-flake}/bin/devour-flake";
               };
               feedback = feedback-app;
               flake-to-gitlab-ci = inputs.flake-to-gitlab-ci.apps.${system}.default;
