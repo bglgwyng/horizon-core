@@ -84,6 +84,7 @@ let packages =
             "https://github.com/haskell/cabal"
             "15a0010461c3d181f30fbbf5980bf75945d6df2a"
             (Some "cabal-install-solver/")
+      , cabal-plan = H.callHackage "cabal-plan" "0.7.3.0"
       , cabal2nix = H.callHackage "cabal2nix" "2.19.1"
       , call-stack = H.callHackage "call-stack" "0.4.0"
       , case-insensitive = H.callHackage "case-insensitive" "1.2.1.0"
@@ -251,6 +252,7 @@ let packages =
       , http2 = H.callHackage "http2" "4.2.2"
       , httpd-shed = H.callHackage "httpd-shed" "0.4.1.1"
       , ieee754 = H.callHackage "ieee754" "0.8.0"
+      , indexed-profunctors = H.callHackage "indexed-profunctors" "0.1.1.1"
       , indexed-traversable = H.callHackage "indexed-traversable" "0.1.3"
       , indexed-traversable-instances =
           H.callHackage "indexed-traversable-instances" "0.1.1.2"
@@ -319,6 +321,7 @@ let packages =
       , nothunks = H.callHackage "nothunks" "0.1.4"
       , old-locale = H.callHackage "old-locale" "1.0.0.7"
       , old-time = H.callHackage "old-time" "1.1.0.3"
+      , optics-core = H.callHackage "optics-core" "0.4.1.1"
       , optional-args = H.callHackage "optional-args" "1.0.2"
       , optparse-applicative = H.callHackage "optparse-applicative" "0.18.1.0"
       , parallel = H.callHackage "parallel" "3.2.2.0"
@@ -461,6 +464,7 @@ let packages =
       , tls = H.callHackage "tls" "1.9.0"
       , tls-session-manager = H.callHackage "tls-session-manager" "0.0.4"
       , tomland = H.callHackage "tomland" "1.3.3.2"
+      , topograph = H.callHackage "topograph" "1.0.0.2"
       , transformers-base = H.callHackage "transformers-base" "0.4.6"
       , transformers-compat = H.callHackage "transformers-compat" "0.7.2"
       , tree-diff = H.callHackage "tree-diff" "0.3.0.1"

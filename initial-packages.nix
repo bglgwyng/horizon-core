@@ -125,6 +125,8 @@ self: with pkgs.haskell.lib; {
 
   cabal-install-solver = self.callPackage (./pkgs/cabal-install-solver.nix) { };
 
+  cabal-plan = self.callPackage (./pkgs/cabal-plan.nix) { };
+
   cabal2nix = self.callPackage (./pkgs/cabal2nix.nix) { };
 
   call-stack = self.callPackage (./pkgs/call-stack.nix) { };
@@ -395,6 +397,8 @@ self: with pkgs.haskell.lib; {
 
   ieee754 = self.callPackage (./pkgs/ieee754.nix) { };
 
+  indexed-profunctors = self.callPackage (./pkgs/indexed-profunctors.nix) { };
+
   indexed-traversable = self.callPackage (./pkgs/indexed-traversable.nix) { };
 
   indexed-traversable-instances = self.callPackage (./pkgs/indexed-traversable-instances.nix) { };
@@ -526,6 +530,8 @@ self: with pkgs.haskell.lib; {
   old-locale = self.callPackage (./pkgs/old-locale.nix) { };
 
   old-time = self.callPackage (./pkgs/old-time.nix) { };
+
+  optics-core = self.callPackage (./pkgs/optics-core.nix) { };
 
   optional-args = self.callPackage (./pkgs/optional-args.nix) { };
 
@@ -796,6 +802,8 @@ self: with pkgs.haskell.lib; {
   tls-session-manager = self.callPackage (./pkgs/tls-session-manager.nix) { };
 
   tomland = self.callPackage (./pkgs/tomland.nix) { };
+
+  topograph = self.callPackage (./pkgs/topograph.nix) { };
 
   transformers-base = self.callPackage (./pkgs/transformers-base.nix) { };
 

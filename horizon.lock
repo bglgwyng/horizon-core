@@ -246,6 +246,10 @@
   , mapValue =
       "f7ef5b7d538b22007ec78901b487225fb23f516313d8b9b1ddfff8ece12d932f"
   }
+, { mapKey = "cabal-plan"
+  , mapValue =
+      "b2f1236c66c3a1ee6c5f13f05162d3d220f38d265eea55e0b9ab61c03e91f390"
+  }
 , { mapKey = "cabal2nix"
   , mapValue =
       "c10518efd7c20b3510a46af84c69e6fb68751211454d7c7a5d68b1a06c71b461"
@@ -786,6 +790,10 @@
   , mapValue =
       "5d9226ead359da32ced7026201468e1897bef9c9557cdd5ab6e57214ef721d49"
   }
+, { mapKey = "indexed-profunctors"
+  , mapValue =
+      "560bdb0be8747e2d48f739d6046a8a66cd95adeea7b2be4a395d9d068eeda73d"
+  }
 , { mapKey = "indexed-traversable"
   , mapValue =
       "009104eb4f12f261d688f4afe88c462095646d3916f0f4d317bd266da3f12b74"
@@ -1049,6 +1057,10 @@
 , { mapKey = "old-time"
   , mapValue =
       "0f3f105323df8b08c1989b6fdbd687d064c6602a43f82bae25ab4901fc5678be"
+  }
+, { mapKey = "optics-core"
+  , mapValue =
+      "5a9b80c67411e99d6f61c6a3c33c799d741bed8e9369b1ac3d37c309a64405a6"
   }
 , { mapKey = "optional-args"
   , mapValue =
@@ -1589,6 +1601,10 @@
 , { mapKey = "tomland"
   , mapValue =
       "f0cc61a1378eb7b589aacad73312e7d2f8a029bd25148af975ca5b0248732f7d"
+  }
+, { mapKey = "topograph"
+  , mapValue =
+      "b5ff3d860ca6d677327edf1494eb3db206a7b2eda9d7bd7ba4b73480391e4840"
   }
 , { mapKey = "transformers-base"
   , mapValue =
