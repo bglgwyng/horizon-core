@@ -37,22 +37,7 @@
           with pkgs.lib;
           let
 
-            ghcData = builtins.fromJSON (builtins.readFile "${self}/ghc.json");
-
-            ghcHEADSrc = import (nixpkgs + /pkgs/development/compilers/ghc/common-hadrian.nix) {
-              version = "9.8.1";
-              rev = ghcData.rev;
-              sha256 = ghcData.sha256;
-            };
-
-            ghcHEAD = pkgs.callPackage ghcHEADSrc {
-              ghcFlavour = "release";
-              xattr = null;
-              autoSignDarwinBinariesHook = null;
-              bootPkgs = pkgs.haskell.packages.ghc947;
-              buildTargetLlvmPackages = pkgs.llvmPackages_16;
-              llvmPackages = pkgs.llvmPackages_16;
-            };
+            ghc = pkgs.callPackage ./ghc.nix { inherit self nixpkgs; };
 
             buildLegacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
               buildHaskellPackages = pkgs.haskell.packages.ghc963;
@@ -61,8 +46,7 @@
               configurationCommon = import ./configuration/common.nix;
               configurationDarwin = { pkgs, haskellLib }: self: super: { };
               configurationNix = { pkgs, haskellLib }: self: super: { };
-              ghc = ghcHEAD;
-              inherit haskellLib;
+              inherit ghc haskellLib;
               initialPackages = import ./initial-packages.nix;
               nonHackagePackages = self: super: { };
             };
@@ -74,7 +58,7 @@
               configurationCommon = import ./configuration/common.nix;
               configurationDarwin = { pkgs, haskellLib }: self: super: { };
               configurationNix = { pkgs, haskellLib }: self: super: { };
-              ghc = ghcHEAD;
+              inherit ghc;
               inherit haskellLib;
               initialPackages = import ./initial-packages.nix;
               nonHackagePackages = self: super: { };
