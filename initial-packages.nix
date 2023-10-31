@@ -273,8 +273,6 @@ self: with pkgs.haskell.lib; {
 
   foldl = self.callPackage (./pkgs/foldl.nix) { };
 
-  foliage = self.callPackage (./pkgs/foliage.nix) { };
-
   foundation = self.callPackage (./pkgs/foundation.nix) { };
 
   free = self.callPackage (./pkgs/free.nix) { };

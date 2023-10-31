@@ -159,11 +159,6 @@ let packages =
       , foldable1-classes-compat =
           H.callHackage "foldable1-classes-compat" "0.1"
       , foldl = H.callHackage "foldl" "1.4.15"
-      , foliage =
-          H.callGit
-            "https://github.com/input-output-hk/foliage"
-            "18171512a901cefac84c3a02fc850022cfacb9f5"
-            (None H.Subdir)
       , foundation = H.callHackage "foundation" "0.0.30"
       , free = H.callHackage "free" "5.2"
       , generic-deriving = H.callHackage "generic-deriving" "1.14.5"

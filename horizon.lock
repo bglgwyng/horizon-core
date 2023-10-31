@@ -542,10 +542,6 @@
   , mapValue =
       "cdb266b45f64e3a59c4c8999ff3f43b5b731f71e7a5b3d8c915ea3bb8e373528"
   }
-, { mapKey = "foliage"
-  , mapValue =
-      "d2db955978dc92f274be1c619bcfcf7ad30541a143a212ab5b52f56c5888f0f1"
-  }
 , { mapKey = "foundation"
   , mapValue =
       "cb1a8ab555f0950e6981c81748996794f72ecb67a3fdff395a800f64a02df171"
