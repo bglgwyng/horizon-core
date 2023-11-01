@@ -28,9 +28,8 @@
           "x86_64-darwin"
           "x86_64-linux"
         ];
-        perSystem = { system, ... }:
+        perSystem = { pkgs, system, ... }:
           let
-            pkgs = import nixpkgs { inherit system; config.allowUnfree = true; };
             haskellLib = pkgs.haskell.lib.compose;
           in
           with haskellLib;
@@ -72,6 +71,11 @@
 
           in
           {
+
+            _module.args.pkgs = import nixpkgs {
+              inherit system;
+              config.allowUnfree = true;
+            };
 
             apps = {
               run-hoogle = {
