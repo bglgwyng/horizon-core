@@ -11,7 +11,7 @@ mkDerivation {
   libraryHaskellDepends = [ base base-orphans ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
-  doHaddock = false;
+  doHaddock = true;
   jailbreak = true;
   doCheck = false;
   doBenchmark = false;

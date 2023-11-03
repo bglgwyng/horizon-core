@@ -21,7 +21,7 @@ mkDerivation {
   benchmarkHaskellDepends = [ async base deepseq tasty-bench ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
-  doHaddock = false;
+  doHaddock = true;
   jailbreak = true;
   doCheck = false;
   doBenchmark = false;
