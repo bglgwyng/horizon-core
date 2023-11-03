@@ -20,7 +20,7 @@ mkDerivation {
   benchmarkHaskellDepends = [ base gauge mwc-random vector ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
-  doHaddock = false;
+  doHaddock = true;
   jailbreak = true;
   doCheck = false;
   doBenchmark = false;
