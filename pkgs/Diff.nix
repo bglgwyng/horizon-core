@@ -3,8 +3,10 @@
 }:
 mkDerivation {
   pname = "Diff";
-  version = "0.4.1";
-  sha256 = "fd5e4aaac7219bcbb14834fb8580ebe0aae905958d0ad74f5338ea290b372670";
+  version = "0.5";
+  sha256 = "03cc84dedfb18fa693f0b0b7054d65e92c388d0657cf45ad5e9fbe3fe8b54551";
+  revision = "1";
+  editedCabalFile = "1fxg0ibi80dq68draxfh1p0n4mkmyn7gm0b51jwpkq6rx8p9g2lw";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -20,7 +22,8 @@ mkDerivation {
   doCheck = false;
   doBenchmark = false;
   hyperlinkSource = false;
-  description = "O(ND) diff algorithm in haskell";
+  homepage = "https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.4.6927";
+  description = "Diff algorithm in pure Haskell";
   license = lib.licenses.bsd3;
   broken = false;
 }

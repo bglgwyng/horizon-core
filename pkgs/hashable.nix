@@ -5,10 +5,10 @@
 }:
 mkDerivation {
   pname = "hashable";
-  version = "1.4.2.0";
-  sha256 = "1b4000ea82b81f69d46d0af4152c10c6303873510738e24cfc4767760d30e3f8";
+  version = "1.4.3.0";
+  sha256 = "32efb16c2891786209b7cbe5c39df9b3a9ae51e836f1a54f646bc4602b7ab0f5";
   revision = "1";
-  editedCabalFile = "12nmnmm2kyjalkvmz0l1l895ikc938lwppx8iykxnhamblrr4msq";
+  editedCabalFile = "153i7nzxqmimb565yrq0c6wnypmmzvf2rvvqldja1xqdzan6igzk";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

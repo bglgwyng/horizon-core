@@ -7,6 +7,8 @@ mkDerivation {
   pname = "vec";
   version = "0.5";
   sha256 = "0a2403f857ba10ff6f159b4ded0930d0d3cf046bef29de1d5929f9e51356209f";
+  revision = "1";
+  editedCabalFile = "0ixp1scb1adbb4i9s9zcsby4qckhzsahb5810bq9s5phi954wb8w";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
