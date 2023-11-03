@@ -39,7 +39,7 @@
 
             ghcData = builtins.fromJSON (builtins.readFile "${self}/ghc.json");
 
-            buildLegacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
+            buildLegacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
               buildHaskellPackages = pkgs.haskell.packages.ghc947;
               compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
@@ -50,9 +50,9 @@
               inherit haskellLib;
               initialPackages = import ./initial-packages.nix;
               nonHackagePackages = self: super: { };
-            }).extend (import ./configuration/hacking.nix);
+            };
 
-            legacyPackages = (pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
+            legacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
               buildHaskellPackages = buildLegacyPackages;
               compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
@@ -63,7 +63,7 @@
               inherit haskellLib;
               initialPackages = import ./initial-packages.nix;
               nonHackagePackages = self: super: { };
-            }).extend (import ./configuration/hacking.nix);
+            };
 
             packages = filterAttrs (_: isDerivation) legacyPackages;
 

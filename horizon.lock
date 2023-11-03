@@ -16,7 +16,7 @@
   }
 , { mapKey = "Diff"
   , mapValue =
-      "866d54e3b50749d4b93100aa516bd69dbdacfc509810617527ebc0ce91455f77"
+      "d0bfd5846d83d44502a24a6150c20f62dda06a8a80c16bf9340fd94b7b2c142b"
   }
 , { mapKey = "Glob"
   , mapValue =
@@ -152,7 +152,7 @@
   }
 , { mapKey = "barbies"
   , mapValue =
-      "c626fd7c980a7a4b2eea0294ecb7285f573699cc672954818b3468c8c668b7f3"
+      "7928f00c58b471b82cb8c9168c731319015cb13d7a119118b456a8efb81c0485"
   }
 , { mapKey = "base-compat"
   , mapValue =
@@ -416,7 +416,7 @@
   }
 , { mapKey = "dhall"
   , mapValue =
-      "83306ee772ea86f944933ed5a86fa3f679f5fcf98b9150474e82dc1b9abec298"
+      "e1b94cff0cce8dd095e007447a0cd4d0e3016114597a5f1d57c416b27b00f57a"
   }
 , { mapKey = "distribution-nixpkgs"
   , mapValue =
@@ -542,10 +542,6 @@
   , mapValue =
       "cdb266b45f64e3a59c4c8999ff3f43b5b731f71e7a5b3d8c915ea3bb8e373528"
   }
-, { mapKey = "foliage"
-  , mapValue =
-      "d2db955978dc92f274be1c619bcfcf7ad30541a143a212ab5b52f56c5888f0f1"
-  }
 , { mapKey = "foundation"
   , mapValue =
       "cb1a8ab555f0950e6981c81748996794f72ecb67a3fdff395a800f64a02df171"
@@ -588,7 +584,7 @@
   }
 , { mapKey = "gitlab-haskell"
   , mapValue =
-      "2ca760f22565242edbe2c2d67442ecc4f655cc1553971de567b7736fc5c370cd"
+      "f683f5bc55f4241bd6221f63dba905919da04b002e4a7d07216cb48d2e9c07e9"
   }
 , { mapKey = "gitrev"
   , mapValue =
@@ -612,7 +608,7 @@
   }
 , { mapKey = "hashable"
   , mapValue =
-      "a9108aeac98b82195cfee5e230636dd8ff61ae2ca995036eaae18560439e9922"
+      "e05f80b8a7443d1b93ef283adc3387cd538473f53c6e063f899b374a762dcfc1"
   }
 , { mapKey = "hashmap"
   , mapValue =
@@ -640,7 +636,7 @@
   }
 , { mapKey = "hoogle"
   , mapValue =
-      "5b9f62b0c7bcaf4d722768d7e7b6ca6a8e4c67bb93bc3a956d1f5764ca1e4ee2"
+      "843852913e34846c9c259d5c63a9c7622146be33376dddd9dc0c2fd0506f2a7b"
   }
 , { mapKey = "hopenssl"
   , mapValue =
@@ -680,19 +676,19 @@
   }
 , { mapKey = "hspec"
   , mapValue =
-      "6fffabc7732e80afa5cbd67dc8a429cbe55a70a7c3ce82437dc64ca9a19a2d21"
+      "3b10504643cc26e45df1ad51010cf1e8673179619f8a5e657462ad4622450d2b"
   }
 , { mapKey = "hspec-api"
   , mapValue =
-      "cf2fe38b35fd0a5e598950264f3ca68b3292eeae6706d6578217642ed99b41fa"
+      "9b3dbd9faa0f2d82d3d9083ff80ed949f9a55dca9932624d1019f7c59b6f8479"
   }
 , { mapKey = "hspec-core"
   , mapValue =
-      "aa8b5bc9af7c954683f2c80978c1bba5b11decddf2781421c4f3c882ad2fcc65"
+      "1d6227e4e99a279221fd0045ad27164a4baa0439bd75a2a03f5bf9e5ef7f754c"
   }
 , { mapKey = "hspec-discover"
   , mapValue =
-      "afeb0bfb9d9fb05c875e1047efe15974ab5dcf4cfebd9538ef33258b57377133"
+      "122c1d9419f03d9452d63399bc71641c5582122af5df8bc72c1fc240322214f6"
   }
 , { mapKey = "hspec-expectations"
   , mapValue =
@@ -700,15 +696,15 @@
   }
 , { mapKey = "hspec-hedgehog"
   , mapValue =
-      "1d5d3a5d3b6b6a2638c20dbfe74b3a8de8fcf2512668ee761078db867bff150c"
+      "b27d63cf5912b1ad637a3b0d0727256ed761d6e8d67543a6f899347236cbbb0a"
   }
 , { mapKey = "hspec-megaparsec"
   , mapValue =
-      "298b72464bd2a4b8d002287c1eb0c9430328412a5c08c0dacc1db89c5123d9fe"
+      "10166e463b80edacdd9d735d9b8b4c1d4c23eb701268e30745f594c57454a1c6"
   }
 , { mapKey = "hspec-meta"
   , mapValue =
-      "dcfbc40d72fe441079d9d8f530b4683edbd0d1a7f2e742f187cab8e4037d3158"
+      "b6ae1e6377bf0120a71a5741ca6f477686b1d64e31d81164e0fdc9fc79ceb2b1"
   }
 , { mapKey = "hspec-smallcheck"
   , mapValue =
@@ -716,7 +712,7 @@
   }
 , { mapKey = "http-client"
   , mapValue =
-      "0699d4ba2d778cb2455e5221ec322b07b4636cd0c4aafddb09c07328b85710e9"
+      "b010eea6392c05ee47796a4faff5e40a8389dbe8ab4121b0c9389d26e4199a2c"
   }
 , { mapKey = "http-client-tls"
   , mapValue =
@@ -864,11 +860,11 @@
   }
 , { mapKey = "math-functions"
   , mapValue =
-      "8419b7447b24024113d1a5ab5c2645ab1c2216fd7452a8e931d7cd9c7ffeefd3"
+      "f2e4ffded921cdb6fdd599c3a535db831e45519d15e3538508d704766af9be2c"
   }
 , { mapKey = "megaparsec"
   , mapValue =
-      "1d41c1a36ca7a2e5ab974a8ebc8ca1e892b69ab21a74cb6ed40441eee256fd6c"
+      "66e80327523116ffb156531ac21de6b7a6be48d28db586a393decd5958afc540"
   }
 , { mapKey = "memory"
   , mapValue =
@@ -1080,7 +1076,7 @@
   }
 , { mapKey = "psqueues"
   , mapValue =
-      "5f2b0a52cb1a614c9d5b825c002509f4d0c9f82af42fd5b7b96b72bf7bd6803a"
+      "0d41086c85d0246eaff65cd8050e71618a31915c63b172fd40a2b71adbd280bb"
   }
 , { mapKey = "pureMD5"
   , mapValue =
@@ -1156,11 +1152,11 @@
   }
 , { mapKey = "rere"
   , mapValue =
-      "278e02df222a825de2aeef69ed34d93a9eb8a272d3d8863a36c6d3c69a84e6a8"
+      "2997e15ccd72cb8bfb6b4335004082976837ea0e8274968a03b836a0af5a5d60"
   }
 , { mapKey = "resolv"
   , mapValue =
-      "72ef285748c7a2b411c7cfccea0a67bd631bfe1dac4e4216b6cda4cdede7851c"
+      "706b6f19738c09d393e5d8b513aa9ee7767200a659978cdc03bbf95b6f1e23ee"
   }
 , { mapKey = "resourcet"
   , mapValue =
@@ -1248,7 +1244,7 @@
   }
 , { mapKey = "some"
   , mapValue =
-      "62666c604305e8fd0f5b000d5168e5738890d362bf2001a6379d7c645fa56a70"
+      "2bc213373a5a659a4e6869ca24bdfa9356a82c08a7b86bfe9c9a8540f49c6a39"
   }
 , { mapKey = "special-values"
   , mapValue =
@@ -1372,7 +1368,7 @@
   }
 , { mapKey = "tasty-silver"
   , mapValue =
-      "e3821967b308f8bd36729723d6c957b87803bc00c76edc8b3efb25d3246fb712"
+      "7ed6d6d5d3782b5b550087392e84271e252745da35c715724cb791f5ef6db7a8"
   }
 , { mapKey = "tasty-smallcheck"
   , mapValue =
@@ -1648,7 +1644,7 @@
   }
 , { mapKey = "vty"
   , mapValue =
-      "f2197ae2064cbd0450b01c816b89a6660fe7dad758a1f2f4ce17671c61479b20"
+      "6a85633e02e9a3565f38ef3cb1e3bb77926c20b07ff35f83d56cadd85ecdbb0c"
   }
 , { mapKey = "wai"
   , mapValue =
@@ -1664,7 +1660,7 @@
   }
 , { mapKey = "warp"
   , mapValue =
-      "a3e15cb175aeb4476df2030da2538b7c9998be52d8858ec983a19e2310e3bad4"
+      "31651f0bb0711bb64479f70f1dd5a448423e39f175ee001a3be828260061638d"
   }
 , { mapKey = "warp-tls"
   , mapValue =

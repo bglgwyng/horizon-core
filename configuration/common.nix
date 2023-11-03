@@ -4,6 +4,8 @@ with pkgs.haskell.lib.compose;
 
 final: prev: {
 
+  bytestring-handle = null;
+
   fingertree-psqueue = overrideCabal
     (_:
       {
@@ -13,6 +15,8 @@ final: prev: {
       })
     prev.fingertree-psqueue;
 
+  gitlab-haskell = null;
+
   language-haskell-extract = overrideCabal
     (_:
       {
@@ -21,15 +25,6 @@ final: prev: {
         ];
       })
     prev.language-haskell-extract;
-
-  nothunks = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/nothunks-01.patch
-        ];
-      })
-    prev.nothunks;
 
   pgp-wordlist = overrideCabal
     (_:
@@ -41,6 +36,8 @@ final: prev: {
     prev.pgp-wordlist;
 
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
+
+  system-filepath = null;
 
   zlib = prev.callPackage ../pkgs/zlib.nix { inherit (pkgs) zlib; };
 
