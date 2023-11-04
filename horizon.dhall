@@ -193,7 +193,11 @@ let packages =
       , haskell-src-meta = H.callHackage "haskell-src-meta" "0.8.12"
       , heaps = H.callHackage "heaps" "0.4"
       , hedgehog = H.callHackage "hedgehog" "1.4"
-      , hoogle = H.callHackage "hoogle" "5.0.18.3"
+      , hoogle =
+          H.callGit
+            "https://github.com/ndmitchell/hoogle"
+            "0be38ee5e078e31ef7eabeaba255aed12ce7055d"
+            (None H.Subdir)
       , hopenssl = H.callHackage "hopenssl" "2.2.5"
       , horizon-gen-nix =
           H.callTarball

@@ -636,7 +636,7 @@
   }
 , { mapKey = "hoogle"
   , mapValue =
-      "bf076b86283464d1fcc20fbf4476898d3f476547dd749be49bb6fc48da6ce044"
+      "3de705f672bcc1622a85a982238df1503a66f5917f767353f13f995c9e72b1de"
   }
 , { mapKey = "hopenssl"
   , mapValue =
