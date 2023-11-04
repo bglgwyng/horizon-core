@@ -4,6 +4,8 @@ with pkgs.haskell.lib.compose;
 
 final: prev: {
 
+  bytestring-handle = null;
+
   fingertree-psqueue = overrideCabal
     (_:
       {
@@ -12,6 +14,8 @@ final: prev: {
         ];
       })
     prev.fingertree-psqueue;
+
+  gitlab-haskell = null;
 
   language-haskell-extract = overrideCabal
     (_:
