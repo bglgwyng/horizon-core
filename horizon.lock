@@ -1,16 +1,4 @@
-[ { mapKey = "Cabal-QuickCheck"
-  , mapValue =
-      "61e6bb50595eb26de8cfb3b64f89e796a64a5be58dabef16595d803c4cbba5ca"
-  }
-, { mapKey = "Cabal-described"
-  , mapValue =
-      "65b0d1d802665cc1f68c0a340396ca7477dd44624b6ad28f9f13a3cc64d6b167"
-  }
-, { mapKey = "Cabal-tree-diff"
-  , mapValue =
-      "6bb652ebd7469f38d8f0bd78d45dc0e1d5f4770150c0b0947a5d180666202771"
-  }
-, { mapKey = "ChasingBottoms"
+[ { mapKey = "ChasingBottoms"
   , mapValue =
       "0001fca9b30775736632bc389770db016d1b13432b1f021e61c384d2ed30578c"
   }

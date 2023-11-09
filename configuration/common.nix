@@ -4,6 +4,12 @@ with pkgs.haskell.lib.compose;
 
 final: prev: {
 
+  Cabal-QuickCheck = null;
+
+  Cabal-described = null;
+
+  Cabal-tree-diff = null;
+
   bytestring-handle = null; # fixable
 
   fingertree-psqueue = overrideCabal

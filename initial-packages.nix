@@ -1,12 +1,6 @@
 { pkgs, lib, callPackage, ... }:
 
 self: with pkgs.haskell.lib; {
-  Cabal-QuickCheck = self.callPackage (./pkgs/Cabal-QuickCheck.nix) { };
-
-  Cabal-described = self.callPackage (./pkgs/Cabal-described.nix) { };
-
-  Cabal-tree-diff = self.callPackage (./pkgs/Cabal-tree-diff.nix) { };
-
   ChasingBottoms = self.callPackage (./pkgs/ChasingBottoms.nix) { };
 
   Diff = self.callPackage (./pkgs/Diff.nix) { };
