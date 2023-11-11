@@ -2,22 +2,7 @@ let H =
       https://gitlab.horizon-haskell.net/dhall/horizon-spec/-/raw/0.10.0/horizon-spec/package.dhall
 
 let packages =
-      { Cabal-QuickCheck =
-          H.callGit
-            "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
-            (Some "Cabal-QuickCheck/")
-      , Cabal-described =
-          H.callGit
-            "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
-            (Some "Cabal-described/")
-      , Cabal-tree-diff =
-          H.callGit
-            "https://gitlab.haskell.org/ghc/packages/Cabal"
-            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
-            (Some "Cabal-tree-diff/")
-      , ChasingBottoms = H.callHackage "ChasingBottoms" "1.3.1.12"
+      { ChasingBottoms = H.callHackage "ChasingBottoms" "1.3.1.12"
       , Diff = H.callHackage "Diff" "0.5"
       , Glob = H.callHackage "Glob" "0.10.2"
       , HTTP = H.callHackage "HTTP" "4000.4.1"
