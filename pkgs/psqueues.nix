@@ -1,12 +1,11 @@
 { mkDerivation, HUnit, PSQueue, QuickCheck, array, base, containers
-, criterion, deepseq, fingertree-psqueue, ghc-prim, hashable, lib
-, mtl, random, tagged, tasty, tasty-hunit, tasty-quickcheck
-, unordered-containers
+, criterion, deepseq, ghc-prim, hashable, lib, mtl, random, tagged
+, tasty, tasty-hunit, tasty-quickcheck, unordered-containers
 }:
 mkDerivation {
   pname = "psqueues";
-  version = "0.2.7.3";
-  sha256 = "d09750ba3578d905b54d0b3a60a7b468910a60b3165e5de98bf6f4efae3ebfb2";
+  version = "0.2.8.0";
+  sha256 = "b36de238414845d5f0e8e521154e670b2129a21b98070a02fd6b7c873b46e462";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -16,12 +15,12 @@ mkDerivation {
     tasty-hunit tasty-quickcheck
   ];
   benchmarkHaskellDepends = [
-    base containers criterion deepseq fingertree-psqueue ghc-prim
-    hashable mtl PSQueue random unordered-containers
+    base containers criterion deepseq ghc-prim hashable mtl PSQueue
+    random unordered-containers
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
-  doHaddock = false;
+  doHaddock = true;
   jailbreak = true;
   doCheck = false;
   doBenchmark = false;

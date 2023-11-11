@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "nothunks";
-  version = "0.1.4";
-  sha256 = "888a02eb74d70b39372421020420924cf746afcffd370b99535ada562faa1375";
+  version = "0.1.5";
+  sha256 = "9c7c0a385211c5d1427db156896a56fc05b0374d575c429a1c7a09f3ca23bde8";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -17,7 +17,7 @@ mkDerivation {
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
-  doHaddock = false;
+  doHaddock = true;
   jailbreak = true;
   doCheck = false;
   doBenchmark = false;

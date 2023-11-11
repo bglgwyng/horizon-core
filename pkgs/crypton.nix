@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "crypton";
-  version = "0.33";
-  sha256 = "e66fa0a75c2afe149205df9f496f05d31fa94d8116551632d39e37e58fe60520";
+  version = "0.34";
+  sha256 = "4444846924ca55615fce104913a5a68675a180cfeadc350ab2b124fba1bc1ed6";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -20,7 +20,7 @@ mkDerivation {
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
-  doHaddock = false;
+  doHaddock = true;
   jailbreak = true;
   doCheck = false;
   doBenchmark = false;

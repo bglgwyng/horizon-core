@@ -8,8 +8,8 @@
 }:
 mkDerivation {
   pname = "warp";
-  version = "3.3.29";
-  sha256 = "009329196c5daa64f877ebad107c5ded365ebc5bbb6f5a7a2c48db62234af736";
+  version = "3.3.30";
+  sha256 = "ef2e5a25284d712ecb23ce34e222dc6bf95496bb931da9d508801f9bd8b6aec4";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -33,7 +33,7 @@ mkDerivation {
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
-  doHaddock = false;
+  doHaddock = true;
   jailbreak = true;
   doCheck = false;
   doBenchmark = false;

@@ -1,11 +1,11 @@
 { mkDerivation, QuickCheck, base, data-default-class, deepseq, erf
-, gauge, lib, primitive, random, tasty, tasty-hunit
+, lib, primitive, random, tasty, tasty-bench, tasty-hunit
 , tasty-quickcheck, vector, vector-th-unbox
 }:
 mkDerivation {
   pname = "math-functions";
-  version = "0.3.4.2";
-  sha256 = "c1e50ac0d23492b684cce33a9a979e1315ac144175b54f82eade9b8b1885c1a3";
+  version = "0.3.4.3";
+  sha256 = "4d86d5b5e87ecca61fe6a64bc91662ddb18209933a1492e4429868b692db2966";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -17,16 +17,16 @@ mkDerivation {
     tasty-hunit tasty-quickcheck vector vector-th-unbox
   ];
   benchmarkHaskellDepends = [
-    base data-default-class gauge random vector
+    base data-default-class random tasty-bench vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
-  doHaddock = false;
+  doHaddock = true;
   jailbreak = true;
   doCheck = false;
   doBenchmark = false;
   hyperlinkSource = false;
-  homepage = "https://github.com/bos/math-functions";
+  homepage = "https://github.com/haskell/math-functions";
   description = "Collection of tools for numeric computations";
   license = lib.licenses.bsd2;
   broken = false;

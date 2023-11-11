@@ -4,6 +4,12 @@ with pkgs.haskell.lib.compose;
 
 final: prev: {
 
+  Cabal-QuickCheck = null;
+
+  Cabal-described = null;
+
+  Cabal-tree-diff = null;
+
   bytestring-handle = null;
 
   fingertree-psqueue = overrideCabal
@@ -25,15 +31,6 @@ final: prev: {
         ];
       })
     prev.language-haskell-extract;
-
-  nothunks = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/nothunks-01.patch
-        ];
-      })
-    prev.nothunks;
 
   pgp-wordlist = overrideCabal
     (_:
