@@ -26,15 +26,6 @@ final: prev: {
       })
     prev.language-haskell-extract;
 
-  nothunks = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/nothunks-01.patch
-        ];
-      })
-    prev.nothunks;
-
   pgp-wordlist = overrideCabal
     (_:
       {
