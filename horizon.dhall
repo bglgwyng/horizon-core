@@ -118,11 +118,7 @@ let packages =
       , dec = H.callHackage "dec" "0.0.5"
       , deriving-compat = H.callHackage "deriving-compat" "0.6.5"
       , derp = H.callHackage "derp" "0.1.6"
-      , dhall =
-          H.callGit
-            "https://github.com/dhall-lang/dhall-haskell"
-            "df8ff09bec285e34eef77942a26df68e0cab234f"
-            (Some "dhall/")
+      , dhall = H.callHackage "dhall" "1.42.1"
       , dhall-docs = H.callHackage "dhall-docs" "1.0.11"
       , dhall-nixpkgs = H.callHackage "dhall-nixpkgs" "1.0.10"
       , distribution-nixpkgs = H.callHackage "distribution-nixpkgs" "1.7.0.1"
