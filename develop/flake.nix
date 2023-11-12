@@ -74,7 +74,7 @@
                 type = "app";
                 program = "${devour-flake}/bin/devour-flake";
               };
-              feedback-app = {
+              feedback = {
                 type = "app";
                 program = "${inputs.feedback.packages.${system}.default}/bin/feedback";
               };
