@@ -2,29 +2,22 @@
 , ansi-terminal, atomic-write, base, base16-bytestring, bytestring
 , case-insensitive, cborg, cborg-json, containers, contravariant
 , cryptohash-sha256, data-fix, deepseq, directory, doctest, dotgen
-, either, exceptions, fetchgit, filepath, foldl, gauge
-, generic-random, half, hashable, haskeline, http-client
-, http-client-tls, http-types, indexed-traversable
-, lens-family-core, lib, megaparsec, mmorph, mockery, mtl
-, network-uri, optparse-applicative, parser-combinators, parsers
-, pretty-simple, prettyprinter, prettyprinter-ansi-terminal
-, profunctors, quickcheck-instances, repline, scientific, serialise
-, special-values, spoon, tasty, tasty-expected-failure, tasty-hunit
-, tasty-quickcheck, tasty-silver, template-haskell, temporary, text
-, text-manipulate, text-short, th-lift-instances, time
-, transformers, turtle, unix, unix-compat, unordered-containers
-, vector
+, either, exceptions, filepath, foldl, gauge, generic-random, half
+, hashable, haskeline, http-client, http-client-tls, http-types
+, indexed-traversable, lens-family-core, lib, megaparsec, mmorph
+, mockery, mtl, network-uri, optparse-applicative
+, parser-combinators, parsers, pretty-simple, prettyprinter
+, prettyprinter-ansi-terminal, profunctors, quickcheck-instances
+, repline, scientific, serialise, special-values, spoon, tasty
+, tasty-expected-failure, tasty-hunit, tasty-quickcheck
+, tasty-silver, template-haskell, temporary, text, text-manipulate
+, text-short, th-lift-instances, time, transformers, turtle, unix
+, unix-compat, unordered-containers, vector
 }:
 mkDerivation {
   pname = "dhall";
   version = "1.42.1";
-  src = fetchgit {
-    url = "https://github.com/dhall-lang/dhall-haskell";
-    sha256 = "0vkayxf7z1r6q09kjnd4y2xm9m6p8dngfmmhf0000629y8zy20yx";
-    rev = "df8ff09bec285e34eef77942a26df68e0cab234f";
-    fetchSubmodules = true;
-  };
-  postUnpack = "sourceRoot+=/dhall/; echo source root reset to $sourceRoot";
+  sha256 = "ce8cfa44978091811e7c77eb6d2a80cbc55b4582045a0740c44e277af4388758";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = true;
