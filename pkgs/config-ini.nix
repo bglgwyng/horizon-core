@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "config-ini";
-  version = "0.2.6.0";
-  sha256 = "2a288135df7496119811fd02a509ed5aa46ba8d58ef079e21dfec0ad07dd7a5f";
+  version = "0.2.7.0";
+  sha256 = "3a171c45baa6ed066dd62a4bfd7fb60d99030e9e320c2b73cfd0980252596901";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

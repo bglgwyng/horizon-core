@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "megaparsec";
-  version = "9.6.0";
-  sha256 = "b31f3ee2f8402acb65901f1cb3544906c73765e11bf180baae490f46201d2f72";
+  version = "9.6.1";
+  sha256 = "a32257be847dbe71ac22d512ab115f9ce26fa08bcdbea7ca8b5256a1700dcbff";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
