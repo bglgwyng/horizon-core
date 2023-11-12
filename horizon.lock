@@ -308,7 +308,7 @@
   }
 , { mapKey = "config-ini"
   , mapValue =
-      "89358e6f1f463dd27e00c1ee33dd1f34c1e6984d7628dcd0c5dacddaf4930ac0"
+      "4ad3433abf46caa90296cd02339766ad6d8b6ceb951a76127ee4f05e55bb6572"
   }
 , { mapKey = "constraints"
   , mapValue =
@@ -348,7 +348,7 @@
   }
 , { mapKey = "crypton"
   , mapValue =
-      "0ec1811f6dda85bc2b336c9d1a67c247fb1e9bb6b75623e2df20a4853bd959d5"
+      "a22f23b17f887cd640c29ff4bd1a5d0ea33a4d265a5f4f2bb04f8f34bd86dc05"
   }
 , { mapKey = "crypton-connection"
   , mapValue =
@@ -728,7 +728,7 @@
   }
 , { mapKey = "hspec-hedgehog"
   , mapValue =
-      "88c36418236aecbc80f7e8fbb0a53e23f3f24c4c512b10d2c5562968bf0f9f24"
+      "f8eba3983ba22c6de67922e9b8588efade9804cbae35eae7a86c375273527ffa"
   }
 , { mapKey = "hspec-megaparsec"
   , mapValue =
@@ -748,7 +748,7 @@
   }
 , { mapKey = "http-client"
   , mapValue =
-      "8504d7b2e64683f85ddb876ebed6ec6b9751e059941cc1f0e8c28fc834ae4ec5"
+      "44f069e63cef8576c9ab08dd233dc7ed20b79b6568f3109e01c0fb400f206156"
   }
 , { mapKey = "http-client-tls"
   , mapValue =
@@ -884,7 +884,7 @@
   }
 , { mapKey = "lifted-async"
   , mapValue =
-      "423cb134d8a3a17321893c04ec4957e2689b1e16f883d831f00c83ab1c478fcc"
+      "6a7e3968661b2de469c28c290efbbc5baee916c4fabf6d0586a118e652f0e5fc"
   }
 , { mapKey = "lifted-base"
   , mapValue =
@@ -920,7 +920,7 @@
   }
 , { mapKey = "megaparsec"
   , mapValue =
-      "880c781c1f5d2d9eba6ea0bdd82e75e5273fefcda691a21cc345775e72bbe7dc"
+      "50eab10165bcd334ae1a259509ba5481ce867360488107296e53ab71b7b9071e"
   }
 , { mapKey = "memory"
   , mapValue =
@@ -1036,7 +1036,7 @@
   }
 , { mapKey = "nothunks"
   , mapValue =
-      "c6cd6d979b91a0972ffa48cb400eda3dce3c3246a177485204c30713fea9157b"
+      "d1ff9c39a382e53e4be0b8068ae9da20db2c3d38c4e355788dd2973a11fcc97d"
   }
 , { mapKey = "old-locale"
   , mapValue =
@@ -1160,7 +1160,7 @@
   }
 , { mapKey = "psqueues"
   , mapValue =
-      "2b0b08500a4877a7529e3a004da2c32227f3b98536380dfce1f8b5c7e8e3de30"
+      "4d4c0918174ef5e9374eedc057ad25361a811b8eefdfc4b2b828474c46e4ac38"
   }
 , { mapKey = "pureMD5"
   , mapValue =
@@ -1248,7 +1248,7 @@
   }
 , { mapKey = "rere"
   , mapValue =
-      "4647da59831fbf5fe143f792a46e878a8e1f29b0b87878cf199028716b45cd60"
+      "0722f6ba074e08f2b3b7e65dc79e4aa6cb6d4b553724561024fd3c24b8e1c6ca"
   }
 , { mapKey = "rerebase"
   , mapValue =
@@ -1756,7 +1756,7 @@
   }
 , { mapKey = "vty"
   , mapValue =
-      "c5a09770a5e05d120efa0001706243ba7439f6ee9fffa14195b864927d6826c5"
+      "e43ed29b68d80abca93556f4d7c82c6c4a65352b6cfca3eecf8928ff8bb88b40"
   }
 , { mapKey = "wai"
   , mapValue =

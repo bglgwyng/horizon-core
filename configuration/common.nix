@@ -59,15 +59,6 @@ final: prev: {
       })
     prev.lens-family-th;
 
-  nothunks = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/nothunks-01.patch
-        ];
-      })
-    prev.nothunks;
-
   parsec-class = overrideCabal
     (_:
       {

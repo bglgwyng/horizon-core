@@ -1,13 +1,11 @@
-{ mkDerivation, QuickCheck, aeson, attoparsec, base, bytestring
-, clock, containers, criterion, derp, fin, lib, parsec
+{ mkDerivation, QuickCheck, aeson, base, bytestring, clock
+, containers, criterion, derp, fin, lib, parsec
 , quickcheck-instances, tasty, tasty-quickcheck, transformers, vec
 }:
 mkDerivation {
   pname = "rere";
-  version = "0.2";
-  sha256 = "99fa400d5f3392fae6037c65e9cbf09cee837f753181f4fbf5f7f2ca20750969";
-  revision = "3";
-  editedCabalFile = "01d112sii06yz06lpw5i7q3v4gshha9f0d7vpdc0yj2v34f45crv";
+  version = "0.2.0.1";
+  sha256 = "e1086a72ce7e8daa95c2d556d8af058fef3383a5509105586b8bfdf025b26db1";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -19,8 +17,8 @@ mkDerivation {
     tasty-quickcheck
   ];
   benchmarkHaskellDepends = [
-    aeson attoparsec base bytestring clock containers criterion derp
-    fin parsec vec
+    aeson base bytestring clock containers criterion derp fin parsec
+    vec
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
