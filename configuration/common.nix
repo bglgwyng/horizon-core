@@ -23,15 +23,6 @@ final: prev: {
 
   gitlab-haskell = null; # switch connection for crypton-connection
 
-  haskell-src-meta = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/haskell-src-meta-01.patch
-        ];
-      })
-    prev.haskell-src-meta;
-
   language-haskell-extract = overrideCabal
     (_:
       {
