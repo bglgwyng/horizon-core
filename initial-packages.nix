@@ -513,6 +513,8 @@ self: with pkgs.haskell.lib; {
 
   network-byte-order = self.callPackage (./pkgs/network-byte-order.nix) { };
 
+  network-control = self.callPackage (./pkgs/network-control.nix) { };
+
   network-run = self.callPackage (./pkgs/network-run.nix) { };
 
   network-uri = self.callPackage (./pkgs/network-uri.nix) { };

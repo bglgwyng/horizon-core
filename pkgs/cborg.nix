@@ -5,8 +5,8 @@
 }:
 mkDerivation {
   pname = "cborg";
-  version = "0.2.9.0";
-  sha256 = "dcb48d1723f06c0340ddad0cf0140dd6da528601605db3faaa8322e0c16afcaa";
+  version = "0.2.10.0";
+  sha256 = "17fe070c38fc498cab49bcb9d6215b7747d53bedf96502e9bcce9cad73b9c797";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
