@@ -182,11 +182,7 @@ let packages =
       , haskell-src-meta = H.callHackage "haskell-src-meta" "0.8.12"
       , heaps = H.callHackage "heaps" "0.4"
       , hedgehog = H.callHackage "hedgehog" "1.4"
-      , hnix =
-          H.callGit
-            "https://github.com/haskell-nix/hnix"
-            "2c7552d115bd51f38a9e2e5bc1642a3712f3b2f7"
-            (None H.Subdir)
+      , hnix = H.callHackage "hnix" "0.17.0"
       , hnix-store-core = H.callHackage "hnix-store-core" "0.6.1.0"
       , hnix-store-remote = H.callHackage "hnix-store-remote" "0.6.0.0"
       , hoogle =

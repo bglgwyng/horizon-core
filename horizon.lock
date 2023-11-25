@@ -656,7 +656,7 @@
   }
 , { mapKey = "hnix"
   , mapValue =
-      "ed74ffefcf442d116f097bfa6160480b00e8e6e7f0a5981b61db88b5b0fc3fc8"
+      "2e8eed8249b08a4a97b4fe533b5a4917cb411cff74d9715a9d279dfd2351dc60"
   }
 , { mapKey = "hnix-store-core"
   , mapValue =
