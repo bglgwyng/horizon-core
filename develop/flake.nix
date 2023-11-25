@@ -7,9 +7,7 @@
 
   inputs = {
     flake-parts.url = "github:hercules-ci/flake-parts";
-
     horizon-develop-flake.url = "git+https://gitlab.horizon-haskell.net/nix/horizon-develop-flake";
-
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
   };
 
@@ -30,6 +28,5 @@
         imports = [
           inputs.horizon-develop-flake.flakeModule
         ];
-        perSystem = { system, pkgs, ... }: { };
       };
 }
