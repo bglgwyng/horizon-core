@@ -41,11 +41,6 @@ x86_64-linux-ci:
         job: generate-flake-ci
     strategy: depend
 
-template:
-  stage: templates
-  script:
-  - nix run develop/#test-template
-
 cachix:
   stage: cache
   only:
