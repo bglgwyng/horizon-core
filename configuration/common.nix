@@ -32,15 +32,6 @@ final: prev: {
       })
     prev.haskell-src-meta;
 
-  hnix = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/hnix-01.patch
-        ];
-      })
-    prev.hnix;
-
   language-haskell-extract = overrideCabal
     (_:
       {
