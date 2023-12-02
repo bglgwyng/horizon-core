@@ -100,7 +100,7 @@
   }
 , { mapKey = "async"
   , mapValue =
-      "a0fb54764d8cb0d23f071f9b5a971c7224d551e66c835ff16ba48d8cb20021b4"
+      "26c491c10c8ae6ff1ff72978c5f8f68d35be8c55ae59c73c314123e2c30b633c"
   }
 , { mapKey = "atomic-primops"
   , mapValue =
@@ -128,7 +128,7 @@
   }
 , { mapKey = "autodocodec"
   , mapValue =
-      "e7dc89207eb20c22c02176b1610d5086c8ce7d1751bc82b66ffc0edc65f44774"
+      "bfae5fb6cbdb8a825e9c7d4722382589664a7c4b6e7815e50df652e8a1f322f1"
   }
 , { mapKey = "autodocodec-schema"
   , mapValue =
@@ -244,11 +244,11 @@
   }
 , { mapKey = "cborg"
   , mapValue =
-      "99b1727fb5a7fcd23c70b7248c094d44674e67aba8228d6a36835f3b2cde1225"
+      "24ee3fbc767994710470c4e4cacd4a2dab80b92ad5e3e4b1a9da68d6ee9e42d7"
   }
 , { mapKey = "cborg-json"
   , mapValue =
-      "492619e96449b1607ef4bd1fc1bfa39fd106ebed2bf29c5938cbc819addeed4c"
+      "5c4a8696adc2e291e97f21a1ae0c6cd9db998ad70ef0d6e97633219911b4ba25"
   }
 , { mapKey = "cereal"
   , mapValue =
@@ -612,7 +612,7 @@
   }
 , { mapKey = "haskell-src-meta"
   , mapValue =
-      "6675d9b8aaa68a41830fabea9aec0916ec27bb59d7517e82f0d66cf8c158b49c"
+      "66cf4a45d5ac0c85f93479d8a68f7e8b2ab56f556de620f95a5ff10f130237bb"
   }
 , { mapKey = "heaps"
   , mapValue =
@@ -716,11 +716,11 @@
   }
 , { mapKey = "http-types"
   , mapValue =
-      "bbdddeab376ff330b8a1306180f19342e2477552e8493e4b221f2930633a76c6"
+      "5af5e3f7a58df643d5d5b5d59998f8152bed0ea79c36284dbcb9c1a4ba2d66bd"
   }
 , { mapKey = "http2"
   , mapValue =
-      "df2b2b0f958d87ce37a6c72ef1d28f8f7d69329b4d4abdc51c917cccd7496e85"
+      "e381249133bada1a97f1206ab85638b884db926c0db093ab6869619ed033fe8e"
   }
 , { mapKey = "httpd-shed"
   , mapValue =
@@ -937,6 +937,10 @@
 , { mapKey = "network-byte-order"
   , mapValue =
       "b7a2338ed1208b150d611dcc1472f96fb3b50e4c6691bc93d820b1c18e94bd49"
+  }
+, { mapKey = "network-control"
+  , mapValue =
+      "0f1c0302491391a2b30cad7bf50c510321dbc50c463af41db6c5d2d957693da7"
   }
 , { mapKey = "network-run"
   , mapValue =
@@ -1196,7 +1200,7 @@
   }
 , { mapKey = "serialise"
   , mapValue =
-      "d84f71d3fa81b7d7fb70ef909115a9efe29c1f0598ff7b5b6803768743ccc26c"
+      "6a2d051e096e79e5f879f326557e9c50cd02268919826a9f6f056a8baa962e8f"
   }
 , { mapKey = "setenv"
   , mapValue =
@@ -1632,7 +1636,7 @@
   }
 , { mapKey = "vty"
   , mapValue =
-      "1f10ea20980ed9fe6233a06403d3a6de3b528729975522503ee8ae04ec21ee9a"
+      "ce1f0e3b2eebb2d9eb1b12d6ba5a9faa94cee9300e43b1d533ddbf6cd5159a6b"
   }
 , { mapKey = "wai"
   , mapValue =
@@ -1648,7 +1652,7 @@
   }
 , { mapKey = "warp"
   , mapValue =
-      "d673940022e150ab6c9fb0ff61baa94484c3723dccb9aad82271a5521341a6ea"
+      "448a9313d02b37668279d8bdd955b5390c27d9b034cc8fcfeb5bf298293a979c"
   }
 , { mapKey = "warp-tls"
   , mapValue =
