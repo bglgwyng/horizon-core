@@ -1,19 +1,22 @@
-{ mkDerivation, aeson, aeson-pretty, base, bytestring, cborg
-, criterion, deepseq, directory, lib, process, scientific, text
-, unordered-containers, vector, zlib
+{ mkDerivation, QuickCheck, aeson, aeson-pretty, base, base-orphans
+, base16-bytestring, base64-bytestring, bytestring, cborg
+, criterion, deepseq, directory, lib, process, scientific, tasty
+, tasty-hunit, text, unordered-containers, vector, zlib
 }:
 mkDerivation {
   pname = "cborg-json";
-  version = "0.2.5.0";
-  sha256 = "58c373453f06fd8558e062c4fbe6dd862cb0ae28ac3c02ba3b607573bd077cd4";
-  revision = "2";
-  editedCabalFile = "1bd2s7dr9jl88pd2wwllb8badhshafnnkq6lmds93sxavv4i92r8";
+  version = "0.2.6.0";
+  sha256 = "db0b7140ca041ac50652c0a6859eb01cdaabbcdf81fbf601d3b45ecf6b6cdddc";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    aeson aeson-pretty base cborg scientific text unordered-containers
-    vector
+    aeson aeson-pretty base base64-bytestring cborg scientific text
+    unordered-containers vector
+  ];
+  testHaskellDepends = [
+    aeson base base-orphans base16-bytestring bytestring cborg
+    QuickCheck tasty tasty-hunit text
   ];
   benchmarkHaskellDepends = [
     aeson base bytestring cborg criterion deepseq directory process

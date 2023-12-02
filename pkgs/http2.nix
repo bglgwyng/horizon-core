@@ -1,21 +1,21 @@
 { mkDerivation, Glob, aeson, aeson-pretty, array, async, base
 , base16-bytestring, bytestring, case-insensitive, containers
 , crypton, directory, filepath, gauge, hspec, hspec-discover
-, http-types, lib, network, network-byte-order, network-run
-, psqueues, random, stm, text, time-manager, typed-process
+, http-types, lib, network, network-byte-order, network-control
+, network-run, random, stm, text, time-manager, typed-process
 , unix-time, unliftio, unordered-containers, vector
 }:
 mkDerivation {
   pname = "http2";
-  version = "4.2.2";
-  sha256 = "e70c51fbd327366664ef9965e7440dd369e5a0ae4133e92492013a294a26ad4d";
+  version = "5.0.0";
+  sha256 = "6352273c53898bf6d1c660dd5d14eb707050146c37a8d872ca78dbd39a5d8cad";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     array async base bytestring case-insensitive containers http-types
-    network network-byte-order psqueues stm time-manager unix-time
-    unliftio
+    network network-byte-order network-control stm time-manager
+    unix-time unliftio
   ];
   testHaskellDepends = [
     aeson aeson-pretty async base base16-bytestring bytestring crypton

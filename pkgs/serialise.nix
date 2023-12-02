@@ -7,10 +7,8 @@
 }:
 mkDerivation {
   pname = "serialise";
-  version = "0.2.6.0";
-  sha256 = "93ff1888e1972999f14663072b38efcfd0c1481b4ec8e30ddc9c5ce97681a516";
-  revision = "3";
-  editedCabalFile = "1j94b6ry6m86qi9fi4mxwf8qbfai8mv8cwgjw725hbjmmvham97b";
+  version = "0.2.6.1";
+  sha256 = "63949799ffd10675ef70ea701c1eb63e618629b3b2f7b25f07c5a966e24e77f4";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -4,10 +4,10 @@
 }:
 mkDerivation {
   pname = "vty";
-  version = "6.0";
-  sha256 = "07ac1c95511cd32b05d5bf98cfad599cbf81826a2dc845bf736bb6597b3c853d";
+  version = "6.1";
+  sha256 = "2fc64b7d09f16bce9c6456e234e6aca3a86be9a40f360435499fc087b94f7bd6";
   revision = "1";
-  editedCabalFile = "0r0l1qb97jdd5ygqw5zzvcji2qgzj7mqapn44zi211z3svzy8kiw";
+  editedCabalFile = "1wy4vfyr4nbb8ycfx80yrp59ggigcbfrsh5w1qk768y04d114kaj";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
