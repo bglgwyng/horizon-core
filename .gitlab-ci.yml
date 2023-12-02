@@ -25,6 +25,6 @@ cachix:
     refs:
     - master
     - cachix
-    - lts/*
+    - /^lts\/.*$/
   script:
   - nix run develop/#cachix-push-horizon-devour
