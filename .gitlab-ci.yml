@@ -1,8 +1,6 @@
 stages:
 - generate
-- ghc
 - packages
-- templates
 - cache
 
 generate-flake-ci:
@@ -12,26 +10,6 @@ generate-flake-ci:
   artifacts:
     paths:
       - flake-ci-x86_64-linux.yml
-
-x86_64-linux.ghc:
-  stage: ghc
-  script:
-  - nix build .#packages.x86_64-linux.ghc -L
-  except:
-    refs:
-    - master
-    - cachix
-    - lts/*
-
-x86_64-linux.ghc.cachix:
-  stage: ghc
-  script:
-  - nix run develop/#cachix-push-horizon-ghc-only
-  only:
-    refs:
-    - master
-    - cachix
-    - lts/*
 
 x86_64-linux-ci:
   stage: packages
