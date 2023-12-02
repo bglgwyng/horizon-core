@@ -10,6 +10,7 @@
   inputs = {
     flake-parts.url = "github:hercules-ci/flake-parts";
     horizon-build-packages.url = "git+https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages";
+    horizon-hoogle.url = "git+https://gitlab.horizon-haskell.net/nix/horizon-hoogle";
     lint-utils.url = "git+https://gitlab.nixica.dev/nix/lint-utils";
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
   };
@@ -29,6 +30,9 @@
           "aarch64-darwin"
           "x86_64-darwin"
           "x86_64-linux"
+        ];
+        imports = [
+          inputs.horizon-hoogle.flakeModule
         ];
         perSystem = { pkgs, system, ... }:
           let
@@ -55,23 +59,12 @@
 
             packages = filterAttrs (_: isDerivation) legacyPackages;
 
-            horizon-hoogle = pkgs.writers.writeBashBin "horizon-hoogle" ''
-              ${legacyPackages.ghcWithHoogle (p: attrValues (packages // { hoogle = null; }))}/bin/hoogle server --local
-            '';
-
           in
           {
 
             _module.args.pkgs = import nixpkgs {
               inherit system;
               config.allowUnfree = true;
-            };
-
-            apps = {
-              run-hoogle = {
-                type = "app";
-                program = "${horizon-hoogle}/bin/horizon-hoogle";
-              };
             };
 
             checks = with lint-utils.linters.${system}; {
