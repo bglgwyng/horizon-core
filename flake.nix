@@ -9,6 +9,7 @@
 
   inputs = {
     flake-parts.url = "github:hercules-ci/flake-parts";
+    horizon-build-packages.url = "git+https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages";
     lint-utils.url = "git+https://gitlab.nixica.dev/nix/lint-utils";
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
   };
@@ -17,6 +18,7 @@
     inputs@
     { self
     , flake-parts
+    , horizon-build-packages
     , lint-utils
     , nixpkgs
     , ...
@@ -36,22 +38,10 @@
           with pkgs.lib;
           let
 
-            ghc = pkgs.callPackage ./ghc.nix { inherit self nixpkgs; };
-
-            buildLegacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
-              buildHaskellPackages = pkgs.haskell.packages.ghc963;
-              compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
-              configurationArm = { pkgs, haskellLib }: self: super: { };
-              configurationCommon = import ./configuration/common.nix;
-              configurationDarwin = { pkgs, haskellLib }: self: super: { };
-              configurationNix = { pkgs, haskellLib }: self: super: { };
-              inherit ghc haskellLib;
-              initialPackages = import ./initial-packages.nix;
-              nonHackagePackages = self: super: { };
-            };
+            ghc = horizon-build-packages.packages.${system}.ghc;
 
             legacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
-              buildHaskellPackages = buildLegacyPackages;
+              buildHaskellPackages = horizon-build-packages.legacyPackages.${system};
               compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
               configurationCommon = import ./configuration/common.nix;
