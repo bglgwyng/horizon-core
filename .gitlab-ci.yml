@@ -1,6 +1,5 @@
 stages:
 - generate
-- ghc
 - packages
 - cache
 
@@ -11,24 +10,6 @@ generate-flake-ci:
   artifacts:
     paths:
       - flake-ci-x86_64-linux.yml
-
-x86_64-linux.ghc:
-  stage: ghc
-  script:
-  - nix build .#packages.x86_64-linux.ghc -L
-  except:
-    refs:
-    - master
-    - cachix
-
-x86_64-linux.ghc.cachix:
-  stage: ghc
-  script:
-  - nix-shell -p jq cachix --command "nix build -L --json .#packages.x86_64-linux.ghc | jq -r '.[].outputs | to_entries[].value' | cachix push horizon"
-  only:
-    refs:
-    - master
-    - cachix
 
 x86_64-linux-ci:
   stage: packages
@@ -44,6 +25,6 @@ cachix:
     refs:
     - master
     - cachix
-    - /^lts\/.*$/
+    - lts/*
   script:
-  - nix-shell -p cachix --command "nix build github:srid/devour-flake -L --no-link --print-out-paths --override-input flake . | xargs cat | cachix push horizon"
+  - nix run develop/#cachix-push-horizon-devour
