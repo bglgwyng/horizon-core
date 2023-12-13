@@ -6,6 +6,11 @@ Horizon is a haskell package set targetting new builds of GHC.
 
 This is the core subset required to bootstrap horizon-gen-nix.
 
+We currently maintain branches of this repository for
+
+GHC 9.8.x: master
+GHC 9.6.x: lts/ghc-9.6.x
+
 ## Package Set Policy
 
 This package set has the following policy:
