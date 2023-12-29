@@ -748,11 +748,11 @@
         "horizon-shell": "horizon-shell"
       },
       "locked": {
-        "lastModified": 1703695638,
-        "narHash": "sha256-6Y2Sn/VYM3sf74tjTtkS95uoGHoLLdA0NIBV9wSfik8=",
+        "lastModified": 1703853524,
+        "narHash": "sha256-6GPy8xLOyxJJIyU4sjXIEwd6L9nrtV6Ad5qGTtRf1mU=",
         "ref": "refs/heads/master",
-        "rev": "aa73856c4d307d2bda9ba53d11a14410309e38f1",
-        "revCount": 14,
+        "rev": "c0e8d4467e8a7fef2bb02118dea11b83fd5f7103",
+        "revCount": 22,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/nix/horizon-develop-flake"
       },
