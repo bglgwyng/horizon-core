@@ -7,6 +7,8 @@ mkDerivation {
   pname = "dhall-nixpkgs";
   version = "1.0.10";
   sha256 = "a5d672ac4bb86e149c8f324fd4d99e65ce30dc742d3e3bfab86329acb5fbe126";
+  revision = "1";
+  editedCabalFile = "19dj1npbcib00zxhiphqg1icbwx9m3qbhcgbp7bciarymy3cqxc3";
   isLibrary = false;
   isExecutable = true;
   enableSeparateDataOutput = false;

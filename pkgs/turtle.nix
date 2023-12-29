@@ -8,6 +8,8 @@ mkDerivation {
   pname = "turtle";
   version = "1.6.2";
   sha256 = "1a0166b11566e956bcec6f37cfcfc4d0647d4540479545d4858d2ff8c43a5b2d";
+  revision = "2";
+  editedCabalFile = "14jnb2vyq0nx4cp4c97xflzg7z9xw1avg2d27c1d1cnqg28pd4an";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

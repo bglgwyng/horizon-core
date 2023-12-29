@@ -5,8 +5,8 @@ mkDerivation {
   pname = "vault";
   version = "0.3.1.5";
   sha256 = "ac2a6b6adf58598c5c8faa931ae961a8a2aa50ddb2f0f7a2044ff6e8c3d433a0";
-  revision = "4";
-  editedCabalFile = "0nmy4c95kss381n38by7li9x1ffgxz1bvyw0dh52xklbi7v144bh";
+  revision = "5";
+  editedCabalFile = "0piivz1plbr4zvgmvw5qh08zcwpw5pda8z3pzb8nz4h39fr27zwm";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
