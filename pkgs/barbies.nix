@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "barbies";
-  version = "2.0.5.0";
-  sha256 = "d522ca55fb46587efcda07e0b5293be9120fbcb788594c084f71a71e66210cc9";
+  version = "2.1.0.0";
+  sha256 = "429a64feabd03a777f43111f07f11ce279bc6a68cce22d17145b5ffc8a79fa46";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

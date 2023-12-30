@@ -7,8 +7,8 @@
 }:
 mkDerivation {
   pname = "http2";
-  version = "5.0.0";
-  sha256 = "6352273c53898bf6d1c660dd5d14eb707050146c37a8d872ca78dbd39a5d8cad";
+  version = "5.0.1";
+  sha256 = "3bf0f51b8753b7c3f9e80aab6d5af40c49ed3b3c16dc6498c3f1d42301a499d5";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;

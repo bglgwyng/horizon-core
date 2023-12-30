@@ -144,7 +144,7 @@
   }
 , { mapKey = "barbies"
   , mapValue =
-      "e45479a7582075961fe8ce7e27bbbe6b9c3a16946427d04a867f45dc03a37436"
+      "dcbae71ef8867c784a4b37d09106018dda2d33503aecb5f7f6ca14ed4ee3d4bf"
   }
 , { mapKey = "base-compat"
   , mapValue =
@@ -444,7 +444,7 @@
   }
 , { mapKey = "doctest-lib"
   , mapValue =
-      "a97fbadcdf2bdcb25899e3b5f61d5e0b12ed8f80e297f75121dcb3dedb9ba8dc"
+      "894ced93582ff71e64cba5265011ef5991ee0eaeee4634f0612978ca84e5ea43"
   }
 , { mapKey = "doctest-parallel"
   , mapValue =
@@ -612,7 +612,7 @@
   }
 , { mapKey = "hackage-security"
   , mapValue =
-      "c6fc694ceb6c25dcd791feca3df688a0227cf0a32b630b2e6bcbc6f9a9bb05a2"
+      "328d6adf678ea849648962819282d6759f40a49b0d65db7051f612bc65091c08"
   }
 , { mapKey = "half"
   , mapValue =
@@ -764,11 +764,11 @@
   }
 , { mapKey = "http-types"
   , mapValue =
-      "061fbf33557187b14add182cf478c0b6fe3c1351deafcb8e8afa585e5638a84f"
+      "6347369b504849a8183473afcaba9c919113616bd91f20d25ba3f3d200bb2e04"
   }
 , { mapKey = "http2"
   , mapValue =
-      "84e1c9c0ab157b4e320a8c38551afd6cdb66019630412b4522b584ebe8a9c04d"
+      "5a44558f30cb2ea6780804f18864c14a7ec1be1900d8118a49cc2f7f82d1879a"
   }
 , { mapKey = "httpd-shed"
   , mapValue =
@@ -800,7 +800,7 @@
   }
 , { mapKey = "inspection-testing"
   , mapValue =
-      "f34f3c3a01f4f9d203a29a7843241fc01f1869948ef7519edd595b55632f1cb2"
+      "44f2b152a631384ebe14703103b209c73f0f28265d10c0c182c750d408383d7c"
   }
 , { mapKey = "integer-conversion"
   , mapValue =
@@ -1048,7 +1048,7 @@
   }
 , { mapKey = "old-time"
   , mapValue =
-      "0f3f105323df8b08c1989b6fdbd687d064c6602a43f82bae25ab4901fc5678be"
+      "523aa133c09d1bb9130277ed42a77d7f8b8ac6fb6cd21ec28ab213d220452bd9"
   }
 , { mapKey = "optics-core"
   , mapValue =
@@ -1212,7 +1212,7 @@
   }
 , { mapKey = "rebase"
   , mapValue =
-      "dc67420dff0d75c507d11801de330944b73c2ee51889122528fa708e09923d68"
+      "fded37bceb166c0d1ec4b2176fd5eb47c7bc66d663d3854f12a01b69901f3cf9"
   }
 , { mapKey = "recv"
   , mapValue =
@@ -1256,7 +1256,7 @@
   }
 , { mapKey = "rerebase"
   , mapValue =
-      "82707af8eba1ef56ab0c027a93d2aaa4af4380fba4c5ec963b37996dfea1f06c"
+      "d505bfe2c51dd675d084ebe2bd4c233073f58d9a6e360a047f9c3377941edd70"
   }
 , { mapKey = "resolv"
   , mapValue =
@@ -1640,7 +1640,7 @@
   }
 , { mapKey = "unix-compat"
   , mapValue =
-      "1267ab4ff5d5a9cd2342c469680fad534f9cd3e7bf6b1af78f84eacec18cdff0"
+      "dde1db32b30f8e23bedea9480b29742cf742532817be8a9a26490ceda6df498f"
   }
 , { mapKey = "unix-time"
   , mapValue =
@@ -1764,7 +1764,7 @@
   }
 , { mapKey = "wai"
   , mapValue =
-      "8b975dbb9f56573e580c0f6fb1e323a37a504f357732e4d836fe62218b27a2d3"
+      "adc36c88bd44ea4164d27eb1e2222c19cd00c007e3c9d0d5e3a8ce2de8d64ef0"
   }
 , { mapKey = "wai-conduit"
   , mapValue =
