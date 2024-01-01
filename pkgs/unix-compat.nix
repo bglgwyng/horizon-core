@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "unix-compat";
-  version = "0.7";
-  sha256 = "2b75ca79e0f7368f915f01ca6a5201f7df58ada46b9e4869bca1b92d853f2e3e";
+  version = "0.7.1";
+  sha256 = "c04806e8835ac261de6c9b1bbf886dfc1ea3ab38e0b12581f9d2bff18803e33f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -19,7 +19,7 @@ mkDerivation {
   doCheck = false;
   doBenchmark = false;
   hyperlinkSource = false;
-  homepage = "http://github.com/haskell-pkg-janitors/unix-compat";
+  homepage = "https://github.com/haskell-pkg-janitors/unix-compat";
   description = "Portable POSIX-compatibility layer";
   license = lib.licenses.bsd3;
   broken = false;
