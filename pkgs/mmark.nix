@@ -9,8 +9,8 @@ mkDerivation {
   pname = "mmark";
   version = "0.0.7.6";
   sha256 = "8c78a5aa7a1806c315bf8c0aa68321f04f508d72e4cac412ea401371fc7c50fd";
-  revision = "1";
-  editedCabalFile = "0jpin5hrh2wi5yqzzccww3rb94ylb3i7y0wm16q8knq4680fq8zx";
+  revision = "2";
+  editedCabalFile = "0jmnizdwnsmf67y7dh68anvi0sjik4nazs0mjvxv78r2ld3fghg8";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = true;
