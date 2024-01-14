@@ -651,6 +651,8 @@ self: with pkgs.haskell.lib; {
 
   selective = self.callPackage (./pkgs/selective.nix) { };
 
+  semaphore-compat = self.callPackage (./pkgs/semaphore-compat.nix) { };
+
   semialign = self.callPackage (./pkgs/semialign.nix) { };
 
   semigroupoids = self.callPackage (./pkgs/semigroupoids.nix) { };

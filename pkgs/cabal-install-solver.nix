@@ -4,11 +4,11 @@
 }:
 mkDerivation {
   pname = "cabal-install-solver";
-  version = "3.10.2.0";
+  version = "3.11.0.0";
   src = fetchgit {
     url = "https://github.com/haskell/cabal";
-    sha256 = "19fy5sviph8gdsis0hjvw7blk23h1qm49397m5z22bbrhfjp0w97";
-    rev = "15a0010461c3d181f30fbbf5980bf75945d6df2a";
+    sha256 = "1pwqn7bic3fiha1sj8jv5695i0f9ahc9zrqyi474bni6aspkp5jr";
+    rev = "a0d815c4773a9d7aa0f48cc5bd08947d282dc917";
     fetchSubmodules = true;
   };
   postUnpack = "sourceRoot+=/cabal-install-solver/; echo source root reset to $sourceRoot";

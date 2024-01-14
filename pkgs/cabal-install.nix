@@ -5,17 +5,17 @@
 , echo, edit-distance, exceptions, fetchgit, filepath
 , hackage-security, hashable, lib, lukko, mtl, network-uri, parsec
 , pretty, pretty-show, process, random, regex-base, regex-posix
-, resolv, safe-exceptions, stm, tagged, tar, tasty
-, tasty-expected-failure, tasty-golden, tasty-hunit
+, resolv, safe-exceptions, semaphore-compat, stm, tagged, tar
+, tasty, tasty-expected-failure, tasty-golden, tasty-hunit
 , tasty-quickcheck, text, time, tree-diff, unix, zlib
 }:
 mkDerivation {
   pname = "cabal-install";
-  version = "3.10.2.0";
+  version = "3.11.0.0";
   src = fetchgit {
     url = "https://github.com/haskell/cabal";
-    sha256 = "19fy5sviph8gdsis0hjvw7blk23h1qm49397m5z22bbrhfjp0w97";
-    rev = "15a0010461c3d181f30fbbf5980bf75945d6df2a";
+    sha256 = "1pwqn7bic3fiha1sj8jv5695i0f9ahc9zrqyi474bni6aspkp5jr";
+    rev = "a0d815c4773a9d7aa0f48cc5bd08947d282dc917";
     fetchSubmodules = true;
   };
   postUnpack = "sourceRoot+=/cabal-install/; echo source root reset to $sourceRoot";
@@ -27,8 +27,8 @@ mkDerivation {
     bytestring Cabal cabal-install-solver Cabal-syntax containers
     cryptohash-sha256 directory echo edit-distance exceptions filepath
     hackage-security hashable HTTP lukko mtl network-uri parsec pretty
-    process random regex-base regex-posix resolv safe-exceptions stm
-    tar text time unix zlib
+    process random regex-base regex-posix resolv safe-exceptions
+    semaphore-compat stm tar text time unix zlib
   ];
   executableHaskellDepends = [ base ];
   testHaskellDepends = [

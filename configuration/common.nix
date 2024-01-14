@@ -6,11 +6,23 @@ final: prev: {
 
   Cabal-QuickCheck = null;
 
+  Cabal-tests = null;
+
   Cabal-described = null;
 
   Cabal-tree-diff = null;
 
   bytestring-handle = null; # fixable
+
+  doctest-parallel = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/doctest-parallel-01.patch
+        ];
+      })
+    prev.doctest-parallel;
+
 
   fingertree-psqueue = overrideCabal
     (_:
@@ -22,6 +34,16 @@ final: prev: {
     prev.fingertree-psqueue;
 
   gitlab-haskell = null; # switch connection for crypton-connection
+
+  hpack = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/hpack-01.patch
+        ];
+      })
+    prev.hpack;
+
 
   language-haskell-extract = overrideCabal
     (_:
@@ -41,14 +63,14 @@ final: prev: {
       })
     prev.lens-family-th;
 
-  parsec-class = overrideCabal
+  th-compat = overrideCabal
     (_:
       {
         patches = [
-          ./patches/parsec-class-01.patch
+          ./patches/th-compat-01.patch
         ];
       })
-    prev.parsec-class;
+    prev.th-compat;
 
   pgp-wordlist = overrideCabal
     (_:
@@ -58,6 +80,16 @@ final: prev: {
         ];
       })
     prev.pgp-wordlist;
+
+  rebase = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/rebase-01.patch
+        ];
+      })
+    prev.rebase;
+
 
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
 

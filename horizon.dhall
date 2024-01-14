@@ -62,12 +62,12 @@ let packages =
       , cabal-install =
           H.callGit
             "https://github.com/haskell/cabal"
-            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
+            "a0d815c4773a9d7aa0f48cc5bd08947d282dc917"
             (Some "cabal-install/")
       , cabal-install-solver =
           H.callGit
             "https://github.com/haskell/cabal"
-            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
+            "a0d815c4773a9d7aa0f48cc5bd08947d282dc917"
             (Some "cabal-install-solver/")
       , cabal-plan = H.callHackage "cabal-plan" "0.7.3.0"
       , cabal2nix = H.callHackage "cabal2nix" "2.19.1"
@@ -366,6 +366,7 @@ let packages =
       , saltine = H.callHackage "saltine" "0.2.1.0"
       , scientific = H.callHackage "scientific" "0.3.7.0"
       , selective = H.callHackage "selective" "0.7"
+      , semaphore-compat = H.callHackage "semaphore-compat" "1.0.0"
       , semialign = H.callHackage "semialign" "1.3"
       , semigroupoids = H.callHackage "semigroupoids" "6.0.0.1"
       , semigroups = H.callHackage "semigroups" "0.20"
@@ -424,11 +425,19 @@ let packages =
       , text-iso8601 = H.callHackage "text-iso8601" "0.1"
       , text-manipulate = H.callHackage "text-manipulate" "0.3.1.0"
       , text-metrics = H.callHackage "text-metrics" "0.3.2"
-      , text-short = H.callHackage "text-short" "0.1.5"
+      , text-short =
+          H.callGit
+            "https://github.com/haskell-hvr/text-short"
+            "9c4c133afc0b0d284e9c61477dcb9a20862f49f8"
+            (None H.Subdir)
       , text-zipper = H.callHackage "text-zipper" "0.13"
       , tf-random = H.callHackage "tf-random" "0.5"
       , th-abstraction = H.callHackage "th-abstraction" "0.6.0.0"
-      , th-compat = H.callHackage "th-compat" "0.1.4"
+      , th-compat =
+          H.callGit
+            "https://github.com/haskell-compat/th-compat"
+            "f704cf647354a175b27fdb4509a40c1dc8d8b48a"
+            (None H.Subdir)
       , th-env = H.callHackage "th-env" "0.1.1"
       , th-expand-syns = H.callHackage "th-expand-syns" "0.4.11.0"
       , th-lift = H.callHackage "th-lift" "0.8.4"
@@ -457,7 +466,7 @@ let packages =
       , unix-time = H.callHackage "unix-time" "0.4.11"
       , unliftio = H.callHackage "unliftio" "0.2.25.0"
       , unliftio-core = H.callHackage "unliftio-core" "0.2.1.0"
-      , unordered-containers = H.callHackage "unordered-containers" "0.2.19.1"
+      , unordered-containers = H.callHackage "unordered-containers" "0.2.20"
       , unsafe = H.callHackage "unsafe" "0.0"
       , uri-encode = H.callHackage "uri-encode" "1.5.0.7"
       , utf8-string = H.callHackage "utf8-string" "1.0.2"
@@ -480,7 +489,7 @@ let packages =
       , vector-binary-instances =
           H.callHackage "vector-binary-instances" "0.2.5.2"
       , vector-instances = H.callHackage "vector-instances" "3.4.2"
-      , vector-stream = H.callHackage "vector-stream" "0.1.0.0"
+      , vector-stream = H.callHackage "vector-stream" "0.1.0.1"
       , vector-th-unbox = H.callHackage "vector-th-unbox" "0.2.2"
       , version-natural = H.callHackage "version-natural" "0.1.0.0"
       , version-natural-dhall-instance =

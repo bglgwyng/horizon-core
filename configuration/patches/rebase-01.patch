@@ -1,0 +1,19 @@
+commit 5645cae34039b1d1f1555959f6bcdbe45ec3b8e0
+Author: Daniel Firth <dan.firth@homotopic.tech>
+Date:   Sun Jan 14 19:44:16 2024 +0000
+
+    GHC 9.10 compat
+
+diff --git a/library/Rebase/Data/List.hs b/library/Rebase/Data/List.hs
+index 781c358..1b6bda6 100644
+--- a/library/Rebase/Data/List.hs
++++ b/library/Rebase/Data/List.hs
+@@ -4,7 +4,7 @@ module Rebase.Data.List
+   )
+ where
+ 
+-import Data.List
++import Data.List hiding (List)
+ 
+ -- |
+ -- If you're not a fan of magical or special cases,

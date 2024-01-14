@@ -228,11 +228,11 @@
   }
 , { mapKey = "cabal-install"
   , mapValue =
-      "5fb63bf5f1200d88d139ad3a29bc12a250ec7a1d52e2e43ffa80dacffd26bb17"
+      "2419267ba3b6f6beea6b23ab327a0d742d11078d0c9bbd49bb031ac06c609489"
   }
 , { mapKey = "cabal-install-solver"
   , mapValue =
-      "f7ef5b7d538b22007ec78901b487225fb23f516313d8b9b1ddfff8ece12d932f"
+      "d820bd057a238dbaf6bfa52a2380ae473db1bdd810159a4ed6c681993d47647a"
   }
 , { mapKey = "cabal-plan"
   , mapValue =
@@ -1298,6 +1298,10 @@
   , mapValue =
       "ff2ea0cc2e682232e107692f159fbeafae4b9083f72af469355f00caf33e3b60"
   }
+, { mapKey = "semaphore-compat"
+  , mapValue =
+      "c3e0477a1dac3c6f61c27cc8c9a9789811886ee28495113677ac503fdb7e4473"
+  }
 , { mapKey = "semialign"
   , mapValue =
       "c4192d0a3bace25fdf01a9eae1f4d6090558633c1f7c63d87660276e4f0fb0de"
@@ -1524,7 +1528,7 @@
   }
 , { mapKey = "text-short"
   , mapValue =
-      "b762a4393fc8f3cb5aa1f4c09e16482f422f0bc23ef998cf5de5e2d9f0879dff"
+      "0fe56dd2f1a008e92a5a75dcd2bb6b59299985515b2934bbe479432a1ca0428f"
   }
 , { mapKey = "text-zipper"
   , mapValue =
@@ -1540,7 +1544,7 @@
   }
 , { mapKey = "th-compat"
   , mapValue =
-      "ffef03f137345296a873692da8884c25fb2e7456fe56ec0f729389ed937b607f"
+      "cb2a5a6f10e0cd6c18085afe9a037774cb58367200e1c21cb1d5052df43380a3"
   }
 , { mapKey = "th-env"
   , mapValue =
@@ -1656,7 +1660,7 @@
   }
 , { mapKey = "unordered-containers"
   , mapValue =
-      "047b3774883a210bdd3e1e29d34acbe36491dddca3197093d781e731a27d62da"
+      "a01fff7144561630bff6df8fe53ed040892f53679161a29d548977d5fe1b5cac"
   }
 , { mapKey = "unsafe"
   , mapValue =
@@ -1740,7 +1744,7 @@
   }
 , { mapKey = "vector-stream"
   , mapValue =
-      "85bbfe50ea294835260f6d4affc11029d0c07c05983b49c64ca196571f0e83c1"
+      "21dd2236105acab78ad03322e7b61236b821ab7d1a4598112cfdd33b972cbf34"
   }
 , { mapKey = "vector-th-unbox"
   , mapValue =
