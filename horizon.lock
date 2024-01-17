@@ -676,11 +676,11 @@
   }
 , { mapKey = "horizon-gen-nix"
   , mapValue =
-      "e8912d7d5fff5077360982accb379a63f282566c268dbf799a041ecee3fb4094"
+      "d028350ebdeadef1f53f5830319909e246d323e82b71096146e3dd5b7e1515ab"
   }
 , { mapKey = "horizon-spec"
   , mapValue =
-      "3e715f4c05568eb999a5dc3a0975f6a038e027a6f558e06b6aada224568949b4"
+      "fd1d2c2ce59cd868e95a6917017f4bfd6f06ddf918778efb6f86f7042bf65321"
   }
 , { mapKey = "horizon-spec-lens"
   , mapValue =
