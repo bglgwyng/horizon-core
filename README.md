@@ -43,7 +43,11 @@ This package set has the following policy:
 Generating the nix expressions for the package set is a two step process.
 
 1. Edit the `horizon.dhall` file.
-2. Generate the nix expressions with `nix run develop/#horizon-gen-nix`.
+2. Generate the nix expressions with
+
+```
+nix run develop/#horizon-gen-nix
+```
 
 You can edit the `horizon.dhall` file in one of two ways: manually using a text
 editor, or programatically using `horizon-shell`.
