@@ -65,12 +65,6 @@ afterwards.
 To quickly add a new package to the dhall, use the `addHackage` function. For example
 `addHackage "optics"`.
 
-### GHC
-
-```
-nix-prefetch-git https://gitlab.haskell.org/ghc/ghc --fetch-submodules > ghc.json
-```
-
 ## Tweaking & Hacking
 
 If you need to do additional manual overrides to the nix code, such as
