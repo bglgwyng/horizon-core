@@ -84,11 +84,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1705690128,
-        "narHash": "sha256-/kfN7WBO9hrsObiFceAybcbPSWaDIodUsO1GTERTlkY=",
+        "lastModified": 1706645471,
+        "narHash": "sha256-12RqhFWQmYZyqOOBQvjEGMn2nZX0xUz/MZAOQZ5Xq0o=",
         "ref": "refs/heads/master",
-        "rev": "b9646aa4428f5ece1c45a58804ee3e07eaa76064",
-        "revCount": 34,
+        "rev": "556d8e5dd512c77d417be3084f6d99bc7494906f",
+        "revCount": 38,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages"
       },
