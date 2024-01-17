@@ -28,6 +28,7 @@ This package set has the following policy:
   * dhall-docs
   * dhall-nixpkgs
   * foliage
+  * hoogle
   * horizon-gen-nix
   * hpack
   * jailbreak-cabal
@@ -42,7 +43,11 @@ This package set has the following policy:
 Generating the nix expressions for the package set is a two step process.
 
 1. Edit the `horizon.dhall` file.
-2. Generate the nix expressions with `nix run develop/#horizon-gen-nix`.
+2. Generate the nix expressions with
+
+```
+nix run develop/#horizon-gen-nix
+```
 
 You can edit the `horizon.dhall` file in one of two ways: manually using a text
 editor, or programatically using `horizon-shell`.
@@ -63,12 +68,6 @@ afterwards.
 
 To quickly add a new package to the dhall, use the `addHackage` function. For example
 `addHackage "optics"`.
-
-### GHC
-
-```
-nix-prefetch-git https://gitlab.haskell.org/ghc/ghc --fetch-submodules > ghc.json
-```
 
 ## Tweaking & Hacking
 
