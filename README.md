@@ -28,6 +28,7 @@ This package set has the following policy:
   * dhall-docs
   * dhall-nixpkgs
   * foliage
+  * hoogle
   * horizon-gen-nix
   * hpack
   * jailbreak-cabal
