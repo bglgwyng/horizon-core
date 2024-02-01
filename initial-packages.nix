@@ -103,6 +103,8 @@ self: with pkgs.haskell.lib; {
 
   boring = self.callPackage (./pkgs/boring.nix) { };
 
+  brick = self.callPackage (./pkgs/brick.nix) { };
+
   bsb-http-chunked = self.callPackage (./pkgs/bsb-http-chunked.nix) { };
 
   byteable = self.callPackage (./pkgs/byteable.nix) { };
@@ -257,6 +259,8 @@ self: with pkgs.haskell.lib; {
 
   fast-myers-diff = self.callPackage (./pkgs/fast-myers-diff.nix) { };
 
+  feedback = self.callPackage (./pkgs/feedback.nix) { };
+
   file-embed = self.callPackage (./pkgs/file-embed.nix) { };
 
   filepattern = self.callPackage (./pkgs/filepattern.nix) { };
@@ -279,9 +283,13 @@ self: with pkgs.haskell.lib; {
 
   foliage = self.callPackage (./pkgs/foliage.nix) { };
 
+  formatting = self.callPackage (./pkgs/formatting.nix) { };
+
   foundation = self.callPackage (./pkgs/foundation.nix) { };
 
   free = self.callPackage (./pkgs/free.nix) { };
+
+  fsnotify = self.callPackage (./pkgs/fsnotify.nix) { };
 
   generic-deriving = self.callPackage (./pkgs/generic-deriving.nix) { };
 
@@ -328,6 +336,8 @@ self: with pkgs.haskell.lib; {
   heaps = self.callPackage (./pkgs/heaps.nix) { };
 
   hedgehog = self.callPackage (./pkgs/hedgehog.nix) { };
+
+  hinotify = self.callPackage (./pkgs/hinotify.nix) { };
 
   hnix = self.callPackage (./pkgs/hnix.nix) { };
 
@@ -487,6 +497,10 @@ self: with pkgs.haskell.lib; {
 
   monad-control = self.callPackage (./pkgs/monad-control.nix) { };
 
+  monad-logger = self.callPackage (./pkgs/monad-logger.nix) { };
+
+  monad-loops = self.callPackage (./pkgs/monad-loops.nix) { };
+
   monad-par = self.callPackage (./pkgs/monad-par.nix) { };
 
   monad-par-extras = self.callPackage (./pkgs/monad-par-extras.nix) { };
@@ -498,6 +512,8 @@ self: with pkgs.haskell.lib; {
   monadlist = self.callPackage (./pkgs/monadlist.nix) { };
 
   mono-traversable = self.callPackage (./pkgs/mono-traversable.nix) { };
+
+  mtl-compat = self.callPackage (./pkgs/mtl-compat.nix) { };
 
   mwc-random = self.callPackage (./pkgs/mwc-random.nix) { };
 
@@ -595,6 +611,8 @@ self: with pkgs.haskell.lib; {
 
   quickcheck-io = self.callPackage (./pkgs/quickcheck-io.nix) { };
 
+  quickcheck-text = self.callPackage (./pkgs/quickcheck-text.nix) { };
+
   quickcheck-unicode = self.callPackage (./pkgs/quickcheck-unicode.nix) { };
 
   random = self.callPackage (./pkgs/random.nix) { };
@@ -635,6 +653,8 @@ self: with pkgs.haskell.lib; {
 
   resourcet = self.callPackage (./pkgs/resourcet.nix) { };
 
+  retry = self.callPackage (./pkgs/retry.nix) { };
+
   safe = self.callPackage (./pkgs/safe.nix) { };
 
   safe-coloured-text = self.callPackage (./pkgs/safe-coloured-text.nix) { };
@@ -646,6 +666,8 @@ self: with pkgs.haskell.lib; {
   safe-exceptions = self.callPackage (./pkgs/safe-exceptions.nix) { };
 
   saltine = self.callPackage (./pkgs/saltine.nix) { };
+
+  sandwich = self.callPackage (./pkgs/sandwich.nix) { };
 
   scientific = self.callPackage (./pkgs/scientific.nix) { };
 
@@ -691,6 +713,8 @@ self: with pkgs.haskell.lib; {
 
   stache = self.callPackage (./pkgs/stache.nix) { };
 
+  stm-chans = self.callPackage (./pkgs/stm-chans.nix) { };
+
   storable-record = self.callPackage (./pkgs/storable-record.nix) { };
 
   storable-tuple = self.callPackage (./pkgs/storable-tuple.nix) { };
@@ -702,6 +726,8 @@ self: with pkgs.haskell.lib; {
   streaming-commons = self.callPackage (./pkgs/streaming-commons.nix) { };
 
   strict = self.callPackage (./pkgs/strict.nix) { };
+
+  string-interpolate = self.callPackage (./pkgs/string-interpolate.nix) { };
 
   string-qq = self.callPackage (./pkgs/string-qq.nix) { };
 
@@ -758,6 +784,8 @@ self: with pkgs.haskell.lib; {
   test-framework-quickcheck2 = self.callPackage (./pkgs/test-framework-quickcheck2.nix) { };
 
   test-framework-th = self.callPackage (./pkgs/test-framework-th.nix) { };
+
+  text-conversions = self.callPackage (./pkgs/text-conversions.nix) { };
 
   text-iso8601 = self.callPackage (./pkgs/text-iso8601.nix) { };
 
@@ -884,6 +912,10 @@ self: with pkgs.haskell.lib; {
   void = self.callPackage (./pkgs/void.nix) { };
 
   vty = self.callPackage (./pkgs/vty.nix) { };
+
+  vty-crossplatform = self.callPackage (./pkgs/vty-crossplatform.nix) { };
+
+  vty-unix = self.callPackage (./pkgs/vty-unix.nix) { };
 
   wai = self.callPackage (./pkgs/wai.nix) { };
 
