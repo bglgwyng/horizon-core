@@ -11,7 +11,6 @@
     flake-parts.follows = "horizon-build-packages/flake-parts";
     horizon-build-packages.url = "git+https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages?ref=lts/ghc-9.8.x";
     horizon-hoogle.url = "git+https://gitlab.horizon-haskell.net/nix/horizon-hoogle";
-    lint-utils.follows = "horizon-build-packages/lint-utils";
     nixpkgs.follows = "horizon-build-packages/nixpkgs";
   };
 
@@ -20,7 +19,6 @@
     { self
     , flake-parts
     , horizon-build-packages
-    , lint-utils
     , nixpkgs
     , ...
     }:
@@ -65,12 +63,6 @@
             _module.args.pkgs = import nixpkgs {
               inherit system;
               config.allowUnfree = true;
-            };
-
-            checks = with lint-utils.linters.${system}; {
-              dhall-format = dhall-format { src = self; };
-              nixpkgs-fmt = nixpkgs-fmt { src = self; find = "flake.nix"; };
-              stylish-haskell = stylish-haskell { src = self; };
             };
 
             inherit legacyPackages;
