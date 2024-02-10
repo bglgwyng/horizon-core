@@ -1,0 +1,19 @@
+commit 272e86fb028886adf75dc500ea7c34f850f031cd
+Author: Daniel Firth <dan.firth@homotopic.tech>
+Date:   Sat Feb 10 16:58:01 2024 +0000
+
+    containers: raise bound
+
+diff --git a/semirings.cabal b/semirings.cabal
+index 7662bde..b9365ba 100644
+--- a/semirings.cabal
++++ b/semirings.cabal
+@@ -81,7 +81,7 @@ library
+     build-depends: template-haskell >= 2.4.0.0
+ 
+   if flag(containers)
+-    build-depends: containers >= 0.5.4 && < 0.7
++    build-depends: containers >= 0.5.4 && < 0.8
+ 
+   if flag(unordered-containers)
+     build-depends:

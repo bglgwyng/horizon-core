@@ -232,11 +232,11 @@
   }
 , { mapKey = "cabal-install"
   , mapValue =
-      "2419267ba3b6f6beea6b23ab327a0d742d11078d0c9bbd49bb031ac06c609489"
+      "6a32a9f7524edbe82d853ec0c2b9095c5ce7234d59434359290bc52095bfcfa4"
   }
 , { mapKey = "cabal-install-solver"
   , mapValue =
-      "d820bd057a238dbaf6bfa52a2380ae473db1bdd810159a4ed6c681993d47647a"
+      "e05a519ff668c3a79b4edc4af21c1b9c52da582abe252345b24369318a513ae7"
   }
 , { mapKey = "cabal-plan"
   , mapValue =
@@ -1082,6 +1082,10 @@
   , mapValue =
       "523aa133c09d1bb9130277ed42a77d7f8b8ac6fb6cd21ec28ab213d220452bd9"
   }
+, { mapKey = "open-browser"
+  , mapValue =
+      "10d9ca0b914855c0d0e2a91bace80bb4f2fe6fd06f93900530024b9420730c05"
+  }
 , { mapKey = "optics-core"
   , mapValue =
       "5a9b80c67411e99d6f61c6a3c33c799d741bed8e9369b1ac3d37c309a64405a6"
@@ -1093,6 +1097,10 @@
 , { mapKey = "optparse-applicative"
   , mapValue =
       "bd2d85dbb78bbd374ceb9e16d192866e0f052d92e6f8d97af0f32e3f2c69eb10"
+  }
+, { mapKey = "os-string"
+  , mapValue =
+      "016e2f5ae93ef916ef41400352c95181b8d1862426fb4fa92e0a96958d4ae491"
   }
 , { mapKey = "parallel"
   , mapValue =

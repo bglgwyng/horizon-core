@@ -543,11 +543,15 @@ self: with pkgs.haskell.lib; {
 
   old-time = self.callPackage (./pkgs/old-time.nix) { };
 
+  open-browser = self.callPackage (./pkgs/open-browser.nix) { };
+
   optics-core = self.callPackage (./pkgs/optics-core.nix) { };
 
   optional-args = self.callPackage (./pkgs/optional-args.nix) { };
 
   optparse-applicative = self.callPackage (./pkgs/optparse-applicative.nix) { };
+
+  os-string = self.callPackage (./pkgs/os-string.nix) { };
 
   parallel = self.callPackage (./pkgs/parallel.nix) { };
 
