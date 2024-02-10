@@ -63,12 +63,12 @@ let packages =
       , cabal-install =
           H.callGit
             "https://github.com/haskell/cabal"
-            "a0d815c4773a9d7aa0f48cc5bd08947d282dc917"
+            "5a67423c98b745a442c48a717b3a696a765ad535"
             (Some "cabal-install/")
       , cabal-install-solver =
           H.callGit
             "https://github.com/haskell/cabal"
-            "a0d815c4773a9d7aa0f48cc5bd08947d282dc917"
+            "5a67423c98b745a442c48a717b3a696a765ad535"
             (Some "cabal-install-solver/")
       , cabal-plan = H.callHackage "cabal-plan" "0.7.3.0"
       , cabal2nix = H.callHackage "cabal2nix" "2.19.1"
@@ -307,9 +307,11 @@ let packages =
       , nothunks = H.callHackage "nothunks" "0.1.5"
       , old-locale = H.callHackage "old-locale" "1.0.0.7"
       , old-time = H.callHackage "old-time" "1.1.0.4"
+      , open-browser = H.callHackage "open-browser" "0.2.1.0"
       , optics-core = H.callHackage "optics-core" "0.4.1.1"
       , optional-args = H.callHackage "optional-args" "1.0.2"
       , optparse-applicative = H.callHackage "optparse-applicative" "0.18.1.0"
+      , os-string = H.callHackage "os-string" "2.0.2"
       , parallel = H.callHackage "parallel" "3.2.2.0"
       , parsec-class = H.callHackage "parsec-class" "1.0.0.0"
       , parser-combinators = H.callHackage "parser-combinators" "1.3.0"

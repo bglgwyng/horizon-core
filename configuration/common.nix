@@ -63,6 +63,15 @@ final: prev: {
       })
     prev.lens-family-th;
 
+  hashable = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/hashable-01.patch
+        ];
+      })
+    prev.hashable;
+
   th-compat = overrideCabal
     (_:
       {
@@ -89,6 +98,17 @@ final: prev: {
         ];
       })
     prev.rebase;
+
+  semirings = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/semirings-01.patch
+        ];
+      })
+    (prev.semirings.overrideAttrs (old : old // { patchFlags = ["--binary"]; }));
+
+
 
 
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
