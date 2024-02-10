@@ -43,11 +43,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1707569237,
-        "narHash": "sha256-hyxhJ4scJqFDOU/ODvWoW0t0yTtItNYPDUr/siAYxsQ=",
+        "lastModified": 1707581157,
+        "narHash": "sha256-YKYM9lbziLlwXd7NEDOEG3W0/AlTS0pTyusl/0LFUi4=",
         "ref": "lts/ghc-9.8.x",
-        "rev": "f040dc4065a6e50fb516d5cef49333ee66b537e5",
-        "revCount": 46,
+        "rev": "057184845fce557062aedb0019ba826cec95693a",
+        "revCount": 48,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages"
       },
