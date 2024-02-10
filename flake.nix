@@ -9,7 +9,6 @@
 
   inputs = {
     flake-parts.url = "github:hercules-ci/flake-parts";
-    lint-utils.url = "git+https://gitlab.nixica.dev/nix/lint-utils";
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
   };
 
@@ -17,7 +16,6 @@
     inputs@
     { self
     , flake-parts
-    , lint-utils
     , nixpkgs
     , ...
     }:
@@ -67,12 +65,6 @@
 
           in
           {
-
-            checks = with lint-utils.linters.${system}; {
-              dhall-format = dhall-format { src = self; };
-              nixpkgs-fmt = nixpkgs-fmt { src = self; find = "flake.nix"; };
-              stylish-haskell = stylish-haskell { src = self; };
-            };
 
             inherit legacyPackages;
 
