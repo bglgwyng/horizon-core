@@ -441,10 +441,6 @@
         ],
         "horizon-build-packages": "horizon-build-packages",
         "horizon-hoogle": "horizon-hoogle",
-        "lint-utils": [
-          "horizon-build-packages",
-          "lint-utils"
-        ],
         "nixpkgs": [
           "horizon-build-packages",
           "nixpkgs"
