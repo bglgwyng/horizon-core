@@ -33,11 +33,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1707652084,
-        "narHash": "sha256-dnXSmT1drCxNC9QtKvrZlxRdzdyzB0A7ktlbhOjXtos=",
+        "lastModified": 1708117654,
+        "narHash": "sha256-E/3jmVNHx4chjXBpqZbh4eDFhoRXo8opElJv/BiL6eY=",
         "ref": "refs/heads/master",
-        "rev": "3f201d252fbbd1dfb5cfcb1acb591dfdb162e509",
-        "revCount": 56,
+        "rev": "67e8211e1e8ff91750d28d8a13b9aef777e44778",
+        "revCount": 66,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages"
       },
@@ -52,11 +52,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1707569094,
-        "narHash": "sha256-HhLAu5EmtEzI8Wauc4bPpPODKbgEd6+6hPM9kn3LESM=",
+        "lastModified": 1708116663,
+        "narHash": "sha256-fBWjJJ2m5kTKzYt+yge9INt/OcqfDx8pt//nhfXeI5A=",
         "ref": "refs/heads/master",
-        "rev": "10339966aa1108ee3e2e77ecb8cda0799f92f4e8",
-        "revCount": 66,
+        "rev": "05bac7d20c8eaa6139e042f6112486a7cf471c9f",
+        "revCount": 76,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/ghc/horizon-ghc"
       },
@@ -82,11 +82,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1707268954,
-        "narHash": "sha256-2en1kvde3cJVc3ZnTy8QeD2oKcseLFjYPLKhIGDanQ0=",
+        "lastModified": 1707956935,
+        "narHash": "sha256-ZL2TrjVsiFNKOYwYQozpbvQSwvtV/3Me7Zwhmdsfyu4=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "f8e2ebd66d097614d51a56a755450d4ae1632df1",
+        "rev": "a4d4fe8c5002202493e87ec8dbc91335ff55552c",
         "type": "github"
       },
       "original": {
