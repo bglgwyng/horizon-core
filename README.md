@@ -1,4 +1,4 @@
-# Horizon Haskell Platform Core
+# Horizon Haskell Core (GHC 9.8.x Branch)
 
 [horizon-haskell.net](https://horizon-haskell.net).
 
