@@ -47,7 +47,7 @@
               compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
               configurationCommon = import ./configuration/common.nix;
-              configurationDarwin = { pkgs, haskellLib }: self: super: { };
+              configurationDarwin = import ./configuration/darwin.nix;
               configurationNix = { pkgs, haskellLib }: self: super: { };
               inherit ghc;
               inherit haskellLib;
