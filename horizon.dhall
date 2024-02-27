@@ -198,7 +198,7 @@ let packages =
       , hopenssl = H.callHackage "hopenssl" "2.2.5"
       , horizon-gen-nix =
           H.callTarball
-            "https://packages.horizon-haskell.net/package/horizon-gen-nix-0.11.1.tar.gz"
+            "https://packages.horizon-haskell.net/package/horizon-gen-nix-0.12.0.tar.gz"
             (None H.Subdir)
       , horizon-spec =
           H.callTarball
