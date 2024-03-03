@@ -18,6 +18,21 @@
         "type": "github"
       }
     },
+    "flake-utils": {
+      "locked": {
+        "lastModified": 1644229661,
+        "narHash": "sha256-1YdnJAsNy69bpcjuoKdOYQX0YxZBiCYZo4Twxerqv7k=",
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "rev": "3cecb5b042f7f209c56ffd8371b2711a290ec797",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "type": "github"
+      }
+    },
     "horizon-build-packages": {
       "inputs": {
         "flake-parts": [
@@ -33,11 +48,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1708117654,
-        "narHash": "sha256-E/3jmVNHx4chjXBpqZbh4eDFhoRXo8opElJv/BiL6eY=",
+        "lastModified": 1709480928,
+        "narHash": "sha256-Brf5Y/T2RX/p3xMsUhhbyyWg0HPRyKyAX7Zd8fBS1Yg=",
         "ref": "refs/heads/master",
-        "rev": "67e8211e1e8ff91750d28d8a13b9aef777e44778",
-        "revCount": 66,
+        "rev": "14ef6e9159729cb4619e21aeb6aa8b7f417605b5",
+        "revCount": 72,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages"
       },
@@ -48,15 +63,26 @@
     },
     "horizon-ghc": {
       "inputs": {
-        "flake-parts": "flake-parts",
-        "nixpkgs": "nixpkgs"
+        "flake-parts": [
+          "horizon-build-packages",
+          "horizon-ghc",
+          "nixica",
+          "flake-parts"
+        ],
+        "nixica": "nixica",
+        "nixpkgs": [
+          "horizon-build-packages",
+          "horizon-ghc",
+          "nixica",
+          "nixpkgs"
+        ]
       },
       "locked": {
-        "lastModified": 1708116663,
-        "narHash": "sha256-fBWjJJ2m5kTKzYt+yge9INt/OcqfDx8pt//nhfXeI5A=",
+        "lastModified": 1709480781,
+        "narHash": "sha256-j/HzkmH6MKgans+mYdaw74ueoV6TgFSxs+gnbeltoYo=",
         "ref": "refs/heads/master",
-        "rev": "05bac7d20c8eaa6139e042f6112486a7cf471c9f",
-        "revCount": 76,
+        "rev": "d07d715d913ea4491c7779c5cc485838c599ce18",
+        "revCount": 86,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/ghc/horizon-ghc"
       },
@@ -80,18 +106,62 @@
         "url": "https://gitlab.horizon-haskell.net/nix/horizon-hoogle"
       }
     },
-    "nixpkgs": {
+    "lint-utils": {
+      "inputs": {
+        "flake-utils": "flake-utils",
+        "nixpkgs": [
+          "horizon-build-packages",
+          "horizon-ghc",
+          "nixica",
+          "nixpkgs"
+        ]
+      },
       "locked": {
-        "lastModified": 1707956935,
-        "narHash": "sha256-ZL2TrjVsiFNKOYwYQozpbvQSwvtV/3Me7Zwhmdsfyu4=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "a4d4fe8c5002202493e87ec8dbc91335ff55552c",
+        "lastModified": 1708583908,
+        "narHash": "sha256-zuNxxkt/wS8Z5TbGarf4QZVDt1R65dDkEw/s2T/tCW4=",
+        "owner": "homotopic",
+        "repo": "lint-utils",
+        "rev": "2d77caa3644065ee0f462cc5ea654280c59127b2",
         "type": "github"
       },
       "original": {
-        "owner": "nixos",
-        "ref": "nixos-unstable",
+        "owner": "homotopic",
+        "repo": "lint-utils",
+        "type": "github"
+      }
+    },
+    "nixica": {
+      "inputs": {
+        "flake-parts": "flake-parts",
+        "lint-utils": "lint-utils",
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1709054084,
+        "narHash": "sha256-qf+TYj2fR8UQ7+oIXBUYIcZg10fIe6zoiIbK+CDy6cM=",
+        "ref": "refs/heads/master",
+        "rev": "ba907ba4ed6d58d65d88807a665881b51a0445d0",
+        "revCount": 15,
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/nixica-library"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/nixica-library"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1708992772,
+        "narHash": "sha256-TWy2VNWAzNOPbZ1InbJtm7GYOyIG/BWKPCwmNDCnDLs=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "7e5ed63169046d8250ded004cfbd5f8b13b264e7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "haskell-updates",
         "repo": "nixpkgs",
         "type": "github"
       }

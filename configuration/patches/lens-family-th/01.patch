@@ -1,0 +1,13 @@
+diff --git a/src/Lens/Family/THCore.hs b/src/Lens/Family/THCore.hs
+index 360af0a..db9c211 100644
+--- a/src/Lens/Family/THCore.hs
++++ b/src/Lens/Family/THCore.hs
+@@ -204,7 +204,7 @@ deriveTraversalBody lensName constructorName nArgs cs =
+       fallbackBody = [| pure $(pure conApp) |]
+ 
+ constructorUncurriedFrom :: Name -> Pat -> [Exp] -> Exp
+-constructorUncurriedFrom conN pat = LamE [pat] . mkBody where
++constructorUncurriedFrom conN pat = LamE [VisAP pat] . mkBody where
+   mkBody = foldl AppE (ConE conN)
+ 
+ unitPat :: Pat

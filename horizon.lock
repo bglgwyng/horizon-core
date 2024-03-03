@@ -72,11 +72,11 @@
   }
 , { mapKey = "ansi-terminal"
   , mapValue =
-      "34d762ad0e4edc0b4066dd09988816bfe24461dc255e708263d77ce040089b6f"
+      "19571b478b1e0fe2f4f764f3362fc142ff91c7b13f372563e460dc740c1e672d"
   }
 , { mapKey = "ansi-terminal-types"
   , mapValue =
-      "9ffbd1638216445568f4ec57b3c9cee2fc200378e2c60637ab13f6522ad1e928"
+      "71bb78d3696d9fa86a55f0297371b70ea514d80b1f724cd4b90f42f573b90a3b"
   }
 , { mapKey = "ansi-wl-pprint"
   , mapValue =
@@ -108,7 +108,7 @@
   }
 , { mapKey = "atomic-primops"
   , mapValue =
-      "2d844fc7a3bdef441f4b6ad9ddfa963d57e85fc2c90678fb31e8de7dae9fd21d"
+      "cc6e584181ef2141d89fca08e7e0fa0e04203a23c8eef1d7f52525e4960a75bb"
   }
 , { mapKey = "atomic-write"
   , mapValue =
@@ -674,6 +674,10 @@
   , mapValue =
       "9fe559d02262b38ce91e2d2b69f6fae16c6f928e051c7df41f06056f06742eaa"
   }
+, { mapKey = "hfsevents"
+  , mapValue =
+      "144163491c3542a56c248a475b299b7d17cc8321ce1e5c31f7f3cca3dffc8c07"
+  }
 , { mapKey = "hinotify"
   , mapValue =
       "779f78e1f4233065fb65e1c6cbdf924b7ba5da63ef948a8564c0e52453ee220f"
@@ -684,7 +688,7 @@
   }
 , { mapKey = "hnix-store-core"
   , mapValue =
-      "1c9b9116dabba2dbd4009578d19cf85d9f56b48a878463c90c4e84f0cba8c5b9"
+      "d74c21940fde06c7acc2785aaf09201bc6aadb712b78c59974bf04957431b52f"
   }
 , { mapKey = "hnix-store-remote"
   , mapValue =
@@ -1496,7 +1500,7 @@
   }
 , { mapKey = "tar"
   , mapValue =
-      "61359b93c2e57ad9585889953c1faf025decbf9ebe1be4e8dc0341c490d61fc7"
+      "aaeaeff8fbfc24c29ed48b011918330f554d32a62ce0464720641d27903b15ad"
   }
 , { mapKey = "tasty"
   , mapValue =
