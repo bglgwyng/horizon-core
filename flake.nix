@@ -46,7 +46,10 @@
               buildHaskellPackages = horizon-build-packages.legacyPackages.${system};
               compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
-              configurationCommon = import ./configuration/common.nix;
+              configurationCommon = { pkgs, haskellLib }: composeManyExtensions [
+                (import ./configuration/patches.nix { inherit haskellLib; })
+                (import ./configuration/common.nix { inherit pkgs haskellLib; })
+              ];
               configurationDarwin = { pkgs, haskellLib }: self: super: { };
               configurationNix = { pkgs, haskellLib }: self: super: { };
               inherit ghc;

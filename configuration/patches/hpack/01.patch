@@ -1,0 +1,32 @@
+commit ecfda35d41fbfc5ee3a478798b8b00dd8172e6a1
+Author: Daniel Firth <dan.firth@homotopic.tech>
+Date:   Sun Jan 14 19:38:44 2024 +0000
+
+    GHC 9.10 compat
+
+diff --git a/src/Data/Aeson/Config/Types.hs b/src/Data/Aeson/Config/Types.hs
+index 11f6ab8..542b745 100644
+--- a/src/Data/Aeson/Config/Types.hs
++++ b/src/Data/Aeson/Config/Types.hs
+@@ -4,7 +4,7 @@
+ {-# LANGUAGE GeneralizedNewtypeDeriving #-}
+ module Data.Aeson.Config.Types where
+ 
+-import           Imports
++import           Imports hiding (List)
+ 
+ import           Data.Bitraversable
+ import           Data.Bifoldable
+diff --git a/src/Hpack/Config.hs b/src/Hpack/Config.hs
+index 73a9a08..b1a677c 100644
+--- a/src/Hpack/Config.hs
++++ b/src/Hpack/Config.hs
+@@ -84,7 +84,7 @@ module Hpack.Config (
+ #endif
+ ) where
+ 
+-import           Imports
++import           Imports hiding (List)
+ 
+ import           Data.Either
+ import           Data.Bitraversable

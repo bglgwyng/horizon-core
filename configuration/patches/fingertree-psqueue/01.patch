@@ -1,0 +1,61 @@
+commit d466b18e18d706dc1373ed2894c1e20ea2826329
+Author: Daniel Firth <dan.firth@homotopic.tech>
+Date:   Tue Nov 8 15:11:50 2022 +0000
+
+    Update for GHC9.4
+
+diff --git a/Data/FingerTree/PSQueue.hs b/Data/FingerTree/PSQueue.hs
+index 2ad66cd..d8a1b82 100644
+--- a/Data/FingerTree/PSQueue.hs
++++ b/Data/FingerTree/PSQueue.hs
+@@ -16,25 +16,29 @@ import Data.FingerTree (FingerTree, ViewL (..), (<|), (|>),
+                         Measured (..), split, viewl, (><))
+ import Data.Monoid
+ import Data.Ord
+-import Data.List hiding (lookup)
++import Data.List hiding (lookup, singleton)
+ import Prelude hiding (lookup)
+ 
+ data Prio k a = Prio (Binding k a) | PMax
+   deriving (Eq, Ord, Show)
+ 
++instance Ord a => Semigroup (Prio k a) where
++  (<>) PMax y = y
++  (<>) x PMax = x
++  (<>) a@(Prio (u :-> x)) b@(Prio (v :-> y)) = if x <= y then a else b
++ 
+ instance (Ord a) => Monoid (Prio k a)
+   where mempty = PMax
+-        mappend PMax y = y
+-        mappend x PMax = x
+-        mappend a@(Prio (u :-> x)) b@(Prio (v :-> y)) = if x <= y then a else b
+ 
+ data Key a = NoKey | Key a
+   deriving (Eq, Ord, Show)
+ 
++instance Semigroup (Key k) where
++  (<>) x NoKey = x
++  (<>) x y = y
++
+ instance Monoid (Key k)
+   where mempty = NoKey
+-        mappend x NoKey = x
+-        mappend x y     = y
+ 
+ leqKey k NoKey = False
+ leqKey k (Key k') = k <= k'
+@@ -53,11 +57,11 @@ instance Eq k => Eq (KPS k p) where
+ instance Ord k => Ord (KPS k p) where
+   compare = comparing kpsKey
+ 
++instance Ord p => Semigroup (KPS k p) where
++     (KPS k p s) <> KPS k' p' s' = KPS (k <> k') (p <> p') (s <> s')
++
+ instance (Ord p) => Monoid (KPS k p)
+   where mempty = KPS mempty mempty mempty
+-        mappend (KPS k p s) (KPS k' p' s') = KPS (mappend k k')
+-                                                 (mappend p p')
+-                                                 (mappend s s')
+ 
+ 
+ instance (Ord k, Ord p) => Measured (KPS k p) (Binding k p)
