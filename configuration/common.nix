@@ -16,9 +16,15 @@ final: prev: {
 
   gitlab-haskell = null; # switch connection for crypton-connection
 
+  hfsevents = null;
+
+  interpolate = null; #th
+
   semirings = prev.semirings.overrideAttrs (old : old // { patchFlags = ["--binary"]; });
 
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
+
+  test-framework-th = null; #th
 
   zlib = prev.callPackage ../pkgs/zlib.nix { inherit (pkgs) zlib; };
 

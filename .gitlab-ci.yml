@@ -1,2 +1,2 @@
 include:
-- remote: 'https://gitlab.horizon-haskell.net/gitlab/ci-templates/raw/master/x86_64-linux-only.yml'
+- remote: 'https://gitlab.horizon-haskell.net/gitlab/ci-templates/raw/master/default.yml'

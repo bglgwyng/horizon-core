@@ -340,6 +340,8 @@ self: with pkgs.haskell.lib; {
 
   hedgehog = f self "hedgehog" (self.callPackage (./pkgs/hedgehog.nix) { });
 
+  hfsevents = f self "hfsevents" (self.callPackage (./pkgs/hfsevents.nix) { });
+
   hinotify = f self "hinotify" (self.callPackage (./pkgs/hinotify.nix) { });
 
   hnix = f self "hnix" (self.callPackage (./pkgs/hnix.nix) { });

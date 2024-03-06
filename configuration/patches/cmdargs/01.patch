@@ -1,0 +1,13 @@
+diff --git a/System/Console/CmdArgs/Quote.hs b/System/Console/CmdArgs/Quote.hs
+index e26848c..8a3c0d3 100644
+--- a/System/Console/CmdArgs/Quote.hs
++++ b/System/Console/CmdArgs/Quote.hs
+@@ -150,7 +150,7 @@ rename = transformBi f
+ simplify :: [Dec] -> [Dec]
+ simplify = transformBi f
+     where
+-        f (AppE (LamE [VarP v] bod) x) = f $ subst v x bod
++        f (AppE (LamE [VisAP (VarP v)] bod) x) = f $ subst v x bod
+         f x = x
+ 
+         subst v x bod = transform f bod

@@ -1,0 +1,16 @@
+diff --git a/Data/Vector/Unboxed/Deriving.hs b/Data/Vector/Unboxed/Deriving.hs
+index 86e2591..227c470 100644
+--- a/Data/Vector/Unboxed/Deriving.hs
++++ b/Data/Vector/Unboxed/Deriving.hs
+@@ -69,7 +69,13 @@ wrap :: Name -> [(Pat, Exp)] -> (Exp -> Exp) -> [Dec]
+ wrap name (unzip -> (pats, exps)) coerce = [inline, method] where
+     inline = PragmaD (InlineP name Inline FunLike AllPhases)
+     body = coerce $ foldl AppE (VarE name) exps
+-    method = FunD name [Clause pats (NormalB body) []]
++    method = FunD name [Clause (mkPats pats) (NormalB body) []]
++    mkPats =
++#if __GLASGOW_HASKELL__ < 909
++      id
++#else
++      map VisAP
++#endif

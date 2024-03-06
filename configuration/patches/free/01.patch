@@ -1,0 +1,22 @@
+diff --git a/src/Control/Monad/Free/TH.hs b/src/Control/Monad/Free/TH.hs
+index ea3ca90..ebefd48 100644
+--- a/src/Control/Monad/Free/TH.hs
++++ b/src/Control/Monad/Free/TH.hs
+@@ -106,7 +106,7 @@ mkArg (VarT n) t
+             , "in a constructor's argument type: `" ++ pprint t ++ "'" ]
+           let tup = nonUnaryTupleT ts
+           xs <- mapM (const $ newName "x") ts
+-          return $ Captured tup (LamE (map VarP xs) (nonUnaryTupE $ map VarE xs))
++          return $ Captured tup (LamE (map (VisAP . VarP) xs) (nonUnaryTupE $ map VarE xs))
+         _ -> fail $ unlines
+               [ "expected a type variable `" ++ pprint n ++ "'"
+               , "or a type like (a1 -> ... -> aN -> " ++ pprint n ++ ")"
+@@ -206,7 +206,7 @@ liftCon' typeSig tvbs cx f n ns cn ts = do
+   let opType  = foldr (AppT . AppT ArrowT) (AppT (VarT m) retType) ps
+   -- picking names for the implementation
+   xs  <- mapM (const $ newName "p") ps
+-  let pat  = map VarP xs                      -- this is LHS
++  let pat  = map (VisAP . VarP) xs                      -- this is LHS
+       exprs = zipExprs (map VarE xs) es args  -- this is what ctor would be applied to
+       fval = foldl AppE (ConE cn) exprs       -- this is RHS without liftF
+       ns' = nub (concatMap extractVars ns)
