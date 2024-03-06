@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "warp-tls";
-  version = "3.4.3";
-  sha256 = "4d82c2f8b63428d7dca252d912ae42e58330b9a39979890fdd218b7e5a638dba";
+  version = "3.4.4";
+  sha256 = "6a19cd18c20a00cf6b47b4b8067fb1aaa700be1d1f1b17353080953f15ee14d1";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

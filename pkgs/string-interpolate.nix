@@ -6,10 +6,8 @@
 }:
 mkDerivation {
   pname = "string-interpolate";
-  version = "0.3.2.1";
-  sha256 = "392f017d7df229af537f87f79ffef0df5030cc48b77765f0e6c1580db7bbfdd4";
-  revision = "1";
-  editedCabalFile = "1zzx8cmzgb0qlz5k81vp4hbsvmap8dmv9r661dl9d3r2zqz6skr8";
+  version = "0.3.3.0";
+  sha256 = "2bc32e795d409e9b757d819684e2b2dd564c3ec72fda98b703092711774c95d4";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

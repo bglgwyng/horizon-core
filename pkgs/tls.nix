@@ -1,31 +1,30 @@
 { mkDerivation, QuickCheck, asn1-encoding, asn1-types, async, base
-, bytestring, cereal, crypton, crypton-x509, crypton-x509-store
-, crypton-x509-validation, data-default-class, gauge, hourglass
-, lib, memory, mtl, network, tasty, tasty-quickcheck, transformers
-, unix-time
+, base16-bytestring, bytestring, cereal, crypton, crypton-x509
+, crypton-x509-store, crypton-x509-validation, data-default-class
+, hourglass, hspec, hspec-discover, lib, memory, mtl, network
+, serialise, transformers, unix-time
 }:
 mkDerivation {
   pname = "tls";
-  version = "1.9.0";
-  sha256 = "5605b9cbe0903b100e9de72800641453f74bf5dade6176dbe10b34ac9353433e";
+  version = "2.0.1";
+  sha256 = "98658cb0394a9cd08c56c5fe11a6c96f16c892a2a594db421cd72e0e7f7be684";
+  revision = "1";
+  editedCabalFile = "0nrzk8yjbnzw1d4cjw03hayny1jx99a6y131903i5jdfafrqsla0";
   isLibrary = true;
-  isExecutable = false;
+  isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    asn1-encoding asn1-types async base bytestring cereal crypton
-    crypton-x509 crypton-x509-store crypton-x509-validation
-    data-default-class memory mtl network transformers unix-time
+    asn1-encoding asn1-types async base base16-bytestring bytestring
+    cereal crypton crypton-x509 crypton-x509-store
+    crypton-x509-validation data-default-class memory mtl network
+    serialise transformers unix-time
   ];
   testHaskellDepends = [
     asn1-types async base bytestring crypton crypton-x509
-    crypton-x509-validation data-default-class hourglass QuickCheck
-    tasty tasty-quickcheck
+    crypton-x509-validation data-default-class hourglass hspec
+    QuickCheck serialise
   ];
-  benchmarkHaskellDepends = [
-    asn1-types async base bytestring crypton crypton-x509
-    crypton-x509-validation data-default-class gauge hourglass
-    QuickCheck tasty-quickcheck
-  ];
+  testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;
@@ -34,7 +33,7 @@ mkDerivation {
   doBenchmark = false;
   hyperlinkSource = false;
   homepage = "https://github.com/haskell-tls/hs-tls";
-  description = "TLS/SSL protocol native implementation (Server and Client)";
+  description = "TLS protocol native implementation";
   license = lib.licenses.bsd3;
   broken = false;
 }

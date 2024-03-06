@@ -49,23 +49,6 @@ final: prev: {
       })
     prev.language-haskell-extract;
 
-  lens-family-th = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/lens-family-th/01.patch
-        ];
-      })
-    prev.lens-family-th;
-
-  parsec-class = overrideCabal
-    (_:
-      {
-        patches = [
-        ];
-      })
-    prev.parsec-class;
-
   pgp-wordlist = overrideCabal
     (_:
       {
