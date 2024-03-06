@@ -8,8 +8,8 @@
 }:
 mkDerivation {
   pname = "warp";
-  version = "3.3.31";
-  sha256 = "7ca9c7df2ba44ffe225df63866f32b14b70ea2c045ff9301bac982ce377ec38d";
+  version = "3.4.0";
+  sha256 = "e5e8701c12b9cec41d66a80b6a90779fb8b63d624114665f29ca1671d5c7c85c";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -28,8 +28,10 @@ mkDerivation {
   ];
   testToolDepends = [ hspec-discover ];
   benchmarkHaskellDepends = [
-    auto-update base bytestring containers crypton-x509 gauge hashable
-    http-date http-types network recv time-manager unix unliftio
+    array auto-update base bytestring case-insensitive containers
+    crypton-x509 gauge ghc-prim hashable http-date http-types network
+    recv streaming-commons text time-manager unix unliftio vault wai
+    word8
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

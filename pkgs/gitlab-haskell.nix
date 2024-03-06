@@ -1,17 +1,17 @@
-{ mkDerivation, aeson, ansi-wl-pprint, base, bytestring, connection
-, http-client, http-conduit, http-types, lib, mtl, tasty
-, tasty-hunit, temporary, text, time, transformers, tree-diff, unix
-, unordered-containers, vector
+{ mkDerivation, aeson, ansi-wl-pprint, base, bytestring
+, crypton-connection, http-client, http-conduit, http-types, lib
+, mtl, tasty, tasty-hunit, temporary, text, time, transformers
+, tree-diff, unix, unordered-containers, vector
 }:
 mkDerivation {
   pname = "gitlab-haskell";
-  version = "1.0.0.3";
-  sha256 = "563292ced05199a5e31cdf453e36a82383243628e78f4870fcee1a7264d7ad49";
+  version = "1.0.0.5";
+  sha256 = "fcf655328d39468722d8360feeef9ad05127df0e41917471f6f2e3b02f711b3e";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = true;
   libraryHaskellDepends = [
-    aeson base bytestring connection http-client http-conduit
+    aeson base bytestring crypton-connection http-client http-conduit
     http-types mtl temporary text time transformers unix
   ];
   testHaskellDepends = [

@@ -3,19 +3,19 @@
 , crypton, directory, filepath, gauge, hspec, hspec-discover
 , http-types, lib, network, network-byte-order, network-control
 , network-run, random, stm, text, time-manager, typed-process
-, unix-time, unliftio, unordered-containers, vector
+, unix-time, unliftio, unordered-containers, utf8-string, vector
 }:
 mkDerivation {
   pname = "http2";
-  version = "5.0.1";
-  sha256 = "3bf0f51b8753b7c3f9e80aab6d5af40c49ed3b3c16dc6498c3f1d42301a499d5";
+  version = "5.1.2";
+  sha256 = "9ded1916b3a5a349c2b6d72792de18a7fd273bbb14610584e56ebb46e1f9e83e";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     array async base bytestring case-insensitive containers http-types
     network network-byte-order network-control stm time-manager
-    unix-time unliftio
+    unix-time unliftio utf8-string
   ];
   testHaskellDepends = [
     aeson aeson-pretty async base base16-bytestring bytestring crypton

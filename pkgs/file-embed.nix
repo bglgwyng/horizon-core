@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "file-embed";
-  version = "0.0.15.0";
-  sha256 = "f066b85d537a20252faa59489f6a854e4e8f39080f08730c9e195e418cec5bdd";
+  version = "0.0.16.0";
+  sha256 = "5f18672eff936355557cdd163905451205d7ee22742edac313dd27cf42a3f415";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

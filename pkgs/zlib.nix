@@ -3,15 +3,13 @@
 }:
 mkDerivation {
   pname = "zlib";
-  version = "0.6.3.0";
-  sha256 = "9eaa989ad4534438b5beb51c1d3a4c8f6a088fdff0b259a5394fbf39aaee04da";
-  revision = "4";
-  editedCabalFile = "0v8f3y0isi60c1ldmh5rvl08gjglwaqxs47csl8pi5bimxcpgsqr";
+  version = "0.7.0.0";
+  sha256 = "7e43c205e1e1ff5a4b033086ec8cce82ab658879e977c8ba02a6701946ff7a47";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base bytestring ];
-  librarySystemDepends = [ zlib ];
+  libraryPkgconfigDepends = [ zlib ];
   testHaskellDepends = [
     base bytestring QuickCheck tasty tasty-quickcheck
   ];
