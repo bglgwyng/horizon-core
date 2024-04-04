@@ -9,7 +9,7 @@
 
   inputs = {
     flake-parts.url = "github:hercules-ci/flake-parts";
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:nixos/nixpkgs/haskell-updates";
   };
 
   outputs =
@@ -46,7 +46,7 @@
               ghc = pkgs.haskell.compiler.ghc963;
               inherit haskellLib;
               initialPackages = import ./initial-packages.nix;
-              nonHackagePackages = self: super: { };
+              nonHackagePackages = { pkgs, haskellLib }: self: super: { };
             };
 
             legacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
@@ -59,7 +59,7 @@
               ghc = pkgs.haskell.compiler.ghc963;
               inherit haskellLib;
               initialPackages = import ./initial-packages.nix;
-              nonHackagePackages = self: super: { };
+              nonHackagePackages = { pkgs, haskellLib }: self: super: { };
             };
 
             packages = filterAttrs (_: isDerivation) legacyPackages;
