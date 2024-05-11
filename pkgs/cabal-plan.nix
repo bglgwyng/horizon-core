@@ -8,8 +8,8 @@ mkDerivation {
   pname = "cabal-plan";
   version = "0.7.3.0";
   sha256 = "ccdc54854b111727d99b77ed6333d9f60c7f5ee0240251b2e4788e005b715e66";
-  revision = "2";
-  editedCabalFile = "13y7ypl763wirrd2i5az9dcgw69vnrd7nb7xd6v3bcrxwj9snams";
+  revision = "3";
+  editedCabalFile = "1d9wii8gca1g7q6dr3y4yi08xnq2dw5wfk911abp34r5vf8zmgwm";
   configureFlags = [ "-fexe" ];
   isLibrary = true;
   isExecutable = true;

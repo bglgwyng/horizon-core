@@ -232,11 +232,11 @@
   }
 , { mapKey = "cabal-install"
   , mapValue =
-      "6a32a9f7524edbe82d853ec0c2b9095c5ce7234d59434359290bc52095bfcfa4"
+      "ebc6bbc7ccf63bc01102d2ed2c7c14ab46aeddf964878812d61ac8685bdef391"
   }
 , { mapKey = "cabal-install-solver"
   , mapValue =
-      "e05a519ff668c3a79b4edc4af21c1b9c52da582abe252345b24369318a513ae7"
+      "57b3871be8f26fffd532d09be7b213941614f4e866468495bb55baf86c8f9556"
   }
 , { mapKey = "cabal-plan"
   , mapValue =
@@ -416,7 +416,7 @@
   }
 , { mapKey = "deriving-compat"
   , mapValue =
-      "51456c1c5a4fdc0511d1f27e4f4baee490b6051bc77cb6756dd022ae00c97e9c"
+      "2ae01ef80d3ce3a6fb4f0d3e4804026154beb8c8048a79741ac6513cc0dce6db"
   }
 , { mapKey = "derp"
   , mapValue =
@@ -632,7 +632,7 @@
   }
 , { mapKey = "hackage-security"
   , mapValue =
-      "328d6adf678ea849648962819282d6759f40a49b0d65db7051f612bc65091c08"
+      "577a6e262a05c724731fa30fab6c0ece00e5d9707093e0b160d841340e649fba"
   }
 , { mapKey = "half"
   , mapValue =
@@ -688,7 +688,7 @@
   }
 , { mapKey = "hnix-store-core"
   , mapValue =
-      "d74c21940fde06c7acc2785aaf09201bc6aadb712b78c59974bf04957431b52f"
+      "1c9b9116dabba2dbd4009578d19cf85d9f56b48a878463c90c4e84f0cba8c5b9"
   }
 , { mapKey = "hnix-store-remote"
   , mapValue =
@@ -884,7 +884,7 @@
   }
 , { mapKey = "lens"
   , mapValue =
-      "dfe1281469a0fbe5f337afc620bb33cc885019792654ed3e297a42f3d89b666d"
+      "150d6db23b895ba271544c6fd82575f0bd4a07323e912e8f36b023d8424b5c67"
   }
 , { mapKey = "lens-aeson"
   , mapValue =
@@ -1105,10 +1105,6 @@
 , { mapKey = "optparse-applicative"
   , mapValue =
       "bd2d85dbb78bbd374ceb9e16d192866e0f052d92e6f8d97af0f32e3f2c69eb10"
-  }
-, { mapKey = "os-string"
-  , mapValue =
-      "016e2f5ae93ef916ef41400352c95181b8d1862426fb4fa92e0a96958d4ae491"
   }
 , { mapKey = "parallel"
   , mapValue =
@@ -1500,7 +1496,7 @@
   }
 , { mapKey = "tar"
   , mapValue =
-      "aaeaeff8fbfc24c29ed48b011918330f554d32a62ce0464720641d27903b15ad"
+      "60590a1d7b53c8731d00127b130e8570a668dcd966fd1fb1c5df68300f4c103f"
   }
 , { mapKey = "tasty"
   , mapValue =

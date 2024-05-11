@@ -63,12 +63,12 @@ let packages =
       , cabal-install =
           H.callGit
             "https://github.com/haskell/cabal"
-            "5a67423c98b745a442c48a717b3a696a765ad535"
+            "56fb1dc9baa20b079eb0fa84ccafb284a6e91d41"
             (Some "cabal-install/")
       , cabal-install-solver =
           H.callGit
             "https://github.com/haskell/cabal"
-            "5a67423c98b745a442c48a717b3a696a765ad535"
+            "56fb1dc9baa20b079eb0fa84ccafb284a6e91d41"
             (Some "cabal-install-solver/")
       , cabal-plan = H.callHackage "cabal-plan" "0.7.3.0"
       , cabal2nix = H.callHackage "cabal2nix" "2.19.1"
@@ -118,7 +118,7 @@ let packages =
           H.callHackage "data-default-instances-old-locale" "0.0.1"
       , data-fix = H.callHackage "data-fix" "0.3.2"
       , dec = H.callHackage "dec" "0.0.5"
-      , deriving-compat = H.callHackage "deriving-compat" "0.6.5"
+      , deriving-compat = H.callHackage "deriving-compat" "0.6.6"
       , derp = H.callHackage "derp" "0.1.6"
       , dhall = H.callHackage "dhall" "1.42.1"
       , dhall-docs = H.callHackage "dhall-docs" "1.0.11"
@@ -176,7 +176,7 @@ let packages =
       , gitrev = H.callHackage "gitrev" "1.3.1"
       , groups = H.callHackage "groups" "0.5.3"
       , hackage-db = H.callHackage "hackage-db" "2.1.3"
-      , hackage-security = H.callHackage "hackage-security" "0.6.2.4"
+      , hackage-security = H.callHackage "hackage-security" "0.6.2.6"
       , half = H.callHackage "half" "0.3.1"
       , happy = H.callHackage "happy" "1.20.1.1"
       , hashable = H.callHackage "hashable" "1.4.3.0"
@@ -190,7 +190,7 @@ let packages =
       , hfsevents = H.callHackage "hfsevents" "0.1.7"
       , hinotify = H.callHackage "hinotify" "0.4.1"
       , hnix = H.callHackage "hnix" "0.17.0"
-      , hnix-store-core = H.callHackage "hnix-store-core" "0.7.0.0"
+      , hnix-store-core = H.callHackage "hnix-store-core" "0.6.1.0"
       , hnix-store-remote = H.callHackage "hnix-store-remote" "0.6.0.0"
       , hoogle =
           H.callGit
@@ -257,7 +257,7 @@ let packages =
       , language-haskell-extract =
           H.callHackage "language-haskell-extract" "0.2.4"
       , language-nix = H.callHackage "language-nix" "2.2.0"
-      , lens = H.callHackage "lens" "5.2.3"
+      , lens = H.callHackage "lens" "5.3.1"
       , lens-aeson = H.callHackage "lens-aeson" "1.2.3"
       , lens-family = H.callHackage "lens-family" "2.1.2"
       , lens-family-core = H.callHackage "lens-family-core" "2.1.2"
@@ -313,7 +313,6 @@ let packages =
       , optics-core = H.callHackage "optics-core" "0.4.1.1"
       , optional-args = H.callHackage "optional-args" "1.0.2"
       , optparse-applicative = H.callHackage "optparse-applicative" "0.18.1.0"
-      , os-string = H.callHackage "os-string" "2.0.2"
       , parallel = H.callHackage "parallel" "3.2.2.0"
       , parsec-class = H.callHackage "parsec-class" "1.0.1.0"
       , parser-combinators = H.callHackage "parser-combinators" "1.3.0"
@@ -416,7 +415,7 @@ let packages =
       , sydtest = H.callHackage "sydtest" "0.15.1.1"
       , sydtest-discover = H.callHackage "sydtest-discover" "0.0.0.4"
       , tagged = H.callHackage "tagged" "0.8.8"
-      , tar = H.callHackage "tar" "0.6.1.0"
+      , tar = H.callHackage "tar" "0.6.2.0"
       , tasty = H.callHackage "tasty" "1.5"
       , tasty-bench = H.callHackage "tasty-bench" "0.3.5"
       , tasty-discover = H.callHackage "tasty-discover" "5.0.0"

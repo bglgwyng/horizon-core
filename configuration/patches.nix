@@ -4,33 +4,6 @@ with haskellLib;
 
 final: prev: {
 
-  bifunctors = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/bifunctors/01.patch
-        ];
-      })
-    prev.bifunctors;
-
-  cmdargs = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/cmdargs/01.patch
-        ];
-      })
-    prev.cmdargs;
-
-  deriving-compat = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/deriving-compat/01.patch
-        ];
-      })
-    prev.deriving-compat;
-
   doctest-parallel = overrideCabal
     (_:
       {
@@ -57,15 +30,6 @@ final: prev: {
         ];
       })
     prev.fingertree-psqueue;
-
-  free = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/free/01.patch
-        ];
-      })
-    prev.free;
 
   hashable = overrideCabal
     (_:
@@ -94,15 +58,6 @@ final: prev: {
       })
     prev.hpack;
 
-  invariant = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/invariant/01.patch
-        ];
-      })
-    prev.invariant;
-
   language-haskell-extract = overrideCabal
     (_:
       {
@@ -111,24 +66,6 @@ final: prev: {
         ];
       })
     prev.language-haskell-extract;
-
-  lens = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/lens/01.patch
-        ];
-      })
-    prev.lens;
-
-  lens-family-th = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/lens-family-th/01.patch
-        ];
-      })
-    prev.lens-family-th;
 
   pgp-wordlist = overrideCabal
     (_:
@@ -148,15 +85,6 @@ final: prev: {
       })
     prev.rebase;
 
-  reflection = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/reflection/01.patch
-        ];
-      })
-    prev.reflection;
-
   semirings = overrideCabal
     (_:
       {
@@ -174,23 +102,5 @@ final: prev: {
         ];
       })
     prev.th-compat;
-
-  th-utilities = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/th-utilities/01.patch
-        ];
-      })
-    prev.th-utilities;
-
-  vector-th-unbox = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/vector-th-unbox/01.patch
-        ];
-      })
-    prev.vector-th-unbox;
 
 }

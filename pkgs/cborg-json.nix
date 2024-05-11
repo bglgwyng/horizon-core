@@ -7,6 +7,8 @@ mkDerivation {
   pname = "cborg-json";
   version = "0.2.6.0";
   sha256 = "db0b7140ca041ac50652c0a6859eb01cdaabbcdf81fbf601d3b45ecf6b6cdddc";
+  revision = "1";
+  editedCabalFile = "0bgr0m1p4r2snp8d1irsyql2a9kcpp09lkajjfsyqq8riaf75a2v";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

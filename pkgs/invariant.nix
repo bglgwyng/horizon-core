@@ -8,8 +8,8 @@ mkDerivation {
   pname = "invariant";
   version = "0.6.2";
   sha256 = "c36485e8088a57e9df1a93881211a1c09e8920ce1b14bfa141cac9f75b7ee108";
-  revision = "1";
-  editedCabalFile = "1zxvv6q03jsn343pdx53knmjq8l6p2fggvqyfkpgjgvcwf7iaf23";
+  revision = "2";
+  editedCabalFile = "1r5xajvz8ibicfaxdxsaxy21ag5sd0hdsy5n7dfb1lfknd1ssxnx";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

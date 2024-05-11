@@ -5,10 +5,8 @@
 }:
 mkDerivation {
   pname = "deriving-compat";
-  version = "0.6.5";
-  sha256 = "47412ecf53461a43d4cc2b705cbc9bb4a958bff7b9008a2582c26b73df5532f3";
-  revision = "1";
-  editedCabalFile = "093kv76593jr1af12c5idqr97mbkf9vs93zbhrw7kcqwiydpsi91";
+  version = "0.6.6";
+  sha256 = "61fe93fd01405cc447ba85ea477183b0beb8b2639963f900719392d21c4756b9";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
