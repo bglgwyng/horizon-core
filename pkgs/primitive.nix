@@ -7,6 +7,8 @@ mkDerivation {
   pname = "primitive";
   version = "0.9.0.0";
   sha256 = "696d4bd291c94d736142d6182117dca4258d3ef28bfefdb649ac8b5ecd0999c7";
+  revision = "1";
+  editedCabalFile = "0g6rsz6hbpyfwbai04gmxil7wfcs1nd0xxcycvqwfn9mkr0ca21f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

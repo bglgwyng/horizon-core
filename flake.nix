@@ -31,7 +31,7 @@
           "x86_64-linux"
         ];
         imports = [
-          inputs.horizon-hoogle.flakeModule
+#          inputs.horizon-hoogle.flakeModule
         ];
         perSystem = { pkgs, system, ... }:
           let

@@ -5,8 +5,8 @@ mkDerivation {
   pname = "tls-session-manager";
   version = "0.0.5";
   sha256 = "b5e0f6527d607d26a513f280228d2a8b2706b653786f99f720374e3d19d2d47d";
-  revision = "1";
-  editedCabalFile = "109d07s6gp5flhhnsy96fnz1i0y9r7j2c06ql7k9gv8xaa8pa9s9";
+  revision = "2";
+  editedCabalFile = "1qlm2y0zjcf3dsqnv0pi730bmbl4nqk3r0a826fydpaphv1xgh6v";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

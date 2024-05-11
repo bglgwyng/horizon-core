@@ -5,8 +5,8 @@ mkDerivation {
   pname = "generic-deriving";
   version = "1.14.5";
   sha256 = "ea9f74049bdfae8159738e42beed07ca7ecd7483192407fd29afdde11a339449";
-  revision = "1";
-  editedCabalFile = "1fv2fy6f0wmsxghyn1ywl3zqvdlcv6sd6hqw02pgvhjjzavsysc0";
+  revision = "3";
+  editedCabalFile = "1cgbxczwkgzm44pqd2i7cfa2ka88mz13l037xa0h74vvrgrpapk4";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -1,7 +1,7 @@
-{ mkDerivation, HUnit, QuickCheck, array, assoc, base, base-compat
-, base-orphans, bifunctors, bytestring, call-stack, comonad
-, containers, contravariant, criterion, deepseq, distributive
-, exceptions, filepath, free, generic-deriving, ghc-prim, hashable
+{ mkDerivation, HUnit, QuickCheck, array, assoc, base, base-orphans
+, bifunctors, bytestring, call-stack, comonad, containers
+, contravariant, criterion, deepseq, distributive, exceptions
+, filepath, free, generic-deriving, ghc-prim, hashable
 , indexed-traversable, indexed-traversable-instances
 , kan-extensions, lib, mtl, parallel, profunctors, reflection
 , semigroupoids, simple-reflect, strict, tagged, template-haskell
@@ -11,10 +11,8 @@
 }:
 mkDerivation {
   pname = "lens";
-  version = "5.2.3";
-  sha256 = "df1e8ca8dd89d884994e0c80761a972088326fa43ed5d47c01b14abb710b994d";
-  revision = "2";
-  editedCabalFile = "0pnhyw3v9dbirh461hcyhds1mpj06qhs81ij7c387wyzdb3qfwk3";
+  version = "5.3.1";
+  sha256 = "dac3ff7abd483ef36956882631fdcde922e086b51f459c0c02e690c6b7f24b6c";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -33,7 +31,7 @@ mkDerivation {
     test-framework-quickcheck2 text transformers
   ];
   benchmarkHaskellDepends = [
-    base base-compat bytestring comonad containers criterion deepseq
+    base bytestring comonad containers criterion deepseq
     generic-deriving transformers unordered-containers vector
   ];
   enableLibraryProfiling = true;

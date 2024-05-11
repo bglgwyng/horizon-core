@@ -9,6 +9,8 @@ mkDerivation {
   pname = "http2";
   version = "5.1.2";
   sha256 = "9ded1916b3a5a349c2b6d72792de18a7fd273bbb14610584e56ebb46e1f9e83e";
+  revision = "1";
+  editedCabalFile = "10k46jg4rbs3nn5fjak9jh0ldri9514ix843180i3ha18z1dsl8r";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;

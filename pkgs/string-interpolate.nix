@@ -8,6 +8,8 @@ mkDerivation {
   pname = "string-interpolate";
   version = "0.3.3.0";
   sha256 = "2bc32e795d409e9b757d819684e2b2dd564c3ec72fda98b703092711774c95d4";
+  revision = "1";
+  editedCabalFile = "1xys5lmy4xj9z2yj3lnhcv43wi4yqgchkbkd0adr8m6snfpabbcl";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

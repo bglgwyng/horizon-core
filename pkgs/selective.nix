@@ -3,8 +3,8 @@ mkDerivation {
   pname = "selective";
   version = "0.7";
   sha256 = "cf1952b03aaa98db4706dbf57ed76b9fa46921fb71c2020d7ad59d721d741c36";
-  revision = "1";
-  editedCabalFile = "0ibky7kzs4rc0dz1m2116fb6q4ziwrb49vjbhfy6ns1qb205ag8f";
+  revision = "2";
+  editedCabalFile = "1lrbw2ii7361hwijfaaw8zrlfqz14dik7wjb23bvn2749kvxms1s";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

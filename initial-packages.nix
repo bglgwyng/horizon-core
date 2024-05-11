@@ -556,8 +556,6 @@ self: with pkgs.haskell.lib; {
 
   optparse-applicative = f self "optparse-applicative" (self.callPackage (./pkgs/optparse-applicative.nix) { });
 
-  os-string = f self "os-string" (self.callPackage (./pkgs/os-string.nix) { });
-
   parallel = f self "parallel" (self.callPackage (./pkgs/parallel.nix) { });
 
   parsec-class = f self "parsec-class" (self.callPackage (./pkgs/parsec-class.nix) { });

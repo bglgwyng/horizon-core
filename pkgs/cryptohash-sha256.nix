@@ -5,8 +5,8 @@ mkDerivation {
   pname = "cryptohash-sha256";
   version = "0.11.102.1";
   sha256 = "73a7dc7163871a80837495039a099967b11f5c4fe70a118277842f7a713c6bf6";
-  revision = "3";
-  editedCabalFile = "1204ybm4685yc78mpyriwbplg3ppciid3g1b79562zwqc58hdnq3";
+  revision = "4";
+  editedCabalFile = "1gdc6clkyx5dlf8g9pn8gbknvwjjhbnm1sy6pai7rarvgdm7a390";
   configureFlags = [ "-fuse-cbits" ];
   isLibrary = true;
   isExecutable = true;
@@ -24,7 +24,7 @@ mkDerivation {
   doCheck = false;
   doBenchmark = false;
   hyperlinkSource = false;
-  homepage = "https://github.com/hvr/cryptohash-sha256";
+  homepage = "https://github.com/haskell-hvr/cryptohash-sha256";
   description = "Fast, pure and practical SHA-256 implementation";
   license = lib.licenses.bsd3;
   broken = false;

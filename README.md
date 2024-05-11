@@ -77,8 +77,4 @@ nix run develop/#feedback -- build
 
 ## Hoogle
 
-To run a hoogle server containing the entire package set. Do
-
-```
-nix run .#run-hoogle
-```
+Hoogle is currently disabled for this package set.

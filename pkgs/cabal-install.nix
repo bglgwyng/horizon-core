@@ -15,8 +15,8 @@ mkDerivation {
   version = "3.11.0.0";
   src = fetchgit {
     url = "https://github.com/haskell/cabal";
-    sha256 = "1lj3gb8p7xby33ifc0mcx4bsph3kir7d875izlb83fs9v4qsd0v7";
-    rev = "5a67423c98b745a442c48a717b3a696a765ad535";
+    sha256 = "06njfn6glpi9kjy47y4mr3mma22xa01f7hgpk5gfy8rsd5icph25";
+    rev = "56fb1dc9baa20b079eb0fa84ccafb284a6e91d41";
     fetchSubmodules = true;
   };
   postUnpack = "sourceRoot+=/cabal-install/; echo source root reset to $sourceRoot";

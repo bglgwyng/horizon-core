@@ -8,8 +8,8 @@ mkDerivation {
   pname = "tls";
   version = "2.0.1";
   sha256 = "98658cb0394a9cd08c56c5fe11a6c96f16c892a2a594db421cd72e0e7f7be684";
-  revision = "1";
-  editedCabalFile = "0nrzk8yjbnzw1d4cjw03hayny1jx99a6y131903i5jdfafrqsla0";
+  revision = "2";
+  editedCabalFile = "14slcayp726a0b0ikvmhi4zgf6pfpx6kqj4gr12yfrzl5l5ca17y";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
