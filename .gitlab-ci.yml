@@ -1,5 +1,6 @@
 stages:
 - build
+- devour
 
 build:
   stage: build
@@ -23,3 +24,13 @@ build:
          - hpack
          - jailbreak-cabal
          - sydtest
+
+devour:
+  stage: devour
+  script:
+  - nix build github:srid/devour-flake#packages.$SYSTEM.default -L --no-link --print-out-paths --override-input flake . --keep-going
+  parallel:
+    matrix:
+      - SYSTEM:
+         - aarch64-darwin
+         - x86_64-linux
