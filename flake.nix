@@ -56,7 +56,7 @@
               inherit ghc;
               inherit haskellLib;
               initialPackages = import ./initial-packages.nix;
-              nonHackagePackages = self: super: { };
+              nonHackagePackages = { pkgs, haskellLib }: self: super: { };
             };
 
             packages = filterAttrs (_: isDerivation) legacyPackages;
