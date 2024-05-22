@@ -85,15 +85,6 @@ final: prev: {
       })
     prev.rebase;
 
-  semirings = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/semirings/01.patch
-        ];
-      })
-    prev.semirings;
-
   th-compat = overrideCabal
     (_:
       {
