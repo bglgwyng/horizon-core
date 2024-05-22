@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "criterion-measurement";
-  version = "0.2.1.0";
-  sha256 = "ddce822e11be48a56ac1cb3c752847ac5fe04743728268207482aee8713eeda5";
+  version = "0.2.2.0";
+  sha256 = "0901867664c04f436e8dce54967bda08a6045530b808abae47cec60990459ecd";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -1,12 +1,12 @@
-{ mkDerivation, base, lib, tasty, tasty-hunit }:
+{ mkDerivation, base, ghc-heap, lib, tasty, tasty-hunit }:
 mkDerivation {
   pname = "wherefrom-compat";
-  version = "0.1.1.0";
-  sha256 = "6dec34c4aacb1dc9930ea376e652c18b52d390193c5387875618aaa94d5d7f93";
+  version = "0.2.0.0";
+  sha256 = "0daca1a307f3ad2da8f61ad88f9471a1c3af8b0eccef4e739c1b7c0dae9fc26b";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base ];
+  libraryHaskellDepends = [ base ghc-heap ];
   testHaskellDepends = [ base tasty tasty-hunit ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

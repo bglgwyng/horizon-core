@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "haskell-src-meta";
-  version = "0.8.13";
-  sha256 = "ea0281c916585d3ff4ce0594b000ac844031cab6e0eb16fba4fe0f019aa2c025";
+  version = "0.8.14";
+  sha256 = "0490cb5c809688865276bcd4cc0536ce8d00b248529c1d00b7ff67a33ba57136";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -3,10 +3,8 @@
 }:
 mkDerivation {
   pname = "reflection";
-  version = "2.1.7";
-  sha256 = "6cbb18a8b02871533bb8b641dc6f76813a097d94404e5808bb5d52b0f0e415fd";
-  revision = "1";
-  editedCabalFile = "011s5ci385yccv576d1mh0n7v5k2pbmqkx1swlb5sq1sk3qb7dgj";
+  version = "2.1.8";
+  sha256 = "922e9ff67958ed1bca19000a9d59153ed3152ef775e9018d5853488e4f4189cd";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

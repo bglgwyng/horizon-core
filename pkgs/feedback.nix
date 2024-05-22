@@ -1,21 +1,21 @@
 { mkDerivation, autodocodec, autodocodec-yaml, base, bytestring
 , conduit, containers, envparse, fsnotify, lib
-, optparse-applicative, path, path-io, pretty-show
+, optparse-applicative, path, path-io, pretty-show, process
 , safe-coloured-text, safe-coloured-text-layout
 , safe-coloured-text-terminfo, text, time, typed-process, unix
 , unliftio, yaml
 }:
 mkDerivation {
   pname = "feedback";
-  version = "0.1.0.4";
-  sha256 = "dc74f4dd9f363a10c90f2cc41e3ce5ebf7f92c9f2e85c4bb7473e72ab244ec74";
+  version = "0.1.0.5";
+  sha256 = "148868e75ed8cf95a7c645b65891cfeaaff211f2573a6867031dc16e6df4253c";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     autodocodec autodocodec-yaml base bytestring conduit containers
     envparse fsnotify optparse-applicative path path-io pretty-show
-    safe-coloured-text safe-coloured-text-layout
+    process safe-coloured-text safe-coloured-text-layout
     safe-coloured-text-terminfo text time typed-process unix unliftio
     yaml
   ];

@@ -1,0 +1,20 @@
+{ mkDerivation, lib }:
+mkDerivation {
+  pname = "libyaml-clib";
+  version = "0.2.5";
+  sha256 = "04526bc54e5fcf471c2bd22854e6b519e162a6e3d654e866cd8862103c725149";
+  isLibrary = true;
+  isExecutable = false;
+  enableSeparateDataOutput = false;
+  enableLibraryProfiling = true;
+  enableExecutableProfiling = true;
+  doHaddock = false;
+  jailbreak = true;
+  doCheck = false;
+  doBenchmark = false;
+  hyperlinkSource = false;
+  homepage = "https://github.com/hasufell/streamly-yaml#readme";
+  description = "libyaml clibs";
+  license = lib.licenses.mit;
+  broken = false;
+}

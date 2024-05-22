@@ -4,10 +4,8 @@
 }:
 mkDerivation {
   pname = "blaze-html";
-  version = "0.9.1.2";
-  sha256 = "60503f42546c6c1b954014d188ea137e43d74dcffd2bf6157c113fd91a0c394c";
-  revision = "4";
-  editedCabalFile = "0l645sbq8igqgvqnjdq89kys0vv8zf8l0x895w9742rj50wash1f";
+  version = "0.9.2.0";
+  sha256 = "65542ef39f7644a3d76afcadeb976d3e334c6947516b7313fcb59165cea1608f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -122,8 +122,6 @@ self: with pkgs.haskell.lib; {
 
   cabal-install-solver = f self "cabal-install-solver" (self.callPackage (./pkgs/cabal-install-solver.nix) { });
 
-  cabal-plan = f self "cabal-plan" (self.callPackage (./pkgs/cabal-plan.nix) { });
-
   cabal2nix = f self "cabal2nix" (self.callPackage (./pkgs/cabal2nix.nix) { });
 
   call-stack = f self "call-stack" (self.callPackage (./pkgs/call-stack.nix) { });
@@ -137,6 +135,8 @@ self: with pkgs.haskell.lib; {
   cereal = f self "cereal" (self.callPackage (./pkgs/cereal.nix) { });
 
   cereal-vector = f self "cereal-vector" (self.callPackage (./pkgs/cereal-vector.nix) { });
+
+  character-ps = f self "character-ps" (self.callPackage (./pkgs/character-ps.nix) { });
 
   charset = f self "charset" (self.callPackage (./pkgs/charset.nix) { });
 
@@ -398,6 +398,8 @@ self: with pkgs.haskell.lib; {
 
   http-date = f self "http-date" (self.callPackage (./pkgs/http-date.nix) { });
 
+  http-semantics = f self "http-semantics" (self.callPackage (./pkgs/http-semantics.nix) { });
+
   http-types = f self "http-types" (self.callPackage (./pkgs/http-types.nix) { });
 
   http2 = f self "http2" (self.callPackage (./pkgs/http2.nix) { });
@@ -457,6 +459,8 @@ self: with pkgs.haskell.lib; {
   libxml = f self "libxml" (self.callPackage (./pkgs/libxml.nix) { });
 
   libyaml = f self "libyaml" (self.callPackage (./pkgs/libyaml.nix) { });
+
+  libyaml-clib = f self "libyaml-clib" (self.callPackage (./pkgs/libyaml-clib.nix) { });
 
   lifted-async = f self "lifted-async" (self.callPackage (./pkgs/lifted-async.nix) { });
 

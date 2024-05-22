@@ -5,10 +5,8 @@
 }:
 mkDerivation {
   pname = "scientific";
-  version = "0.3.7.0";
-  sha256 = "a3a121c4b3d68fb8b9f8c709ab012e48f090ed553609247a805ad070d6b343a9";
-  revision = "7";
-  editedCabalFile = "1wkf63yiklpxgagvsq13ddvhg128l4yk50ajz2giclxl36mmb5wh";
+  version = "0.3.8.0";
+  sha256 = "13b343bca8aa26d7718e52e622e5a118056653edafcbc7ccc5333be7217218cf";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

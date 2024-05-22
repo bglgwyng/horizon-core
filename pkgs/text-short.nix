@@ -1,16 +1,13 @@
-{ mkDerivation, base, binary, bytestring, deepseq, fetchgit
-, ghc-prim, hashable, lib, tasty, tasty-hunit, tasty-quickcheck
+{ mkDerivation, base, binary, bytestring, deepseq, ghc-prim
+, hashable, lib, tasty, tasty-hunit, tasty-quickcheck
 , template-haskell, text
 }:
 mkDerivation {
   pname = "text-short";
-  version = "0.1.5.1";
-  src = fetchgit {
-    url = "https://github.com/haskell-hvr/text-short";
-    sha256 = "0gnc83q4a81rbimn242fxxin4fjyhwqbmdsc5irq893iw7ipqxrl";
-    rev = "9c4c133afc0b0d284e9c61477dcb9a20862f49f8";
-    fetchSubmodules = true;
-  };
+  version = "0.1.6";
+  sha256 = "8173ea138d7dc398747b636012bf6e79e17186560b8a7a7fc9e6456d78556eab";
+  revision = "1";
+  editedCabalFile = "0ir38dm5n8a398lbn0alk9g03cncnxjlqx9jg0qp0dhckgrrqwm6";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

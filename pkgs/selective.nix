@@ -1,14 +1,12 @@
 { mkDerivation, QuickCheck, base, containers, lib, transformers }:
 mkDerivation {
   pname = "selective";
-  version = "0.7";
-  sha256 = "cf1952b03aaa98db4706dbf57ed76b9fa46921fb71c2020d7ad59d721d741c36";
-  revision = "2";
-  editedCabalFile = "1lrbw2ii7361hwijfaaw8zrlfqz14dik7wjb23bvn2749kvxms1s";
+  version = "0.7.0.1";
+  sha256 = "dbfb4be71c7956f54e099c34ffe538dfaa99ed3911208df5828563da22b6aee3";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base containers transformers ];
+  libraryHaskellDepends = [ base transformers ];
   testHaskellDepends = [ base containers QuickCheck transformers ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "cookie";
-  version = "0.4.6";
-  sha256 = "8c41a956c32b9733d525a53d43b0338a236a34d36658ecc4364c8249a6664baa";
+  version = "0.5.0";
+  sha256 = "0e51fe7090f8fbcd844bb7d1b7d9ed95b18ed3136a44836a9ce35f0a72a61a9d";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
