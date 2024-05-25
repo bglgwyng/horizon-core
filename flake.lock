@@ -44,11 +44,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1716310486,
-        "narHash": "sha256-60TNOxjfo63+QNOwFH1wrRxMoqaZ0QKPJeJoDMdB+I4=",
+        "lastModified": 1716628657,
+        "narHash": "sha256-/9qChNYo4Z8oJnst7TpNiGXxN6r07PRFQKIRKWWv1g8=",
         "ref": "refs/heads/master",
-        "rev": "0516ee5480755d228fcfa213114d33c2ac4d3efa",
-        "revCount": 79,
+        "rev": "a72e840452086a81cdf1cc16fb66809bf3ec52d1",
+        "revCount": 87,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages"
       },
@@ -74,11 +74,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1716310156,
-        "narHash": "sha256-1AP7rJABf/o4zOl9E+l+Y1HvRJvdecoFO/FyQxkXw94=",
+        "lastModified": 1716628408,
+        "narHash": "sha256-owaGnYzy8NQxaB9KpdsMdDJ5i2WWb9OBrCmAlrdY9OA=",
         "ref": "refs/heads/master",
-        "rev": "f4ea8106cf54e8388af7e86bb83871b2cc08d00e",
-        "revCount": 95,
+        "rev": "1ff3a6b692dbb3fe21533e84502d5c1f4790c4a9",
+        "revCount": 101,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/ghc/horizon-ghc"
       },
@@ -133,11 +133,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1709054084,
-        "narHash": "sha256-qf+TYj2fR8UQ7+oIXBUYIcZg10fIe6zoiIbK+CDy6cM=",
+        "lastModified": 1709796500,
+        "narHash": "sha256-No1tx+wo5DjOCPAF6ayhQlRMB3jD6kKdp/9bh/dSN9c=",
         "ref": "refs/heads/master",
-        "rev": "ba907ba4ed6d58d65d88807a665881b51a0445d0",
-        "revCount": 15,
+        "rev": "688f425ae7fdc0bb76b907863d27c5efaa19ce8a",
+        "revCount": 17,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/nix/nixica-library"
       },
@@ -182,11 +182,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1715472870,
-        "narHash": "sha256-HkmTxdL9TrRBvFoZ3ShxhsmxEYVm+kQpc4tCvkn5QwY=",
+        "lastModified": 1716596003,
+        "narHash": "sha256-WW4LMtqDXBqXQ1TlMpCYZhpkwxQsr77RvLb8UfdaSXs=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "23ad7292c89ffeec621959fee9d121056bfa8acd",
+        "rev": "edc6c261ab4ffb277af409e37a52718a91b255bc",
         "type": "github"
       },
       "original": {
