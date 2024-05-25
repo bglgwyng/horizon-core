@@ -1,12 +1,16 @@
-{ mkDerivation, base, lib, psqueues, unix-time }:
+{ mkDerivation, QuickCheck, base, hspec, hspec-discover, lib
+, pretty-simple, psqueues, text, unix-time
+}:
 mkDerivation {
   pname = "network-control";
-  version = "0.0.2";
-  sha256 = "134e9c6f309641bfbb508d8c3957bca76a2715e71138f4c058dba675b06326d4";
+  version = "0.1.0";
+  sha256 = "97d6951affbee12f2af0932fd721ea85b1cdbb519f585b5c090c620b5a94732f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base psqueues unix-time ];
+  testHaskellDepends = [ base hspec pretty-simple QuickCheck text ];
+  testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;

@@ -1,14 +1,12 @@
-{ mkDerivation, base, lib, tagged }:
+{ mkDerivation, base, lib }:
 mkDerivation {
   pname = "assoc";
-  version = "1.1";
-  sha256 = "7aa2e6548b3d9d49a286ac20639479aaf6c47a1446113ed784d98737c5f60df4";
-  revision = "1";
-  editedCabalFile = "0li6d6mm2cavdmabs9l1z3bjhq8qzrdbl6dzh672dxma2wfgvl2n";
+  version = "1.1.1";
+  sha256 = "231149b7fef09f5dd95af51228615e3b296dbd0faadeca053e0644a4b13b0ff6";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base tagged ];
+  libraryHaskellDepends = [ base ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;

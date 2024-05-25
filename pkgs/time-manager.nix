@@ -1,8 +1,8 @@
 { mkDerivation, auto-update, base, lib, unliftio }:
 mkDerivation {
   pname = "time-manager";
-  version = "0.0.1";
-  sha256 = "07492523fabc69b8ec308f6276cc93df3dd060c91f23df2ac8a1f56d331ea05b";
+  version = "0.1.0";
+  sha256 = "62b10f55c8e018656785ebdf400ac1d7551f1ab593b70584f0735a60427c5ce4";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -1,13 +1,10 @@
-{ mkDerivation, HUnit, QuickCheck, base, base-compat, base-orphans
-, deepseq, hashable, lib, tagged, tasty, tasty-hunit
-, tasty-quickcheck, time
+{ mkDerivation, HUnit, QuickCheck, base, base-orphans, deepseq
+, hashable, lib, tagged, tasty, tasty-hunit, tasty-quickcheck, time
 }:
 mkDerivation {
   pname = "time-compat";
-  version = "1.9.6.1";
-  sha256 = "ad07bb00eb9678c2136d3680752b00acc4cbc522654bb3199bf31c61ef1e6b80";
-  revision = "6";
-  editedCabalFile = "0lpv1x3q4j7h0rn9pjdcf8armvkdgzw905hkprgzb9h33bq1wqqp";
+  version = "1.9.7";
+  sha256 = "c98fbea21d036c3263af186df0569b8425c87ad353b021353794743e4e631dcc";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -15,8 +12,8 @@ mkDerivation {
     base base-orphans deepseq hashable time
   ];
   testHaskellDepends = [
-    base base-compat deepseq hashable HUnit QuickCheck tagged tasty
-    tasty-hunit tasty-quickcheck time
+    base deepseq hashable HUnit QuickCheck tagged tasty tasty-hunit
+    tasty-quickcheck time
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "uuid-types";
-  version = "1.0.5.1";
-  sha256 = "0bec6d6982b3c92bfa5eab1d213be2d4b6696b9a2c3a1f1f05812dc3762dca2c";
+  version = "1.0.6";
+  sha256 = "7e0dd953483d6fd3ca49bcaed6b11f9e3c2787213479b2581e07747836b8357e";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

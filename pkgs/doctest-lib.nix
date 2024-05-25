@@ -1,12 +1,12 @@
-{ mkDerivation, base, lib, utility-ht }:
+{ mkDerivation, base, lib }:
 mkDerivation {
   pname = "doctest-lib";
-  version = "0.1.1";
-  sha256 = "d93c43256acf2f9bc2eb2667a113436bac5b8ba72e0944e841f29cbb71a9f706";
+  version = "0.1.1.1";
+  sha256 = "c7b03ea7e435368ba5d2a4be837fe33f832d185c8c5bba02d963c5df43ff63c1";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base utility-ht ];
+  libraryHaskellDepends = [ base ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;

@@ -4,24 +4,6 @@ with haskellLib;
 
 final: prev: {
 
-  doctest-parallel = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/doctest-parallel/01.patch
-        ];
-      })
-    prev.doctest-parallel;
-
-  extra = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/extra/01.patch
-        ];
-      })
-    prev.extra;
-
   fingertree-psqueue = overrideCabal
     (_:
       {
@@ -30,24 +12,6 @@ final: prev: {
         ];
       })
     prev.fingertree-psqueue;
-
-  hashable = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/hashable/01.patch
-        ];
-      })
-    prev.hashable;
-
-  haskell-src-meta = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/haskell-src-meta/01.patch
-        ];
-      })
-    prev.haskell-src-meta;
 
   hpack = overrideCabal
     (_:
@@ -67,6 +31,15 @@ final: prev: {
       })
     prev.language-haskell-extract;
 
+  nothunks = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/nothunks/01.patch
+        ];
+      })
+    prev.nothunks;
+
   pgp-wordlist = overrideCabal
     (_:
       {
@@ -84,14 +57,5 @@ final: prev: {
         ];
       })
     prev.rebase;
-
-  th-compat = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/th-compat/01.patch
-        ];
-      })
-    prev.th-compat;
 
 }

@@ -1,10 +1,8 @@
 { mkDerivation, base, lib, tagged, transformers }:
 mkDerivation {
   pname = "boring";
-  version = "0.2.1";
-  sha256 = "b1ffddf0f9d50ac8742aa01b270856d57937cc8f7aae783e3b5f3abee7aa3154";
-  revision = "1";
-  editedCabalFile = "0jrfhidd91k0bkb98qm8nvv9wizqa906mgr8qjkhxc4d7vcnc9cy";
+  version = "0.2.2";
+  sha256 = "928baf1fff69b17658fb7014a1cc3e220b3b69b52271ae9c0452f82d67b3ef86";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

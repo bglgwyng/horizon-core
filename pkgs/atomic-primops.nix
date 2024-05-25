@@ -1,8 +1,8 @@
 { mkDerivation, base, ghc-prim, lib, primitive }:
 mkDerivation {
   pname = "atomic-primops";
-  version = "0.8.5";
-  sha256 = "1ca55794c3adb8077c747e7cf1b3083b9938dbdadeab27555babbfdc87fa8b1f";
+  version = "0.8.7";
+  sha256 = "5ba6d923f8b3d0c107d80d89703bc0384a09564e6b52eaf117152c0e0dd19cf7";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

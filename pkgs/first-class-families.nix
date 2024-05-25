@@ -1,10 +1,8 @@
 { mkDerivation, base, lib }:
 mkDerivation {
   pname = "first-class-families";
-  version = "0.8.0.1";
-  sha256 = "4a1c8fbdbe01757ea8dc3190050d7a4a72c86e205d23676182292fe192c1da72";
-  revision = "3";
-  editedCabalFile = "1jb65cfdr33i0rlpnyzmi6m0gz3v36cficfji35q5c0hw1xliwz7";
+  version = "0.8.1.0";
+  sha256 = "b3eee2d63f643f8def9530089d4a0f8152587345e7a57625cea353b6ade0d6ff";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -1,15 +1,12 @@
-{ mkDerivation, base, base-compat, fetchgit, hspec, hspec-discover
-, lib, mtl, template-haskell
+{ mkDerivation, base, base-compat, hspec, hspec-discover, lib, mtl
+, template-haskell
 }:
 mkDerivation {
   pname = "th-compat";
-  version = "0.1.4";
-  src = fetchgit {
-    url = "https://github.com/haskell-compat/th-compat";
-    sha256 = "0w7gjy2assyggzhr8005msl7g3hwz6aw1s6swgnv5xn3wfwk4ixs";
-    rev = "f704cf647354a175b27fdb4509a40c1dc8d8b48a";
-    fetchSubmodules = true;
-  };
+  version = "0.1.5";
+  sha256 = "81f55fafc7afad7763c09cb8b7b4165ca3765edcf70ffa42c7393043a1382a1e";
+  revision = "2";
+  editedCabalFile = "0bhx6ahf89v7pm3s05b98rm2gbhi4yg8knnn5wchdkfg7jx5k6hj";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

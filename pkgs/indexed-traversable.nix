@@ -1,8 +1,8 @@
 { mkDerivation, array, base, containers, lib, transformers }:
 mkDerivation {
   pname = "indexed-traversable";
-  version = "0.1.3";
-  sha256 = "1d32925fb6f78e3a52a849b29fc4360df51c97be95ba8ac642517d3ff01a53d9";
+  version = "0.1.4";
+  sha256 = "58be09afdf3ad5a25c2aa0d2a7df80d602df09f4e76d3abf2b7cdb0e75d03b22";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

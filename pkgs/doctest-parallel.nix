@@ -6,8 +6,8 @@
 }:
 mkDerivation {
   pname = "doctest-parallel";
-  version = "0.3.1";
-  sha256 = "0dc7dcfe7de99c68e8b91657914d7189c3957986fce93d2144a6192645e47151";
+  version = "0.3.1.1";
+  sha256 = "8a4f797d9f195acc0de73e76385db13044503a2c425c7d04c47a13018000f3f6";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
