@@ -696,7 +696,7 @@
   }
 , { mapKey = "horizon-gen-nix"
   , mapValue =
-      "594c3d1a42c899d2ed511762c220bf4e13dfe37f9c688d3a526604875bab0e01"
+      "87a228279bd722c6ef7a3144d260d767ff1ca22d67bd72d977604512705d7f10"
   }
 , { mapKey = "horizon-spec"
   , mapValue =
