@@ -15,14 +15,7 @@
   };
 
   outputs =
-    inputs@
-    { self
-    , flake-parts
-    , horizon-build-packages
-    , nixpkgs
-    , ...
-    }:
-    flake-parts.lib.mkFlake { inherit inputs; }
+    inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; }
       {
         systems = [
           "aarch64-darwin"
@@ -31,7 +24,7 @@
           "x86_64-linux"
         ];
         imports = [
-#          inputs.horizon-hoogle.flakeModule
+          inputs.horizon-hoogle.flakeModule
         ];
         perSystem = { pkgs, system, ... }:
           let
@@ -41,10 +34,10 @@
           with pkgs.lib;
           let
 
-            ghc = horizon-build-packages.packages.${system}.ghc;
+            ghc = inputs.horizon-build-packages.packages.${system}.ghc;
 
-            legacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
-              buildHaskellPackages = horizon-build-packages.legacyPackages.${system};
+            legacyPackages = pkgs.callPackage (inputs.nixpkgs + /pkgs/development/haskell-modules) {
+              buildHaskellPackages = inputs.horizon-build-packages.legacyPackages.${system};
               compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
               configurationCommon = { pkgs, haskellLib }: composeManyExtensions [
@@ -64,7 +57,7 @@
           in
           {
 
-            _module.args.pkgs = import nixpkgs {
+            _module.args.pkgs = import inputs.nixpkgs {
               inherit system;
               config.allowUnfree = true;
             };
