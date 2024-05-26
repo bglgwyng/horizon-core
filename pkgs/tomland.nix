@@ -7,8 +7,8 @@ mkDerivation {
   pname = "tomland";
   version = "1.3.3.2";
   sha256 = "95fbdb59d32adfafb4fad5475939badb407ea1e30324ab7d83c21e6bb6c45294";
-  revision = "5";
-  editedCabalFile = "1y42r0wkzjnjinld9jh01gjxs9mw8qv200nq4dj6prp5d2rbgdd3";
+  revision = "6";
+  editedCabalFile = "01rwkii2858k4qfqpa8p6h4ywdkff0zgaknvqg1rp2hpx395rlcd";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
