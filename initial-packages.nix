@@ -114,8 +114,6 @@ self: with pkgs.haskell.lib; {
 
   bytestring-builder = f self "bytestring-builder" (self.callPackage (./pkgs/bytestring-builder.nix) { });
 
-  bytestring-handle = f self "bytestring-handle" (self.callPackage (./pkgs/bytestring-handle.nix) { });
-
   cabal-doctest = f self "cabal-doctest" (self.callPackage (./pkgs/cabal-doctest.nix) { });
 
   cabal-install = f self "cabal-install" (self.callPackage (./pkgs/cabal-install.nix) { });
@@ -309,8 +307,6 @@ self: with pkgs.haskell.lib; {
   ghc-byteorder = f self "ghc-byteorder" (self.callPackage (./pkgs/ghc-byteorder.nix) { });
 
   ghc-paths = f self "ghc-paths" (self.callPackage (./pkgs/ghc-paths.nix) { });
-
-  gitlab-haskell = f self "gitlab-haskell" (self.callPackage (./pkgs/gitlab-haskell.nix) { });
 
   gitrev = f self "gitrev" (self.callPackage (./pkgs/gitrev.nix) { });
 
