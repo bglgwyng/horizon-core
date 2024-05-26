@@ -77,4 +77,8 @@ nix run develop/#feedback -- build
 
 ## Hoogle
 
-Hoogle is currently disabled for this package set.
+To get a hoogle instance for the entire package set, you can run:
+
+```
+nix run .#apps.x86_64-linux.run-hoogle
+```
