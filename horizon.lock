@@ -222,10 +222,6 @@
   , mapValue =
       "850da95f8dca898cb3a3e51365fe11ba134b60dd369bf9a7c5558c8294234f2a"
   }
-, { mapKey = "bytestring-handle"
-  , mapValue =
-      "67aeabfa081ddb2544265d041cbacee4847f76e039f14ece304603dec170921c"
-  }
 , { mapKey = "cabal-doctest"
   , mapValue =
       "822f765ef33d0d681e38b2df2703ff6fdbfdef403796f1b759b84102c5e7d7a0"
@@ -613,10 +609,6 @@
 , { mapKey = "ghc-paths"
   , mapValue =
       "20f16493ff937e021acf0b4c82e083b99c8ae2a307c15599e154c946b1ffc9a1"
-  }
-, { mapKey = "gitlab-haskell"
-  , mapValue =
-      "551943a577ec2b92ca15d203bb6ee49df42ae9be27a1986abf5899a79cca162b"
   }
 , { mapKey = "gitrev"
   , mapValue =
