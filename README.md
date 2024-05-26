@@ -23,7 +23,7 @@ The following things are always expected to be here:
 
 We currently maintain branches of this repository for
 
-* GHC HEAD: master
+* GHC 9.10.x: master
 * GHC 9.8.x: lts/ghc-9.8.x
 * GHC 9.6.x: lts/ghc-9.6.x
 
@@ -35,11 +35,18 @@ Generating the nix expressions for the package set is a two step process.
 2. Generate the nix expressions with
 
 ```
-nix run develop/#horizon-gen-nix
+nix run develop/#horizon-gen-nix -- -jN
 ```
 
 You can edit the `horizon.dhall` file in one of two ways: manually using a text
 editor, or programatically using `horizon-shell`.
+
+If you want to bumping everything listed in the `horizon.dhall` file to the latest
+bounds, run
+
+```
+nix run develop/#try-to-upgrade-everything
+```
 
 ### Using horizon-shell.
 
@@ -63,9 +70,6 @@ To quickly add a new package to the dhall, use the `addHackage` function. For ex
 If you need to do additional manual overrides to the nix code, such as
 `addPkgconfigDepends`, edit the `configuration/common.nix` overlay, which is
 applied over the generated derivations.
-
-If you need to nullify libraries, use the `configuration/hacking.nix` overlay.
-Try to leave a note as to why this library has been nullified.
 
 ## Feedback
 
