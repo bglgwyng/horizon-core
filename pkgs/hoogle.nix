@@ -1,21 +1,16 @@
 { mkDerivation, QuickCheck, aeson, base, binary, blaze-html
 , blaze-markup, bytestring, cmdargs, conduit, conduit-extra
 , containers, crypton-connection, deepseq, directory, extra
-, fetchgit, filepath, foundation, hashable, haskell-src-exts
-, http-conduit, http-types, js-flot, js-jquery, lib, mmap
-, old-locale, process-extras, resourcet, storable-tuple, tar
+, filepath, foundation, hashable, haskell-src-exts, http-conduit
+, http-types, js-flot, js-jquery, lib, mmap, old-locale
+, process-extras, resourcet, safe, storable-tuple, tar
 , template-haskell, text, time, transformers, uniplate, utf8-string
 , vector, wai, wai-logger, warp, warp-tls, zlib
 }:
 mkDerivation {
   pname = "hoogle";
-  version = "5.0.18.3";
-  src = fetchgit {
-    url = "https://github.com/ndmitchell/hoogle";
-    sha256 = "0ycdip7grizi12wfkq4m161bi7rxdl441d6dj9y50xhwbbbrkhf5";
-    rev = "0be38ee5e078e31ef7eabeaba255aed12ce7055d";
-    fetchSubmodules = true;
-  };
+  version = "5.0.18.4";
+  sha256 = "9d0f2de39821d14e8a436d5fda3523e789258b8041f02dd655f0e37d5013e323";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = true;
@@ -24,7 +19,7 @@ mkDerivation {
     conduit conduit-extra containers crypton-connection deepseq
     directory extra filepath foundation hashable haskell-src-exts
     http-conduit http-types js-flot js-jquery mmap old-locale
-    process-extras QuickCheck resourcet storable-tuple tar
+    process-extras QuickCheck resourcet safe storable-tuple tar
     template-haskell text time transformers uniplate utf8-string vector
     wai wai-logger warp warp-tls zlib
   ];

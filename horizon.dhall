@@ -192,11 +192,7 @@ let packages =
       , hnix = H.callHackage "hnix" "0.17.0"
       , hnix-store-core = H.callHackage "hnix-store-core" "0.6.1.0"
       , hnix-store-remote = H.callHackage "hnix-store-remote" "0.6.0.0"
-      , hoogle =
-          H.callGit
-            "https://github.com/ndmitchell/hoogle"
-            "0be38ee5e078e31ef7eabeaba255aed12ce7055d"
-            (None H.Subdir)
+      , hoogle = H.callHackage "hoogle" "5.0.18.4"
       , hopenssl = H.callHackage "hopenssl" "2.2.5"
       , horizon-gen-nix =
           H.callTarball
