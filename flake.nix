@@ -8,10 +8,10 @@
   };
 
   inputs = {
-    flake-parts.follows = "horizon-build-packages/flake-parts";
+    flake-parts.url = "github:hercules-ci/flake-parts";
     horizon-build-packages.url = "git+https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages";
     horizon-hoogle.url = "git+https://gitlab.horizon-haskell.net/nix/horizon-hoogle";
-    nixpkgs.follows = "horizon-build-packages/nixpkgs";
+    nixpkgs.url = "github:NixOS/nixpkgs/haskell-updates";
   };
 
   outputs =
