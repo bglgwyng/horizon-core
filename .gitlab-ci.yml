@@ -1,6 +1,7 @@
 stages:
 - build
 - devour
+- cachix
 
 build:
   stage: build
@@ -34,3 +35,10 @@ devour:
       - SYSTEM:
          - aarch64-darwin
          - x86_64-linux
+
+cachix:
+  stage: cachix
+  rules:
+    - if: $CI_COMMIT_REF_PROTECTED == "true"
+  script:
+  - nix-shell -p cachix --command "nix build github:srid/devour-flake#packages.$SYSTEM.default -L --no-link --print-out-paths --override-input flake . | xargs cat | cachix push horizon"
