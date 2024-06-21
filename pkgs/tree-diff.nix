@@ -1,28 +1,26 @@
 { mkDerivation, Diff, QuickCheck, aeson, ansi-terminal
-, ansi-wl-pprint, base, base-compat, bytestring, bytestring-builder
-, containers, criterion, deepseq, hashable, lib, parsec, parsers
-, pretty, primitive, scientific, semialign, strict, tagged, tasty
-, tasty-golden, tasty-quickcheck, text, these, time, trifecta
-, unordered-containers, uuid-types, vector
+, ansi-wl-pprint, base, bytestring, containers, criterion, deepseq
+, hashable, lib, parsec, parsers, pretty, primitive, scientific
+, semialign, strict, tagged, tasty, tasty-golden, tasty-quickcheck
+, text, these, time, trifecta, unordered-containers, uuid-types
+, vector
 }:
 mkDerivation {
   pname = "tree-diff";
-  version = "0.3.0.1";
-  sha256 = "40e67c9f7f21850f17ecc96ef983d833284626bbe3f43f2e8a0877ace9d472ae";
-  revision = "5";
-  editedCabalFile = "167hw7jsvajj68g9inqrjkh6wj50yvvy2i6g97is31i6fhqifg09";
+  version = "0.3.1";
+  sha256 = "8bc54f536e03742f390be3e0d14d6f46af80ee83c54ab78132d77c2f4428bb47";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    aeson ansi-terminal ansi-wl-pprint base base-compat bytestring
-    bytestring-builder containers deepseq hashable parsec parsers
-    pretty primitive QuickCheck scientific semialign strict tagged text
-    these time unordered-containers uuid-types vector
+    aeson ansi-terminal ansi-wl-pprint base bytestring containers
+    deepseq hashable parsec parsers pretty primitive QuickCheck
+    scientific semialign strict tagged text these time
+    unordered-containers uuid-types vector
   ];
   testHaskellDepends = [
-    ansi-terminal ansi-wl-pprint base base-compat parsec primitive
-    QuickCheck tagged tasty tasty-golden tasty-quickcheck trifecta
+    ansi-terminal ansi-wl-pprint base parsec primitive QuickCheck
+    tagged tasty tasty-golden tasty-quickcheck trifecta
     unordered-containers
   ];
   benchmarkHaskellDepends = [ base criterion deepseq Diff ];

@@ -1,18 +1,12 @@
-{ mkDerivation, base, base-compat, base-orphans, containers, lib
-, vector
-}:
+{ mkDerivation, base, base-orphans, containers, lib, vector }:
 mkDerivation {
   pname = "topograph";
-  version = "1.0.0.2";
-  sha256 = "d19e45680a8b6938e91f641096ddb6c879473f025af3688f532f90619ce2d721";
-  revision = "2";
-  editedCabalFile = "1l98l1rky1y9npckf40d3dizy27xh4byqkfz419n1d6ks8fi15w6";
+  version = "1.0.1";
+  sha256 = "95aeb0960f2b7441ebb7dd7fbde7fdff60b2f19dc323cccae9148899dce3de0a";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [
-    base base-compat base-orphans containers vector
-  ];
+  libraryHaskellDepends = [ base base-orphans containers vector ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;

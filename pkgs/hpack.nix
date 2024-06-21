@@ -7,10 +7,8 @@
 }:
 mkDerivation {
   pname = "hpack";
-  version = "0.36.0";
-  sha256 = "a0de4e1a0fe587030fa643cad99cd96de81e295923ffb57cfc7b1575f253ea7a";
-  revision = "1";
-  editedCabalFile = "1zh5rsf38xmwp7lf80iifrhnkl80lri4xzlhz2n5df3vc0dqzya8";
+  version = "0.36.1";
+  sha256 = "ab15e0a9aba4d6174173056c5c3f7d1e2898202a41ac316a3c90e307e7e402d8";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;

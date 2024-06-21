@@ -1,20 +1,18 @@
 { mkDerivation, base, bytestring, containers, deepseq, directory
 , hashable, hedgehog, hspec, hspec-hedgehog, hspec-megaparsec, lib
-, megaparsec, mtl, parser-combinators, text, time, transformers
+, megaparsec, mtl, parser-combinators, text, time
 , unordered-containers, validation-selective
 }:
 mkDerivation {
   pname = "tomland";
-  version = "1.3.3.2";
-  sha256 = "95fbdb59d32adfafb4fad5475939badb407ea1e30324ab7d83c21e6bb6c45294";
-  revision = "6";
-  editedCabalFile = "01rwkii2858k4qfqpa8p6h4ywdkff0zgaknvqg1rp2hpx395rlcd";
+  version = "1.3.3.3";
+  sha256 = "a0992bea52a636e2aa2597b0ab25c54f0fb389e0052fe5a6436fe53acef956ab";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     base bytestring containers deepseq hashable megaparsec mtl
-    parser-combinators text time transformers unordered-containers
+    parser-combinators text time unordered-containers
     validation-selective
   ];
   testHaskellDepends = [

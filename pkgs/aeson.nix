@@ -11,10 +11,8 @@
 }:
 mkDerivation {
   pname = "aeson";
-  version = "2.2.2.0";
-  sha256 = "b3bde1446333f92bba035f6f1b94031d3e2f1342dd63b062f5f2132309fd6276";
-  revision = "1";
-  editedCabalFile = "18kglyqghxv5gpp9c8kn2rr0h2c09x3rw9rl3a4j3h2l23y0s3dc";
+  version = "2.2.3.0";
+  sha256 = "daa25cf428256ad05d21f2bfa44077c1b14d6c784b7930a202ee901f11cc6baa";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

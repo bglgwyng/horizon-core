@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "QuickCheck";
-  version = "2.15";
-  sha256 = "ccb62d6a10fdf0346ef8a8bfeedc3838eaea1548af013ca44a616dc44c420d82";
+  version = "2.15.0.1";
+  sha256 = "a3b2216ddbaf481dbc82414b6120f8b726d969db3f0b51f20a7a45425ef36e7f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
