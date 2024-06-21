@@ -49,13 +49,4 @@ final: prev: {
       })
     prev.pgp-wordlist;
 
-  rebase = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/rebase/01.patch
-        ];
-      })
-    prev.rebase;
-
 }
