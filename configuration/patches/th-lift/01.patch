@@ -1,0 +1,59 @@
+diff --git a/src/Language/Haskell/TH/Lift.hs b/src/Language/Haskell/TH/Lift.hs
+index 98d25b4..ef9efcc 100644
+--- a/src/Language/Haskell/TH/Lift.hs
++++ b/src/Language/Haskell/TH/Lift.hs
+@@ -264,30 +264,39 @@ typeDataError dataName = fail
+   $ ""
+ #endif
+ 
++#if !MIN_VERSION_template_haskell(2,22,1)
+ instance Lift Name where
+   lift (Name occName nameFlavour) = [| Name occName nameFlavour |]
+ #if MIN_VERSION_template_haskell(2,16,0)
+   liftTyped = unsafeSpliceCoerce . lift
+ #endif
++#endif
+ 
++#if !MIN_VERSION_template_haskell(2,22,1)
+ instance Lift OccName where
+   lift n = [| mkOccName |] `appE` lift (occString n)
+ #if MIN_VERSION_template_haskell(2,16,0)
+   liftTyped = unsafeSpliceCoerce . lift
+ #endif
++#endif
+ 
++#if !MIN_VERSION_template_haskell(2,22,1)
+ instance Lift PkgName where
+   lift n = [| mkPkgName |] `appE` lift (pkgString n)
+ #if MIN_VERSION_template_haskell(2,16,0)
+   liftTyped = unsafeSpliceCoerce . lift
+ #endif
++#endif
+ 
++#if !MIN_VERSION_template_haskell(2,22,1)
+ instance Lift ModName where
+   lift n = [| mkModName |] `appE` lift (modString n)
+ #if MIN_VERSION_template_haskell(2,16,0)
+   liftTyped = unsafeSpliceCoerce . lift
+ #endif
++#endif
+ 
++#if !MIN_VERSION_template_haskell(2,22,1)
+ instance Lift NameFlavour where
+   lift NameS = [| NameS |]
+   lift (NameQ modnam) = [| NameQ modnam |]
+@@ -305,7 +314,9 @@ instance Lift NameFlavour where
+ #if MIN_VERSION_template_haskell(2,16,0)
+   liftTyped = unsafeSpliceCoerce . lift
+ #endif
++#endif
+ 
++#if !MIN_VERSION_template_haskell(2,22,1)
+ instance Lift NameSpace where
+   lift VarName = [| VarName |]
+   lift DataName = [| DataName |]
+@@ -316,3 +327,4 @@ instance Lift NameSpace where
+ #if MIN_VERSION_template_haskell(2,16,0)
+   liftTyped = unsafeSpliceCoerce . lift
+ #endif
++#endif

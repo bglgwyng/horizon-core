@@ -8,6 +8,8 @@ mkDerivation {
   pname = "doctest-parallel";
   version = "0.3.1.1";
   sha256 = "8a4f797d9f195acc0de73e76385db13044503a2c425c7d04c47a13018000f3f6";
+  revision = "1";
+  editedCabalFile = "1l2lzi4iv4d2xx5ry3vib6f0582dy1cia4cni2yfk3h2gywmxa2m";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

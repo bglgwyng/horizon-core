@@ -4,6 +4,24 @@ with haskellLib;
 
 final: prev: {
 
+  dhall = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/dhall/01.patch
+        ];
+      })
+    prev.dhall;
+
+  extra = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/extra/01.patch
+        ];
+      })
+    prev.extra;
+
   fingertree-psqueue = overrideCabal
     (_:
       {
@@ -48,5 +66,23 @@ final: prev: {
         ];
       })
     prev.pgp-wordlist;
+
+  th-lift = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/th-lift/01.patch
+        ];
+      })
+    prev.th-lift;
+
+  th-orphans = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/th-orphans/01.patch
+        ];
+      })
+    prev.th-orphans;
 
 }

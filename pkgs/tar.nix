@@ -6,6 +6,8 @@ mkDerivation {
   pname = "tar";
   version = "0.6.3.0";
   sha256 = "50bb660feec8a524416d6934251b996eaa7e39d49ae107ad505ab700d43f6814";
+  revision = "1";
+  editedCabalFile = "12pxf0427a51gw4n652vzfjc1scj4x5m4c778cs9bs4vk7cm3wg9";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

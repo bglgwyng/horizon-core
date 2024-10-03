@@ -5,8 +5,8 @@ mkDerivation {
   pname = "async";
   version = "2.2.5";
   sha256 = "1818473ebab9212afad2ed76297aefde5fae8b5d4404daf36939aece6a8f16f7";
-  revision = "1";
-  editedCabalFile = "1y1cd3dkllrwbqj9ca8rr4vv2v751vrvia0kkq4qv5ajbxh9wpcx";
+  revision = "2";
+  editedCabalFile = "0ddz3q3b478ahz8q0b3ni2b3ikw1sjc2p89j1p530670m3xnm7ng";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;

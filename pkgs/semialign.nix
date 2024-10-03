@@ -6,6 +6,8 @@ mkDerivation {
   pname = "semialign";
   version = "1.3.1";
   sha256 = "66e87bc254ffec2ee908bf625c42d3b7363238d6ab1cfba8934bbee7590c9df7";
+  revision = "1";
+  editedCabalFile = "047n3dfaci8igd7dawxj0ni5452w26ay36lr259qrb5zqfwzvfhf";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -7,6 +7,8 @@ mkDerivation {
   pname = "foldl";
   version = "1.4.16";
   sha256 = "49ea38e26c13b821d1ab5ec9e5449b53d189a422d5a69aa2056375b9c0876ba1";
+  revision = "1";
+  editedCabalFile = "1p628vf9s2ypblfsc5i1vb9xchy6big5nggcqns9xznncvpp23zc";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
