@@ -7,8 +7,8 @@ mkDerivation {
   pname = "stache";
   version = "2.3.4";
   sha256 = "a1a8272776a922ef8c0387763dada1f0f801c2ac7fe2fc1146394ea179f7f14d";
-  revision = "1";
-  editedCabalFile = "16hg9ry7vkyv218913nn0pdhjk4hzn4a4r15pm2g28mms0bh4lx5";
+  revision = "2";
+  editedCabalFile = "107iijpd6jzdnbxd8pm2kyj57645h1ax1ynzb3dfsq0akhnmsgx6";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = true;

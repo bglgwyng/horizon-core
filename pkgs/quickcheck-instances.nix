@@ -8,6 +8,8 @@ mkDerivation {
   pname = "quickcheck-instances";
   version = "0.3.31";
   sha256 = "9b187e1af9351dfdc217ea027433ad19de686a3665e28ce7970322c69d814e2f";
+  revision = "2";
+  editedCabalFile = "1zigggr5i4ikmc34p97x5md1nvpgkwvnvky7saxxsi5w3s3g3zqz";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

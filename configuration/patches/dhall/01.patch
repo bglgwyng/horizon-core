@@ -1,0 +1,12 @@
+diff --git a/dhall/src/Dhall/Syntax/Instances/Lift.hs b/dhall/src/Dhall/Syntax/Instances/Lift.hs
+index c19050a9..f9107b49 100644
+--- a/src/Dhall/Syntax/Instances/Lift.hs
++++ b/src/Dhall/Syntax/Instances/Lift.hs
+@@ -21,7 +21,6 @@ import qualified Data.Fixed as Fixed
+ #endif
+ import qualified Data.Time  as Time
+ 
+-deriving instance Lift Time.Day
+ deriving instance Lift Time.TimeOfDay
+ deriving instance Lift Time.TimeZone
+ #if !MIN_VERSION_template_haskell(2,21,0)

@@ -7,8 +7,8 @@ mkDerivation {
   pname = "modern-uri";
   version = "0.3.6.1";
   sha256 = "0246f9cfced1227abe3a6403eeacc6b5f79f7e3319759a4dd1fd341c12454fe9";
-  revision = "1";
-  editedCabalFile = "0c0mr8aqs963nmy7i8yfih24snaijgwkxim2q2khw12capshac0q";
+  revision = "2";
+  editedCabalFile = "1wr2c7rymb3xbs9vzkhk7xz2msh74riqx2clyfm78wpfbdzga0xa";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

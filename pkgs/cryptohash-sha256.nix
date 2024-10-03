@@ -5,8 +5,8 @@ mkDerivation {
   pname = "cryptohash-sha256";
   version = "0.11.102.1";
   sha256 = "73a7dc7163871a80837495039a099967b11f5c4fe70a118277842f7a713c6bf6";
-  revision = "4";
-  editedCabalFile = "1gdc6clkyx5dlf8g9pn8gbknvwjjhbnm1sy6pai7rarvgdm7a390";
+  revision = "5";
+  editedCabalFile = "1iyy9ssn1q8rs8ijqjmplykjdxyy8cfz2rn2jaxv109dylm4zdmc";
   configureFlags = [ "-fuse-cbits" ];
   isLibrary = true;
   isExecutable = true;

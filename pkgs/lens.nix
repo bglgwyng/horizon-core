@@ -13,8 +13,8 @@ mkDerivation {
   pname = "lens";
   version = "5.3.2";
   sha256 = "ff13bc0666e28b4cb1f8ba34551f66f042f5f3928b764ea18b885034bc7f4998";
-  revision = "1";
-  editedCabalFile = "0xpmk9cd73frn5hb4g6h62rkrjxs091hmxajimn61cnnbg85ckb4";
+  revision = "2";
+  editedCabalFile = "110jzs8ga4sr3l12khlf1vjhxy2mccn3p9d5qwbr4y7vazllk3np";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

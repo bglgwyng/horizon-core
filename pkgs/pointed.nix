@@ -6,8 +6,8 @@ mkDerivation {
   pname = "pointed";
   version = "5.0.4";
   sha256 = "a3c72eb2b0c36727a9852947e3a772246e931e97a53245381042330d453760d7";
-  revision = "2";
-  editedCabalFile = "1ik9mdz5gdkw5bzj1ymsh8c6kihrl07j1imh1k5rwylnq1pmvlmc";
+  revision = "3";
+  editedCabalFile = "070yfc5b8rww0zyvpf7jfd0k30p53wdr8mdn289afmfjk1p69kx6";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
