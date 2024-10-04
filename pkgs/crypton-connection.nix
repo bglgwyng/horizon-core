@@ -5,10 +5,8 @@
 }:
 mkDerivation {
   pname = "crypton-connection";
-  version = "0.4.0";
-  sha256 = "c5bd5358e9240492b5f0e4ee8ae453dad6e3d91fb58c0b15283d082f7290b53e";
-  revision = "1";
-  editedCabalFile = "04xa9vwdpayqbbcs8448fsil586palh1644nd7pb8zvgdb6iqx07";
+  version = "0.4.1";
+  sha256 = "96783feb8012e0c94a746c81d41f3d9a8d99a4e0da0a927529ac3671710e3668";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

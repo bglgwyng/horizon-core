@@ -6,8 +6,8 @@
 }:
 mkDerivation {
   pname = "tls";
-  version = "2.0.6";
-  sha256 = "a3eaba2d45172ac5311e5a0c3833d2947d92d38f090f5cef744e380926b49f1d";
+  version = "2.1.0";
+  sha256 = "dbac2a3b6b5820b9649cad00b895afd6e743aeb4b9f14c1cf6af85f5129104c5";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;

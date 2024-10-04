@@ -1,12 +1,12 @@
 { mkDerivation, HUnit, QuickCheck, base, bytestring, containers
-, deepseq, foldl, gauge, hashable, hspec, lib, mwc-random, split
-, text, transformers, unordered-containers, vector
-, vector-algorithms
+, deepseq, foldl, gauge, hashable, hspec, hspec-discover, lib
+, mwc-random, split, text, transformers, unordered-containers
+, vector, vector-algorithms
 }:
 mkDerivation {
   pname = "mono-traversable";
-  version = "1.0.17.0";
-  sha256 = "25d8f9b860bc6335d3d213f3392ab58d4041e28127874ea18525412f184cd32f";
+  version = "1.0.20.0";
+  sha256 = "e621ea953c94b2dafc58286132e9dae7464a07c6967f0c591c916968d3f93545";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -18,6 +18,7 @@ mkDerivation {
     base bytestring containers foldl hspec HUnit QuickCheck text
     transformers unordered-containers vector
   ];
+  testToolDepends = [ hspec-discover ];
   benchmarkHaskellDepends = [
     base bytestring containers deepseq gauge mwc-random text vector
   ];

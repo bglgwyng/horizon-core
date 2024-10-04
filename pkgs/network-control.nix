@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "network-control";
-  version = "0.1.0";
-  sha256 = "97d6951affbee12f2af0932fd721ea85b1cdbb519f585b5c090c620b5a94732f";
+  version = "0.1.3";
+  sha256 = "bb7b799705f252e35b1387442bef38177db4ebd059737a5f659767e72e7f7a32";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

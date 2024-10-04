@@ -2,24 +2,17 @@
 , Cabal-syntax, Cabal-tests, Cabal-tree-diff, HTTP, QuickCheck
 , array, async, base, base16-bytestring, binary, bytestring
 , cabal-install-solver, containers, cryptohash-sha256, directory
-, echo, edit-distance, exceptions, fetchgit, filepath
-, hackage-security, hashable, lib, lukko, mtl, network-uri
-, open-browser, parsec, pretty, pretty-show, process, random
-, regex-base, regex-posix, resolv, safe-exceptions
-, semaphore-compat, stm, tagged, tar, tasty, tasty-expected-failure
-, tasty-golden, tasty-hunit, tasty-quickcheck, text, time
-, tree-diff, unix, zlib
+, echo, edit-distance, exceptions, filepath, hackage-security
+, hashable, lib, lukko, mtl, network-uri, open-browser, parsec
+, pretty, pretty-show, process, random, regex-base, regex-posix
+, resolv, safe-exceptions, semaphore-compat, stm, tagged, tar
+, tasty, tasty-expected-failure, tasty-golden, tasty-hunit
+, tasty-quickcheck, text, time, tree-diff, unix, zlib
 }:
 mkDerivation {
   pname = "cabal-install";
-  version = "3.11.0.0";
-  src = fetchgit {
-    url = "https://github.com/haskell/cabal";
-    sha256 = "06njfn6glpi9kjy47y4mr3mma22xa01f7hgpk5gfy8rsd5icph25";
-    rev = "56fb1dc9baa20b079eb0fa84ccafb284a6e91d41";
-    fetchSubmodules = true;
-  };
-  postUnpack = "sourceRoot+=/cabal-install/; echo source root reset to $sourceRoot";
+  version = "3.12.1.0";
+  sha256 = "6848acfd9c726fdcce544a8b669748d0fd9f2da26d28e841069dc4840276b1b2";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;

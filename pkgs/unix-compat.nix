@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "unix-compat";
-  version = "0.7.1";
-  sha256 = "c04806e8835ac261de6c9b1bbf886dfc1ea3ab38e0b12581f9d2bff18803e33f";
+  version = "0.7.2";
+  sha256 = "58382c354e9b16a05b427a62f52b60fbc4406ad357bcc951cb76d4134fa6690b";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

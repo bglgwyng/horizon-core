@@ -70,6 +70,8 @@ self: with pkgs.haskell.lib; {
 
   autodocodec = f self "autodocodec" (self.callPackage (./pkgs/autodocodec.nix) { });
 
+  autodocodec-nix = f self "autodocodec-nix" (self.callPackage (./pkgs/autodocodec-nix.nix) { });
+
   autodocodec-schema = f self "autodocodec-schema" (self.callPackage (./pkgs/autodocodec-schema.nix) { });
 
   autodocodec-yaml = f self "autodocodec-yaml" (self.callPackage (./pkgs/autodocodec-yaml.nix) { });
@@ -148,6 +150,8 @@ self: with pkgs.haskell.lib; {
 
   comonad = f self "comonad" (self.callPackage (./pkgs/comonad.nix) { });
 
+  concurrency = f self "concurrency" (self.callPackage (./pkgs/concurrency.nix) { });
+
   concurrent-output = f self "concurrent-output" (self.callPackage (./pkgs/concurrent-output.nix) { });
 
   concurrent-split = f self "concurrent-split" (self.callPackage (./pkgs/concurrent-split.nix) { });
@@ -159,6 +163,8 @@ self: with pkgs.haskell.lib; {
   config-ini = f self "config-ini" (self.callPackage (./pkgs/config-ini.nix) { });
 
   constraints = f self "constraints" (self.callPackage (./pkgs/constraints.nix) { });
+
+  constraints-extras = f self "constraints-extras" (self.callPackage (./pkgs/constraints-extras.nix) { });
 
   contravariant = f self "contravariant" (self.callPackage (./pkgs/contravariant.nix) { });
 
@@ -207,6 +213,12 @@ self: with pkgs.haskell.lib; {
   data-fix = f self "data-fix" (self.callPackage (./pkgs/data-fix.nix) { });
 
   dec = f self "dec" (self.callPackage (./pkgs/dec.nix) { });
+
+  dependent-sum = f self "dependent-sum" (self.callPackage (./pkgs/dependent-sum.nix) { });
+
+  dependent-sum-template = f self "dependent-sum-template" (self.callPackage (./pkgs/dependent-sum-template.nix) { });
+
+  deriving-aeson = f self "deriving-aeson" (self.callPackage (./pkgs/deriving-aeson.nix) { });
 
   deriving-compat = f self "deriving-compat" (self.callPackage (./pkgs/deriving-compat.nix) { });
 
@@ -292,6 +304,8 @@ self: with pkgs.haskell.lib; {
 
   fsnotify = f self "fsnotify" (self.callPackage (./pkgs/fsnotify.nix) { });
 
+  generic-arbitrary = f self "generic-arbitrary" (self.callPackage (./pkgs/generic-arbitrary.nix) { });
+
   generic-deriving = f self "generic-deriving" (self.callPackage (./pkgs/generic-deriving.nix) { });
 
   generic-random = f self "generic-random" (self.callPackage (./pkgs/generic-random.nix) { });
@@ -320,6 +334,8 @@ self: with pkgs.haskell.lib; {
 
   happy = f self "happy" (self.callPackage (./pkgs/happy.nix) { });
 
+  happy-lib = f self "happy-lib" (self.callPackage (./pkgs/happy-lib.nix) { });
+
   hashable = f self "hashable" (self.callPackage (./pkgs/hashable.nix) { });
 
   hashing = f self "hashing" (self.callPackage (./pkgs/hashing.nix) { });
@@ -343,6 +359,8 @@ self: with pkgs.haskell.lib; {
   hnix = f self "hnix" (self.callPackage (./pkgs/hnix.nix) { });
 
   hnix-store-core = f self "hnix-store-core" (self.callPackage (./pkgs/hnix-store-core.nix) { });
+
+  hnix-store-nar = f self "hnix-store-nar" (self.callPackage (./pkgs/hnix-store-nar.nix) { });
 
   hnix-store-remote = f self "hnix-store-remote" (self.callPackage (./pkgs/hnix-store-remote.nix) { });
 

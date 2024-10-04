@@ -6,8 +6,8 @@
 }:
 mkDerivation {
   pname = "rebase";
-  version = "1.21";
-  sha256 = "30ba5385c8148d15c528f8b69c8c2ae77b7dcfea0c2613ceff9471f157902c1d";
+  version = "1.21.1";
+  sha256 = "c5967b3ace8da2e90f5a39293d2557046943423edf9ce2252918933f5c2b219a";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

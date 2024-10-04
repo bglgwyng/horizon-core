@@ -6,8 +6,8 @@
 }:
 mkDerivation {
   pname = "brick";
-  version = "2.3.1";
-  sha256 = "65f0ad1a65da643ce69014d9cfc2fe431b01a21989f973c09d8ed5f017b81698";
+  version = "2.4";
+  sha256 = "7fcf9e1cdecd157e2546c76ba8c1be7c5a7716aa4421e26eedade0e2953f9488";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;

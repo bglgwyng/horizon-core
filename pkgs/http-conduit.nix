@@ -8,8 +8,8 @@
 }:
 mkDerivation {
   pname = "http-conduit";
-  version = "2.3.8.3";
-  sha256 = "6a5109528a2d2a795bac6a7de9486436a7f09d2d3b8949af11b5372bd9ddd7f4";
+  version = "2.3.9";
+  sha256 = "296e2618b4dd6d9eff301a20e40e93274c0cc3e15e1be66a618f4646c3a1e955";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

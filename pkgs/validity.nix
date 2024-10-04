@@ -1,8 +1,8 @@
 { mkDerivation, base, hspec, lib }:
 mkDerivation {
   pname = "validity";
-  version = "0.12.0.2";
-  sha256 = "29b688197dab1bb6ef7b98869da6097b631e9d8507acf8c94d88757e113321a9";
+  version = "0.12.1.0";
+  sha256 = "e28a560939523ae649b94140a3412ad253ce2d969b509dfad76186bc94c2a6df";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

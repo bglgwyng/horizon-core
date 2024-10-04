@@ -1,10 +1,10 @@
 { mkDerivation, QuickCheck, appar, base, byteorder, bytestring
-, containers, doctest, hspec, lib, network, safe
+, containers, hspec, hspec-discover, lib, network, safe
 }:
 mkDerivation {
   pname = "iproute";
-  version = "1.7.12";
-  sha256 = "f1751d1579fcbc1d9f86d9d1c9ede48cb71cbeb1d7b2043491c6216e4f236b63";
+  version = "1.7.14";
+  sha256 = "93f0b7b4e53c8fbd0407e1e5816b375123c54f87498239552dcf1578606b6b4f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -12,9 +12,10 @@ mkDerivation {
     appar base byteorder bytestring containers network
   ];
   testHaskellDepends = [
-    appar base byteorder bytestring containers doctest hspec network
-    QuickCheck safe
+    appar base byteorder bytestring containers hspec network QuickCheck
+    safe
   ];
+  testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;
