@@ -1,12 +1,11 @@
 { mkDerivation, QuickCheck, aeson, base, bytestring, deepseq
-, exceptions, filepath, genvalidity, genvalidity-hspec
-, genvalidity-property, hashable, hspec, lib, mtl, template-haskell
-, text, validity
+, exceptions, filepath, genvalidity, genvalidity-hspec, hashable
+, hspec, lib, template-haskell, text, validity-bytestring
 }:
 mkDerivation {
   pname = "path";
-  version = "0.9.5";
-  sha256 = "2d3fd700915feefa74a86fafb1a2bcf24bf8e3f6536c029d2d117e5869dcc433";
+  version = "0.9.6";
+  sha256 = "58500597525890272ea7046e079bfc1e78c06436adc7bee9c5c12649b7e799ff";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -15,12 +14,13 @@ mkDerivation {
     text
   ];
   testHaskellDepends = [
-    aeson base bytestring filepath genvalidity genvalidity-hspec
-    genvalidity-property hspec mtl QuickCheck template-haskell validity
+    aeson base bytestring exceptions filepath genvalidity
+    genvalidity-hspec hspec QuickCheck template-haskell
+    validity-bytestring
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
-  doHaddock = true;
+  doHaddock = false;
   jailbreak = true;
   doCheck = false;
   doBenchmark = false;

@@ -18,6 +18,8 @@ mkDerivation {
   pname = "dhall";
   version = "1.42.1";
   sha256 = "ce8cfa44978091811e7c77eb6d2a80cbc55b4582045a0740c44e277af4388758";
+  revision = "1";
+  editedCabalFile = "04q42qhfc346ml0vxrxwcxrwn0j4wrbbi8ll17ml2pkgr28krdnh";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = true;

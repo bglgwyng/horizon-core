@@ -1,13 +1,11 @@
-{ mkDerivation, QuickCheck, base, bytestring, doctest, gauge, lib
-, math-functions, mersenne-random, primitive, random, tasty
-, tasty-hunit, tasty-quickcheck, time, vector
+{ mkDerivation, QuickCheck, base, bytestring, doctest, lib
+, math-functions, mersenne-random, mtl, primitive, random, tasty
+, tasty-bench, tasty-hunit, tasty-quickcheck, time, vector
 }:
 mkDerivation {
   pname = "mwc-random";
-  version = "0.15.0.2";
-  sha256 = "35d64d5d6f8e93321d36952cf9ab64e21a9cad642ba39aa7378d88aa08afc25b";
-  revision = "1";
-  editedCabalFile = "15q5pax8708shpmmf2ql6ximsidzmfsrqkf4ix3dljz65jvhz7hh";
+  version = "0.15.1.0";
+  sha256 = "032bf9bd65054dc0def9bf037ea6a8f91a5cefe77ada18bee98598b045c3e2c8";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -15,11 +13,11 @@ mkDerivation {
     base math-functions primitive random time vector
   ];
   testHaskellDepends = [
-    base bytestring doctest primitive QuickCheck random tasty
-    tasty-hunit tasty-quickcheck vector
+    base bytestring doctest math-functions mtl primitive QuickCheck
+    random tasty tasty-hunit tasty-quickcheck vector
   ];
   benchmarkHaskellDepends = [
-    base gauge mersenne-random random vector
+    base mersenne-random random tasty tasty-bench vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
@@ -28,8 +26,8 @@ mkDerivation {
   doCheck = false;
   doBenchmark = false;
   hyperlinkSource = false;
-  homepage = "https://github.com/bos/mwc-random";
+  homepage = "https://github.com/haskell/mwc-random";
   description = "Fast, high quality pseudo random number generation";
-  license = lib.licenses.bsd3;
+  license = lib.licenses.bsd2;
   broken = false;
 }

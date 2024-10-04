@@ -1,10 +1,10 @@
-{ mkDerivation, base, bytestring, directory, filepath, hspec, lib
-, temporary, text, unix-compat
+{ mkDerivation, base, bytestring, directory, filepath, hspec
+, hspec-discover, lib, temporary, text, unix-compat
 }:
 mkDerivation {
   pname = "atomic-write";
-  version = "0.2.0.7";
-  sha256 = "b5f5c77884bc0332306fab89acf1c8a8582d76eabaa303c91b1c4072621c960d";
+  version = "0.2.1.0";
+  sha256 = "44cded44a73fe10222198c13339e53f8b14420252d8cf84c196cd7323382b539";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -14,6 +14,7 @@ mkDerivation {
   testHaskellDepends = [
     base bytestring filepath hspec temporary text unix-compat
   ];
+  testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;

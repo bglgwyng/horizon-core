@@ -1,21 +1,21 @@
 { mkDerivation, Glob, aeson, aeson-pretty, array, async, base
 , base16-bytestring, bytestring, case-insensitive, containers
-, crypton, directory, filepath, gauge, hspec, hspec-discover
-, http-semantics, http-types, lib, network, network-byte-order
-, network-control, network-run, random, stm, text, time-manager
-, typed-process, unix-time, unliftio, unordered-containers
-, utf8-string, vector
+, criterion, crypton, directory, filepath, hspec, hspec-discover
+, http-semantics, http-types, iproute, lib, network
+, network-byte-order, network-control, network-run, random, stm
+, text, time-manager, typed-process, unix-time, unliftio
+, unordered-containers, utf8-string, vector
 }:
 mkDerivation {
   pname = "http2";
-  version = "5.2.5";
-  sha256 = "5a11794bce7bc536a6aadbefebde4fa7f5623901c06db8431214f98a6832136d";
+  version = "5.3.4";
+  sha256 = "434a41cf316c772c29d17426672d5e5dd5e6f8b0c30c6aa78fedb1f9b412d400";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     array async base bytestring case-insensitive containers
-    http-semantics http-types network network-byte-order
+    http-semantics http-types iproute network network-byte-order
     network-control stm time-manager unix-time unliftio utf8-string
   ];
   testHaskellDepends = [
@@ -26,8 +26,8 @@ mkDerivation {
   ];
   testToolDepends = [ hspec-discover ];
   benchmarkHaskellDepends = [
-    array base bytestring case-insensitive containers gauge
-    network-byte-order stm
+    array base bytestring case-insensitive containers criterion
+    network-byte-order stm unliftio
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
