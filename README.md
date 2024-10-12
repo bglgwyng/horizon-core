@@ -23,7 +23,8 @@ The following things are always expected to be here:
 
 We currently maintain branches of this repository for
 
-* GHC 9.10.x: master
+* GHC 9.12.x: master
+- GHC 9.10.x: lts/ghc-9.10.x
 * GHC 9.8.x: lts/ghc-9.8.x
 * GHC 9.6.x: lts/ghc-9.6.x
 
