@@ -2,29 +2,24 @@
 , ansi-terminal, atomic-write, base, base16-bytestring, bytestring
 , case-insensitive, cborg, cborg-json, containers, contravariant
 , cryptohash-sha256, data-fix, deepseq, directory, doctest, dotgen
-, either, exceptions, fetchgit, filepath, foldl, gauge
-, generic-random, half, hashable, haskeline, http-client
-, http-client-tls, http-types, indexed-traversable
-, lens-family-core, lib, megaparsec, mmorph, mockery, mtl
-, network-uri, optparse-applicative, parser-combinators, parsers
-, pretty-simple, prettyprinter, prettyprinter-ansi-terminal
-, profunctors, quickcheck-instances, repline, scientific, serialise
-, special-values, spoon, tasty, tasty-expected-failure, tasty-hunit
-, tasty-quickcheck, tasty-silver, template-haskell, temporary, text
-, text-manipulate, text-short, th-lift-instances, time
-, transformers, turtle, unix, unix-compat, unordered-containers
-, vector
+, either, exceptions, filepath, foldl, gauge, generic-random, half
+, hashable, haskeline, http-client, http-client-tls, http-types
+, indexed-traversable, lens-family-core, lib, megaparsec, mmorph
+, mockery, mtl, network-uri, optparse-applicative
+, parser-combinators, parsers, pretty-simple, prettyprinter
+, prettyprinter-ansi-terminal, profunctors, quickcheck-instances
+, repline, scientific, serialise, special-values, spoon, tasty
+, tasty-expected-failure, tasty-hunit, tasty-quickcheck
+, tasty-silver, template-haskell, temporary, text, text-manipulate
+, text-short, th-lift-instances, time, transformers, turtle, unix
+, unix-compat, unordered-containers, vector
 }:
 mkDerivation {
   pname = "dhall";
   version = "1.42.1";
-  src = fetchgit {
-    url = "https://github.com/locallycompact/dhall-haskell";
-    sha256 = "18575z31s74gwng6iqmak3xd7hj0s254laswqlziyh38xkjvvxxn";
-    rev = "d5e6455237022dad5863733ff76341aa5d340e6f";
-    fetchSubmodules = true;
-  };
-  postUnpack = "sourceRoot+=/dhall/; echo source root reset to $sourceRoot";
+  sha256 = "ce8cfa44978091811e7c77eb6d2a80cbc55b4582045a0740c44e277af4388758";
+  revision = "1";
+  editedCabalFile = "04q42qhfc346ml0vxrxwcxrwn0j4wrbbi8ll17ml2pkgr28krdnh";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = true;

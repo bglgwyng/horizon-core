@@ -10,8 +10,8 @@ mkDerivation {
   version = "0.6.0.0";
   src = fetchgit {
     url = "https://github.com/input-output-hk/foliage";
-    sha256 = "0dqw8ai2d67dpfz4kxcjy4j1igq82wb7g4xdf3x3qrnv35zy368q";
-    rev = "18171512a901cefac84c3a02fc850022cfacb9f5";
+    sha256 = "0nphgwz0rqdabjlp1wxbri0vy1li245s1fhadj0fqbv6j6w3kgl8";
+    rev = "be9e351036ea105e67330c8969af085981d85f22";
     fetchSubmodules = true;
   };
   isLibrary = false;

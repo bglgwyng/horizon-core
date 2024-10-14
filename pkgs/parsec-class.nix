@@ -1,10 +1,8 @@
 { mkDerivation, base, lib, parsec }:
 mkDerivation {
   pname = "parsec-class";
-  version = "1.0.0.0";
-  sha256 = "029c4ec5e6b0efd0505f1051c29c02060ddab3018b9aef4c4ae96a99f58e1773";
-  revision = "1";
-  editedCabalFile = "0ayf4kq2s69v8bb5m79dwycpj7b2fn1iy8m59h4knglw2fazk4px";
+  version = "1.0.1.0";
+  sha256 = "068686c03627ffca77128a762de295c4a43095b9e8dbe3829efc91fed00c418c";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

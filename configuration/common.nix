@@ -23,15 +23,6 @@ final: prev: {
 
   gitlab-haskell = null;
 
-  language-haskell-extract = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/language-haskell-extract-01.patch
-        ];
-      })
-    prev.language-haskell-extract;
-
   pgp-wordlist = overrideCabal
     (_:
       {
@@ -43,6 +34,8 @@ final: prev: {
 
 
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
+
+  test-framework-th = null;
 
   zlib = prev.callPackage ../pkgs/zlib.nix { inherit (pkgs) zlib; };
 
