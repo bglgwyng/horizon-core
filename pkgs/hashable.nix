@@ -1,24 +1,22 @@
 { mkDerivation, HUnit, QuickCheck, base, bytestring, containers
-, deepseq, filepath, ghc-bignum, ghc-prim, lib, random
-, test-framework, test-framework-hunit, test-framework-quickcheck2
-, text, unix
+, deepseq, filepath, ghc-bignum, ghc-prim, lib, os-string
+, primitive, random, tasty, tasty-hunit, tasty-quickcheck, text
+, unix
 }:
 mkDerivation {
   pname = "hashable";
-  version = "1.4.3.0";
-  sha256 = "32efb16c2891786209b7cbe5c39df9b3a9ae51e836f1a54f646bc4602b7ab0f5";
-  revision = "1";
-  editedCabalFile = "153i7nzxqmimb565yrq0c6wnypmmzvf2rvvqldja1xqdzan6igzk";
+  version = "1.4.7.0";
+  sha256 = "3baee4c9027a08830d148ec524cbc0471de645e1e8426d46780ef2758df0e8da";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     base bytestring containers deepseq filepath ghc-bignum ghc-prim
-    text
+    os-string text
   ];
   testHaskellDepends = [
-    base bytestring ghc-prim HUnit QuickCheck random test-framework
-    test-framework-hunit test-framework-quickcheck2 text unix
+    base bytestring filepath ghc-prim HUnit os-string primitive
+    QuickCheck random tasty tasty-hunit tasty-quickcheck text unix
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

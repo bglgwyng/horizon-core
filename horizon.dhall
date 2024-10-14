@@ -58,16 +58,8 @@ let packages =
       , bytestring-builder = H.callHackage "bytestring-builder" "0.10.8.2.0"
       , bytestring-handle = H.callHackage "bytestring-handle" "0.1.0.6"
       , cabal-doctest = H.callHackage "cabal-doctest" "1.0.9"
-      , cabal-install =
-          H.callGit
-            "https://github.com/haskell/cabal"
-            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
-            (Some "cabal-install/")
-      , cabal-install-solver =
-          H.callGit
-            "https://github.com/haskell/cabal"
-            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
-            (Some "cabal-install-solver/")
+      , cabal-install = H.callHackage "cabal-install" "3.10.3.0"
+      , cabal-install-solver = H.callHackage "cabal-install-solver" "3.10.3.0"
       , cabal2nix = H.callHackage "cabal2nix" "2.19.1"
       , call-stack = H.callHackage "call-stack" "0.4.0"
       , case-insensitive = H.callHackage "case-insensitive" "1.2.1.0"
@@ -115,11 +107,7 @@ let packages =
       , data-fix = H.callHackage "data-fix" "0.3.2"
       , dec = H.callHackage "dec" "0.0.5"
       , derp = H.callHackage "derp" "0.1.6"
-      , dhall =
-          H.callGit
-            "https://github.com/locallycompact/dhall-haskell"
-            "d5e6455237022dad5863733ff76341aa5d340e6f"
-            (Some "dhall/")
+      , dhall = H.callHackage "dhall" "1.42.1"
       , distribution-nixpkgs = H.callHackage "distribution-nixpkgs" "1.7.0.1"
       , distributive = H.callHackage "distributive" "0.6.2.1"
       , dlist = H.callHackage "dlist" "1.0"
@@ -150,11 +138,6 @@ let packages =
       , flag-dhall-instance = H.callHackage "flag-dhall-instance" "0.1.0.1"
       , fmlist = H.callHackage "fmlist" "0.9.4"
       , foldl = H.callHackage "foldl" "1.4.15"
-      , foliage =
-          H.callGit
-            "https://github.com/input-output-hk/foliage"
-            "18171512a901cefac84c3a02fc850022cfacb9f5"
-            (None H.Subdir)
       , foundation = H.callHackage "foundation" "0.0.30"
       , free = H.callHackage "free" "5.2"
       , generic-deriving = H.callHackage "generic-deriving" "1.14.5"
@@ -171,7 +154,7 @@ let packages =
       , hackage-security = H.callHackage "hackage-security" "0.6.2.3"
       , half = H.callHackage "half" "0.3.1"
       , happy = H.callHackage "happy" "1.20.1.1"
-      , hashable = H.callHackage "hashable" "1.4.3.0"
+      , hashable = H.callHackage "hashable" "1.4.7.0"
       , hashmap = H.callHackage "hashmap" "1.3.3"
       , haskell-lexer = H.callHackage "haskell-lexer" "1.1.1"
       , haskell-src-exts = H.callHackage "haskell-src-exts" "1.23.1"
@@ -237,8 +220,6 @@ let packages =
       , js-flot = H.callHackage "js-flot" "0.8.3"
       , js-jquery = H.callHackage "js-jquery" "3.3.1"
       , kan-extensions = H.callHackage "kan-extensions" "5.2.5"
-      , language-haskell-extract =
-          H.callHackage "language-haskell-extract" "0.2.4"
       , language-nix = H.callHackage "language-nix" "2.2.0"
       , lens = H.callHackage "lens" "5.2.3"
       , lens-aeson = H.callHackage "lens-aeson" "1.2.3"
@@ -283,8 +264,9 @@ let packages =
       , old-time = H.callHackage "old-time" "1.1.0.3"
       , optional-args = H.callHackage "optional-args" "1.0.2"
       , optparse-applicative = H.callHackage "optparse-applicative" "0.18.1.0"
+      , os-string = H.callHackage "os-string" "2.0.6"
       , parallel = H.callHackage "parallel" "3.2.2.0"
-      , parsec-class = H.callHackage "parsec-class" "1.0.0.0"
+      , parsec-class = H.callHackage "parsec-class" "1.0.1.0"
       , parser-combinators = H.callHackage "parser-combinators" "1.3.0"
       , parsers = H.callHackage "parsers" "0.12.11"
       , path = H.callHackage "path" "0.9.5"
@@ -317,7 +299,7 @@ let packages =
       , quickcheck-instances = H.callHackage "quickcheck-instances" "0.3.30"
       , quickcheck-io = H.callHackage "quickcheck-io" "0.2.0"
       , quickcheck-unicode = H.callHackage "quickcheck-unicode" "1.0.1.0"
-      , random = H.callHackage "random" "1.2.1.1"
+      , random = H.callHackage "random" "1.2.1.2"
       , random-bytestring = H.callHackage "random-bytestring" "0.1.4"
       , random-shuffle = H.callHackage "random-shuffle" "0.0.4"
       , raw-strings-qq = H.callHackage "raw-strings-qq" "1.1"
@@ -396,7 +378,7 @@ let packages =
       , test-framework-quickcheck2 =
           H.callHackage "test-framework-quickcheck2" "0.3.0.5"
       , test-framework-th = H.callHackage "test-framework-th" "0.2.4"
-      , text-iso8601 = H.callHackage "text-iso8601" "0.1"
+      , text-iso8601 = H.callHackage "text-iso8601" "0.1.1"
       , text-manipulate = H.callHackage "text-manipulate" "0.3.1.0"
       , text-metrics = H.callHackage "text-metrics" "0.3.2"
       , text-short = H.callHackage "text-short" "0.1.5"
@@ -431,12 +413,12 @@ let packages =
       , unix-time = H.callHackage "unix-time" "0.4.11"
       , unliftio = H.callHackage "unliftio" "0.2.25.0"
       , unliftio-core = H.callHackage "unliftio-core" "0.2.1.0"
-      , unordered-containers = H.callHackage "unordered-containers" "0.2.19.1"
+      , unordered-containers = H.callHackage "unordered-containers" "0.2.20"
       , unsafe = H.callHackage "unsafe" "0.0"
       , uri-encode = H.callHackage "uri-encode" "1.5.0.7"
       , utf8-string = H.callHackage "utf8-string" "1.0.2"
       , utility-ht = H.callHackage "utility-ht" "0.0.17"
-      , uuid-types = H.callHackage "uuid-types" "1.0.5.1"
+      , uuid-types = H.callHackage "uuid-types" "1.0.6"
       , validation-selective = H.callHackage "validation-selective" "0.2.0.0"
       , validity = H.callHackage "validity" "0.12.0.2"
       , validity-aeson = H.callHackage "validity-aeson" "0.2.0.5"

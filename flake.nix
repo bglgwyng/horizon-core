@@ -10,16 +10,11 @@
   inputs = {
     flake-parts.url = "github:hercules-ci/flake-parts";
     nixpkgs.url = "github:nixos/nixpkgs/haskell-updates";
+    horizon-build-packages.url = "git+https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages?ref=lts/ghc-9.6.x";
   };
 
-  outputs =
-    inputs@
-    { self
-    , flake-parts
-    , nixpkgs
-    , ...
-    }:
-    flake-parts.lib.mkFlake { inherit inputs; }
+  outputs = inputs:
+    inputs.flake-parts.lib.mkFlake { inherit inputs; }
       {
         systems = [
           "aarch64-darwin"
@@ -27,38 +22,27 @@
           "x86_64-darwin"
           "x86_64-linux"
         ];
-        perSystem = { system, ... }:
+        perSystem = { pkgs, system, ... }:
           let
-            pkgs = import nixpkgs { inherit system; config.allowUnfree = true; };
+            buildHaskellPackages = inputs.horizon-build-packages.legacyPackages.${system};
+            ghc = inputs.horizon-build-packages.packages.${system}.ghc;
             haskellLib = pkgs.haskell.lib.compose;
+            modifiers = import ./modifiers.nix { inherit pkgs; };
           in
           with haskellLib;
           with pkgs.lib;
           let
 
-            buildLegacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
-              buildHaskellPackages = pkgs.haskell.packages.ghc963;
-              compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
-              configurationArm = { pkgs, haskellLib }: self: super: { };
-              configurationCommon = import ./configuration/common.nix;
-              configurationDarwin = { pkgs, haskellLib }: self: super: { };
-              configurationNix = { pkgs, haskellLib }: self: super: { };
-              ghc = pkgs.haskell.compiler.ghc963;
-              inherit haskellLib;
-              initialPackages = import ./initial-packages.nix;
-              nonHackagePackages = { pkgs, haskellLib }: self: super: { };
-            };
-
-            legacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
-              buildHaskellPackages = buildLegacyPackages;
+            legacyPackages = pkgs.callPackage (inputs.nixpkgs + /pkgs/development/haskell-modules) {
+              inherit buildHaskellPackages;
               compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
               configurationArm = { pkgs, haskellLib }: self: super: { };
               configurationCommon = import ./configuration/common.nix;
               configurationDarwin = import ./configuration/darwin.nix;
               configurationNix = { pkgs, haskellLib }: self: super: { };
-              ghc = buildLegacyPackages.ghc;
               inherit haskellLib;
-              initialPackages = import ./initial-packages.nix;
+              inherit ghc;
+              initialPackages = { pkgs, ... }: import ./initial-packages.nix { inherit pkgs haskellLib; f = modifiers; };
               nonHackagePackages = { pkgs, haskellLib }: self: super: { };
             };
 
@@ -66,6 +50,11 @@
 
           in
           {
+
+            _module.args.pkgs = import inputs.nixpkgs {
+              inherit system;
+              config.allowUnfree = true;
+            };
 
             inherit legacyPackages;
 
