@@ -4,7 +4,7 @@
 
 horizon-core is a package set built from scratch with all the
 libraries required to bootstrap horizon-gen-nix. This is the
-base package set that all other package sets inherit from.
+base package set from which all other package sets inherit.
 
 The following things are always expected to be here:
 
