@@ -29,6 +29,7 @@
         perSystem = { pkgs, system, ... }:
           let
             haskellLib = pkgs.haskell.lib.compose;
+            modifiers = import ./modifiers.nix { inherit pkgs; };
           in
           with haskellLib;
           with pkgs.lib;
@@ -48,7 +49,7 @@
               configurationNix = { pkgs, haskellLib }: self: super: { };
               inherit ghc;
               inherit haskellLib;
-              initialPackages = import ./initial-packages.nix;
+              initialPackages = { pkgs, ... }: import ./initial-packages.nix { inherit pkgs; f = modifiers; };
               nonHackagePackages = { pkgs, haskellLib }: self: super: { };
             };
 
