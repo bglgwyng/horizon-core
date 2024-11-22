@@ -1,12 +1,18 @@
 { mkDerivation, HUnit, QuickCheck, base, bytestring, containers
-, deepseq, foldl, gauge, hashable, hspec, hspec-discover, lib
-, mwc-random, split, text, transformers, unordered-containers
+, deepseq, fetchgit, foldl, gauge, hashable, hspec, hspec-discover
+, lib, mwc-random, split, text, transformers, unordered-containers
 , vector, vector-algorithms
 }:
 mkDerivation {
   pname = "mono-traversable";
-  version = "1.0.20.0";
-  sha256 = "e621ea953c94b2dafc58286132e9dae7464a07c6967f0c591c916968d3f93545";
+  version = "1.0.21.0";
+  src = fetchgit {
+    url = "https://github.com/jcmartin/mono-traversable";
+    sha256 = "1nlp5x1i3brfn5yihmjz95s02mm2jkax067ps69xxws0s21qgxj1";
+    rev = "f671b92b3addddebd54535bae68c3b5921d756e0";
+    fetchSubmodules = true;
+  };
+  postUnpack = "sourceRoot+=/mono-traversable/; echo source root reset to $sourceRoot";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

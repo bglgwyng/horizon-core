@@ -1,8 +1,8 @@
 { mkDerivation, base, lib }:
 mkDerivation {
   pname = "haskell-lexer";
-  version = "1.1.1";
-  sha256 = "c8eeda569a30f115244c17920247ba2c45d11b3e30805f648a878f7855d8f349";
+  version = "1.1.2";
+  sha256 = "f3a95b6bffed91a4eeba1354e419474a7ee44af1aefe517fea17a43e64dc681d";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

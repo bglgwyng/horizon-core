@@ -3,10 +3,8 @@
 }:
 mkDerivation {
   pname = "tasty";
-  version = "1.5";
-  sha256 = "ca5cf7852a210e691d4dce67ee34de7ccb8ae390a3a68ecffde307e326d029ac";
-  revision = "2";
-  editedCabalFile = "0jr6a6klg08x9pqmap3h3ys5dhda0w92ysbnsvvi81vrzxzz98wd";
+  version = "1.5.2";
+  sha256 = "729cb0454fb9be2285eb51fe3bb191bd6096bd11d5fe08eda1ca59517731b737";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

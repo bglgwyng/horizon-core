@@ -1,8 +1,8 @@
 { mkDerivation, Cabal, base, directory, filepath, lib }:
 mkDerivation {
   pname = "cabal-doctest";
-  version = "1.0.10";
-  sha256 = "81cad0fc48615729dcbeec3ecd12bb429757f299acad14b92ef0b957103e94d3";
+  version = "1.0.11";
+  sha256 = "dc2df2f0b427028617f10e445ff8ab3352d3bbeef1b8dd847e879d2d36bf923f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

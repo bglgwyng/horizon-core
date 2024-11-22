@@ -1,8 +1,8 @@
 { mkDerivation, base, data-default-class, dlist, lib }:
 mkDerivation {
   pname = "data-default-instances-dlist";
-  version = "0.0.1";
-  sha256 = "7d683711cbf08abd7adcd5ac2be825381308d220397315a5570fe61b719b5959";
+  version = "0.0.1.2";
+  sha256 = "e0bdf190c1a5037a626016169e7dfaabc4bcc2b27c1bdefa85e29766703e9e0b";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

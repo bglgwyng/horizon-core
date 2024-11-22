@@ -13,14 +13,14 @@ final: prev: {
       })
     prev.dhall;
 
-  extra = overrideCabal
+  feedback = overrideCabal
     (_:
       {
         patches = [
-          ./patches/extra/01.patch
+          ./patches/feedback/01.patch
         ];
       })
-    prev.extra;
+    prev.feedback;
 
   fingertree-psqueue = overrideCabal
     (_:
@@ -66,23 +66,5 @@ final: prev: {
         ];
       })
     prev.pgp-wordlist;
-
-  th-lift = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/th-lift/01.patch
-        ];
-      })
-    prev.th-lift;
-
-  th-orphans = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/th-orphans/01.patch
-        ];
-      })
-    prev.th-orphans;
 
 }

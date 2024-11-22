@@ -6,8 +6,8 @@
 }:
 mkDerivation {
   pname = "hnix-store-nar";
-  version = "0.1.0.0";
-  sha256 = "8f11d030f357b9ec3cb0a7473b5e4bcffe0fe8a5c30d6588d93a89c57c8528cf";
+  version = "0.1.1.0";
+  sha256 = "171f93d51687032af14ab607e21e3bb0a745b0f34a3315f0fef5d6f6f61ae099";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

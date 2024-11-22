@@ -6,10 +6,8 @@
 }:
 mkDerivation {
   pname = "quickcheck-instances";
-  version = "0.3.31";
-  sha256 = "9b187e1af9351dfdc217ea027433ad19de686a3665e28ce7970322c69d814e2f";
-  revision = "2";
-  editedCabalFile = "1zigggr5i4ikmc34p97x5md1nvpgkwvnvky7saxxsi5w3s3g3zqz";
+  version = "0.3.32";
+  sha256 = "48f5f2e015e2349ac795247917cbf5f1a2e96a7a1382c4441a935e19a430ff83";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
