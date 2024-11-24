@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "auto-update";
-  version = "0.2.1";
-  sha256 = "a57a141bb7ecf6701a05df97708ce04542b7c4d4b2b5af63481c4eb535bd37a7";
+  version = "0.2.4";
+  sha256 = "06831fbfb29899457fef9842f9940f47193ece51edc9add2045a524f84e9cffd";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -204,8 +204,6 @@ self: with pkgs.haskell.lib; {
 
   data-default-class = f self "data-default-class" (self.callPackage (./pkgs/data-default-class.nix) { });
 
-  data-default-instances-containers = f self "data-default-instances-containers" (self.callPackage (./pkgs/data-default-instances-containers.nix) { });
-
   data-default-instances-dlist = f self "data-default-instances-dlist" (self.callPackage (./pkgs/data-default-instances-dlist.nix) { });
 
   data-default-instances-old-locale = f self "data-default-instances-old-locale" (self.callPackage (./pkgs/data-default-instances-old-locale.nix) { });
@@ -360,9 +358,15 @@ self: with pkgs.haskell.lib; {
 
   hnix-store-core = f self "hnix-store-core" (self.callPackage (./pkgs/hnix-store-core.nix) { });
 
+  hnix-store-json = f self "hnix-store-json" (self.callPackage (./pkgs/hnix-store-json.nix) { });
+
   hnix-store-nar = f self "hnix-store-nar" (self.callPackage (./pkgs/hnix-store-nar.nix) { });
 
+  hnix-store-readonly = f self "hnix-store-readonly" (self.callPackage (./pkgs/hnix-store-readonly.nix) { });
+
   hnix-store-remote = f self "hnix-store-remote" (self.callPackage (./pkgs/hnix-store-remote.nix) { });
+
+  hnix-store-tests = f self "hnix-store-tests" (self.callPackage (./pkgs/hnix-store-tests.nix) { });
 
   hoogle = f self "hoogle" (self.callPackage (./pkgs/hoogle.nix) { });
 
@@ -567,6 +571,8 @@ self: with pkgs.haskell.lib; {
   old-time = f self "old-time" (self.callPackage (./pkgs/old-time.nix) { });
 
   open-browser = f self "open-browser" (self.callPackage (./pkgs/open-browser.nix) { });
+
+  opt-env-conf = f self "opt-env-conf" (self.callPackage (./pkgs/opt-env-conf.nix) { });
 
   optics-core = f self "optics-core" (self.callPackage (./pkgs/optics-core.nix) { });
 

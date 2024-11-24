@@ -1,15 +1,15 @@
 { mkDerivation, HUnit, aeson, attoparsec, attoparsec-aeson, base
 , blaze-builder, bytestring, case-insensitive, conduit
-, conduit-extra, cookie, crypton-connection, data-default-class
-, hspec, http-client, http-client-tls, http-types, lib, mtl
-, network, resourcet, streaming-commons, temporary, text, time, tls
+, conduit-extra, cookie, crypton-connection, data-default, hspec
+, http-client, http-client-tls, http-types, lib, mtl, network
+, resourcet, streaming-commons, temporary, text, time, tls
 , transformers, unliftio, unliftio-core, utf8-string, wai
 , wai-conduit, warp, warp-tls
 }:
 mkDerivation {
   pname = "http-conduit";
-  version = "2.3.9";
-  sha256 = "296e2618b4dd6d9eff301a20e40e93274c0cc3e15e1be66a618f4646c3a1e955";
+  version = "2.3.9.1";
+  sha256 = "13046d15ecd2332a5b80c8a34a6a1b6b8eecefce9d5c57e3413312b8c11641af";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -21,9 +21,9 @@ mkDerivation {
   testHaskellDepends = [
     aeson attoparsec-aeson base blaze-builder bytestring
     case-insensitive conduit conduit-extra cookie crypton-connection
-    data-default-class hspec http-client http-types HUnit network
-    resourcet streaming-commons temporary text time tls transformers
-    unliftio utf8-string wai wai-conduit warp warp-tls
+    data-default hspec http-client http-types HUnit network resourcet
+    streaming-commons temporary text time tls transformers unliftio
+    utf8-string wai wai-conduit warp warp-tls
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

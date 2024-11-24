@@ -7,10 +7,8 @@
 }:
 mkDerivation {
   pname = "tree-diff";
-  version = "0.3.1";
-  sha256 = "8bc54f536e03742f390be3e0d14d6f46af80ee83c54ab78132d77c2f4428bb47";
-  revision = "1";
-  editedCabalFile = "1ga0xnyv24fgjiifypq95l7nhlm86swqscakfm98kxqi91gbzr5y";
+  version = "0.3.2";
+  sha256 = "1b0598584f367a8a3507ba6f252cb8e9390d0063dac466bcba6952c05d72f418";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
