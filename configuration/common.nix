@@ -10,9 +10,21 @@ final: prev: {
 
   Cabal-tree-diff = null;
 
+  crypto-api-tests = null;
+
+  doctest-parallel = null;
+
   hfsevents = null;
 
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
+
+  test-framework = null;
+
+  test-framework-hunit = null;
+
+  test-framework-quickcheck2 = null;
+
+  test-framework-th = null;
 
   zlib = prev.callPackage ../pkgs/zlib.nix { inherit (pkgs) zlib; };
 

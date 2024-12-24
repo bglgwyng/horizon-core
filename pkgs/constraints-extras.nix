@@ -1,12 +1,14 @@
 { mkDerivation, aeson, base, constraints, lib, template-haskell }:
 mkDerivation {
   pname = "constraints-extras";
-  version = "0.4.0.1";
-  sha256 = "ff90f734576e9660a1787eed685a4d10fd37c5b14bbe485c180e67831294ac30";
+  version = "0.4.0.2";
+  sha256 = "cc7fdb2625f1baeb16501176d8e2eb6da16a3448f2f0a37e188289c503cb482c";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base constraints template-haskell ];
+  libraryHaskellDepends = [
+    aeson base constraints template-haskell
+  ];
   executableHaskellDepends = [ aeson base constraints ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

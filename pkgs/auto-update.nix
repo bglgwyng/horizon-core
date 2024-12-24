@@ -1,14 +1,14 @@
 { mkDerivation, HUnit, base, exceptions, hspec, hspec-discover, lib
-, retry
+, retry, stm
 }:
 mkDerivation {
   pname = "auto-update";
-  version = "0.2.4";
-  sha256 = "06831fbfb29899457fef9842f9940f47193ece51edc9add2045a524f84e9cffd";
+  version = "0.2.6";
+  sha256 = "9a25cc5c9de2a20981ffe981ffcd51fee88597c802c1555dd08fa9c5c64e0e54";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base ];
+  libraryHaskellDepends = [ base stm ];
   testHaskellDepends = [ base exceptions hspec HUnit retry ];
   testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;

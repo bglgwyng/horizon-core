@@ -7,8 +7,8 @@
 }:
 mkDerivation {
   pname = "tree-diff";
-  version = "0.3.2";
-  sha256 = "1b0598584f367a8a3507ba6f252cb8e9390d0063dac466bcba6952c05d72f418";
+  version = "0.3.4";
+  sha256 = "5e9ae804207df625cf28385937a35152b12605dd4ed350c447c92db054f60e3b";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

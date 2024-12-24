@@ -3,10 +3,8 @@
 }:
 mkDerivation {
   pname = "th-expand-syns";
-  version = "0.4.11.0";
-  sha256 = "8acd59ce73078ec6fb39f7555c4bb6cf1e49c256859c30aa8a4fda6d029bf7d0";
-  revision = "4";
-  editedCabalFile = "0vjznxgzzvlr39hq0pqvachaihsbp0m2fwrii89rjzhx0mlfy4l7";
+  version = "0.4.12.0";
+  sha256 = "18e19967329c89f376cfc9ec04bd7871854ce0c70f803a1af15532be00c6ef0f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

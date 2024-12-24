@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "mwc-random";
-  version = "0.15.1.0";
-  sha256 = "032bf9bd65054dc0def9bf037ea6a8f91a5cefe77ada18bee98598b045c3e2c8";
+  version = "0.15.2.0";
+  sha256 = "5843ab06e7c9109326aa4eb5e26486400d6e3bce25944f6671ce989499174133";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

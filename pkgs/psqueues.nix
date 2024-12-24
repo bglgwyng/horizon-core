@@ -4,10 +4,8 @@
 }:
 mkDerivation {
   pname = "psqueues";
-  version = "0.2.8.0";
-  sha256 = "b36de238414845d5f0e8e521154e670b2129a21b98070a02fd6b7c873b46e462";
-  revision = "1";
-  editedCabalFile = "0yp0i8fkm0gczdgki0qmvcnj5wvrfxjcs7cpmm4ifi9z857l9dy6";
+  version = "0.2.8.1";
+  sha256 = "cb7e102f09e373b4a7be52bfbc9625d265c7216d05fe04c36b7ad684ed213f77";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

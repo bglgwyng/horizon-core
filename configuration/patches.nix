@@ -4,6 +4,24 @@ with haskellLib;
 
 final: prev: {
 
+  QuickCheck = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/QuickCheck/01.patch
+        ];
+      })
+    prev.QuickCheck;
+
+  cabal2nix = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/cabal2nix/01.patch
+        ];
+      })
+    prev.cabal2nix;
+
   dhall = overrideCabal
     (_:
       {
@@ -30,6 +48,15 @@ final: prev: {
         ];
       })
     prev.fingertree-psqueue;
+
+  fsnotify = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/fsnotify/01.patch
+        ];
+      })
+    prev.fsnotify;
 
   hpack = overrideCabal
     (_:

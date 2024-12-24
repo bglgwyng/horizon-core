@@ -5,8 +5,8 @@
 }:
 mkDerivation {
   pname = "foldl";
-  version = "1.4.17";
-  sha256 = "f5710d1959de8d4fef9b47e1c41afa6fb44f85a93138968e4883fb688d1460ae";
+  version = "1.4.18";
+  sha256 = "cad8f45180f7d375262f72887be5f48f4ec55e34b381b5cb71269f006e91500e";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
