@@ -1,10 +1,12 @@
-{ mkDerivation, QuickCheck, base, lib, optparse-applicative
-, pcre-light, random, tagged, tasty, tasty-hunit
+{ mkDerivation, QuickCheck, base, lib, optparse-applicative, random
+, regex-tdfa, tagged, tasty, tasty-hunit
 }:
 mkDerivation {
   pname = "tasty-quickcheck";
-  version = "0.11";
-  sha256 = "9d2223961a826159cf58afb8d41c33c2202a63ea65f1c73b6a8a9f2f39c1911e";
+  version = "0.11.1";
+  sha256 = "e3d4de7455ed342f8874d84686def897b8a316ce198461da18106d8a1f63246a";
+  revision = "1";
+  editedCabalFile = "0l4ck9xqbylrdhyi0gwvws7jakn3qcyd146g9wwcqmjryzkzpj68";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -12,7 +14,7 @@ mkDerivation {
     base optparse-applicative QuickCheck random tagged tasty
   ];
   testHaskellDepends = [
-    base pcre-light QuickCheck tasty tasty-hunit
+    base QuickCheck regex-tdfa tasty tasty-hunit
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

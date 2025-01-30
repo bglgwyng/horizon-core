@@ -1,8 +1,8 @@
 { mkDerivation, base, containers, deepseq, ghc-prim, lib, tasty }:
 mkDerivation {
   pname = "tasty-bench";
-  version = "0.4";
-  sha256 = "829c80478dcd6450f3ddab0232603850bff6bc7277b2eecf126b2fd9c26d7be2";
+  version = "0.4.1";
+  sha256 = "315c77e1f0f5fddf3b8465060867bb30c6d6562867b8609afdc7f6e14e295777";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

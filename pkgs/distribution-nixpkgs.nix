@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "distribution-nixpkgs";
-  version = "1.7.1";
-  sha256 = "d4a6ab56cf5e97f9f944693c2cbb1cddac4777c615bf0fb097d62ea236d65fa6";
+  version = "1.7.1.1";
+  sha256 = "cfaa36ed09ff5ab79de5fa6bb64298fb7b711b4433f474974950cf9af2c3067e";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = true;

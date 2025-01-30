@@ -1,12 +1,12 @@
-{ mkDerivation, auto-update, base, lib }:
+{ mkDerivation, auto-update, base, containers, lib, stm }:
 mkDerivation {
   pname = "time-manager";
-  version = "0.1.3";
-  sha256 = "fd1b9278f1aa0d609ee8b6da629a5b7c3c3ecb1d20fa5a2b80d69e27f1b7d096";
+  version = "0.2.2";
+  sha256 = "d605d046f9c7e416e27d5e150d096a19556f14fdb317c47a1925179245cda9ea";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ auto-update base ];
+  libraryHaskellDepends = [ auto-update base containers stm ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;

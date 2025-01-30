@@ -3,10 +3,8 @@
 }:
 mkDerivation {
   pname = "dependent-sum-template";
-  version = "0.2.0.1";
-  sha256 = "0efbe33f3aef8e341193cf5cfa12592ed622d174bb4f8cd91bc75e989c3c6a65";
-  revision = "1";
-  editedCabalFile = "16z72slamnghhqik23qvkyp2v5hv5w9wqvi0n8h0640sp1s80r4q";
+  version = "0.2.0.2";
+  sha256 = "44fa503fe6b4f6d649cf21300535596048c3e9c18906c204762186dfd7a3efe5";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

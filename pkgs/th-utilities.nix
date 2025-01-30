@@ -1,11 +1,11 @@
 { mkDerivation, base, bytestring, containers, directory, filepath
 , hspec, lib, primitive, syb, template-haskell, text
-, th-abstraction, th-orphans, vector
+, th-abstraction, th-lift, th-orphans, vector
 }:
 mkDerivation {
   pname = "th-utilities";
-  version = "0.2.5.0";
-  sha256 = "4a0742a525e0ef22c993f1b6b693312bddcefe3afed9b6c519372d82931b97e1";
+  version = "0.2.5.1";
+  sha256 = "32edc635202f3dae63b3cd5568d4d562b176e56bb3507e4163a3031ae0967a4f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -15,7 +15,7 @@ mkDerivation {
   ];
   testHaskellDepends = [
     base bytestring containers directory filepath hspec primitive syb
-    template-haskell text th-abstraction th-orphans vector
+    template-haskell text th-abstraction th-lift th-orphans vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

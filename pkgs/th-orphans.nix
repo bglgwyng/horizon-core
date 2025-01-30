@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "th-orphans";
-  version = "0.13.15";
-  sha256 = "13d02cb7382a09700a4c1a24d909327d23fa09fae58bb020e63ad1ec14a15ebd";
+  version = "0.13.16";
+  sha256 = "e9900135821c4a2a8a52aeea203514c7c334bef9d636d51f89ebb3a8b92ba913";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

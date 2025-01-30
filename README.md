@@ -14,7 +14,6 @@ The following things are always expected to be here:
 * dhall-docs
 * dhall-nixpkgs
 * feedback
-* foliage
 * hoogle
 * horizon-gen-nix
 * hpack

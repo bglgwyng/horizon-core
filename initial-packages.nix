@@ -56,6 +56,8 @@ self: with pkgs.haskell.lib; {
 
   async = f self "async" (self.callPackage (./pkgs/async.nix) { });
 
+  atomic-counter = f self "atomic-counter" (self.callPackage (./pkgs/atomic-counter.nix) { });
+
   atomic-primops = f self "atomic-primops" (self.callPackage (./pkgs/atomic-primops.nix) { });
 
   atomic-write = f self "atomic-write" (self.callPackage (./pkgs/atomic-write.nix) { });
@@ -228,6 +230,8 @@ self: with pkgs.haskell.lib; {
 
   dhall-nixpkgs = f self "dhall-nixpkgs" (self.callPackage (./pkgs/dhall-nixpkgs.nix) { });
 
+  directory-ospath-streaming = f self "directory-ospath-streaming" (self.callPackage (./pkgs/directory-ospath-streaming.nix) { });
+
   distribution-nixpkgs = f self "distribution-nixpkgs" (self.callPackage (./pkgs/distribution-nixpkgs.nix) { });
 
   distributive = f self "distributive" (self.callPackage (./pkgs/distributive.nix) { });
@@ -291,8 +295,6 @@ self: with pkgs.haskell.lib; {
   fmlist = f self "fmlist" (self.callPackage (./pkgs/fmlist.nix) { });
 
   foldl = f self "foldl" (self.callPackage (./pkgs/foldl.nix) { });
-
-  foliage = f self "foliage" (self.callPackage (./pkgs/foliage.nix) { });
 
   formatting = f self "formatting" (self.callPackage (./pkgs/formatting.nix) { });
 

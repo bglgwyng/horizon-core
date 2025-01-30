@@ -11,10 +11,8 @@
 }:
 mkDerivation {
   pname = "lens";
-  version = "5.3.2";
-  sha256 = "ff13bc0666e28b4cb1f8ba34551f66f042f5f3928b764ea18b885034bc7f4998";
-  revision = "2";
-  editedCabalFile = "110jzs8ga4sr3l12khlf1vjhxy2mccn3p9d5qwbr4y7vazllk3np";
+  version = "5.3.3";
+  sha256 = "40f1561939a5d5d206c2de19323b2f0a799bc84875cd95a275dae7fb5667a099";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -5,8 +5,8 @@
 }:
 mkDerivation {
   pname = "cabal-install-solver";
-  version = "3.12.1.0";
-  sha256 = "71dba1d353e9039834573291eaefdb10d7cbc62ee0d81e7a53e9e8cf55225e7a";
+  version = "3.14.1.0";
+  sha256 = "b579e281442202094721ba7e8c9da8b1300188e5e96885b794137d38e9638c3d";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -15,7 +15,7 @@ mkDerivation {
     edit-distance filepath mtl network-uri pretty text transformers
   ];
   testHaskellDepends = [
-    base Cabal Cabal-syntax tasty tasty-hunit tasty-quickcheck
+    base Cabal-syntax tasty tasty-hunit tasty-quickcheck
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
@@ -25,7 +25,7 @@ mkDerivation {
   doBenchmark = false;
   hyperlinkSource = false;
   homepage = "http://www.haskell.org/cabal/";
-  description = "The command-line interface for Cabal and Hackage";
+  description = "The solver component of cabal-install";
   license = lib.licenses.bsd3;
   broken = false;
 }

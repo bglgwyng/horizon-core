@@ -1,0 +1,13 @@
+diff --git a/cabal2nix/src/Distribution/Nixpkgs/Haskell/FromCabal/Configuration.hs b/cabal2nix/src/Distribution/Nixpkgs/Haskell/FromCabal/Configuration.hs
+index 3a4bcdc..a861f12 100644
+--- a/src/Distribution/Nixpkgs/Haskell/FromCabal/Configuration.hs
++++ b/src/Distribution/Nixpkgs/Haskell/FromCabal/Configuration.hs
+@@ -19,7 +19,7 @@ import Control.Monad.Fail
+ import Data.Aeson
+ import Data.Map as Map
+ import Data.Set as Set
+-import Data.Text as T
++import Data.Text as T hiding (show)
+ import Data.Yaml
+ import Distribution.Compiler
+ import Distribution.Nixpkgs.Haskell.Constraint

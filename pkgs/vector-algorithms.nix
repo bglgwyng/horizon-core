@@ -3,10 +3,8 @@
 }:
 mkDerivation {
   pname = "vector-algorithms";
-  version = "0.9.0.2";
-  sha256 = "82ee0d0cb8734944781d3cac186cc2fe45aac7859b2af365f2f8ea32a17a253a";
-  revision = "1";
-  editedCabalFile = "11vfdv6d1dhcb6bkl4x0z22bni9gsl1qrq3r0wb4bj9ncb7nfqk3";
+  version = "0.9.0.3";
+  sha256 = "61900b798fc6a581dd0916b32a1397aaed022d7f92fd737d663cbbf4d7144d9e";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
