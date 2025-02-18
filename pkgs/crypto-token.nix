@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "crypto-token";
-  version = "0.1.1";
-  sha256 = "cced601c53689a87f5175e9ba8dffe35c9679660dc1831b73b40f8145b76bdf4";
+  version = "0.1.2";
+  sha256 = "f597208acc42ac1a68b968a4006f5c6cde9358dca5ee8ca989fe73633785b7a3";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

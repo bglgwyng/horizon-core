@@ -1,16 +1,14 @@
 { mkDerivation, QuickCheck, base, containers, criterion, deepseq
-, hspec, lib, text, vector, weigh
+, hspec, lib, primitive, text, vector, weigh
 }:
 mkDerivation {
   pname = "text-metrics";
-  version = "0.3.2";
-  sha256 = "bdd730a8f1ebc98a2d56edd73d94ebba6062ee1b49d4d019ffc2c37eaadd836e";
-  revision = "3";
-  editedCabalFile = "1hdxv7jka6x7d621cxn4r802w4rip45calmvjrb8aar34dshkg4q";
+  version = "0.3.3";
+  sha256 = "3320aa5668a9a3522f15ef85515388e0696ff9a31f15d84b1543bff654ef853e";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base containers text vector ];
+  libraryHaskellDepends = [ base containers primitive text vector ];
   testHaskellDepends = [ base hspec QuickCheck text ];
   benchmarkHaskellDepends = [ base criterion deepseq text weigh ];
   enableLibraryProfiling = true;

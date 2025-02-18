@@ -4,10 +4,8 @@
 }:
 mkDerivation {
   pname = "streaming-commons";
-  version = "0.2.2.6";
-  sha256 = "0180958a882eb0f6262b812fe886c2b1b8285474b5b958f814ae4f05409fbf79";
-  revision = "1";
-  editedCabalFile = "0jz2g82kzdiy6qwqx6a21y412v71hwnmzmai0gdiprylxyczpinm";
+  version = "0.2.3.0";
+  sha256 = "26384af91f5ab9470b0bbdd0ce2172db43fc79730b7c5a3405d89c3663eb1e57";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

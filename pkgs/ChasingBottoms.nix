@@ -3,8 +3,10 @@
 }:
 mkDerivation {
   pname = "ChasingBottoms";
-  version = "1.3.1.14";
-  sha256 = "beecd195f491fd17236205d00f882ee76d6bd917bf104350df57a705ec89b766";
+  version = "1.3.1.15";
+  sha256 = "d2f2923ddbacc95ba576c623fd33122659d9a714bd720692eac18380bb81c845";
+  revision = "2";
+  editedCabalFile = "11h7gfnlxfrfpvax74lbdwaz8jazy833q6mzrgs9p8cyj6q69ibn";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

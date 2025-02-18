@@ -6,10 +6,8 @@
 }:
 mkDerivation {
   pname = "dhall-docs";
-  version = "1.0.11";
-  sha256 = "984aa37da15a393b7009c17bf0c9f55819446dc2f82e5b0faf654f71c5ff2c45";
-  revision = "1";
-  editedCabalFile = "04i3v73hgyq57a6010wkd7xhmafy8xxc5vsl9km2r3wqy7505fj9";
+  version = "1.0.12";
+  sha256 = "3b6edcd49517df76b809d61c0f586e74c9129137495c17eee93c5b33aacee03d";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = true;

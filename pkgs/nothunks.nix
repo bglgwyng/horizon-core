@@ -4,8 +4,10 @@
 }:
 mkDerivation {
   pname = "nothunks";
-  version = "0.2.1.0";
-  sha256 = "285a3914c1b60282a68a09cc3986da944b1f237e5ec80489bfeb782223af5015";
+  version = "0.3.0.0";
+  sha256 = "8479544c36e98397f1bd575dc0df2035930a09c4f32a9bb92118ec9a4853dc3a";
+  revision = "1";
+  editedCabalFile = "08w1sgh8z7i24623bx7lkhap80zmfhs4kfxgylsvz0zb8hbg7gvp";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -4,10 +4,8 @@
 }:
 mkDerivation {
   pname = "keys";
-  version = "3.12.3";
-  sha256 = "d51e4288a3cc89c5be3327a499212a651549a58af78d0dfeb2cd80e19ce66646";
-  revision = "5";
-  editedCabalFile = "0qp6xvqjw4k98g3di4pnv7hvlhgfcab28nm3pdi48c1gk14qv1kf";
+  version = "3.12.4";
+  sha256 = "9412a2135cbf7fb285e01016aeb311d022ba9962fd9699ddef620f6dabd68912";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

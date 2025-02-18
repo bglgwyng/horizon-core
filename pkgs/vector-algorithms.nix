@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "vector-algorithms";
-  version = "0.9.0.2";
-  sha256 = "82ee0d0cb8734944781d3cac186cc2fe45aac7859b2af365f2f8ea32a17a253a";
+  version = "0.9.1.0";
+  sha256 = "d2b674676802670d8a682b357da6b6b5741b4a33b191f0ffe5f2b2bc40558eb2";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

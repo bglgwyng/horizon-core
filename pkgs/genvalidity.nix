@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "genvalidity";
-  version = "1.1.0.0";
-  sha256 = "5897d7640a93ad6cd12177375009cad5189ba147edff80ded0c2a508ff5bbb23";
+  version = "1.1.1.0";
+  sha256 = "0e30a4abeb568fb278b7d8768ec5455ef17c571e01955a1febc9ad2774be7d50";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

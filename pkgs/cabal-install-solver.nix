@@ -1,18 +1,12 @@
 { mkDerivation, Cabal, Cabal-syntax, array, base, bytestring
-, containers, directory, edit-distance, fetchgit, filepath, lib
-, mtl, network-uri, pretty, tasty, tasty-hunit, tasty-quickcheck
-, text, transformers
+, containers, directory, edit-distance, filepath, lib, mtl
+, network-uri, pretty, tasty, tasty-hunit, tasty-quickcheck, text
+, transformers
 }:
 mkDerivation {
   pname = "cabal-install-solver";
-  version = "3.11.0.0";
-  src = fetchgit {
-    url = "https://github.com/haskell/cabal";
-    sha256 = "06njfn6glpi9kjy47y4mr3mma22xa01f7hgpk5gfy8rsd5icph25";
-    rev = "56fb1dc9baa20b079eb0fa84ccafb284a6e91d41";
-    fetchSubmodules = true;
-  };
-  postUnpack = "sourceRoot+=/cabal-install-solver/; echo source root reset to $sourceRoot";
+  version = "3.12.1.0";
+  sha256 = "71dba1d353e9039834573291eaefdb10d7cbc62ee0d81e7a53e9e8cf55225e7a";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

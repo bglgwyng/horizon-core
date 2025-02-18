@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "http-semantics";
-  version = "0.1.1";
-  sha256 = "66bc8f258bdfc73b72512581eb12fceefb0928a3baad947c5e4450e48456e013";
+  version = "0.3.0";
+  sha256 = "9ccee90bcbbfb29f30f7aed063c62edf0f3eb084ba63dbf9baffbd5db573714f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

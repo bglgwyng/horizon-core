@@ -6,8 +6,8 @@
 }:
 mkDerivation {
   pname = "monad-logger";
-  version = "0.3.40";
-  sha256 = "cbed8667cff6dede6ceac5127bc713b30b700c480fd1405028bd0493f424cea9";
+  version = "0.3.41";
+  sha256 = "f54d0ffca81bfb1a16c1daa83c096ec29355618274aca5cf790354a688eefe1c";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -1,18 +1,13 @@
-{ mkDerivation, base, data-default-class
-, data-default-instances-containers, data-default-instances-dlist
-, data-default-instances-old-locale, lib
-}:
+{ mkDerivation, base, containers, lib, mtl }:
 mkDerivation {
   pname = "data-default";
-  version = "0.7.1.1";
-  sha256 = "b0f95d279cd75cacaa8152a01590dc3460f7134f6840b37052abb3ba3cb2a511";
+  version = "0.8.0.0";
+  sha256 = "23f20e3089976fee1670077b745746219a25290bd5e654320c8af6aedf72dd31";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [
-    base data-default-class data-default-instances-containers
-    data-default-instances-dlist data-default-instances-old-locale
-  ];
+  libraryHaskellDepends = [ base containers ];
+  testHaskellDepends = [ base containers mtl ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;

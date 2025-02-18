@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "unix-time";
-  version = "0.4.15";
-  sha256 = "2760c512ee01ce4e874c4044f8504ffb481c7d02c47b0ddc083368c217977266";
+  version = "0.4.16";
+  sha256 = "ace2a7126d7344feb3221680c556de7f28a969fb287d49bd4a2d7df18fe638e9";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

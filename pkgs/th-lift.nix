@@ -3,10 +3,8 @@
 }:
 mkDerivation {
   pname = "th-lift";
-  version = "0.8.4";
-  sha256 = "f9c577238d4ba65fe3e78bc77f0cca54f17d02c0f6075b2487da5c63bdb4a61b";
-  revision = "2";
-  editedCabalFile = "1cwc4q408b9pina7069hi8v3m9nqa5c6sm8lamr5ssialiwchcig";
+  version = "0.8.6";
+  sha256 = "04309ad70ef80ed054ebda5b7d34a66642017604019f9e44ad321eec04a1ef1f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

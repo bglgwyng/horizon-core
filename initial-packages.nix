@@ -56,6 +56,8 @@ self: with pkgs.haskell.lib; {
 
   async = f self "async" (self.callPackage (./pkgs/async.nix) { });
 
+  atomic-counter = f self "atomic-counter" (self.callPackage (./pkgs/atomic-counter.nix) { });
+
   atomic-primops = f self "atomic-primops" (self.callPackage (./pkgs/atomic-primops.nix) { });
 
   atomic-write = f self "atomic-write" (self.callPackage (./pkgs/atomic-write.nix) { });
@@ -69,6 +71,8 @@ self: with pkgs.haskell.lib; {
   auto-update = f self "auto-update" (self.callPackage (./pkgs/auto-update.nix) { });
 
   autodocodec = f self "autodocodec" (self.callPackage (./pkgs/autodocodec.nix) { });
+
+  autodocodec-nix = f self "autodocodec-nix" (self.callPackage (./pkgs/autodocodec-nix.nix) { });
 
   autodocodec-schema = f self "autodocodec-schema" (self.callPackage (./pkgs/autodocodec-schema.nix) { });
 
@@ -148,6 +152,8 @@ self: with pkgs.haskell.lib; {
 
   comonad = f self "comonad" (self.callPackage (./pkgs/comonad.nix) { });
 
+  concurrency = f self "concurrency" (self.callPackage (./pkgs/concurrency.nix) { });
+
   concurrent-output = f self "concurrent-output" (self.callPackage (./pkgs/concurrent-output.nix) { });
 
   concurrent-split = f self "concurrent-split" (self.callPackage (./pkgs/concurrent-split.nix) { });
@@ -159,6 +165,8 @@ self: with pkgs.haskell.lib; {
   config-ini = f self "config-ini" (self.callPackage (./pkgs/config-ini.nix) { });
 
   constraints = f self "constraints" (self.callPackage (./pkgs/constraints.nix) { });
+
+  constraints-extras = f self "constraints-extras" (self.callPackage (./pkgs/constraints-extras.nix) { });
 
   contravariant = f self "contravariant" (self.callPackage (./pkgs/contravariant.nix) { });
 
@@ -198,8 +206,6 @@ self: with pkgs.haskell.lib; {
 
   data-default-class = f self "data-default-class" (self.callPackage (./pkgs/data-default-class.nix) { });
 
-  data-default-instances-containers = f self "data-default-instances-containers" (self.callPackage (./pkgs/data-default-instances-containers.nix) { });
-
   data-default-instances-dlist = f self "data-default-instances-dlist" (self.callPackage (./pkgs/data-default-instances-dlist.nix) { });
 
   data-default-instances-old-locale = f self "data-default-instances-old-locale" (self.callPackage (./pkgs/data-default-instances-old-locale.nix) { });
@@ -207,6 +213,12 @@ self: with pkgs.haskell.lib; {
   data-fix = f self "data-fix" (self.callPackage (./pkgs/data-fix.nix) { });
 
   dec = f self "dec" (self.callPackage (./pkgs/dec.nix) { });
+
+  dependent-sum = f self "dependent-sum" (self.callPackage (./pkgs/dependent-sum.nix) { });
+
+  dependent-sum-template = f self "dependent-sum-template" (self.callPackage (./pkgs/dependent-sum-template.nix) { });
+
+  deriving-aeson = f self "deriving-aeson" (self.callPackage (./pkgs/deriving-aeson.nix) { });
 
   deriving-compat = f self "deriving-compat" (self.callPackage (./pkgs/deriving-compat.nix) { });
 
@@ -217,6 +229,8 @@ self: with pkgs.haskell.lib; {
   dhall-docs = f self "dhall-docs" (self.callPackage (./pkgs/dhall-docs.nix) { });
 
   dhall-nixpkgs = f self "dhall-nixpkgs" (self.callPackage (./pkgs/dhall-nixpkgs.nix) { });
+
+  directory-ospath-streaming = f self "directory-ospath-streaming" (self.callPackage (./pkgs/directory-ospath-streaming.nix) { });
 
   distribution-nixpkgs = f self "distribution-nixpkgs" (self.callPackage (./pkgs/distribution-nixpkgs.nix) { });
 
@@ -264,6 +278,8 @@ self: with pkgs.haskell.lib; {
 
   file-embed = f self "file-embed" (self.callPackage (./pkgs/file-embed.nix) { });
 
+  file-io = f self "file-io" (self.callPackage (./pkgs/file-io.nix) { });
+
   filepattern = f self "filepattern" (self.callPackage (./pkgs/filepattern.nix) { });
 
   fin = f self "fin" (self.callPackage (./pkgs/fin.nix) { });
@@ -291,6 +307,8 @@ self: with pkgs.haskell.lib; {
   free = f self "free" (self.callPackage (./pkgs/free.nix) { });
 
   fsnotify = f self "fsnotify" (self.callPackage (./pkgs/fsnotify.nix) { });
+
+  generic-arbitrary = f self "generic-arbitrary" (self.callPackage (./pkgs/generic-arbitrary.nix) { });
 
   generic-deriving = f self "generic-deriving" (self.callPackage (./pkgs/generic-deriving.nix) { });
 
@@ -320,6 +338,8 @@ self: with pkgs.haskell.lib; {
 
   happy = f self "happy" (self.callPackage (./pkgs/happy.nix) { });
 
+  happy-lib = f self "happy-lib" (self.callPackage (./pkgs/happy-lib.nix) { });
+
   hashable = f self "hashable" (self.callPackage (./pkgs/hashable.nix) { });
 
   hashing = f self "hashing" (self.callPackage (./pkgs/hashing.nix) { });
@@ -344,7 +364,15 @@ self: with pkgs.haskell.lib; {
 
   hnix-store-core = f self "hnix-store-core" (self.callPackage (./pkgs/hnix-store-core.nix) { });
 
+  hnix-store-json = f self "hnix-store-json" (self.callPackage (./pkgs/hnix-store-json.nix) { });
+
+  hnix-store-nar = f self "hnix-store-nar" (self.callPackage (./pkgs/hnix-store-nar.nix) { });
+
+  hnix-store-readonly = f self "hnix-store-readonly" (self.callPackage (./pkgs/hnix-store-readonly.nix) { });
+
   hnix-store-remote = f self "hnix-store-remote" (self.callPackage (./pkgs/hnix-store-remote.nix) { });
+
+  hnix-store-tests = f self "hnix-store-tests" (self.callPackage (./pkgs/hnix-store-tests.nix) { });
 
   hoogle = f self "hoogle" (self.callPackage (./pkgs/hoogle.nix) { });
 
@@ -549,6 +577,8 @@ self: with pkgs.haskell.lib; {
   old-time = f self "old-time" (self.callPackage (./pkgs/old-time.nix) { });
 
   open-browser = f self "open-browser" (self.callPackage (./pkgs/open-browser.nix) { });
+
+  opt-env-conf = f self "opt-env-conf" (self.callPackage (./pkgs/opt-env-conf.nix) { });
 
   optics-core = f self "optics-core" (self.callPackage (./pkgs/optics-core.nix) { });
 

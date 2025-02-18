@@ -1,5 +1,5 @@
 { mkDerivation, autodocodec, autodocodec-yaml, base, bytestring
-, conduit, containers, envparse, fsnotify, lib
+, conduit, containers, envparse, fetchgit, fsnotify, lib
 , optparse-applicative, path, path-io, pretty-show, process
 , safe-coloured-text, safe-coloured-text-layout
 , safe-coloured-text-terminfo, text, time, typed-process, unix
@@ -8,7 +8,13 @@
 mkDerivation {
   pname = "feedback";
   version = "0.1.0.5";
-  sha256 = "148868e75ed8cf95a7c645b65891cfeaaff211f2573a6867031dc16e6df4253c";
+  src = fetchgit {
+    url = "https://github.com/NorfairKing/feedback";
+    sha256 = "07rbgmqqdwbfp93cgbdkmbr07cz9z3i7spqgxxy390rf4qgn0wyr";
+    rev = "71042ec29545b634bce4aadbceea62651dba7f8d";
+    fetchSubmodules = true;
+  };
+  postUnpack = "sourceRoot+=/feedback/; echo source root reset to $sourceRoot";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;

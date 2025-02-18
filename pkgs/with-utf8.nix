@@ -6,6 +6,8 @@ mkDerivation {
   pname = "with-utf8";
   version = "1.1.0.0";
   sha256 = "a4b8d0f7c88c554c40e3c63371176fe5610db80c12756d3c57728e0a75bfe106";
+  revision = "2";
+  editedCabalFile = "0667wf282af928sggzlr8bkywa140xihss9dvsybypkpi16bmbwd";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
