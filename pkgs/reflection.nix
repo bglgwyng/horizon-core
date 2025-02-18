@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "reflection";
-  version = "2.1.8";
-  sha256 = "922e9ff67958ed1bca19000a9d59153ed3152ef775e9018d5853488e4f4189cd";
+  version = "2.1.9";
+  sha256 = "c6a7d5e41ad0ee1a05c660acf4fd34b21f38330eec165d246b7fffb398e59fb3";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

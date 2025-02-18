@@ -1,18 +1,17 @@
 { mkDerivation, autodocodec, autodocodec-schema, base, bytestring
 , containers, lib, path, path-io, safe-coloured-text, scientific
-, text, unordered-containers, vector, yaml
+, text, vector, yaml
 }:
 mkDerivation {
   pname = "autodocodec-yaml";
-  version = "0.2.0.3";
-  sha256 = "6ea45746fafee0e7c286cd96c0dccb26e8466552c5dd990bc1d83e09fe1f8e01";
+  version = "0.4.0.1";
+  sha256 = "ef54b9ddacd983bc61508ff2702581e219ef0dbacacf5c28e631a0c7042cc511";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     autodocodec autodocodec-schema base bytestring containers path
-    path-io safe-coloured-text scientific text unordered-containers
-    vector yaml
+    path-io safe-coloured-text scientific text vector yaml
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

@@ -1,14 +1,14 @@
 { mkDerivation, HUnit, QuickCheck, base, bytestring, deepseq
-, directory, hspec, hspec-discover, lib, temporary
+, directory, hspec, hspec-discover, lib, stm, temporary
 }:
 mkDerivation {
   pname = "network";
-  version = "3.2.0.0";
-  sha256 = "c45696744dc437d93a56871a3dd869965b7b50eda3fe3c1a90a35e2fbb9cb9ca";
+  version = "3.2.7.0";
+  sha256 = "68548e660632a3c09b230c33fe08cc880273372b485e65cbe7a717936de9728b";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base bytestring deepseq directory ];
+  libraryHaskellDepends = [ base bytestring deepseq directory stm ];
   testHaskellDepends = [
     base bytestring directory hspec HUnit QuickCheck temporary
   ];

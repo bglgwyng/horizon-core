@@ -13,6 +13,8 @@ mkDerivation {
   pname = "aeson";
   version = "2.2.3.0";
   sha256 = "daa25cf428256ad05d21f2bfa44077c1b14d6c784b7930a202ee901f11cc6baa";
+  revision = "3";
+  editedCabalFile = "16sajjm1fqrjjgdy651ff7hyj89di7ys9wk4qnm9h6nnpbr5krb1";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

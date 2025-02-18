@@ -11,6 +11,8 @@ mkDerivation {
   pname = "hoogle";
   version = "5.0.18.4";
   sha256 = "9d0f2de39821d14e8a436d5fda3523e789258b8041f02dd655f0e37d5013e323";
+  revision = "1";
+  editedCabalFile = "1129flhhb1992rijw46dclvmpqlylmbrzl4swsnk2knylx6jgw5a";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = true;

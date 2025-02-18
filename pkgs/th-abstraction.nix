@@ -2,8 +2,8 @@
 }:
 mkDerivation {
   pname = "th-abstraction";
-  version = "0.7.0.0";
-  sha256 = "b2854c612f2fa4adfa1ecbb4089a2211fd9cb3210aec17ba4a455ae486b22721";
+  version = "0.7.1.0";
+  sha256 = "f9b6184aba4c6b61dd0d96f7dad41a4c9db0a01d3cdbf993a7d860488f1c04c5";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

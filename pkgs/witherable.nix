@@ -7,6 +7,8 @@ mkDerivation {
   pname = "witherable";
   version = "0.5";
   sha256 = "48434cc1e465b13cbc0133a90c3ec0d827c93b77ce95807fe0a38b65f4918cd1";
+  revision = "1";
+  editedCabalFile = "1pl1m14hhz03rx5j4i4zdi9v0ph65s5rs6qpqdprjdyaxf4bbfl5";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

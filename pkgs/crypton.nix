@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "crypton";
-  version = "1.0.0";
-  sha256 = "9d413ab9a5a94cfe44968260618a42f283a621694beb3d3d3494a10dcfd833e0";
+  version = "1.0.1";
+  sha256 = "9142bb14748cc57356cf4dacec822e80eaf6dba8e1538ec93be17ee37027c7a4";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

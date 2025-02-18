@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "utility-ht";
-  version = "0.0.17.1";
-  sha256 = "6bef48a0f8fc72ec748c7d0b5e94c80bcb135815ae2296a3d63d4b50a297ec0a";
+  version = "0.0.17.2";
+  sha256 = "0a8ec081956d18f8ca84f58aacf39a5ab1a7dc08302e2ce28b4ac3768bb0372c";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

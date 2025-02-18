@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "typed-process";
-  version = "0.2.11.1";
-  sha256 = "d5c5dda091d61bac35de4ed6d9ddb530e4eb2564ca3c0b93e577762b63d94148";
+  version = "0.2.12.0";
+  sha256 = "4cee3d3ae851de720f40ce671510c04b7938ca76552952bd7c5e8b1bec161be1";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

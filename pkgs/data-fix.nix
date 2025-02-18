@@ -1,8 +1,10 @@
 { mkDerivation, base, deepseq, hashable, lib }:
 mkDerivation {
   pname = "data-fix";
-  version = "0.3.3";
-  sha256 = "179b6dd9e655400450c43f719d4170cb6b898ece5f2cb85aa1e61b569fa6ca2e";
+  version = "0.3.4";
+  sha256 = "8df052d18c047ab9e9200536a8799b5af3997ebecbbb091a7384b6be8416ab37";
+  revision = "1";
+  editedCabalFile = "06r6054jfaqqf8yx21m86x5bzpnkjmqrbppyf3b7h26ad1hvwy7f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

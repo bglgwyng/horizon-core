@@ -4,6 +4,15 @@ with haskellLib;
 
 final: prev: {
 
+  feedback = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/feedback/01.patch
+        ];
+      })
+    prev.feedback;
+
   fingertree-psqueue = overrideCabal
     (_:
       {
@@ -30,15 +39,6 @@ final: prev: {
         ];
       })
     prev.language-haskell-extract;
-
-  nothunks = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/nothunks/01.patch
-        ];
-      })
-    prev.nothunks;
 
   pgp-wordlist = overrideCabal
     (_:

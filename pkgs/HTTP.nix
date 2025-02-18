@@ -6,8 +6,8 @@ mkDerivation {
   pname = "HTTP";
   version = "4000.4.1";
   sha256 = "df31d8efec775124dab856d7177ddcba31be9f9e0836ebdab03d94392f2dd453";
-  revision = "4";
-  editedCabalFile = "18ywxacq8p51p84haqgm8h19jnsja4dgx32sxl9ncgvh2xwyj35r";
+  revision = "5";
+  editedCabalFile = "1jqdhmg4rlpvbx77v8108pdjkrcbpxapm1rqkqqlgdyjs8xs1bbm";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -3,10 +3,10 @@
 }:
 mkDerivation {
   pname = "tls-session-manager";
-  version = "0.0.5";
-  sha256 = "b5e0f6527d607d26a513f280228d2a8b2706b653786f99f720374e3d19d2d47d";
-  revision = "2";
-  editedCabalFile = "1qlm2y0zjcf3dsqnv0pi730bmbl4nqk3r0a826fydpaphv1xgh6v";
+  version = "0.0.7";
+  sha256 = "cc1a23609aa426690493b31c464d0fd95a51e5ba04800eee8f067dc5b8650859";
+  revision = "1";
+  editedCabalFile = "16ipngf44pbzf9xdvh6khkjrjz860nd48f5lrzbi5dnbjhcd6vi2";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

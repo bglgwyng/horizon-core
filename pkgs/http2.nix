@@ -1,32 +1,32 @@
 { mkDerivation, Glob, aeson, aeson-pretty, array, async, base
 , base16-bytestring, bytestring, case-insensitive, containers
-, crypton, directory, filepath, gauge, hspec, hspec-discover
-, http-semantics, http-types, lib, network, network-byte-order
-, network-control, network-run, random, stm, text, time-manager
-, typed-process, unix-time, unliftio, unordered-containers
-, utf8-string, vector
+, criterion, crypton, directory, filepath, hspec, hspec-discover
+, http-semantics, http-types, iproute, lib, network
+, network-byte-order, network-control, network-run, random, stm
+, text, time-manager, typed-process, unix-time
+, unordered-containers, utf8-string, vector
 }:
 mkDerivation {
   pname = "http2";
-  version = "5.2.5";
-  sha256 = "5a11794bce7bc536a6aadbefebde4fa7f5623901c06db8431214f98a6832136d";
+  version = "5.3.9";
+  sha256 = "0ed31519dbd56a743c53cb24cb9a3fb3d014893b5dd1ad8c91c520f0e34f9b71";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     array async base bytestring case-insensitive containers
-    http-semantics http-types network network-byte-order
-    network-control stm time-manager unix-time unliftio utf8-string
+    http-semantics http-types iproute network network-byte-order
+    network-control stm time-manager unix-time utf8-string
   ];
   testHaskellDepends = [
     aeson aeson-pretty async base base16-bytestring bytestring crypton
     directory filepath Glob hspec http-semantics http-types network
-    network-byte-order network-run random text typed-process unliftio
+    network-byte-order network-run random text typed-process
     unordered-containers vector
   ];
   testToolDepends = [ hspec-discover ];
   benchmarkHaskellDepends = [
-    array base bytestring case-insensitive containers gauge
+    array base bytestring case-insensitive containers criterion
     network-byte-order stm
   ];
   enableLibraryProfiling = true;

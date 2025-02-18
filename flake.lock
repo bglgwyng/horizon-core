@@ -5,11 +5,11 @@
         "nixpkgs-lib": "nixpkgs-lib"
       },
       "locked": {
-        "lastModified": 1726153070,
-        "narHash": "sha256-HO4zgY0ekfwO5bX0QH/3kJ/h4KvUDFZg8YpkNwIbg1U=",
+        "lastModified": 1738453229,
+        "narHash": "sha256-7H9XgNiGLKN1G1CgRh0vUL4AheZSYzPm+zmZ7vxbJdo=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "bcef6817a8b2aa20a5a6dbb19b43e63c5bf8619a",
+        "rev": "32ea77a06711b758da0ad9bd6a844c5740a87abd",
         "type": "github"
       },
       "original": {
@@ -23,11 +23,11 @@
         "nixpkgs-lib": "nixpkgs-lib_2"
       },
       "locked": {
-        "lastModified": 1717285511,
-        "narHash": "sha256-iKzJcpdXih14qYVcZ9QC9XuZYnPc6T8YImb6dX166kw=",
+        "lastModified": 1738453229,
+        "narHash": "sha256-7H9XgNiGLKN1G1CgRh0vUL4AheZSYzPm+zmZ7vxbJdo=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "2a55567fcf15b1b1c7ed712a2c6fadaec7412ea8",
+        "rev": "32ea77a06711b758da0ad9bd6a844c5740a87abd",
         "type": "github"
       },
       "original": {
@@ -47,15 +47,16 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1721144026,
-        "narHash": "sha256-dTVbfmDzx5s0YLw7iabjNIwOxJsx9Er5NfI8gKW4mbU=",
-        "ref": "refs/heads/master",
-        "rev": "b45feb0b3ca1282532a0c70450d422e9905e7457",
-        "revCount": 100,
+        "lastModified": 1739850588,
+        "narHash": "sha256-l+A/ErtpGT0xQIFRbofa1LLxrmLqxRbKZAS0JbaHapk=",
+        "ref": "lts/ghc-9.10.x",
+        "rev": "da8738a2d230cab6db3ffeee04bb6fd060a03b51",
+        "revCount": 104,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages"
       },
       "original": {
+        "ref": "lts/ghc-9.10.x",
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages"
       }
@@ -66,15 +67,16 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1718969245,
-        "narHash": "sha256-eeMsOK3Hmm23SH45GdbuWRtpEcMWZPC/JCYvKL2LOos=",
-        "ref": "refs/heads/master",
-        "rev": "0bcfe994903359aef81338915706bf6b2f38aaa4",
-        "revCount": 109,
+        "lastModified": 1739811141,
+        "narHash": "sha256-SjNLTci9Xad4O1S1QEiJRLHA62AZ1f3QPQl36du4mWw=",
+        "ref": "lts/ghc-9.10.x",
+        "rev": "13e09c5db6fb870f451d7f0457aa3e07e63f1cce",
+        "revCount": 116,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/ghc/horizon-ghc"
       },
       "original": {
+        "ref": "lts/ghc-9.10.x",
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/ghc/horizon-ghc"
       }
@@ -96,11 +98,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1718928808,
-        "narHash": "sha256-MjVGflb3qXOrJRTJ5siQZHYuMCsRHaqYgTSKSik+/sE=",
+        "lastModified": 1739754454,
+        "narHash": "sha256-WnyJxIPFVKUZ8gYWKpw5H7kildqCyGwtWM5XG447ssA=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "564000ae34c6af8549f3729051bbae33403e298c",
+        "rev": "27855fb32313966051de851011ef86691360ea69",
         "type": "github"
       },
       "original": {
@@ -112,35 +114,35 @@
     },
     "nixpkgs-lib": {
       "locked": {
-        "lastModified": 1725233747,
-        "narHash": "sha256-Ss8QWLXdr2JCBPcYChJhz4xJm+h/xjl4G0c0XlP6a74=",
+        "lastModified": 1738452942,
+        "narHash": "sha256-vJzFZGaCpnmo7I6i416HaBLpC+hvcURh/BQwROcGIp8=",
         "type": "tarball",
-        "url": "https://github.com/NixOS/nixpkgs/archive/356624c12086a18f2ea2825fed34523d60ccc4e3.tar.gz"
+        "url": "https://github.com/NixOS/nixpkgs/archive/072a6db25e947df2f31aab9eccd0ab75d5b2da11.tar.gz"
       },
       "original": {
         "type": "tarball",
-        "url": "https://github.com/NixOS/nixpkgs/archive/356624c12086a18f2ea2825fed34523d60ccc4e3.tar.gz"
+        "url": "https://github.com/NixOS/nixpkgs/archive/072a6db25e947df2f31aab9eccd0ab75d5b2da11.tar.gz"
       }
     },
     "nixpkgs-lib_2": {
       "locked": {
-        "lastModified": 1717284937,
-        "narHash": "sha256-lIbdfCsf8LMFloheeE6N31+BMIeixqyQWbSr2vk79EQ=",
+        "lastModified": 1738452942,
+        "narHash": "sha256-vJzFZGaCpnmo7I6i416HaBLpC+hvcURh/BQwROcGIp8=",
         "type": "tarball",
-        "url": "https://github.com/NixOS/nixpkgs/archive/eb9ceca17df2ea50a250b6b27f7bf6ab0186f198.tar.gz"
+        "url": "https://github.com/NixOS/nixpkgs/archive/072a6db25e947df2f31aab9eccd0ab75d5b2da11.tar.gz"
       },
       "original": {
         "type": "tarball",
-        "url": "https://github.com/NixOS/nixpkgs/archive/eb9ceca17df2ea50a250b6b27f7bf6ab0186f198.tar.gz"
+        "url": "https://github.com/NixOS/nixpkgs/archive/072a6db25e947df2f31aab9eccd0ab75d5b2da11.tar.gz"
       }
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1719706517,
-        "narHash": "sha256-ynXAAr5AJgTQHQAJW4GH3i8auqnZVzcjCokZMdEKjcs=",
+        "lastModified": 1739754454,
+        "narHash": "sha256-WnyJxIPFVKUZ8gYWKpw5H7kildqCyGwtWM5XG447ssA=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "01da4c59cc4879540b7a5d73230475b4616a0dc8",
+        "rev": "27855fb32313966051de851011ef86691360ea69",
         "type": "github"
       },
       "original": {
@@ -152,11 +154,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1726877710,
-        "narHash": "sha256-53Q5rKVWBYc62qS2TNOtoa6hG8820Teq0/x7olr0KUs=",
+        "lastModified": 1739754454,
+        "narHash": "sha256-WnyJxIPFVKUZ8gYWKpw5H7kildqCyGwtWM5XG447ssA=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "93d142112e81929c5bfd20b13bc287da8922dc97",
+        "rev": "27855fb32313966051de851011ef86691360ea69",
         "type": "github"
       },
       "original": {

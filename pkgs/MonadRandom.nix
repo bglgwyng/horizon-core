@@ -3,10 +3,8 @@
 }:
 mkDerivation {
   pname = "MonadRandom";
-  version = "0.6";
-  sha256 = "c9388630895c3e68035ab804004de852b63a95d083aa140dc0e1481c854ed044";
-  revision = "4";
-  editedCabalFile = "0hz8l2yx9p5qwis7lxsnk7n3zss00hw3rxphhj6ih56ppjv7d6h3";
+  version = "0.6.1";
+  sha256 = "8893ff5194d105800a4c32b303b02950cadac94d48a040d1be18507257376527";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

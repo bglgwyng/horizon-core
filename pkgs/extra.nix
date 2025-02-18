@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "extra";
-  version = "1.7.16";
-  sha256 = "250c6d43c30b2c71f2cf498a10e69e43ac035974d3819529385d99e42ce77c70";
+  version = "1.8";
+  sha256 = "2fa4ce5eae50560bba80f1883913cf2ed52b3d87fd290dae27d838c94f5389a1";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

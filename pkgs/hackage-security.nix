@@ -9,8 +9,8 @@ mkDerivation {
   pname = "hackage-security";
   version = "0.6.2.6";
   sha256 = "2e4261576b3e11b9f5175392947f56a638cc1a3584b8acbb962b809d7c69db69";
-  revision = "1";
-  editedCabalFile = "05jbc1wv5njv4jdqfiq12y1cni7fa1qis1g5z03dg6jg64j0bxwg";
+  revision = "5";
+  editedCabalFile = "1aa020az04a459zx8xy8apdsxmvgndnlfz1cbxwr27sxylg6ypzq";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

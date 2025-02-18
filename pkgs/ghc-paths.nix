@@ -3,8 +3,8 @@ mkDerivation {
   pname = "ghc-paths";
   version = "0.1.0.12";
   sha256 = "6ecbe676d073cb07989c61ce4c5709c4e67cbefdd2d55a4095f9388b6fe2c484";
-  revision = "6";
-  editedCabalFile = "13j23fnlh18zqh5m4y8b5skhavq9kjx2jl6kyxvmfcmdi3q4nwjf";
+  revision = "7";
+  editedCabalFile = "0irq8j1bz5z3da1g4xd3dp392hwi2xn1cjsrdiqyp4srjlyg2532";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

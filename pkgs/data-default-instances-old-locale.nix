@@ -1,8 +1,8 @@
 { mkDerivation, base, data-default-class, lib, old-locale }:
 mkDerivation {
   pname = "data-default-instances-old-locale";
-  version = "0.0.1";
-  sha256 = "60d3b02922958c4908d7bf2b24ddf61511665745f784227d206745784b0c0802";
+  version = "0.0.1.2";
+  sha256 = "708098ff0148b786141988858f09a1479b4b7a092e578ac0967d875be1c9b86f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
