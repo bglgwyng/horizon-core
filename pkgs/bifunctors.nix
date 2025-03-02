@@ -6,8 +6,8 @@ mkDerivation {
   pname = "bifunctors";
   version = "5.6.1";
   sha256 = "06381471b5be16516a1b2c4b21a5101a3d991038bface8e0cad144c0044d57fc";
-  revision = "2";
-  editedCabalFile = "0ma7m6as59vdmk1ysip0gslrc2sc84van5z1blvzl2wzyvc7xyl2";
+  revision = "3";
+  editedCabalFile = "1vf7mwb6g8nz5h1ga1pby03xcsr2hknfgj67vlvnwcm3alc20ajh";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -6,8 +6,8 @@ mkDerivation {
   pname = "mwc-random";
   version = "0.15.0.2";
   sha256 = "35d64d5d6f8e93321d36952cf9ab64e21a9cad642ba39aa7378d88aa08afc25b";
-  revision = "1";
-  editedCabalFile = "15q5pax8708shpmmf2ql6ximsidzmfsrqkf4ix3dljz65jvhz7hh";
+  revision = "2";
+  editedCabalFile = "12wdjk339lbnp3d64wjgzcixilpacmlwjhhkc6cys33pck9k388a";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

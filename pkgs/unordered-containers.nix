@@ -7,8 +7,8 @@ mkDerivation {
   pname = "unordered-containers";
   version = "0.2.20";
   sha256 = "d9cfb287cf00592d39dc9c3cac8b99627ea08f2c01798e70130fc39f7c90f11d";
-  revision = "3";
-  editedCabalFile = "1g0sn6vn9p8cp9q5x5x7zf6qdf9y7gfpm76q29g91nay82x9rzn7";
+  revision = "4";
+  editedCabalFile = "08p4xp43mlqyl8ayh7k22p0q0kxlby9y071rpcr8jsf2lvfvqg13";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
