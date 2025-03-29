@@ -688,6 +688,8 @@ self: with pkgs.haskell.lib; {
 
   retry = f self "retry" (self.callPackage (./pkgs/retry.nix) { });
 
+  rio = f self "rio" (self.callPackage (./pkgs/rio.nix) { });
+
   safe = f self "safe" (self.callPackage (./pkgs/safe.nix) { });
 
   safe-coloured-text = f self "safe-coloured-text" (self.callPackage (./pkgs/safe-coloured-text.nix) { });

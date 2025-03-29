@@ -203,7 +203,7 @@ let packages =
       , hopenssl = H.callHackage "hopenssl" "2.2.5"
       , horizon-gen-nix =
           H.callTarball
-            "https://packages.horizon-haskell.net/package/horizon-gen-nix-0.13.0.tar.gz"
+            "https://packages.horizon-haskell.net/package/horizon-gen-nix-0.14.0.tar.gz"
             (None H.Subdir)
       , horizon-spec =
           H.callTarball
@@ -281,8 +281,8 @@ let packages =
       , megaparsec = H.callHackage "megaparsec" "9.7.0"
       , memory = H.callHackage "memory" "0.18.0"
       , mersenne-random = H.callHackage "mersenne-random" "1.0.0.1"
-      , microlens = H.callHackage "microlens" "0.4.13.1"
-      , microlens-mtl = H.callHackage "microlens-mtl" "0.2.0.3"
+      , microlens = H.callHackage "microlens" "0.4.14.0"
+      , microlens-mtl = H.callHackage "microlens-mtl" "0.2.1.0"
       , microlens-th = H.callHackage "microlens-th" "0.4.3.16"
       , mime-types = H.callHackage "mime-types" "0.1.2.0"
       , mmap = H.callHackage "mmap" "0.5.9"
@@ -379,6 +379,7 @@ let packages =
       , resolv = H.callHackage "resolv" "0.2.0.2"
       , resourcet = H.callHackage "resourcet" "1.3.0"
       , retry = H.callHackage "retry" "0.9.3.1"
+      , rio = H.callHackage "rio" "0.1.22.0"
       , safe = H.callHackage "safe" "0.3.21"
       , safe-coloured-text = H.callHackage "safe-coloured-text" "0.3.0.2"
       , safe-coloured-text-layout =
