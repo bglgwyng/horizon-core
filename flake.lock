@@ -44,18 +44,23 @@
           "flake-parts"
         ],
         "horizon-ghc": "horizon-ghc",
-        "nixpkgs": "nixpkgs_2"
+        "nixpkgs": [
+          "horizon-build-packages",
+          "horizon-ghc",
+          "nixpkgs"
+        ]
       },
       "locked": {
-        "lastModified": 1735047989,
-        "narHash": "sha256-UJkrR77yD7oL4evWCBYrzCFrBWP4CAPNz4zrB1o3sb4=",
-        "ref": "refs/heads/master",
-        "rev": "c71cc8e57c74f3f9e08b48d4c91521a7a9aed977",
-        "revCount": 110,
+        "lastModified": 1743693282,
+        "narHash": "sha256-px27+mfYQ6uCZ4EZbgLvs5YCsWv6fqeFwWtOk6eBXgU=",
+        "ref": "lts/ghc-9.12.x",
+        "rev": "7d10aa905f0d5985419a360e47bcee66ad4a83e6",
+        "revCount": 115,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages"
       },
       "original": {
+        "ref": "lts/ghc-9.12.x",
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages"
       }
@@ -68,13 +73,14 @@
       "locked": {
         "lastModified": 1735047879,
         "narHash": "sha256-G/nmASvcCj7opXoHp1yzx+sA/oERGpbWIX4fdwRxwm4=",
-        "ref": "refs/heads/master",
+        "ref": "lts/ghc-9.12.x",
         "rev": "3908b4d0c96003fceda7960cc6c4b57a7be97057",
         "revCount": 119,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/ghc/horizon-ghc"
       },
       "original": {
+        "ref": "lts/ghc-9.12.x",
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/ghc/horizon-ghc"
       }
@@ -150,28 +156,12 @@
         "type": "github"
       }
     },
-    "nixpkgs_3": {
-      "locked": {
-        "lastModified": 1735040618,
-        "narHash": "sha256-ZAj+8wZsr7wBS8TgMlR8nrUXfEROkZ8lu98bIH2DpGY=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "e4307e63cd66655cdee85c6ec2c9f1133d47c281",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "haskell-updates",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "root": {
       "inputs": {
         "flake-parts": "flake-parts",
         "horizon-build-packages": "horizon-build-packages",
         "horizon-hoogle": "horizon-hoogle",
-        "nixpkgs": "nixpkgs_3"
+        "nixpkgs": "nixpkgs_2"
       }
     }
   },
