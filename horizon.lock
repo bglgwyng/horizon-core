@@ -744,7 +744,7 @@
   }
 , { mapKey = "horizon-gen-nix"
   , mapValue =
-      "15743403a7416f199176f92bdfd5bfc5997c3188dd1e720917c2370e2de4d837"
+      "a4adc9d23a0ae5946e79d4f8346f5a270d2250dba38b1d13c1348f6f2ee532d9"
   }
 , { mapKey = "horizon-spec"
   , mapValue =
@@ -1008,11 +1008,11 @@
   }
 , { mapKey = "microlens"
   , mapValue =
-      "52e888fd23cd0b79a8e83605453a379acc3404832a89e1513c8a6d907e07d40b"
+      "bbc79177f0d6d5395475a8386e6c08f7f66245d56bb0b1878fce3a9e0ffd9f2b"
   }
 , { mapKey = "microlens-mtl"
   , mapValue =
-      "de8bf37029e5814a71dc999e0b30b0a35efce1b52a8fae07816334538db1edfc"
+      "c2abb0f2c107559ed81e6816bbbcd7d1f6e247e6eb3a70b20157c7b1faeed2d7"
   }
 , { mapKey = "microlens-th"
   , mapValue =
@@ -1369,6 +1369,10 @@
 , { mapKey = "retry"
   , mapValue =
       "b0c96e400ca27ccfa64c01bd9c91d834d5be3cab4372f29bc0e45814e313aaaa"
+  }
+, { mapKey = "rio"
+  , mapValue =
+      "3666d7d3194e080e3c7c0d071973106c6c121d184c40cf9e84f47b28f9affe5b"
   }
 , { mapKey = "safe"
   , mapValue =
