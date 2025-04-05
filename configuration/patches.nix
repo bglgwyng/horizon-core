@@ -67,6 +67,15 @@ final: prev: {
       })
     prev.hpack;
 
+  integer-logarithms = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/integer-logarithms/01.patch
+        ];
+      })
+    prev.integer-logarithms;
+
   language-haskell-extract = overrideCabal
     (_:
       {
