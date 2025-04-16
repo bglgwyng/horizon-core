@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "saltine";
-  version = "0.2.1.0";
-  sha256 = "aa8b3d7af6ccf7930e403388782413111b6246206ad772dd982d83551f963cd9";
+  version = "0.2.2.0";
+  sha256 = "d1ebb408ee7e4d22de8758afb96d15bbf58b94945c6f04b61f717aeb81213ee0";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

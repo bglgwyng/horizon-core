@@ -1,15 +1,15 @@
-{ mkDerivation, base, criterion-measurement, deepseq, ghc, lib, mtl
+{ mkDerivation, base, criterion-measurement, deepseq, lib, mtl
 , process, split, temporary
 }:
 mkDerivation {
   pname = "weigh";
-  version = "0.0.17";
-  sha256 = "623185b2c96d578893fb308fe491ec424f5cc056b7efd3abf0981179abc9e8f2";
+  version = "0.0.18";
+  sha256 = "d4062edc636bdb0cde7c47ea7bfcdfa035ad65d3a2eafbbb83cd22fc5be8f12f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base criterion-measurement deepseq ghc mtl process split temporary
+    base criterion-measurement deepseq mtl process split temporary
   ];
   testHaskellDepends = [ base deepseq ];
   enableLibraryProfiling = true;

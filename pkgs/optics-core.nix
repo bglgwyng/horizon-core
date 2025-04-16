@@ -5,6 +5,8 @@ mkDerivation {
   pname = "optics-core";
   version = "0.4.1.1";
   sha256 = "3e817e3c66a0120ac4b4b6d790e659b75f8c0fb27c5f65f3974f4c697b7bb3fb";
+  revision = "1";
+  editedCabalFile = "1jrkfh40zsjd0jgwpc98fmid66zfkh1jl3dqsivwxaiazy76cfa6";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

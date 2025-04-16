@@ -1,30 +1,32 @@
 { mkDerivation, Glob, aeson, aeson-pretty, array, async, base
 , base16-bytestring, bytestring, case-insensitive, containers
-, crypton, directory, filepath, gauge, hspec, hspec-discover
-, http-types, lib, network, network-byte-order, network-control
-, network-run, random, stm, text, time-manager, typed-process
-, unix-time, unliftio, unordered-containers, vector
+, criterion, crypton, directory, filepath, hspec, hspec-discover
+, http-semantics, http-types, iproute, lib, network
+, network-byte-order, network-control, network-run, random, stm
+, text, time-manager, typed-process, unix-time
+, unordered-containers, utf8-string, vector
 }:
 mkDerivation {
   pname = "http2";
-  version = "5.0.1";
-  sha256 = "3bf0f51b8753b7c3f9e80aab6d5af40c49ed3b3c16dc6498c3f1d42301a499d5";
+  version = "5.3.9";
+  sha256 = "0ed31519dbd56a743c53cb24cb9a3fb3d014893b5dd1ad8c91c520f0e34f9b71";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    array async base bytestring case-insensitive containers http-types
-    network network-byte-order network-control stm time-manager
-    unix-time unliftio
+    array async base bytestring case-insensitive containers
+    http-semantics http-types iproute network network-byte-order
+    network-control stm time-manager unix-time utf8-string
   ];
   testHaskellDepends = [
     aeson aeson-pretty async base base16-bytestring bytestring crypton
-    directory filepath Glob hspec http-types network network-byte-order
-    network-run random text typed-process unordered-containers vector
+    directory filepath Glob hspec http-semantics http-types network
+    network-byte-order network-run random text typed-process
+    unordered-containers vector
   ];
   testToolDepends = [ hspec-discover ];
   benchmarkHaskellDepends = [
-    array base bytestring case-insensitive containers gauge
+    array base bytestring case-insensitive containers criterion
     network-byte-order stm
   ];
   enableLibraryProfiling = true;

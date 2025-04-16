@@ -1,8 +1,8 @@
 { mkDerivation, base, lib, safe-coloured-text, terminfo }:
 mkDerivation {
   pname = "safe-coloured-text-terminfo";
-  version = "0.1.0.0";
-  sha256 = "9635eae90307730ead9064c5c8dd59bd7c58a12d7a7d0723b54b755d860fdae1";
+  version = "0.3.0.0";
+  sha256 = "62dc89ba24c22f443c0639f1dbb76f1c53e19e4bd4a8300b6372d7dcf9ef2750";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

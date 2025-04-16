@@ -6,6 +6,8 @@ mkDerivation {
   pname = "optparse-applicative";
   version = "0.18.1.0";
   sha256 = "63811ab4fd26e829b8868364325a88be3acc79819f5bb5005b2dd3b961ecc491";
+  revision = "1";
+  editedCabalFile = "10kd3gn961kb20acrqah70gkla2d3qypr37z0pzypry73a3762gk";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -1,17 +1,16 @@
-{ mkDerivation, base, bytestring, data-default-class, lib, network
-, recv, streaming-commons, tls, tls-session-manager, unliftio, wai
-, warp
+{ mkDerivation, base, bytestring, lib, network, recv
+, streaming-commons, tls, tls-session-manager, wai, warp
 }:
 mkDerivation {
   pname = "warp-tls";
-  version = "3.4.3";
-  sha256 = "4d82c2f8b63428d7dca252d912ae42e58330b9a39979890fdd218b7e5a638dba";
+  version = "3.4.13";
+  sha256 = "51d30465396f732592148ef77aeee09c8f8cda2b48aa3865689b61014469ac77";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base bytestring data-default-class network recv streaming-commons
-    tls tls-session-manager unliftio wai warp
+    base bytestring network recv streaming-commons tls
+    tls-session-manager wai warp
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

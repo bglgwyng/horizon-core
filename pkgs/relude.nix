@@ -4,10 +4,10 @@
 }:
 mkDerivation {
   pname = "relude";
-  version = "1.2.1.0";
-  sha256 = "784f745bfa6bc008189c8d2af62a59e1a466b429f85d6427f6e25bf38545d725";
-  revision = "1";
-  editedCabalFile = "1dqgl50rlrq0d84x5ffm5d4sp275wfm3f03k25ryq0ni1prhrarc";
+  version = "1.2.2.0";
+  sha256 = "34de57df4982f9427abfdc947021728340bfc6f3c89aa92f55aee7bfec107746";
+  revision = "4";
+  editedCabalFile = "1pfhfswpmqlyhia8lwbx6yf9in3l8m09w1n6g40njqy95s0cxynz";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

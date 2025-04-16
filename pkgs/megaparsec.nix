@@ -1,16 +1,16 @@
-{ mkDerivation, base, bytestring, case-insensitive, containers
-, criterion, deepseq, lib, mtl, parser-combinators, scientific
-, text, transformers, weigh
+{ mkDerivation, array, base, bytestring, case-insensitive
+, containers, criterion, deepseq, lib, mtl, parser-combinators
+, scientific, text, transformers, weigh
 }:
 mkDerivation {
   pname = "megaparsec";
-  version = "9.6.1";
-  sha256 = "a32257be847dbe71ac22d512ab115f9ce26fa08bcdbea7ca8b5256a1700dcbff";
+  version = "9.7.0";
+  sha256 = "b9ed423625bf20ae7a72480d40d2dd16018a67e2ec45afb840a3607aa931ec97";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base bytestring case-insensitive containers deepseq mtl
+    array base bytestring case-insensitive containers deepseq mtl
     parser-combinators scientific text transformers
   ];
   benchmarkHaskellDepends = [

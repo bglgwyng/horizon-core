@@ -4,10 +4,8 @@
 }:
 mkDerivation {
   pname = "regex-tdfa";
-  version = "1.3.2.2";
-  sha256 = "933ed5c54246bb50e335d86b884ffb70bc252b5f776fb291f162a80a27bd75b7";
-  revision = "2";
-  editedCabalFile = "165gd2gr0x9d3yvdzp8hdiapwz3cgdfbai15zbqdy0cq312d3bwj";
+  version = "1.3.2.3";
+  sha256 = "8571bcf85825e503c768d2ffb868fc5ddccced06ad385228f1ed85ee6d32dc6f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

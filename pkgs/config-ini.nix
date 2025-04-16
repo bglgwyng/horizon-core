@@ -5,6 +5,8 @@ mkDerivation {
   pname = "config-ini";
   version = "0.2.7.0";
   sha256 = "3a171c45baa6ed066dd62a4bfd7fb60d99030e9e320c2b73cfd0980252596901";
+  revision = "1";
+  editedCabalFile = "1cjpz7q0lsxac1r011ik34fcsi4lsy634ayxyblzyszigvks7r9a";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

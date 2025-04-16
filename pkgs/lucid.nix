@@ -4,10 +4,8 @@
 }:
 mkDerivation {
   pname = "lucid";
-  version = "2.11.20230408";
-  sha256 = "0f112990fee9c5b1c62c64c926147272534781ed8a7225d39dd0248a670f441d";
-  revision = "1";
-  editedCabalFile = "1gb3b79xf4jp0xvk2anlvpvac6gqcfpffylkwki19lrx6jbd8fqs";
+  version = "2.11.20250303";
+  sha256 = "bbe62357e944549ce7f45c8f998e82b4d90c5aff6462446fb01cf32cddb744f4";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

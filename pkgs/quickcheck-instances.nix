@@ -1,25 +1,23 @@
 { mkDerivation, OneTuple, QuickCheck, array, base, bytestring
 , case-insensitive, containers, data-fix, hashable
 , integer-logarithms, lib, old-time, primitive, scientific
-, splitmix, strict, tagged, text, text-short, these, time
-, time-compat, transformers, transformers-compat
-, unordered-containers, uuid-types, vector
+, splitmix, strict, tagged, text, text-short, these, time-compat
+, transformers, unordered-containers, uuid-types, vector
 }:
 mkDerivation {
   pname = "quickcheck-instances";
-  version = "0.3.30";
-  sha256 = "bd6e9ad3af52454f3e095b636fc4cbc30b14e0203ec725fa100893a6f58d841d";
+  version = "0.3.32";
+  sha256 = "48f5f2e015e2349ac795247917cbf5f1a2e96a7a1382c4441a935e19a430ff83";
   revision = "1";
-  editedCabalFile = "0khr8jyxb0kxqmpi8sn7f0i89cwj4fq2chsygl4f02kflkji53dp";
+  editedCabalFile = "0d7vgsvvkipa1d1gh7z7ha12fv49frcv81dz09qy0m6kvn5lawl7";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     array base bytestring case-insensitive containers data-fix hashable
     integer-logarithms old-time OneTuple primitive QuickCheck
-    scientific splitmix strict tagged text text-short these time
-    time-compat transformers transformers-compat unordered-containers
-    uuid-types vector
+    scientific splitmix strict tagged text text-short these time-compat
+    transformers unordered-containers uuid-types vector
   ];
   testHaskellDepends = [
     base containers primitive QuickCheck tagged uuid-types

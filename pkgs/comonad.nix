@@ -3,10 +3,10 @@
 }:
 mkDerivation {
   pname = "comonad";
-  version = "5.0.8";
-  sha256 = "ef6cdf2cc292cc43ee6aa96c581b235fdea8ab44a0bffb24dc79ae2b2ef33d13";
-  revision = "2";
-  editedCabalFile = "1qy55616zcl1fmdzkr9kbb84nqmmx2aakz0hfyc66jgv0fyvykaa";
+  version = "5.0.9";
+  sha256 = "69fb0eb49a80055a9b76d31d0a5648777c4050ac8dbf56a9344b862ed878a789";
+  revision = "1";
+  editedCabalFile = "0ly3cy3p99zvizspassk0wjnw9bz0spc11s69s790g2qpxwyvbbm";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

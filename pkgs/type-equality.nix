@@ -1,10 +1,10 @@
 { mkDerivation, base, lib }:
 mkDerivation {
   pname = "type-equality";
-  version = "1";
-  sha256 = "4728b502a211454ef682a10d7a3e817c22d06ba509df114bb267ef9d43a08ce8";
-  revision = "6";
-  editedCabalFile = "1992xb0qnn7jzc42q9dmkkqw0ddnz0cjl4anmga4dfc172pkxxgb";
+  version = "1.0.1";
+  sha256 = "2b098251d3aa9ffc01a605366974a8033c59ad59d7309cd55a05895c1ea8cdc9";
+  revision = "1";
+  editedCabalFile = "0syx1a6bx22nyllb5y9x80znl5j94b0dqa9qcfk95d047j25mdjh";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

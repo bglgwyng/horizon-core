@@ -6,10 +6,10 @@
 }:
 mkDerivation {
   pname = "invariant";
-  version = "0.6.2";
-  sha256 = "c36485e8088a57e9df1a93881211a1c09e8920ce1b14bfa141cac9f75b7ee108";
+  version = "0.6.4";
+  sha256 = "a9e2ab4ee3e0d4613beb7bda36a8ebc4f72318450514f4832d2fa43b74f0aeb3";
   revision = "1";
-  editedCabalFile = "1zxvv6q03jsn343pdx53knmjq8l6p2fggvqyfkpgjgvcwf7iaf23";
+  editedCabalFile = "1inib3bc400cghq70lqslw5a6v9cha05lkrvicayvzwk9sgn16ja";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

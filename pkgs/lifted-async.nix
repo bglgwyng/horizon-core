@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "lifted-async";
-  version = "0.10.2.5";
-  sha256 = "16a0d603a220724c013270cad78f56b8fc23ca428a9df844061ad32bc6961ed2";
+  version = "0.10.2.7";
+  sha256 = "c281bfb5761c7998cf663da529f2adc6d011ea6e524ca589047a659824fd3d55";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

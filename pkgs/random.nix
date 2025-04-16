@@ -1,20 +1,20 @@
-{ mkDerivation, base, bytestring, containers, deepseq, doctest, lib
-, mtl, primitive, rdtsc, smallcheck, split, splitmix, stm, tasty
+{ mkDerivation, base, bytestring, containers, deepseq, lib, mtl
+, primitive, rdtsc, smallcheck, split, splitmix, stm, tasty
 , tasty-bench, tasty-hunit, tasty-inspection-testing
 , tasty-smallcheck, time, transformers
 }:
 mkDerivation {
   pname = "random";
-  version = "1.2.1.1";
-  sha256 = "3e1272f7ed6a4d7bd1712b90143ec326fee9b225789222379fea20a9c90c9b76";
-  revision = "1";
-  editedCabalFile = "12c7232yns0r38yxy72pvgq2zfj0yfwfi7lwc64cfp4x2n0zihg7";
+  version = "1.3.1";
+  sha256 = "d840ac83f265b0cfa2a678f8ec78627eb50cf9be2f067c52c8a4239c29b71a35";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base bytestring deepseq mtl splitmix ];
+  libraryHaskellDepends = [
+    base bytestring deepseq mtl splitmix transformers
+  ];
   testHaskellDepends = [
-    base bytestring containers doctest smallcheck stm tasty tasty-hunit
+    base bytestring containers smallcheck stm tasty tasty-hunit
     tasty-inspection-testing tasty-smallcheck transformers
   ];
   benchmarkHaskellDepends = [

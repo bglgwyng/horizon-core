@@ -1,21 +1,20 @@
 { mkDerivation, adjunctions, array, base, comonad, containers
 , contravariant, distributive, free, invariant, lib, mtl
 , profunctors, semigroupoids, tagged, transformers
-, transformers-compat
 }:
 mkDerivation {
   pname = "kan-extensions";
-  version = "5.2.5";
-  sha256 = "b914dccc040caf1d8764b99df1028dad3e4fdf46c262192e54b59c9da66ead22";
-  revision = "2";
-  editedCabalFile = "1kwqhslcw4clcngjs24arsv1wdrvrisafi5h2pszlh2zarksgnzv";
+  version = "5.2.6";
+  sha256 = "fa82283c1c9ac3dc0951b7ca9f5b2e6f13d8331c20154ebb222b509824eeeccc";
+  revision = "1";
+  editedCabalFile = "0cq87wbjx4zppyxamqqcy2hsahs3n3k23qnp6q7lrh5303wp5fg0";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     adjunctions array base comonad containers contravariant
     distributive free invariant mtl profunctors semigroupoids tagged
-    transformers transformers-compat
+    transformers
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

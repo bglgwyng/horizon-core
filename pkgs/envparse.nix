@@ -1,8 +1,8 @@
 { mkDerivation, base, containers, hspec, lib, text }:
 mkDerivation {
   pname = "envparse";
-  version = "0.5.0";
-  sha256 = "adb54ae4ef48c8cd124e770bbf774632ff9382dc208eed33e3da44d20fc0db1d";
+  version = "0.6.0";
+  sha256 = "934bcef6e0c1b7774866b0586052906b7dbe6888f176ef18bb40c196b5a486a8";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

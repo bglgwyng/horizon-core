@@ -1,8 +1,8 @@
 { mkDerivation, HUnit, base, lib, template-haskell, text }:
 mkDerivation {
   pname = "string-qq";
-  version = "0.0.5";
-  sha256 = "a9a83cbf72088465933cb698154f2e26a5bdee548d3d5e24fe233a1616415a47";
+  version = "0.0.6";
+  sha256 = "43e855b7351d40cca1236583587bb82fd29b3335a0860701f5c53f376ee76492";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

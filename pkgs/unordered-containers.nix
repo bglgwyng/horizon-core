@@ -5,10 +5,10 @@
 }:
 mkDerivation {
   pname = "unordered-containers";
-  version = "0.2.19.1";
-  sha256 = "1b27bec5e0d522b27a6029ebf4c4a6d40acbc083c787008e32fb55c4b1d128d2";
-  revision = "3";
-  editedCabalFile = "1p9a2mvfbfz2d4cyr16b03bxvb6c4yj7k1ch601xwq1rkr1cla0w";
+  version = "0.2.20";
+  sha256 = "d9cfb287cf00592d39dc9c3cac8b99627ea08f2c01798e70130fc39f7c90f11d";
+  revision = "4";
+  editedCabalFile = "08p4xp43mlqyl8ayh7k22p0q0kxlby9y071rpcr8jsf2lvfvqg13";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

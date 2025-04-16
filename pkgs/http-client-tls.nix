@@ -1,19 +1,21 @@
 { mkDerivation, base, bytestring, case-insensitive, containers
-, crypton, crypton-connection, data-default-class, exceptions
-, gauge, hspec, http-client, http-types, lib, memory, network
-, network-uri, text, tls, transformers
+, crypton, crypton-connection, data-default, exceptions, gauge
+, hspec, http-client, http-types, lib, memory, network, network-uri
+, text, tls, transformers
 }:
 mkDerivation {
   pname = "http-client-tls";
-  version = "0.3.6.3";
-  sha256 = "38dcfc3d772eb6898b4a8856d6159824d13f65eb291733619f625a802dad9095";
+  version = "0.3.6.4";
+  sha256 = "7756006fee8ab924c521372e0f9d6705579016b9fab0b0312d1b9a335cfc18a3";
+  revision = "2";
+  editedCabalFile = "1wqn9mjwsk5qgir5l1mj74p5k8zzpvkvdhdrbsiqx8y3b4ns7q7g";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     base bytestring case-insensitive containers crypton
-    crypton-connection data-default-class exceptions http-client
-    http-types memory network network-uri text tls transformers
+    crypton-connection data-default exceptions http-client http-types
+    memory network network-uri text tls transformers
   ];
   testHaskellDepends = [
     base crypton-connection hspec http-client http-types

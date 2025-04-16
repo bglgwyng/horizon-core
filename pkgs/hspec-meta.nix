@@ -1,23 +1,23 @@
 { mkDerivation, HUnit, QuickCheck, ansi-terminal, array, base
-, call-stack, deepseq, directory, filepath, haskell-lexer
-, hspec-expectations, lib, process, quickcheck-io, random, stm
-, tf-random, time, transformers
+, call-stack, containers, deepseq, directory, filepath
+, haskell-lexer, hspec-expectations, lib, process, quickcheck-io
+, random, stm, tf-random, time, transformers
 }:
 mkDerivation {
   pname = "hspec-meta";
-  version = "2.11.7";
-  sha256 = "dd58e2778c979fd9ded305381132f1f2f09aebafdaef276115abf9985e66dc6d";
+  version = "2.11.12";
+  sha256 = "c9485b4e7a747e28333de0e5f16b1e9847ac267b6b6d8c7fee12c3f8cabb2298";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    ansi-terminal array base call-stack deepseq directory filepath
-    haskell-lexer hspec-expectations HUnit process QuickCheck
+    ansi-terminal array base call-stack containers deepseq directory
+    filepath haskell-lexer hspec-expectations HUnit process QuickCheck
     quickcheck-io random stm tf-random time transformers
   ];
   executableHaskellDepends = [
-    ansi-terminal array base call-stack deepseq directory filepath
-    haskell-lexer hspec-expectations HUnit process QuickCheck
+    ansi-terminal array base call-stack containers deepseq directory
+    filepath haskell-lexer hspec-expectations HUnit process QuickCheck
     quickcheck-io random stm tf-random time transformers
   ];
   enableLibraryProfiling = true;

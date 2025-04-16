@@ -3,14 +3,12 @@
 , filepath, hspec, hspec-discover, http-client, http-client-tls
 , http-types, infer-license, interpolate, lib, mockery, mtl, pretty
 , scientific, template-haskell, temporary, text, transformers
-, unordered-containers, vector, yaml
+, unordered-containers, vcr, vector, yaml
 }:
 mkDerivation {
   pname = "hpack";
-  version = "0.36.0";
-  sha256 = "a0de4e1a0fe587030fa643cad99cd96de81e295923ffb57cfc7b1575f253ea7a";
-  revision = "1";
-  editedCabalFile = "1zh5rsf38xmwp7lf80iifrhnkl80lri4xzlhz2n5df3vc0dqzya8";
+  version = "0.38.1";
+  sha256 = "6a3d315b57a87604a0e9f7c123b27c3c0408d03c5fcd259e36992c19ca7a1e0f";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
@@ -31,7 +29,7 @@ mkDerivation {
     directory filepath Glob hspec http-client http-client-tls
     http-types HUnit infer-license interpolate mockery mtl pretty
     QuickCheck scientific template-haskell temporary text transformers
-    unordered-containers vector yaml
+    unordered-containers vcr vector yaml
   ];
   testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;

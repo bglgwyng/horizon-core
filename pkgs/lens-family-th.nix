@@ -1,8 +1,8 @@
 { mkDerivation, base, hspec, lib, template-haskell, transformers }:
 mkDerivation {
   pname = "lens-family-th";
-  version = "0.5.2.1";
-  sha256 = "b01d6bb9325fa1729325ebc94b70ccf7957bbe71cb11367b3acd791a143213f1";
+  version = "0.5.3.1";
+  sha256 = "f4ec3c8c22168730718cd270f125b39fc5db20861cd638bc8abcbdb130211b3a";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
