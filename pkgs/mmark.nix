@@ -7,10 +7,10 @@
 }:
 mkDerivation {
   pname = "mmark";
-  version = "0.0.7.6";
-  sha256 = "8c78a5aa7a1806c315bf8c0aa68321f04f508d72e4cac412ea401371fc7c50fd";
-  revision = "2";
-  editedCabalFile = "0jmnizdwnsmf67y7dh68anvi0sjik4nazs0mjvxv78r2ld3fghg8";
+  version = "0.0.8.0";
+  sha256 = "f9499eb3caca7410fb706a95d7d176447e4ca0cc98413abc78051802b1979f17";
+  revision = "1";
+  editedCabalFile = "13d46lpf5b1kj6b1g89gb1s91h87njz3k69mp39nsfhwq19ygibf";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = true;

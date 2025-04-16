@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "email-validate";
-  version = "2.3.2.19";
-  sha256 = "c864ac949b3f2cb72ad6f1309c1315e4c85c6eb455fcadc297281d54ea2fa360";
+  version = "2.3.2.21";
+  sha256 = "f8b9eb281810fbb077845f7c21181df4efd44b6a83432b469c816a56cc97518c";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

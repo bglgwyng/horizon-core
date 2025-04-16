@@ -7,10 +7,9 @@ mkDerivation {
   pname = "horizon-spec";
   version = "0.12.4";
   src = fetchzip {
-    url = "https://gitlab.horizon-haskell.net/haskell/horizon-spec/-/archive/0.12.4/horizon-spec-0.12.4.tar.gz";
-    sha256 = "16gbkrka69izxfsjxhdwp3nj5jpz3bwzf404k6icmdp0xlpxhpfx";
+    url = "https://packages.horizon-haskell.net/package/horizon-spec-0.12.4.tar.gz";
+    sha256 = "1n3ppmvs7768xlb5l7xmdxb5fhd8f0nfggbjcmpblpvxwx4wlcjz";
   };
-  postUnpack = "sourceRoot+=/horizon-spec/; echo source root reset to $sourceRoot";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -1,20 +1,20 @@
 { mkDerivation, base, comonad, containers, data-default-class
-, hashable, kan-extensions, lib, semigroupoids, semigroups, stm
-, tagged, transformers, transformers-compat, unordered-containers
+, hashable, kan-extensions, lib, semigroupoids, stm, tagged
+, transformers, transformers-compat, unordered-containers
 }:
 mkDerivation {
   pname = "pointed";
-  version = "5.0.4";
-  sha256 = "a3c72eb2b0c36727a9852947e3a772246e931e97a53245381042330d453760d7";
-  revision = "2";
-  editedCabalFile = "1ik9mdz5gdkw5bzj1ymsh8c6kihrl07j1imh1k5rwylnq1pmvlmc";
+  version = "5.0.5";
+  sha256 = "f99d95cdfb50083f762fa816ba53eed481e28cf4c0e902e2cad35e7452bb6ef1";
+  revision = "1";
+  editedCabalFile = "0419jrc452kc24m764drlihmmx3aayzrf5lvrdvq6d327bkx2byh";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     base comonad containers data-default-class hashable kan-extensions
-    semigroupoids semigroups stm tagged transformers
-    transformers-compat unordered-containers
+    semigroupoids stm tagged transformers transformers-compat
+    unordered-containers
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

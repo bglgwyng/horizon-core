@@ -1,65 +1,32 @@
 { pkgs, haskellLib }:
 
-with pkgs.haskell.lib.compose;
-
 final: prev: {
 
   Cabal-QuickCheck = null;
+
+  Cabal-tests = null;
 
   Cabal-described = null;
 
   Cabal-tree-diff = null;
 
-  bytestring-handle = null; # fixable
+  crypto-api-tests = null;
 
-  fingertree-psqueue = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/fingertree-psqueue-01.patch
-        ];
-      })
-    prev.fingertree-psqueue;
+  doctest-parallel = null;
 
-  gitlab-haskell = null; # switch connection for crypton-connection
+  hfsevents = null;
 
-  language-haskell-extract = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/language-haskell-extract-01.patch
-        ];
-      })
-    prev.language-haskell-extract;
-
-  lens-family-th = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/lens-family-th-01.patch
-        ];
-      })
-    prev.lens-family-th;
-
-  parsec-class = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/parsec-class-01.patch
-        ];
-      })
-    prev.parsec-class;
-
-  pgp-wordlist = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/pgp-wordlist-01.patch
-        ];
-      })
-    prev.pgp-wordlist;
+  pgp-wordlist = null;
 
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
+
+  test-framework = null;
+
+  test-framework-hunit = null;
+
+  test-framework-quickcheck2 = null;
+
+  test-framework-th = null;
 
   zlib = prev.callPackage ../pkgs/zlib.nix { inherit (pkgs) zlib; };
 

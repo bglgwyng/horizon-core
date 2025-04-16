@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "math-functions";
-  version = "0.3.4.3";
-  sha256 = "4d86d5b5e87ecca61fe6a64bc91662ddb18209933a1492e4429868b692db2966";
+  version = "0.3.4.4";
+  sha256 = "2441d8dd50eff445356048b2a0cdf88c4a7ba0f56614293d4975e1b081faf8fa";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

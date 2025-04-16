@@ -1,24 +1,19 @@
-{ mkDerivation, Cabal, Glob, QuickCheck, base, cabal-doctest
-, containers, criterion, doctest, lib, mtl, optparse-applicative
-, prettyprinter, prettyprinter-ansi-terminal, template-haskell
+{ mkDerivation, base, containers, criterion, lib, mtl
+, optparse-applicative, prettyprinter, prettyprinter-ansi-terminal
 , text, transformers
 }:
 mkDerivation {
   pname = "pretty-simple";
-  version = "4.1.2.0";
-  sha256 = "3cb47c3971599cb8c0330e1a2dbd63c67bfbe570bd879524ee802e81e7b02736";
+  version = "4.1.3.0";
+  sha256 = "2aab1db01cdb1cc7847b2d11d915ac80a7df8e12bc0e5567e5331a93b782d00e";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
-  setupHaskellDepends = [ base Cabal cabal-doctest ];
   libraryHaskellDepends = [
     base containers mtl prettyprinter prettyprinter-ansi-terminal text
     transformers
   ];
   executableHaskellDepends = [ base optparse-applicative text ];
-  testHaskellDepends = [
-    base doctest Glob QuickCheck template-haskell
-  ];
   benchmarkHaskellDepends = [ base criterion text ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

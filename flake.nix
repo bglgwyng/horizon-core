@@ -43,6 +43,7 @@
 
             ghc = horizon-build-packages.packages.${system}.ghc;
 
+            modifiers = import ./modifiers.nix { inherit pkgs; };
             legacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
               buildHaskellPackages = horizon-build-packages.legacyPackages.${system};
               compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
@@ -52,8 +53,8 @@
               configurationNix = { pkgs, haskellLib }: self: super: { };
               inherit ghc;
               inherit haskellLib;
-              initialPackages = import ./initial-packages.nix;
-              nonHackagePackages = {pkgs, haskellLib }: self: super: { };
+              initialPackages = { pkgs, ...}: import ./initial-packages.nix { inherit pkgs; f = modifiers; };
+              nonHackagePackages = { pkgs, haskellLib }: self: super: { };
             };
 
             packages = filterAttrs (_: isDerivation) legacyPackages;

@@ -1,24 +1,24 @@
-{ mkDerivation, HUnit, async, base, base-compat
-, base-compat-batteries, bytestring, clock, containers, criterion
-, deepseq, lib, math-functions, process, random, test-framework
-, test-framework-hunit, testu01, tf-random, vector
+{ mkDerivation, HUnit, async, base, base-compat-batteries
+, bytestring, containers, criterion, deepseq, lib, math-functions
+, process, random, test-framework, test-framework-hunit, testu01
+, tf-random, vector
 }:
 mkDerivation {
   pname = "splitmix";
-  version = "0.1.0.5";
-  sha256 = "9df07a9611ef45f1b1258a0b412f4d02c920248f69d2e2ce8ccda328f7e13002";
+  version = "0.1.1";
+  sha256 = "d678c41a603a62032cf7e5f8336bb8222c93990e4b59c8b291b7ca26c7eb12c7";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base deepseq ];
   testHaskellDepends = [
-    async base base-compat base-compat-batteries bytestring containers
-    deepseq HUnit math-functions process random test-framework
+    async base base-compat-batteries bytestring containers deepseq
+    HUnit math-functions process random test-framework
     test-framework-hunit tf-random vector
   ];
   testSystemDepends = [ testu01 ];
   benchmarkHaskellDepends = [
-    base clock containers criterion random tf-random
+    base containers criterion random tf-random
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

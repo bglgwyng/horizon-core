@@ -1,11 +1,13 @@
 { mkDerivation, Diff, Glob, aeson, array, base, base16-bytestring
-, binary, bytestring, comonad, containers, criterion, cryptonite
-, data-fix, deepseq, deriving-compat, directory, exceptions, extra
-, filepath, free, gitrev, hashable, hashing, haskeline, hedgehog
-, hnix-store-core, hnix-store-remote, http-client, http-client-tls
-, http-types, lens-family, lens-family-core, lens-family-th, lib
-, logict, megaparsec, monad-control, monadlist, mtl
-, neat-interpolation, optparse-applicative, parser-combinators
+, binary, bytestring, comonad, constraints-extras, containers
+, criterion, crypton, data-default-class, data-fix, deepseq
+, dependent-sum, deriving-compat, directory, dlist, exceptions
+, extra, fetchgit, filepath, free, gitrev, hashable, hashing
+, haskeline, hedgehog, hnix-store-core, hnix-store-nar
+, hnix-store-readonly, hnix-store-remote, http-client
+, http-client-tls, http-types, lens-family, lens-family-core
+, lens-family-th, lib, logict, megaparsec, monad-control, monadlist
+, mtl, neat-interpolation, optparse-applicative, parser-combinators
 , pretty-show, prettyprinter, process, ref-tf, regex-tdfa, relude
 , repline, scientific, semialign, serialise, some, split, syb
 , tasty, tasty-hedgehog, tasty-hunit, tasty-th, template-haskell
@@ -15,22 +17,28 @@
 mkDerivation {
   pname = "hnix";
   version = "0.17.0";
-  sha256 = "67d8a0620266844d431a44b7c414e2e14b7a29ae5446aa0f25b448ae6259d32e";
+  src = fetchgit {
+    url = "https://github.com/sorki/hnix";
+    sha256 = "0xkhizwyycrkjydrdca4jy02r6z2hhjzy7v3k6i3cg0mqaf078nj";
+    rev = "155163453cd8165f93df87f617a0661e5df0d0e0";
+    fetchSubmodules = true;
+  };
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     aeson array base base16-bytestring binary bytestring comonad
-    containers cryptonite data-fix deepseq deriving-compat directory
-    exceptions extra filepath free gitrev hashable hashing
-    hnix-store-core hnix-store-remote http-client http-client-tls
-    http-types lens-family lens-family-core lens-family-th logict
-    megaparsec monad-control monadlist mtl neat-interpolation
-    optparse-applicative parser-combinators pretty-show prettyprinter
-    process ref-tf regex-tdfa relude scientific semialign serialise
-    some split syb template-haskell text th-lift-instances these time
-    transformers transformers-base unix-compat unordered-containers
-    vector xml
+    constraints-extras containers crypton data-default-class data-fix
+    deepseq dependent-sum deriving-compat directory dlist exceptions
+    extra filepath free gitrev hashable hashing hnix-store-core
+    hnix-store-nar hnix-store-readonly hnix-store-remote http-client
+    http-client-tls http-types lens-family lens-family-core
+    lens-family-th logict megaparsec monad-control monadlist mtl
+    neat-interpolation optparse-applicative parser-combinators
+    pretty-show prettyprinter process ref-tf regex-tdfa relude
+    scientific semialign serialise some split syb template-haskell text
+    th-lift-instances these time transformers transformers-base
+    unix-compat unordered-containers vector xml
   ];
   executableHaskellDepends = [
     aeson base comonad containers data-fix deepseq exceptions filepath

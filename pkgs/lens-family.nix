@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "lens-family";
-  version = "2.1.2";
-  sha256 = "2b60afc3afc03b6e328fc96e291e21bb0a63b563657cabe7ba5febd471283648";
+  version = "2.1.3";
+  sha256 = "1801b4c233538cbfe67c2f62827ef965f6f60aaebc270dd9b07f0f7f3deb2513";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

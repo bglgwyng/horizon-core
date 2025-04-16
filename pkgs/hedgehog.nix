@@ -7,10 +7,10 @@
 }:
 mkDerivation {
   pname = "hedgehog";
-  version = "1.4";
-  sha256 = "f54afb31552e0f809030becad349cbfe19a65753a778771dc7314b2a6c41e6eb";
-  revision = "1";
-  editedCabalFile = "1gk52hz1ssib7cbam7nk8nws9322rsgkn7ym45dgwjbvqbz3wqs7";
+  version = "1.5";
+  sha256 = "e941609fb3deb9acb0caf161405bff1c84da92b2891753c6d937fb9970ea866a";
+  revision = "2";
+  editedCabalFile = "1m0b9m8dw5nw4b3w1jbp5fd0b0kqlyvvy3qsfxc7md77iafxq169";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

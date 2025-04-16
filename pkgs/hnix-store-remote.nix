@@ -1,19 +1,30 @@
-{ mkDerivation, attoparsec, base, binary, bytestring, containers
-, cryptonite, hnix-store-core, lib, mtl, network, nix-derivation
-, relude, text, time, unordered-containers
+{ mkDerivation, QuickCheck, aeson, attoparsec, base, bytestring
+, cereal, concurrency, containers, crypton, data-default-class
+, dependent-sum, dependent-sum-template, dlist, exceptions
+, generic-arbitrary, hashable, hnix-store-core, hnix-store-json
+, hnix-store-nar, hnix-store-tests, hspec, hspec-discover, lib, mtl
+, network, some, text, time, transformers, unix
+, unordered-containers, vector
 }:
 mkDerivation {
   pname = "hnix-store-remote";
-  version = "0.6.0.0";
-  sha256 = "f96cfc2ec7d0ccbaa1c6366a2b7f83b3e26807e63dae3d144f5de6f24d58d1d7";
+  version = "0.7.0.0";
+  sha256 = "132bfc31e974cf1a7f38ea6082ece087f47bedc41c226ce8e67473e23ee6a563";
   isLibrary = true;
-  isExecutable = false;
+  isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    attoparsec base binary bytestring containers cryptonite
-    hnix-store-core mtl network nix-derivation relude text time
-    unordered-containers
+    aeson attoparsec base bytestring cereal concurrency containers
+    crypton data-default-class dependent-sum dependent-sum-template
+    dlist exceptions generic-arbitrary hashable hnix-store-core
+    hnix-store-json hnix-store-nar hnix-store-tests mtl network
+    QuickCheck text time transformers unix unordered-containers vector
   ];
+  testHaskellDepends = [
+    base bytestring crypton hnix-store-core hnix-store-tests hspec
+    QuickCheck some time
+  ];
+  testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;

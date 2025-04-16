@@ -4,10 +4,8 @@
 }:
 mkDerivation {
   pname = "integer-logarithms";
-  version = "1.0.3.1";
-  sha256 = "9b0a9f9fab609b15cd015865721fb05f744a1bc77ae92fd133872de528bbea7f";
-  revision = "5";
-  editedCabalFile = "03f07vv1xqvv53fiarn4rpj2hzsa9bx7lw883axmgzv49qrzq3ad";
+  version = "1.0.4";
+  sha256 = "6a93c76c2518cbe2d72ab17da6ae46d8cae93cbfb7c5a5ad5783f903c1448f45";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

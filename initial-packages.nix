@@ -56,6 +56,8 @@ self: with pkgs.haskell.lib; {
 
   async = f self "async" (self.callPackage (./pkgs/async.nix) { });
 
+  atomic-counter = f self "atomic-counter" (self.callPackage (./pkgs/atomic-counter.nix) { });
+
   atomic-primops = f self "atomic-primops" (self.callPackage (./pkgs/atomic-primops.nix) { });
 
   atomic-write = f self "atomic-write" (self.callPackage (./pkgs/atomic-write.nix) { });
@@ -69,6 +71,8 @@ self: with pkgs.haskell.lib; {
   auto-update = f self "auto-update" (self.callPackage (./pkgs/auto-update.nix) { });
 
   autodocodec = f self "autodocodec" (self.callPackage (./pkgs/autodocodec.nix) { });
+
+  autodocodec-nix = f self "autodocodec-nix" (self.callPackage (./pkgs/autodocodec-nix.nix) { });
 
   autodocodec-schema = f self "autodocodec-schema" (self.callPackage (./pkgs/autodocodec-schema.nix) { });
 
@@ -104,6 +108,8 @@ self: with pkgs.haskell.lib; {
 
   boring = f self "boring" (self.callPackage (./pkgs/boring.nix) { });
 
+  brick = f self "brick" (self.callPackage (./pkgs/brick.nix) { });
+
   bsb-http-chunked = f self "bsb-http-chunked" (self.callPackage (./pkgs/bsb-http-chunked.nix) { });
 
   byteable = f self "byteable" (self.callPackage (./pkgs/byteable.nix) { });
@@ -112,15 +118,11 @@ self: with pkgs.haskell.lib; {
 
   bytestring-builder = f self "bytestring-builder" (self.callPackage (./pkgs/bytestring-builder.nix) { });
 
-  bytestring-handle = f self "bytestring-handle" (self.callPackage (./pkgs/bytestring-handle.nix) { });
-
   cabal-doctest = f self "cabal-doctest" (self.callPackage (./pkgs/cabal-doctest.nix) { });
 
   cabal-install = f self "cabal-install" (self.callPackage (./pkgs/cabal-install.nix) { });
 
   cabal-install-solver = f self "cabal-install-solver" (self.callPackage (./pkgs/cabal-install-solver.nix) { });
-
-  cabal-plan = f self "cabal-plan" (self.callPackage (./pkgs/cabal-plan.nix) { });
 
   cabal2nix = f self "cabal2nix" (self.callPackage (./pkgs/cabal2nix.nix) { });
 
@@ -136,6 +138,8 @@ self: with pkgs.haskell.lib; {
 
   cereal-vector = f self "cereal-vector" (self.callPackage (./pkgs/cereal-vector.nix) { });
 
+  character-ps = f self "character-ps" (self.callPackage (./pkgs/character-ps.nix) { });
+
   charset = f self "charset" (self.callPackage (./pkgs/charset.nix) { });
 
   clock = f self "clock" (self.callPackage (./pkgs/clock.nix) { });
@@ -147,6 +151,8 @@ self: with pkgs.haskell.lib; {
   colour = f self "colour" (self.callPackage (./pkgs/colour.nix) { });
 
   comonad = f self "comonad" (self.callPackage (./pkgs/comonad.nix) { });
+
+  concurrency = f self "concurrency" (self.callPackage (./pkgs/concurrency.nix) { });
 
   concurrent-output = f self "concurrent-output" (self.callPackage (./pkgs/concurrent-output.nix) { });
 
@@ -160,6 +166,8 @@ self: with pkgs.haskell.lib; {
 
   constraints = f self "constraints" (self.callPackage (./pkgs/constraints.nix) { });
 
+  constraints-extras = f self "constraints-extras" (self.callPackage (./pkgs/constraints-extras.nix) { });
+
   contravariant = f self "contravariant" (self.callPackage (./pkgs/contravariant.nix) { });
 
   cookie = f self "cookie" (self.callPackage (./pkgs/cookie.nix) { });
@@ -169,6 +177,8 @@ self: with pkgs.haskell.lib; {
   crypto-api = f self "crypto-api" (self.callPackage (./pkgs/crypto-api.nix) { });
 
   crypto-api-tests = f self "crypto-api-tests" (self.callPackage (./pkgs/crypto-api-tests.nix) { });
+
+  crypto-token = f self "crypto-token" (self.callPackage (./pkgs/crypto-token.nix) { });
 
   cryptohash = f self "cryptohash" (self.callPackage (./pkgs/cryptohash.nix) { });
 
@@ -196,8 +206,6 @@ self: with pkgs.haskell.lib; {
 
   data-default-class = f self "data-default-class" (self.callPackage (./pkgs/data-default-class.nix) { });
 
-  data-default-instances-containers = f self "data-default-instances-containers" (self.callPackage (./pkgs/data-default-instances-containers.nix) { });
-
   data-default-instances-dlist = f self "data-default-instances-dlist" (self.callPackage (./pkgs/data-default-instances-dlist.nix) { });
 
   data-default-instances-old-locale = f self "data-default-instances-old-locale" (self.callPackage (./pkgs/data-default-instances-old-locale.nix) { });
@@ -205,6 +213,12 @@ self: with pkgs.haskell.lib; {
   data-fix = f self "data-fix" (self.callPackage (./pkgs/data-fix.nix) { });
 
   dec = f self "dec" (self.callPackage (./pkgs/dec.nix) { });
+
+  dependent-sum = f self "dependent-sum" (self.callPackage (./pkgs/dependent-sum.nix) { });
+
+  dependent-sum-template = f self "dependent-sum-template" (self.callPackage (./pkgs/dependent-sum-template.nix) { });
+
+  deriving-aeson = f self "deriving-aeson" (self.callPackage (./pkgs/deriving-aeson.nix) { });
 
   deriving-compat = f self "deriving-compat" (self.callPackage (./pkgs/deriving-compat.nix) { });
 
@@ -215,6 +229,8 @@ self: with pkgs.haskell.lib; {
   dhall-docs = f self "dhall-docs" (self.callPackage (./pkgs/dhall-docs.nix) { });
 
   dhall-nixpkgs = f self "dhall-nixpkgs" (self.callPackage (./pkgs/dhall-nixpkgs.nix) { });
+
+  directory-ospath-streaming = f self "directory-ospath-streaming" (self.callPackage (./pkgs/directory-ospath-streaming.nix) { });
 
   distribution-nixpkgs = f self "distribution-nixpkgs" (self.callPackage (./pkgs/distribution-nixpkgs.nix) { });
 
@@ -231,6 +247,8 @@ self: with pkgs.haskell.lib; {
   dotgen = f self "dotgen" (self.callPackage (./pkgs/dotgen.nix) { });
 
   easy-file = f self "easy-file" (self.callPackage (./pkgs/easy-file.nix) { });
+
+  ech-config = f self "ech-config" (self.callPackage (./pkgs/ech-config.nix) { });
 
   echo = f self "echo" (self.callPackage (./pkgs/echo.nix) { });
 
@@ -260,13 +278,13 @@ self: with pkgs.haskell.lib; {
 
   file-embed = f self "file-embed" (self.callPackage (./pkgs/file-embed.nix) { });
 
+  file-io = f self "file-io" (self.callPackage (./pkgs/file-io.nix) { });
+
   filepattern = f self "filepattern" (self.callPackage (./pkgs/filepattern.nix) { });
 
   fin = f self "fin" (self.callPackage (./pkgs/fin.nix) { });
 
   fingertree = f self "fingertree" (self.callPackage (./pkgs/fingertree.nix) { });
-
-  fingertree-psqueue = f self "fingertree-psqueue" (self.callPackage (./pkgs/fingertree-psqueue.nix) { });
 
   first-class-families = f self "first-class-families" (self.callPackage (./pkgs/first-class-families.nix) { });
 
@@ -278,11 +296,15 @@ self: with pkgs.haskell.lib; {
 
   foldl = f self "foldl" (self.callPackage (./pkgs/foldl.nix) { });
 
-  foliage = f self "foliage" (self.callPackage (./pkgs/foliage.nix) { });
+  formatting = f self "formatting" (self.callPackage (./pkgs/formatting.nix) { });
 
   foundation = f self "foundation" (self.callPackage (./pkgs/foundation.nix) { });
 
   free = f self "free" (self.callPackage (./pkgs/free.nix) { });
+
+  fsnotify = f self "fsnotify" (self.callPackage (./pkgs/fsnotify.nix) { });
+
+  generic-arbitrary = f self "generic-arbitrary" (self.callPackage (./pkgs/generic-arbitrary.nix) { });
 
   generic-deriving = f self "generic-deriving" (self.callPackage (./pkgs/generic-deriving.nix) { });
 
@@ -300,8 +322,6 @@ self: with pkgs.haskell.lib; {
 
   ghc-paths = f self "ghc-paths" (self.callPackage (./pkgs/ghc-paths.nix) { });
 
-  gitlab-haskell = f self "gitlab-haskell" (self.callPackage (./pkgs/gitlab-haskell.nix) { });
-
   gitrev = f self "gitrev" (self.callPackage (./pkgs/gitrev.nix) { });
 
   groups = f self "groups" (self.callPackage (./pkgs/groups.nix) { });
@@ -313,6 +333,8 @@ self: with pkgs.haskell.lib; {
   half = f self "half" (self.callPackage (./pkgs/half.nix) { });
 
   happy = f self "happy" (self.callPackage (./pkgs/happy.nix) { });
+
+  happy-lib = f self "happy-lib" (self.callPackage (./pkgs/happy-lib.nix) { });
 
   hashable = f self "hashable" (self.callPackage (./pkgs/hashable.nix) { });
 
@@ -330,11 +352,23 @@ self: with pkgs.haskell.lib; {
 
   hedgehog = f self "hedgehog" (self.callPackage (./pkgs/hedgehog.nix) { });
 
+  hfsevents = f self "hfsevents" (self.callPackage (./pkgs/hfsevents.nix) { });
+
+  hinotify = f self "hinotify" (self.callPackage (./pkgs/hinotify.nix) { });
+
   hnix = f self "hnix" (self.callPackage (./pkgs/hnix.nix) { });
 
   hnix-store-core = f self "hnix-store-core" (self.callPackage (./pkgs/hnix-store-core.nix) { });
 
+  hnix-store-json = f self "hnix-store-json" (self.callPackage (./pkgs/hnix-store-json.nix) { });
+
+  hnix-store-nar = f self "hnix-store-nar" (self.callPackage (./pkgs/hnix-store-nar.nix) { });
+
+  hnix-store-readonly = f self "hnix-store-readonly" (self.callPackage (./pkgs/hnix-store-readonly.nix) { });
+
   hnix-store-remote = f self "hnix-store-remote" (self.callPackage (./pkgs/hnix-store-remote.nix) { });
+
+  hnix-store-tests = f self "hnix-store-tests" (self.callPackage (./pkgs/hnix-store-tests.nix) { });
 
   hoogle = f self "hoogle" (self.callPackage (./pkgs/hoogle.nix) { });
 
@@ -353,6 +387,8 @@ self: with pkgs.haskell.lib; {
   hourglass = f self "hourglass" (self.callPackage (./pkgs/hourglass.nix) { });
 
   hpack = f self "hpack" (self.callPackage (./pkgs/hpack.nix) { });
+
+  hpke = f self "hpke" (self.callPackage (./pkgs/hpke.nix) { });
 
   hscolour = f self "hscolour" (self.callPackage (./pkgs/hscolour.nix) { });
 
@@ -383,6 +419,8 @@ self: with pkgs.haskell.lib; {
   http-conduit = f self "http-conduit" (self.callPackage (./pkgs/http-conduit.nix) { });
 
   http-date = f self "http-date" (self.callPackage (./pkgs/http-date.nix) { });
+
+  http-semantics = f self "http-semantics" (self.callPackage (./pkgs/http-semantics.nix) { });
 
   http-types = f self "http-types" (self.callPackage (./pkgs/http-types.nix) { });
 
@@ -426,8 +464,6 @@ self: with pkgs.haskell.lib; {
 
   keys = f self "keys" (self.callPackage (./pkgs/keys.nix) { });
 
-  language-haskell-extract = f self "language-haskell-extract" (self.callPackage (./pkgs/language-haskell-extract.nix) { });
-
   language-nix = f self "language-nix" (self.callPackage (./pkgs/language-nix.nix) { });
 
   lens = f self "lens" (self.callPackage (./pkgs/lens.nix) { });
@@ -443,6 +479,8 @@ self: with pkgs.haskell.lib; {
   libxml = f self "libxml" (self.callPackage (./pkgs/libxml.nix) { });
 
   libyaml = f self "libyaml" (self.callPackage (./pkgs/libyaml.nix) { });
+
+  libyaml-clib = f self "libyaml-clib" (self.callPackage (./pkgs/libyaml-clib.nix) { });
 
   lifted-async = f self "lifted-async" (self.callPackage (./pkgs/lifted-async.nix) { });
 
@@ -488,6 +526,10 @@ self: with pkgs.haskell.lib; {
 
   monad-control = f self "monad-control" (self.callPackage (./pkgs/monad-control.nix) { });
 
+  monad-logger = f self "monad-logger" (self.callPackage (./pkgs/monad-logger.nix) { });
+
+  monad-loops = f self "monad-loops" (self.callPackage (./pkgs/monad-loops.nix) { });
+
   monad-par = f self "monad-par" (self.callPackage (./pkgs/monad-par.nix) { });
 
   monad-par-extras = f self "monad-par-extras" (self.callPackage (./pkgs/monad-par-extras.nix) { });
@@ -499,6 +541,8 @@ self: with pkgs.haskell.lib; {
   monadlist = f self "monadlist" (self.callPackage (./pkgs/monadlist.nix) { });
 
   mono-traversable = f self "mono-traversable" (self.callPackage (./pkgs/mono-traversable.nix) { });
+
+  mtl-compat = f self "mtl-compat" (self.callPackage (./pkgs/mtl-compat.nix) { });
 
   mwc-random = f self "mwc-random" (self.callPackage (./pkgs/mwc-random.nix) { });
 
@@ -528,11 +572,17 @@ self: with pkgs.haskell.lib; {
 
   old-time = f self "old-time" (self.callPackage (./pkgs/old-time.nix) { });
 
+  open-browser = f self "open-browser" (self.callPackage (./pkgs/open-browser.nix) { });
+
+  opt-env-conf = f self "opt-env-conf" (self.callPackage (./pkgs/opt-env-conf.nix) { });
+
   optics-core = f self "optics-core" (self.callPackage (./pkgs/optics-core.nix) { });
 
   optional-args = f self "optional-args" (self.callPackage (./pkgs/optional-args.nix) { });
 
   optparse-applicative = f self "optparse-applicative" (self.callPackage (./pkgs/optparse-applicative.nix) { });
+
+  os-string = f self "os-string" (self.callPackage (./pkgs/os-string.nix) { });
 
   parallel = f self "parallel" (self.callPackage (./pkgs/parallel.nix) { });
 
@@ -596,6 +646,8 @@ self: with pkgs.haskell.lib; {
 
   quickcheck-io = f self "quickcheck-io" (self.callPackage (./pkgs/quickcheck-io.nix) { });
 
+  quickcheck-text = f self "quickcheck-text" (self.callPackage (./pkgs/quickcheck-text.nix) { });
+
   quickcheck-unicode = f self "quickcheck-unicode" (self.callPackage (./pkgs/quickcheck-unicode.nix) { });
 
   random = f self "random" (self.callPackage (./pkgs/random.nix) { });
@@ -636,6 +688,10 @@ self: with pkgs.haskell.lib; {
 
   resourcet = f self "resourcet" (self.callPackage (./pkgs/resourcet.nix) { });
 
+  retry = f self "retry" (self.callPackage (./pkgs/retry.nix) { });
+
+  rio = f self "rio" (self.callPackage (./pkgs/rio.nix) { });
+
   safe = f self "safe" (self.callPackage (./pkgs/safe.nix) { });
 
   safe-coloured-text = f self "safe-coloured-text" (self.callPackage (./pkgs/safe-coloured-text.nix) { });
@@ -648,9 +704,13 @@ self: with pkgs.haskell.lib; {
 
   saltine = f self "saltine" (self.callPackage (./pkgs/saltine.nix) { });
 
+  sandwich = f self "sandwich" (self.callPackage (./pkgs/sandwich.nix) { });
+
   scientific = f self "scientific" (self.callPackage (./pkgs/scientific.nix) { });
 
   selective = f self "selective" (self.callPackage (./pkgs/selective.nix) { });
+
+  semaphore-compat = f self "semaphore-compat" (self.callPackage (./pkgs/semaphore-compat.nix) { });
 
   semialign = f self "semialign" (self.callPackage (./pkgs/semialign.nix) { });
 
@@ -690,6 +750,8 @@ self: with pkgs.haskell.lib; {
 
   stache = f self "stache" (self.callPackage (./pkgs/stache.nix) { });
 
+  stm-chans = f self "stm-chans" (self.callPackage (./pkgs/stm-chans.nix) { });
+
   storable-record = f self "storable-record" (self.callPackage (./pkgs/storable-record.nix) { });
 
   storable-tuple = f self "storable-tuple" (self.callPackage (./pkgs/storable-tuple.nix) { });
@@ -701,6 +763,8 @@ self: with pkgs.haskell.lib; {
   streaming-commons = f self "streaming-commons" (self.callPackage (./pkgs/streaming-commons.nix) { });
 
   strict = f self "strict" (self.callPackage (./pkgs/strict.nix) { });
+
+  string-interpolate = f self "string-interpolate" (self.callPackage (./pkgs/string-interpolate.nix) { });
 
   string-qq = f self "string-qq" (self.callPackage (./pkgs/string-qq.nix) { });
 
@@ -757,6 +821,8 @@ self: with pkgs.haskell.lib; {
   test-framework-quickcheck2 = f self "test-framework-quickcheck2" (self.callPackage (./pkgs/test-framework-quickcheck2.nix) { });
 
   test-framework-th = f self "test-framework-th" (self.callPackage (./pkgs/test-framework-th.nix) { });
+
+  text-conversions = f self "text-conversions" (self.callPackage (./pkgs/text-conversions.nix) { });
 
   text-iso8601 = f self "text-iso8601" (self.callPackage (./pkgs/text-iso8601.nix) { });
 
@@ -862,6 +928,8 @@ self: with pkgs.haskell.lib; {
 
   vault = f self "vault" (self.callPackage (./pkgs/vault.nix) { });
 
+  vcr = f self "vcr" (self.callPackage (./pkgs/vcr.nix) { });
+
   vec = f self "vec" (self.callPackage (./pkgs/vec.nix) { });
 
   vector = f self "vector" (self.callPackage (./pkgs/vector.nix) { });
@@ -884,6 +952,10 @@ self: with pkgs.haskell.lib; {
 
   vty = f self "vty" (self.callPackage (./pkgs/vty.nix) { });
 
+  vty-crossplatform = f self "vty-crossplatform" (self.callPackage (./pkgs/vty-crossplatform.nix) { });
+
+  vty-unix = f self "vty-unix" (self.callPackage (./pkgs/vty-unix.nix) { });
+
   wai = f self "wai" (self.callPackage (./pkgs/wai.nix) { });
 
   wai-conduit = f self "wai-conduit" (self.callPackage (./pkgs/wai-conduit.nix) { });
@@ -895,6 +967,8 @@ self: with pkgs.haskell.lib; {
   warp-tls = f self "warp-tls" (self.callPackage (./pkgs/warp-tls.nix) { });
 
   weigh = f self "weigh" (self.callPackage (./pkgs/weigh.nix) { });
+
+  wherefrom-compat = f self "wherefrom-compat" (self.callPackage (./pkgs/wherefrom-compat.nix) { });
 
   with-utf8 = f self "with-utf8" (self.callPackage (./pkgs/with-utf8.nix) { });
 

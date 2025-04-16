@@ -1,26 +1,26 @@
 { mkDerivation, Diff, OneTuple, QuickCheck, base, base-compat
-, base-orphans, base16-bytestring, bytestring, containers, data-fix
-, deepseq, directory, dlist, exceptions, filepath, generic-deriving
-, generically, ghc-prim, hashable, indexed-traversable
-, integer-conversion, integer-logarithms, lib, network-uri
-, primitive, quickcheck-instances, scientific, semialign, strict
-, tagged, tasty, tasty-golden, tasty-hunit, tasty-quickcheck
-, template-haskell, text, text-iso8601, text-short, th-abstraction
-, these, time, time-compat, unordered-containers, uuid-types
-, vector, witherable
+, base-orphans, base16-bytestring, bytestring, character-ps
+, containers, data-fix, deepseq, directory, dlist, exceptions
+, filepath, generic-deriving, generically, ghc-prim, hashable
+, indexed-traversable, integer-conversion, integer-logarithms, lib
+, network-uri, primitive, quickcheck-instances, scientific
+, semialign, strict, tagged, tasty, tasty-golden, tasty-hunit
+, tasty-quickcheck, template-haskell, text, text-iso8601
+, text-short, th-abstraction, these, time, time-compat
+, unordered-containers, uuid-types, vector, witherable
 }:
 mkDerivation {
   pname = "aeson";
-  version = "2.2.1.0";
-  sha256 = "914eefd0e80d12db5c721daa2cbab427acee39795f125c5460c1fe48cf9a5d7f";
-  revision = "1";
-  editedCabalFile = "1jrny4i1hc335yz5vc2r1nx1lnpy5q5jqqg1fc2y2cw2vam62fm2";
+  version = "2.2.3.0";
+  sha256 = "daa25cf428256ad05d21f2bfa44077c1b14d6c784b7930a202ee901f11cc6baa";
+  revision = "3";
+  editedCabalFile = "16sajjm1fqrjjgdy651ff7hyj89di7ys9wk4qnm9h6nnpbr5krb1";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base bytestring containers data-fix deepseq dlist exceptions
-    generically ghc-prim hashable indexed-traversable
+    base bytestring character-ps containers data-fix deepseq dlist
+    exceptions generically ghc-prim hashable indexed-traversable
     integer-conversion integer-logarithms network-uri OneTuple
     primitive QuickCheck scientific semialign strict tagged
     template-haskell text text-iso8601 text-short th-abstraction these

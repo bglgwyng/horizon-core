@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "safe-coloured-text";
-  version = "0.2.0.1";
-  sha256 = "b1604a221ee28e672a5b876a9f368ebbd65d56cc93afeb486083857d7c9b1759";
+  version = "0.3.0.2";
+  sha256 = "c695497a127bb2ae05b9a81bdb3c309db99977c14ebf705c4c627fc0b4f89021";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

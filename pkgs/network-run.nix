@@ -1,8 +1,8 @@
 { mkDerivation, base, bytestring, lib, network, time-manager }:
 mkDerivation {
   pname = "network-run";
-  version = "0.2.6";
-  sha256 = "ca481195dc17b489cec3d7f86b67a04ce89023942a73e59689ae31363fca7c60";
+  version = "0.4.4";
+  sha256 = "573c93f78032eda398500af57f496dd13ca88d8df3ffcbc451ed4a0adc7f9fd0";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

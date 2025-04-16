@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "store-core";
-  version = "0.4.4.6";
-  sha256 = "ed848dc38122b4e7f97d0719339c0a0dd144b5b8c641b52a36f177c1ed879eac";
+  version = "0.4.4.7";
+  sha256 = "64a510134d318088b2ad8c211d83e9723b763be995b7329830b3d54abfa1bcd3";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

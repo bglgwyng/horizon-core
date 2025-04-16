@@ -1,25 +1,29 @@
-{ mkDerivation, HUnit, QuickCheck, base, base-orphans, deepseq
-, doctest, lib, primitive, random, tasty, tasty-bench, tasty-hunit
+{ mkDerivation, QuickCheck, base, base-orphans, deepseq, doctest
+, lib, primitive, random, tasty, tasty-bench, tasty-hunit
 , tasty-inspection-testing, tasty-quickcheck, template-haskell
 , transformers, vector-stream
 }:
 mkDerivation {
   pname = "vector";
-  version = "0.13.1.0";
-  sha256 = "63f272279eab8ab9411a0fffb1252ac309b297313f8e33be9ebbc2f981edecee";
+  version = "0.13.2.0";
+  sha256 = "28f203c786cbf8ac6dc3fea3378ec36f34173d505fb4a1dd60fc8418ad91c423";
+  revision = "1";
+  editedCabalFile = "07yq10jyw5y7dlvhx1szyf19gmih02sf5qv5937jl3ajfdxsadmp";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base deepseq primitive vector-stream ];
+  libraryHaskellDepends = [
+    base deepseq primitive random tasty vector-stream
+  ];
   testHaskellDepends = [
-    base base-orphans doctest HUnit primitive QuickCheck random tasty
+    base base-orphans doctest primitive QuickCheck random tasty
     tasty-hunit tasty-inspection-testing tasty-quickcheck
     template-haskell transformers
   ];
   benchmarkHaskellDepends = [ base random tasty tasty-bench ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
-  doHaddock = true;
+  doHaddock = false;
   jailbreak = true;
   doCheck = false;
   doBenchmark = false;

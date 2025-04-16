@@ -1,14 +1,14 @@
-{ mkDerivation, QuickCheck, base, base-compat, base-orphans
-, containers, ghc-boot-th, ghc-prim, hspec, hspec-discover, lib
-, tagged, template-haskell, th-abstraction, transformers
+{ mkDerivation, QuickCheck, base, base-orphans, containers
+, ghc-boot-th, ghc-prim, hspec, hspec-discover, lib, tagged
+, template-haskell, th-abstraction, transformers
 , transformers-compat, void
 }:
 mkDerivation {
   pname = "deriving-compat";
-  version = "0.6.5";
-  sha256 = "47412ecf53461a43d4cc2b705cbc9bb4a958bff7b9008a2582c26b73df5532f3";
+  version = "0.6.7";
+  sha256 = "ddc45f1013f6203bd5c4f990a938db4e571abb7aac23dad95a4592e624c7f5df";
   revision = "1";
-  editedCabalFile = "093kv76593jr1af12c5idqr97mbkf9vs93zbhrw7kcqwiydpsi91";
+  editedCabalFile = "0wmpl2falxhrksd8wf4p7amq5mlyawjpypysip4f1izcwq4vkvdl";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -17,8 +17,8 @@ mkDerivation {
     th-abstraction transformers transformers-compat
   ];
   testHaskellDepends = [
-    base base-compat base-orphans hspec QuickCheck tagged
-    template-haskell transformers transformers-compat void
+    base base-orphans hspec QuickCheck tagged template-haskell
+    transformers transformers-compat void
   ];
   testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;

@@ -7,8 +7,8 @@ mkDerivation {
   pname = "quickcheck-classes";
   version = "0.6.5.0";
   sha256 = "62e32ad01c194798ebfb1a39ea9c06ccd54bd6d21cf726e9d0fc9db56b093ca6";
-  revision = "2";
-  editedCabalFile = "0gldr9kcij41b8imsyf11q26kd1nf8vhfh8wd9i1fn01jbxzgi37";
+  revision = "3";
+  editedCabalFile = "1pawam5rsdcdv21fqc87khzqjm0ixwzklfxd6gk3b2qrr5q66bn5";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

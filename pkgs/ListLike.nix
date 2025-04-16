@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "ListLike";
-  version = "4.7.8.2";
-  sha256 = "ad637af1a0241934e33e6b43ad5b3f1c4a96f84be392a7aa6066f989d1aff9d4";
+  version = "4.7.8.3";
+  sha256 = "14febee9bf5ed7f17a7d33e3e57308b161df3fb5b4c59e2c20142ef17e133836";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

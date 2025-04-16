@@ -1,12 +1,12 @@
-{ mkDerivation, auto-update, base, lib, unliftio }:
+{ mkDerivation, auto-update, base, containers, lib, stm }:
 mkDerivation {
   pname = "time-manager";
-  version = "0.0.1";
-  sha256 = "07492523fabc69b8ec308f6276cc93df3dd060c91f23df2ac8a1f56d331ea05b";
+  version = "0.2.2";
+  sha256 = "d605d046f9c7e416e27d5e150d096a19556f14fdb317c47a1925179245cda9ea";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ auto-update base unliftio ];
+  libraryHaskellDepends = [ auto-update base containers stm ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;
