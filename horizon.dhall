@@ -59,16 +59,8 @@ let packages =
       , bytestring-builder = H.callHackage "bytestring-builder" "0.10.8.2.0"
       , bytestring-handle = H.callHackage "bytestring-handle" "0.1.0.6"
       , cabal-doctest = H.callHackage "cabal-doctest" "1.0.9"
-      , cabal-install =
-          H.callGit
-            "https://github.com/haskell/cabal"
-            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
-            (Some "cabal-install/")
-      , cabal-install-solver =
-          H.callGit
-            "https://github.com/haskell/cabal"
-            "15a0010461c3d181f30fbbf5980bf75945d6df2a"
-            (Some "cabal-install-solver/")
+      , cabal-install = H.callHackage "cabal-install" "3.10.3.0"
+      , cabal-install-solver = H.callHackage "cabal-install-solver" "3.10.3.0"
       , cabal-plan = H.callHackage "cabal-plan" "0.7.3.0"
       , cabal2nix = H.callHackage "cabal2nix" "2.19.1"
       , call-stack = H.callHackage "call-stack" "0.4.0"
