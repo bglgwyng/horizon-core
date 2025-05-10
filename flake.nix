@@ -8,14 +8,15 @@
   };
 
   inputs = {
-    flake-parts.url = "github:hercules-ci/flake-parts";
+
+    horizon-flake-parts.url = "git+https://gitlab.horizon-haskell.net/nix/horizon-flake-parts";
     horizon-build-packages.url = "git+https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages?ref=lts/ghc-9.12.x";
     horizon-hoogle.url = "git+https://gitlab.horizon-haskell.net/nix/horizon-hoogle";
     nixpkgs.url = "github:NixOS/nixpkgs/haskell-updates";
   };
 
   outputs =
-    inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; }
+    inputs: inputs.horizon-flake-parts.lib.mkFlake { inherit inputs; }
       {
         systems = [
           "aarch64-darwin"
