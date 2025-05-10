@@ -480,28 +480,15 @@
         "type": "github"
       }
     },
-    "nixpkgs_3": {
-      "locked": {
-        "lastModified": 1746836380,
-        "narHash": "sha256-lol5K6JDDABRcfJpmlYEzaRGZgkSs4F9G3X1svQo5fw=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "adb26eff6d81d2f66a1e5777bcb2f1622e2ce718",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "haskell-updates",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "root": {
       "inputs": {
         "horizon-build-packages": "horizon-build-packages",
         "horizon-flake-parts": "horizon-flake-parts_2",
         "horizon-hoogle": "horizon-hoogle",
-        "nixpkgs": "nixpkgs_3"
+        "nixpkgs": [
+          "horizon-flake-parts",
+          "nixpkgs"
+        ]
       }
     }
   },
