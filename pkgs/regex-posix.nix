@@ -3,10 +3,8 @@
 }:
 mkDerivation {
   pname = "regex-posix";
-  version = "0.96.0.1";
-  sha256 = "c7827c391919227711e1cff0a762b1678fd8739f9c902fc183041ff34f59259c";
-  revision = "3";
-  editedCabalFile = "1zdrsydysxj9kgkzjq6pdvidsy4m2bwbx9s7ydr6df0cav66lvc1";
+  version = "0.96.0.2";
+  sha256 = "7e570460c35c5deec54d1ba46305ddb4679c7d4aae84f631dd0c61daaeaa8150";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

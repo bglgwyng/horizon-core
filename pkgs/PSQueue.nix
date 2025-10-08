@@ -1,15 +1,17 @@
-{ mkDerivation, QuickCheck, base, lib }:
+{ mkDerivation, QuickCheck, base, lib, tasty, tasty-hunit
+, tasty-quickcheck
+}:
 mkDerivation {
   pname = "PSQueue";
-  version = "1.2.0";
-  sha256 = "39003847be7f302a7059b4e103739677f3b205f2d41e63557acc40f9cc577be6";
-  revision = "3";
-  editedCabalFile = "0nfb930h870l21611zq894lbr2rzwzkc49b9kjgsvr7j0ag4nmxr";
+  version = "1.2.2";
+  sha256 = "d1966b4043f1a248dbcff8e3525fa4d24649984665b0d7197834d35ab976a8ca";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base ];
-  testHaskellDepends = [ base QuickCheck ];
+  testHaskellDepends = [
+    base QuickCheck tasty tasty-hunit tasty-quickcheck
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;

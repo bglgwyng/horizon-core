@@ -1,8 +1,8 @@
 { mkDerivation, base, containers, data-default-class, lib }:
 mkDerivation {
   pname = "data-default-instances-containers";
-  version = "0.0.1";
-  sha256 = "a55e07af005c9815d82f3fc95e125db82994377c9f4a769428878701d4ec081a";
+  version = "0.1.0.3";
+  sha256 = "b9ddfafd0e639b1b9f70097d2610a220a98b3b9b9d4dc11c668161384b31932b";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

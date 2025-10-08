@@ -1,35 +1,36 @@
-{ mkDerivation, QuickCheck, array, auto-update, base
+{ mkDerivation, QuickCheck, array, async, auto-update, base
 , bsb-http-chunked, bytestring, case-insensitive, containers
-, crypton-x509, directory, gauge, ghc-prim, hashable, hspec
+, criterion, crypton-x509, directory, ghc-prim, hashable, hspec
 , hspec-discover, http-client, http-date, http-types, http2
 , iproute, lib, network, process, recv, simple-sendfile, stm
-, streaming-commons, text, time-manager, unix, unliftio, vault, wai
-, word8
+, streaming-commons, text, time-manager, unix, vault, wai, word8
 }:
 mkDerivation {
   pname = "warp";
-  version = "3.3.31";
-  sha256 = "7ca9c7df2ba44ffe225df63866f32b14b70ea2c045ff9301bac982ce377ec38d";
+  version = "3.4.9";
+  sha256 = "3a19680d4c3e22d5a4da0da31af30e0c9001501ec84df6ace639ecad1b5b55b0";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    array auto-update base bsb-http-chunked bytestring case-insensitive
-    containers crypton-x509 ghc-prim hashable http-date http-types
-    http2 iproute network recv simple-sendfile stm streaming-commons
-    text time-manager unix unliftio vault wai word8
+    array async auto-update base bsb-http-chunked bytestring
+    case-insensitive containers crypton-x509 ghc-prim hashable
+    http-date http-types http2 iproute network recv simple-sendfile stm
+    streaming-commons text time-manager unix vault wai word8
   ];
   testHaskellDepends = [
-    array auto-update base bsb-http-chunked bytestring case-insensitive
-    containers crypton-x509 directory ghc-prim hashable hspec
-    http-client http-date http-types http2 iproute network process
-    QuickCheck recv simple-sendfile stm streaming-commons text
-    time-manager unix unliftio vault wai word8
+    array async auto-update base bsb-http-chunked bytestring
+    case-insensitive containers crypton-x509 directory ghc-prim
+    hashable hspec http-client http-date http-types http2 iproute
+    network process QuickCheck recv simple-sendfile stm
+    streaming-commons text time-manager unix vault wai word8
   ];
   testToolDepends = [ hspec-discover ];
   benchmarkHaskellDepends = [
-    auto-update base bytestring containers crypton-x509 gauge hashable
-    http-date http-types network recv time-manager unix unliftio
+    array auto-update base bytestring case-insensitive containers
+    criterion crypton-x509 ghc-prim hashable http-date http-types
+    network recv streaming-commons text time-manager unix vault wai
+    word8
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

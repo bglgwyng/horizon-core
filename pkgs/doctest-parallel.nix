@@ -1,20 +1,20 @@
 { mkDerivation, Cabal, Glob, HUnit, QuickCheck, base, base-compat
 , code-page, containers, deepseq, directory, exceptions, filepath
-, ghc, ghc-paths, hspec, hspec-core, lib, mockery, process, random
-, setenv, silently, stringbuilder, syb, template-haskell
-, transformers, unordered-containers
+, ghc, ghc-exactprint, ghc-paths, hspec, hspec-core, lib, mockery
+, process, random, setenv, silently, stringbuilder, syb
+, template-haskell, transformers, unordered-containers
 }:
 mkDerivation {
   pname = "doctest-parallel";
-  version = "0.3.1";
-  sha256 = "0dc7dcfe7de99c68e8b91657914d7189c3957986fce93d2144a6192645e47151";
+  version = "0.4";
+  sha256 = "dd758ae96b6d528b751d78f2de04321c05e6add932a3b1796b5e1d2f9e3b20f9";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     base base-compat Cabal code-page containers deepseq directory
-    exceptions filepath ghc ghc-paths Glob process random syb
-    template-haskell transformers unordered-containers
+    exceptions filepath ghc ghc-exactprint ghc-paths Glob process
+    random syb template-haskell transformers unordered-containers
   ];
   testHaskellDepends = [
     base base-compat code-page containers deepseq directory exceptions

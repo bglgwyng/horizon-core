@@ -2,4 +2,4 @@
 
 with pkgs.lib;
 
-_: n: v: pkgs.haskell.lib.dontJailbreak v
+_: n: v: v

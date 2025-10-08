@@ -1,10 +1,10 @@
 { mkDerivation, base, ghc-prim, hashable, lib, template-haskell }:
 mkDerivation {
   pname = "OneTuple";
-  version = "0.4.1.1";
-  sha256 = "c9e764d4ee1e57cad8341bd5d0de33ba3a52b6793fc1309679f2bf60c030bb2b";
+  version = "0.4.2";
+  sha256 = "174da8a0f4004d17b08182cb25b0e045fce5de1fdeae84e9d75fdea2867aab55";
   revision = "1";
-  editedCabalFile = "10p6wvv3z8xp2zgai9ay2dnzp8zzry5mglr61sgzp1i02znzsbb3";
+  editedCabalFile = "1m54gsnc1bqy30vv3fab7axxmfns23cass11cvjp0afshgwncwnx";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

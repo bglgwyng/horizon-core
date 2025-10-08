@@ -1,13 +1,11 @@
 { mkDerivation, asn1-encoding, asn1-parse, asn1-types, base
 , bytestring, containers, crypton, hourglass, lib, memory, mtl, pem
-, tasty, tasty-quickcheck, transformers, x509
+, tasty, tasty-quickcheck, transformers
 }:
 mkDerivation {
   pname = "crypton-x509";
-  version = "1.7.6";
-  sha256 = "ebb74aca2d00261e2fb4927d211ba1a174e190e5257f309e190f019727f8caff";
-  revision = "2";
-  editedCabalFile = "1bbn2yv2ldld1cszmq5bq6wplj53ssw2s24xb44c8lirlwrz59hr";
+  version = "1.7.7";
+  sha256 = "efece48c8c4adfee209979c2967037d90e6ba1b7b4e7bb1081d1d4cd93daf382";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -17,7 +15,7 @@ mkDerivation {
   ];
   testHaskellDepends = [
     asn1-types base bytestring crypton hourglass mtl tasty
-    tasty-quickcheck x509
+    tasty-quickcheck
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

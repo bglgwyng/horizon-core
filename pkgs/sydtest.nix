@@ -1,29 +1,23 @@
-{ mkDerivation, MonadRandom, QuickCheck, async, autodocodec
-, autodocodec-yaml, base, bytestring, containers, dlist, envparse
-, fast-myers-diff, filepath, lib, mtl, optparse-applicative, path
-, path-io, pretty-show, quickcheck-io, random, random-shuffle, safe
-, safe-coloured-text, safe-coloured-text-terminfo, stm, svg-builder
-, sydtest-discover, text, vector
+{ mkDerivation, MonadRandom, QuickCheck, async, autodocodec, base
+, bytestring, containers, deepseq, dlist, fast-myers-diff, filepath
+, lib, mtl, opt-env-conf, path, path-io, pretty-show, quickcheck-io
+, random, random-shuffle, safe, safe-coloured-text
+, safe-coloured-text-terminfo, stm, svg-builder, text, vector
 }:
 mkDerivation {
   pname = "sydtest";
-  version = "0.15.1.1";
-  sha256 = "f1260e5de1bcc61f01157384b8fde84620569257b23d4792a6198b81654ce406";
+  version = "0.22.0.0";
+  sha256 = "38c49966d20738b0d7416dbf8042ab8893318226aa1fa6061f205766184872bb";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    async autodocodec autodocodec-yaml base bytestring containers dlist
-    envparse fast-myers-diff filepath MonadRandom mtl
-    optparse-applicative path path-io pretty-show QuickCheck
-    quickcheck-io random random-shuffle safe safe-coloured-text
-    safe-coloured-text-terminfo stm svg-builder text vector
+    async autodocodec base bytestring containers deepseq dlist
+    fast-myers-diff filepath MonadRandom mtl opt-env-conf path path-io
+    pretty-show QuickCheck quickcheck-io random random-shuffle safe
+    safe-coloured-text safe-coloured-text-terminfo stm svg-builder text
+    vector
   ];
-  testHaskellDepends = [
-    base bytestring fast-myers-diff path path-io QuickCheck random
-    safe-coloured-text stm text vector
-  ];
-  testToolDepends = [ sydtest-discover ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;

@@ -2,10 +2,8 @@
 }:
 mkDerivation {
   pname = "mmorph";
-  version = "1.2.0";
-  sha256 = "61338058eb676b466a462ca45d59f436a77a3bd6b816e4268c6d88522b6a4280";
-  revision = "3";
-  editedCabalFile = "1582vcpjiyimb1vwnhgq8gp805iziwa8sivv2frir0cgq4z236yz";
+  version = "1.2.1";
+  sha256 = "0e59d6028463ec832c908edf85b4e7adba02cfb98ad33cebb55295ecbba74ce6";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

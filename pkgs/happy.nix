@@ -1,12 +1,14 @@
-{ mkDerivation, array, base, containers, lib, mtl, process }:
+{ mkDerivation, array, base, containers, happy-lib, lib, mtl
+, process
+}:
 mkDerivation {
   pname = "happy";
-  version = "1.20.1.1";
-  sha256 = "8b4e7dc5a6c5fd666f8f7163232931ab28746d0d17da8fa1cbd68be9e878881b";
+  version = "2.1.7";
+  sha256 = "9e390f0ab082d11d46598f6215b2f6e8253059721860f81082409091532d7e2a";
   isLibrary = false;
   isExecutable = true;
-  enableSeparateDataOutput = true;
-  executableHaskellDepends = [ array base containers mtl ];
+  enableSeparateDataOutput = false;
+  executableHaskellDepends = [ array base containers happy-lib mtl ];
   testHaskellDepends = [ base process ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

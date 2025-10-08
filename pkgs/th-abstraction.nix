@@ -2,10 +2,10 @@
 }:
 mkDerivation {
   pname = "th-abstraction";
-  version = "0.6.0.0";
-  sha256 = "69ea6eca1f0c00b6e1e1f8329c908ec76e73855e2ce6e91ace2f8bbf92c51a30";
-  revision = "2";
-  editedCabalFile = "1bm8a998l953gw309mvj61c9qk1wakms3cfwdfx0w6l563b60dri";
+  version = "0.7.1.0";
+  sha256 = "f9b6184aba4c6b61dd0d96f7dad41a4c9db0a01d3cdbf993a7d860488f1c04c5";
+  revision = "1";
+  editedCabalFile = "1n2gpcajn2sm8zw5ibkjwvhd3k1m0lvvjrixwcq0c1xhhlyl049h";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

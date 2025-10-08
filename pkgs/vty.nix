@@ -1,20 +1,17 @@
 { mkDerivation, base, binary, blaze-builder, bytestring, deepseq
-, directory, filepath, lib, microlens, microlens-mtl, microlens-th
-, mtl, parsec, stm, text, utf8-string, vector
+, directory, filepath, lib, microlens, microlens-mtl, mtl, parsec
+, stm, text, utf8-string, vector
 }:
 mkDerivation {
   pname = "vty";
-  version = "6.1";
-  sha256 = "2fc64b7d09f16bce9c6456e234e6aca3a86be9a40f360435499fc087b94f7bd6";
-  revision = "1";
-  editedCabalFile = "1wy4vfyr4nbb8ycfx80yrp59ggigcbfrsh5w1qk768y04d114kaj";
+  version = "6.5";
+  sha256 = "a8795c77da1f4fe69aadfd6bb034d2727e72f32249b44cd98334b01f0252940d";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     base binary blaze-builder bytestring deepseq directory filepath
-    microlens microlens-mtl microlens-th mtl parsec stm text
-    utf8-string vector
+    microlens microlens-mtl mtl parsec stm text utf8-string vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

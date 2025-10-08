@@ -5,10 +5,10 @@
 }:
 mkDerivation {
   pname = "foldl";
-  version = "1.4.15";
-  sha256 = "9cb2f105141788cbc6e66480a8f46c13d52666899eec1e2cc3dc4d60f606c0ae";
+  version = "1.4.18";
+  sha256 = "cad8f45180f7d375262f72887be5f48f4ec55e34b381b5cb71269f006e91500e";
   revision = "1";
-  editedCabalFile = "1qgydj1q78bxx59ad62jw19iikr8nkq74rzr9mfpk3vpiw0v7lk5";
+  editedCabalFile = "1isis41wbfpgdqgrhapkcqqrkd20kxxl8qcqyqmrr41pvgca0hma";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -18,7 +18,7 @@ mkDerivation {
     unordered-containers vector
   ];
   testHaskellDepends = [ base doctest ];
-  benchmarkHaskellDepends = [ base criterion ];
+  benchmarkHaskellDepends = [ base criterion profunctors ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;

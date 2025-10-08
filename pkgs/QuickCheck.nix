@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "QuickCheck";
-  version = "2.14.3";
-  sha256 = "5c0f22b36b28a1a8fa110b3819818d3f29494a3b0dedbae299f064123ca70501";
+  version = "2.16.0.0";
+  sha256 = "0b563fa6ea11653d76d57e96625f4a476e02b9fdaeba9c05d2ccc10d8da802c0";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -12,7 +12,7 @@ mkDerivation {
     base containers deepseq random splitmix template-haskell
     transformers
   ];
-  testHaskellDepends = [ base deepseq process ];
+  testHaskellDepends = [ base containers deepseq process ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;

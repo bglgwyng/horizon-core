@@ -1,8 +1,8 @@
 { mkDerivation, base, call-stack, lib, tasty }:
 mkDerivation {
   pname = "tasty-hunit";
-  version = "0.10.1";
-  sha256 = "9ceb423bd258b04c893b8b43434f50b7ff487c7afd092fe2ef9415ca8c2c2083";
+  version = "0.10.2";
+  sha256 = "5af01fa7c1ef98b324da062e36f79986a8b1b83ff0cf6fd53f95d976b41e03f6";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

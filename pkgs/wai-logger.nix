@@ -1,18 +1,16 @@
-{ mkDerivation, Cabal, base, byteorder, bytestring, cabal-doctest
-, doctest, fast-logger, http-types, lib, network, wai
+{ mkDerivation, base, byteorder, bytestring, fast-logger
+, http-types, lib, network, wai
 }:
 mkDerivation {
   pname = "wai-logger";
-  version = "2.4.0";
-  sha256 = "057e635acd35a39d6ddae4ba4c5dfa1425e251579bbd3239c7f4b557bc96290a";
+  version = "2.5.0";
+  sha256 = "5cfbd3076b1f94aca3bd2def06b136b36a22d37974f31c7732b8526ebec3e184";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  setupHaskellDepends = [ base Cabal cabal-doctest ];
   libraryHaskellDepends = [
     base byteorder bytestring fast-logger http-types network wai
   ];
-  testHaskellDepends = [ base doctest ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;

@@ -1,20 +1,17 @@
-{ mkDerivation, HUnit, QuickCheck, array, assoc, base, base-compat
-, base-orphans, bifunctors, bytestring, call-stack, comonad
-, containers, contravariant, criterion, deepseq, distributive
-, exceptions, filepath, free, generic-deriving, ghc-prim, hashable
+{ mkDerivation, QuickCheck, array, assoc, base, base-orphans
+, bifunctors, bytestring, call-stack, comonad, containers
+, contravariant, criterion, deepseq, distributive, exceptions
+, filepath, free, generic-deriving, ghc-prim, hashable
 , indexed-traversable, indexed-traversable-instances
 , kan-extensions, lib, mtl, parallel, profunctors, reflection
-, semigroupoids, simple-reflect, strict, tagged, template-haskell
-, test-framework, test-framework-hunit, test-framework-quickcheck2
-, text, th-abstraction, these, transformers, transformers-compat
-, unordered-containers, vector
+, semigroupoids, simple-reflect, strict, tagged, tasty, tasty-hunit
+, tasty-quickcheck, template-haskell, text, th-abstraction, these
+, transformers, transformers-compat, unordered-containers, vector
 }:
 mkDerivation {
   pname = "lens";
-  version = "5.2.3";
-  sha256 = "df1e8ca8dd89d884994e0c80761a972088326fa43ed5d47c01b14abb710b994d";
-  revision = "5";
-  editedCabalFile = "097hszlfb1rjhn5rd8has3injxmip1mrs21jd5gifgzslcdfix08";
+  version = "5.3.5";
+  sha256 = "efebacf3dfb108c96171e564f059778d21ac262a98a956fef8890223ed8f1fe8";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -28,12 +25,11 @@ mkDerivation {
     unordered-containers vector
   ];
   testHaskellDepends = [
-    base bytestring containers deepseq HUnit mtl QuickCheck
-    simple-reflect test-framework test-framework-hunit
-    test-framework-quickcheck2 text transformers
+    base bytestring containers deepseq mtl QuickCheck simple-reflect
+    tasty tasty-hunit tasty-quickcheck text transformers
   ];
   benchmarkHaskellDepends = [
-    base base-compat bytestring comonad containers criterion deepseq
+    base bytestring comonad containers criterion deepseq
     generic-deriving transformers unordered-containers vector
   ];
   enableLibraryProfiling = true;

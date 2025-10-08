@@ -5,10 +5,10 @@
 }:
 mkDerivation {
   pname = "semigroupoids";
-  version = "6.0.0.1";
-  sha256 = "7da38a9891bdf8205fd6522cdb712956b8c0bf5c52983da60295c8e057d77934";
-  revision = "1";
-  editedCabalFile = "1ia31jmv4m228j7mwcl58ala7z18d3iqygki3qv6akhi3i2kp8j7";
+  version = "6.0.1";
+  sha256 = "1d532030862414f5d4f2f6f001783f77aa14e5f05ee8e3c4a2d2129fca29cc1f";
+  revision = "2";
+  editedCabalFile = "089c5hjsjm5dnxmdr1059nhy6pmz63123z0hvn6shf40v2k0dvmz";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

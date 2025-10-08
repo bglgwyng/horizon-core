@@ -1,19 +1,15 @@
-{ mkDerivation, base, base-compat, hspec, hspec-discover, lib, mtl
+{ mkDerivation, base, hspec, hspec-discover, lib, mtl
 , template-haskell
 }:
 mkDerivation {
   pname = "th-compat";
-  version = "0.1.4";
-  sha256 = "d8f97ac14ab47b6b8a7b0fdb4ff95426322ec56badd01652ac15da4a44d4bab8";
-  revision = "4";
-  editedCabalFile = "0drd28785137wfwy2say899qviz5ck2nrnv85lyvihf1xiwwdwpm";
+  version = "0.1.6";
+  sha256 = "b781a0c059872bc95406d00e98f6fa7d9e81e744730f75186583cb4dcea0a4eb";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base template-haskell ];
-  testHaskellDepends = [
-    base base-compat hspec mtl template-haskell
-  ];
+  testHaskellDepends = [ base hspec mtl template-haskell ];
   testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

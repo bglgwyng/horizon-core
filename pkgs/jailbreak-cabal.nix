@@ -1,10 +1,8 @@
 { mkDerivation, Cabal, Cabal-syntax, base, lib }:
 mkDerivation {
   pname = "jailbreak-cabal";
-  version = "1.4";
-  sha256 = "4c76b5493098b83348f0fd98436cbbe18768da30bcc0ff7dcba0c250c73e9429";
-  revision = "1";
-  editedCabalFile = "1p9x2wxcxwlwgngjdb4d7kp4w1vhzv6ggi581k48fsa6rd49xvc6";
+  version = "1.4.1";
+  sha256 = "bd50f2338f9d30f0795e0c970563eeac6c35c53e75a92e4632ba98541130d460";
   isLibrary = false;
   isExecutable = true;
   enableSeparateDataOutput = false;

@@ -1,10 +1,10 @@
 { mkDerivation, base, boring, dec, deepseq, lib, some }:
 mkDerivation {
   pname = "singleton-bool";
-  version = "0.1.7";
-  sha256 = "1c2d196386c3697e884fcc8bef530506045a4860a5f669cc8416358b473bb29b";
+  version = "0.1.8";
+  sha256 = "261bf3d2b93b519a7901266af43d7d454b65aac4ac8fb4e113c68de4db131473";
   revision = "1";
-  editedCabalFile = "1aqdd1bzccj8fb2fy1la9gqxvgaa2prba4wig0bnrr5vz13f487c";
+  editedCabalFile = "1hbfb98zrk78cfbbw32yf9p37qy4m9q347ivy16jvr7s158kr1pj";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

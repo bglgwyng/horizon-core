@@ -1,8 +1,8 @@
 { mkDerivation, base, containers, lib, transformers }:
 mkDerivation {
   pname = "lens-family-core";
-  version = "2.1.2";
-  sha256 = "1b5a997276c8b77a96f99f48b95b204d34f3bb84fa3691747cd30bc8c76873b6";
+  version = "2.1.3";
+  sha256 = "9b1a31b17969154b31186ecc944c0988302ba8bc558022be57816ebebc201b65";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

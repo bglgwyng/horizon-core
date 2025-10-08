@@ -1,8 +1,10 @@
 { mkDerivation, QuickCheck, base, deepseq, lib }:
 mkDerivation {
   pname = "safe";
-  version = "0.3.19";
-  sha256 = "25043442c8f8aa95955bb17467d023630632b961aaa61e807e325d9b2c33f7a2";
+  version = "0.3.21";
+  sha256 = "2c81fea42bbe79ec488774043c1ec54f30efba059df9a4f3681ce83d85007f01";
+  revision = "1";
+  editedCabalFile = "1xx3qq5xc4qbfzshaaqxnhdpl5bdwk3qbkiqbcaqhrw78lbfla5r";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

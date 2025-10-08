@@ -1,28 +1,28 @@
 { mkDerivation, Diff, QuickCheck, aeson, ansi-terminal
-, ansi-wl-pprint, base, base-compat, bytestring, bytestring-builder
-, containers, criterion, deepseq, hashable, lib, parsec, parsers
-, pretty, primitive, scientific, semialign, strict, tagged, tasty
-, tasty-golden, tasty-quickcheck, text, these, time, trifecta
-, unordered-containers, uuid-types, vector
+, ansi-wl-pprint, base, bytestring, containers, criterion, deepseq
+, hashable, lib, parsec, parsers, pretty, primitive, scientific
+, semialign, strict, tagged, tasty, tasty-golden, tasty-quickcheck
+, text, these, time, trifecta, unordered-containers, uuid-types
+, vector
 }:
 mkDerivation {
   pname = "tree-diff";
-  version = "0.3.0.1";
-  sha256 = "40e67c9f7f21850f17ecc96ef983d833284626bbe3f43f2e8a0877ace9d472ae";
-  revision = "5";
-  editedCabalFile = "167hw7jsvajj68g9inqrjkh6wj50yvvy2i6g97is31i6fhqifg09";
+  version = "0.3.4";
+  sha256 = "5e9ae804207df625cf28385937a35152b12605dd4ed350c447c92db054f60e3b";
+  revision = "2";
+  editedCabalFile = "1hb62nd833n7gmg508qkbndbj13p8dscwfanilwifbxqwwcn98ah";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    aeson ansi-terminal ansi-wl-pprint base base-compat bytestring
-    bytestring-builder containers deepseq hashable parsec parsers
-    pretty primitive QuickCheck scientific semialign strict tagged text
-    these time unordered-containers uuid-types vector
+    aeson ansi-terminal ansi-wl-pprint base bytestring containers
+    deepseq hashable parsec parsers pretty primitive QuickCheck
+    scientific semialign strict tagged text these time
+    unordered-containers uuid-types vector
   ];
   testHaskellDepends = [
-    ansi-terminal ansi-wl-pprint base base-compat parsec primitive
-    QuickCheck tagged tasty tasty-golden tasty-quickcheck trifecta
+    ansi-terminal ansi-wl-pprint base parsec primitive QuickCheck
+    tagged tasty tasty-golden tasty-quickcheck trifecta
     unordered-containers
   ];
   benchmarkHaskellDepends = [ base criterion deepseq Diff ];

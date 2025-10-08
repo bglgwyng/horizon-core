@@ -6,10 +6,10 @@
 }:
 mkDerivation {
   pname = "horizon-gen-nix";
-  version = "0.10.4";
+  version = "0.12.0";
   src = fetchzip {
-    url = "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix/-/archive/0.10.4/horizon-gen-nix-0.10.4.tar.gz";
-    sha256 = "0rl41ghhjizp5dpmkqsddfpmxjf3nlr2dhx953rfpl0xfvqx6y0r";
+    url = "https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix/-/archive/0.12.0/horizon-gen-nix-0.12.0.tar.gz";
+    sha256 = "09jkdzljx024ah3fy77jw5r5ylvyff0dag17vnabryqssn476sx9";
   };
   postUnpack = "sourceRoot+=/horizon-gen-nix/; echo source root reset to $sourceRoot";
   isLibrary = true;

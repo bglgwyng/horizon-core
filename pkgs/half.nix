@@ -1,19 +1,16 @@
 { mkDerivation, QuickCheck, base, binary, bytestring, deepseq, lib
-, template-haskell, test-framework, test-framework-quickcheck2
+, tasty, tasty-quickcheck, template-haskell
 }:
 mkDerivation {
   pname = "half";
-  version = "0.3.1";
-  sha256 = "e2afc32724e11bf5c695d797b9169d9d9b2dc62a530aed31284c8187af1615d1";
-  revision = "2";
-  editedCabalFile = "01yv2wdiljx7nsija2dgxim0h9fca7c47nw3jrhy2n3gpcnsrfdn";
+  version = "0.3.3";
+  sha256 = "f476049628d6ff79722fb073c01e85f2a11b2ef3835fdc3fc21a61f05d17ab02";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base binary deepseq template-haskell ];
   testHaskellDepends = [
-    base binary bytestring QuickCheck test-framework
-    test-framework-quickcheck2
+    base binary bytestring QuickCheck tasty tasty-quickcheck
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
