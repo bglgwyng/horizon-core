@@ -1,13 +1,13 @@
 { mkDerivation, HUnit, QuickCheck, ansi-terminal, ansi-wl-pprint
-, base, bytestring, containers, hostname, lib, libxml, old-locale
-, random, regex-posix, semigroups, time, xml
+, base, bytestring, containers, hostname, lib, old-locale, random
+, regex-posix, semigroups, time, xml
 }:
 mkDerivation {
   pname = "test-framework";
-  version = "0.8.2.0";
-  sha256 = "f5aec7a15dbcb39e951bcf6502606fd99d751197b5510f41706899aa7e660ac2";
-  revision = "11";
-  editedCabalFile = "1p0a12cf6h2wfhrym8zl1iv0isg5mxs3ydzp770q6ahkm4lqsfz6";
+  version = "0.8.2.2";
+  sha256 = "d736b259f3fb5be69b0b0c7dce2726ecbb1cf41f23c7b4312d11f56e7a713212";
+  revision = "1";
+  editedCabalFile = "1yv1qsr6bxphxk9430id9bqhfmkffdqmfg0k017dp9pnn4pqj0zh";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -17,8 +17,7 @@ mkDerivation {
   ];
   testHaskellDepends = [
     ansi-terminal ansi-wl-pprint base bytestring containers hostname
-    HUnit libxml old-locale QuickCheck random regex-posix semigroups
-    time xml
+    HUnit old-locale QuickCheck random regex-posix semigroups time xml
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
@@ -27,7 +26,7 @@ mkDerivation {
   doCheck = false;
   doBenchmark = false;
   hyperlinkSource = false;
-  homepage = "http://haskell.github.io/test-framework/";
+  homepage = "https://github.com/haskell/test-framework#readme";
   description = "Framework for running and organising tests, with HUnit and QuickCheck support";
   license = lib.licenses.bsd3;
   broken = false;

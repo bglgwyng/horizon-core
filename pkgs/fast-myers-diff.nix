@@ -1,12 +1,12 @@
-{ mkDerivation, base, dlist, hspec, lib, text, vector }:
+{ mkDerivation, base, deepseq, dlist, hspec, lib, text, vector }:
 mkDerivation {
   pname = "fast-myers-diff";
-  version = "0.0.0";
-  sha256 = "e34734e4ad507f2d35f4069560d016235eda227dd4a7c59a19852584fad83e2e";
+  version = "0.0.1";
+  sha256 = "e76e987a2a169de3b139740e20f68328195ae3c4567eceb28f804f28db86d489";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base dlist text vector ];
+  libraryHaskellDepends = [ base deepseq dlist text vector ];
   testHaskellDepends = [ base hspec text vector ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
@@ -15,7 +15,7 @@ mkDerivation {
   doCheck = false;
   doBenchmark = false;
   hyperlinkSource = false;
-  homepage = "https://github.com/NorfairKing/sydtest#readme";
+  homepage = "https://github.com/NorfairKing/fast-myers-diff#readme";
   description = "A fast implementation of the Myers diff algorithm";
   license = lib.licenses.mit;
   broken = false;

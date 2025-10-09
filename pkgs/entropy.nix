@@ -3,10 +3,8 @@
 }:
 mkDerivation {
   pname = "entropy";
-  version = "0.4.1.10";
-  sha256 = "85ac1d53f1d1c095aedd23fdb20c8e3ada04a7fd8aa6d7e6445ae6a59a277de5";
-  revision = "1";
-  editedCabalFile = "1c9cf98lhyvq2j5mifzkrvp26i8zg3f93vcjs86m9pxq1xh7pgc2";
+  version = "0.4.1.11";
+  sha256 = "f5dd5a01278f8318d9793ed6071b742f13ce36c7456328baae4acc818e2d92ea";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

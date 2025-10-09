@@ -1,12 +1,12 @@
-{ mkDerivation, QuickCheck, base, base-orphans, deepseq, ghc-prim
+{ mkDerivation, QuickCheck, base, base-orphans, containers, deepseq
 , lib, quickcheck-classes-base, tagged, tasty, tasty-bench
 , tasty-quickcheck, template-haskell, transformers
 , transformers-compat
 }:
 mkDerivation {
   pname = "primitive";
-  version = "0.9.0.0";
-  sha256 = "696d4bd291c94d736142d6182117dca4258d3ef28bfefdb649ac8b5ecd0999c7";
+  version = "0.9.1.0";
+  sha256 = "44b4de41813c7bc5db8a57f87c3612a069b65086946268ba165097252ebd3d76";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -14,11 +14,11 @@ mkDerivation {
     base deepseq template-haskell transformers
   ];
   testHaskellDepends = [
-    base base-orphans ghc-prim QuickCheck quickcheck-classes-base
-    tagged tasty tasty-quickcheck transformers transformers-compat
+    base base-orphans QuickCheck quickcheck-classes-base tagged tasty
+    tasty-quickcheck transformers transformers-compat
   ];
   benchmarkHaskellDepends = [
-    base deepseq tasty-bench transformers
+    base containers deepseq tasty-bench transformers
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

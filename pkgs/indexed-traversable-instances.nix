@@ -4,10 +4,10 @@
 }:
 mkDerivation {
   pname = "indexed-traversable-instances";
-  version = "0.1.1.2";
-  sha256 = "0f9b4e895ccc819f74d15f913c93613cc74cab74dbb05d7e305aa387bdbe374a";
-  revision = "2";
-  editedCabalFile = "0yrww1y9zrnqwymik9kkdqkx81n3jhr0kq27lpvy1gp297hy7m80";
+  version = "0.1.2";
+  sha256 = "3c2bb62fba141d6696177070d63b88bc56b194bc60f6b73d2263b0244e2fc7c1";
+  revision = "1";
+  editedCabalFile = "12fxhsx9ay2yqk5967kd389lqdpfkx2g3svgkrgw3qha0z40zpv8";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

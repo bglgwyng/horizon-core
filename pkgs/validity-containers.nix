@@ -1,8 +1,8 @@
 { mkDerivation, base, containers, lib, validity }:
 mkDerivation {
   pname = "validity-containers";
-  version = "0.5.0.4";
-  sha256 = "8de2ac38381ecc4fd7f3bfe48b2a398de8b9e018ddf84420178d94dc80b985e3";
+  version = "0.5.0.5";
+  sha256 = "57bcf4fcae92a5d09c8936e386f91c79dceb715adbf9da9335e1a214d7767b2f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -1,10 +1,10 @@
 { mkDerivation, base, ghc-prim, lib }:
 mkDerivation {
   pname = "vector-stream";
-  version = "0.1.0.0";
-  sha256 = "a888210f6467f155090653734be5cc920406a07227e0d3adb59096716fdb806c";
-  revision = "3";
-  editedCabalFile = "1bp859ly11xqipgr29d70kl2day7raibmm79qprdjm7c9ffraxw9";
+  version = "0.1.0.1";
+  sha256 = "d0f507334bdea5431a2f07f525a97f29e76522c32210f5de6d5a2b4f1d42bf7c";
+  revision = "4";
+  editedCabalFile = "17i8x8vsnb853pagq4zsm6zfgv4zdxk8j1b42ylnj8f72ggycfs8";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

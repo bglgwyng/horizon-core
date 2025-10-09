@@ -1,10 +1,8 @@
 { mkDerivation, base, colour, lib }:
 mkDerivation {
   pname = "ansi-terminal-types";
-  version = "0.11.5";
-  sha256 = "bf7b230389f43105100a6d5740822598a88b38eaaf7d042de595ccf72db4fdd1";
-  revision = "1";
-  editedCabalFile = "02mhl78kmjfa0h22khcjdaaxyvanv717rb2mi3l0jiawv7gl117p";
+  version = "1.1.3";
+  sha256 = "9fc9ce2157f1889bd99a4d22c9f1c64589590be0f797c3efe71c8fa17a11a689";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

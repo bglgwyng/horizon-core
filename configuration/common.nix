@@ -10,6 +10,8 @@ final: prev: {
 
   Cabal-tree-diff = null;
 
+  Cabal-tests = null;
+
   bytestring-handle = null;
 
   fingertree-psqueue = overrideCabal

@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "wai";
-  version = "3.2.3";
-  sha256 = "5574d6541000988fe204d3032db87fd0a5404cdbde33ee4fa02e6006768229f8";
+  version = "3.2.4";
+  sha256 = "a6088f847d886d7c767092d170c03c7690d197eb3189d7cc67dbaaab33bf6d94";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

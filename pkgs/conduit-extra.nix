@@ -6,8 +6,10 @@
 }:
 mkDerivation {
   pname = "conduit-extra";
-  version = "1.3.6";
-  sha256 = "8950c38049d892c38590d389bed49ecf880671f58ec63dd4709d9fe3d4b8f153";
+  version = "1.3.8";
+  sha256 = "491f3e8e9408f5d10ff8d02bf4d0edb11821e2537e7c22edbd6d64bf91388222";
+  revision = "1";
+  editedCabalFile = "1fq0cs2fcn2kd1mvp9ygsp7rm5qridwp1wwnr60jmpahvihb4cp9";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

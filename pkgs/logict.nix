@@ -1,14 +1,14 @@
-{ mkDerivation, async, base, lib, mtl, tasty, tasty-hunit
-, transformers
+{ mkDerivation, async, base, exceptions, lib, mtl, tasty
+, tasty-hunit, transformers
 }:
 mkDerivation {
   pname = "logict";
-  version = "0.8.1.0";
-  sha256 = "d3dc47581c8484220e57c8f827e0d44f8c04f054aba9ba1797ee15b897e3b813";
+  version = "0.8.2.0";
+  sha256 = "189ae6f81c8e68d94ecf8ce6440954e3c7ca3f237973ef6600896ee8fc46abef";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base mtl transformers ];
+  libraryHaskellDepends = [ base exceptions mtl transformers ];
   testHaskellDepends = [
     async base mtl tasty tasty-hunit transformers
   ];

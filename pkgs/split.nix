@@ -1,8 +1,8 @@
 { mkDerivation, QuickCheck, base, lib }:
 mkDerivation {
   pname = "split";
-  version = "0.2.4";
-  sha256 = "749fe300d0f30eb19b28c2633b3330d5565f642e29d5397974507d796beb31b3";
+  version = "0.2.5";
+  sha256 = "52da404e8397c1ab238354c8d4fd9a7e9c5cac8849cc2ce2e45facc85e74a913";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

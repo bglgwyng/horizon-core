@@ -4,10 +4,10 @@
 }:
 mkDerivation {
   pname = "lukko";
-  version = "0.1.1.3";
-  sha256 = "a80efb60cfa3dae18682c01980d76d5f7e413e191cd186992e1bf7388d48ab1f";
-  revision = "5";
-  editedCabalFile = "01szqdkxgk00anqifx1xvnyim6j9lv02aqdshdbls376vi2nay0p";
+  version = "0.1.2";
+  sha256 = "72d86f8aa625b461f4397f737346f78a1700a7ffbff55cf6375c5e18916e986d";
+  revision = "1";
+  editedCabalFile = "0a6ah941w8d3y4km53h5palz38dabna05p132kff31g323cahd43";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

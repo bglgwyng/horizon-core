@@ -11,8 +11,8 @@
 }:
 mkDerivation {
   pname = "store";
-  version = "0.7.18";
-  sha256 = "e0a35b5143514a55bfa2ed4fe74132a9d842a29bc5d2bd289deea119e4816ee3";
+  version = "0.7.20";
+  sha256 = "20738f6befbed54259332c0615f03bb42289c00f6a39b818cd82770cdd4157fb";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

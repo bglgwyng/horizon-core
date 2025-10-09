@@ -7,10 +7,8 @@
 }:
 mkDerivation {
   pname = "hedgehog";
-  version = "1.4";
-  sha256 = "f54afb31552e0f809030becad349cbfe19a65753a778771dc7314b2a6c41e6eb";
-  revision = "3";
-  editedCabalFile = "18jig0zi5cj3hlx4pxmf0g9hbn531c8b828agw45n9gn0dzaz5ci";
+  version = "1.7";
+  sha256 = "09e2bca0f798dbf5848ff3eb78c1617fc13e51660ad5d4a457a54ce87b1b564e";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -31,7 +29,7 @@ mkDerivation {
   doCheck = false;
   doBenchmark = false;
   hyperlinkSource = false;
-  homepage = "https://hedgehog.qa";
+  homepage = "http://github.com/hedgehogqa/haskell-hedgehog";
   description = "Release with confidence";
   license = lib.licenses.bsd3;
   broken = false;

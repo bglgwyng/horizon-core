@@ -1,16 +1,16 @@
-{ mkDerivation, aeson, attoparsec, base, bytestring
+{ mkDerivation, aeson, attoparsec, base, bytestring, character-ps
 , integer-conversion, lib, primitive, scientific, text, vector
 }:
 mkDerivation {
   pname = "attoparsec-aeson";
-  version = "2.2.0.1";
-  sha256 = "cfc5f23a7b45d00c1121cbd94aef7ff0b3d997039931862c460340599a01c409";
+  version = "2.2.2.0";
+  sha256 = "fe9b2c23a16fe1ff8f41c329940cccc80aca7ac6a9ea314f7a77cf142d8f9edd";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    aeson attoparsec base bytestring integer-conversion primitive
-    scientific text vector
+    aeson attoparsec base bytestring character-ps integer-conversion
+    primitive scientific text vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

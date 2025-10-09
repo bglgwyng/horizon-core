@@ -1,19 +1,17 @@
-{ mkDerivation, base, basement, bytestring, containers
-, crypton-x509, crypton-x509-store, crypton-x509-system
-, crypton-x509-validation, data-default-class, lib, network, socks
-, tls
+{ mkDerivation, base, bytestring, containers, crypton-socks
+, crypton-x509-store, crypton-x509-system, data-default, lib
+, network, tls
 }:
 mkDerivation {
   pname = "crypton-connection";
-  version = "0.3.1";
-  sha256 = "03073694f6525f975db78dbc67c34e89bb27b95cf863d4a3a77dc6ef49d81dcc";
+  version = "0.4.5";
+  sha256 = "bcddb9f095eb7f13526bcbd4c20001b4bec737c1e6b2dcb6939f643fb83225de";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base basement bytestring containers crypton-x509 crypton-x509-store
-    crypton-x509-system crypton-x509-validation data-default-class
-    network socks tls
+    base bytestring containers crypton-socks crypton-x509-store
+    crypton-x509-system data-default network tls
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
@@ -23,7 +21,7 @@ mkDerivation {
   doBenchmark = false;
   hyperlinkSource = false;
   homepage = "https://github.com/kazu-yamamoto/crypton-connection";
-  description = "Simple and easy network connections API";
+  description = "Simple and easy network connection API";
   license = lib.licenses.bsd3;
   broken = false;
 }

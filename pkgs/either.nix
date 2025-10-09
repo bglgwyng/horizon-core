@@ -1,21 +1,17 @@
 { mkDerivation, QuickCheck, base, bifunctors, lib, mtl, profunctors
-, semigroupoids, test-framework, test-framework-quickcheck2
+, semigroupoids, tasty, tasty-quickcheck
 }:
 mkDerivation {
   pname = "either";
-  version = "5.0.2";
-  sha256 = "bfa45b967fd77b1c7c952e156377441e3c42b6dc873ab1f06a7421a3222287be";
-  revision = "1";
-  editedCabalFile = "1w2rxrj0gc3a7p74pybji8yy2zsjnhxyi4zhlmx4qsyz6w616ggv";
+  version = "5.0.3";
+  sha256 = "6d66691e84955a90a2d169f71cf51c83d76c141635cb8da2a60ddffca4804801";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     base bifunctors mtl profunctors semigroupoids
   ];
-  testHaskellDepends = [
-    base QuickCheck test-framework test-framework-quickcheck2
-  ];
+  testHaskellDepends = [ base QuickCheck tasty tasty-quickcheck ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;

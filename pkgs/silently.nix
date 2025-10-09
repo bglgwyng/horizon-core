@@ -2,8 +2,8 @@
 }:
 mkDerivation {
   pname = "silently";
-  version = "1.2.5.3";
-  sha256 = "ba9dafafd29438a830afd158c3b83ce157d50e984352ff3ddf60a74c22f36372";
+  version = "1.2.5.4";
+  sha256 = "5e23608965c1004b007dc771604998ae6da52c15772300bfdde30d8b5212746e";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

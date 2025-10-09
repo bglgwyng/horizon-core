@@ -5,10 +5,8 @@
 }:
 mkDerivation {
   pname = "shake";
-  version = "0.19.7";
-  sha256 = "352a56af12f70b50d564dcb61131555577281957ee196f1702a3723c0a3699d1";
-  revision = "1";
-  editedCabalFile = "1hz57kw5pp5cpbicbi7x8sz8c6qy58dzyiljz9b9f2r1rr683d9w";
+  version = "0.19.8";
+  sha256 = "6384e33a26a2590bf33719e88881076b899ac4b5340c1c9271e4caa37e9d6535";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = true;

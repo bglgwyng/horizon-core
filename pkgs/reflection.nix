@@ -3,10 +3,10 @@
 }:
 mkDerivation {
   pname = "reflection";
-  version = "2.1.7";
-  sha256 = "6cbb18a8b02871533bb8b641dc6f76813a097d94404e5808bb5d52b0f0e415fd";
+  version = "2.1.9";
+  sha256 = "c6a7d5e41ad0ee1a05c660acf4fd34b21f38330eec165d246b7fffb398e59fb3";
   revision = "1";
-  editedCabalFile = "011s5ci385yccv576d1mh0n7v5k2pbmqkx1swlb5sq1sk3qb7dgj";
+  editedCabalFile = "1q717za8dn36gxhjbr1vmaw6hv5k4id2230yxl3a6627i34qvwpa";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

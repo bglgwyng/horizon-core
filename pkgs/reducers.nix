@@ -4,10 +4,10 @@
 }:
 mkDerivation {
   pname = "reducers";
-  version = "3.12.4";
-  sha256 = "c066f545df7947613217256d210ecb59ba709294e7b06dad8c4d8a9263635e43";
-  revision = "6";
-  editedCabalFile = "02l86v7s9z8by8ym770q2c0wsi2vsic7kvsdqwzxba8krz52kc1b";
+  version = "3.12.5";
+  sha256 = "109561d4ccbcd66283e053182148c6fccc72be1d0d80b0e9e6b04ad993cf821c";
+  revision = "1";
+  editedCabalFile = "06iyj53308dxgrji857hqnq83ga52bw2dmp1szvxzc2vbnq0qfv8";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
