@@ -5,8 +5,8 @@ mkDerivation {
   pname = "tasty-hspec";
   version = "1.2.0.4";
   sha256 = "d1a273cbe653c23422c14e99672f7cd64e07f85bb019f95fef095db8e5b461c2";
-  revision = "6";
-  editedCabalFile = "1i2zj9q7lxiaqs8mlwhw72ar7bnkr5k5y99pjalaisb6hp9380ds";
+  revision = "8";
+  editedCabalFile = "1jg5gjmcir11vwj5jp2h077xrb9f7y13zl9asl048nd0wg2qxym8";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

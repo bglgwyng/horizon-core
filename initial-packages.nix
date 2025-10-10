@@ -268,8 +268,6 @@ self: with pkgs.haskell.lib; {
 
   fingertree = f self "fingertree" (self.callPackage (./pkgs/fingertree.nix) { });
 
-  fingertree-psqueue = f self "fingertree-psqueue" (self.callPackage (./pkgs/fingertree-psqueue.nix) { });
-
   first-class-families = f self "first-class-families" (self.callPackage (./pkgs/first-class-families.nix) { });
 
   flag = f self "flag" (self.callPackage (./pkgs/flag.nix) { });
@@ -301,8 +299,6 @@ self: with pkgs.haskell.lib; {
   ghc-exactprint = f self "ghc-exactprint" (self.callPackage (./pkgs/ghc-exactprint.nix) { });
 
   ghc-paths = f self "ghc-paths" (self.callPackage (./pkgs/ghc-paths.nix) { });
-
-  gitlab-haskell = f self "gitlab-haskell" (self.callPackage (./pkgs/gitlab-haskell.nix) { });
 
   gitrev = f self "gitrev" (self.callPackage (./pkgs/gitrev.nix) { });
 

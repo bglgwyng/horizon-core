@@ -1,29 +1,24 @@
 { mkDerivation, QuickCheck, array, base, bytestring, containers
-, deepseq, directory, directory-ospath-streaming, file-embed
-, file-io, filepath, lib, os-string, tasty, tasty-bench
-, tasty-quickcheck, temporary, time, transformers
+, deepseq, directory, file-embed, filepath, lib, tasty, tasty-bench
+, tasty-quickcheck, temporary, time
 }:
 mkDerivation {
   pname = "tar";
-  version = "0.7.0.0";
-  sha256 = "6e4ad12cecf8d945be3777d00a3c13ab80c837797b7a8df1fe853e0621729036";
-  revision = "2";
-  editedCabalFile = "0gx6fvmrgs42m3rkwswmfwmnlqyzsi35w7j7phlh092gwfwynp4b";
+  version = "0.6.0.0";
+  sha256 = "8458a08fb537cfa924cde039dda9e88ae0ef216605397feca673b64cc1151986";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    array base bytestring containers deepseq directory
-    directory-ospath-streaming file-io filepath os-string time
-    transformers
+    array base bytestring containers deepseq directory filepath time
   ];
   testHaskellDepends = [
-    array base bytestring containers deepseq directory
-    directory-ospath-streaming file-embed filepath QuickCheck tasty
-    tasty-quickcheck temporary time
+    array base bytestring containers deepseq directory file-embed
+    filepath QuickCheck tasty tasty-quickcheck temporary time
   ];
   benchmarkHaskellDepends = [
-    base bytestring directory tasty-bench temporary
+    array base bytestring containers deepseq directory filepath
+    tasty-bench temporary time
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
