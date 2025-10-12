@@ -58,7 +58,6 @@ let packages =
       , byteable = H.callHackage "byteable" "0.1.1"
       , byteorder = H.callHackage "byteorder" "1.0.4"
       , bytestring-builder = H.callHackage "bytestring-builder" "0.10.8.2.0"
-      , bytestring-handle = H.callHackage "bytestring-handle" "0.1.0.6"
       , cabal-doctest = H.callHackage "cabal-doctest" "1.0.11"
       , cabal-install = H.callHackage "cabal-install" "3.10.3.0"
       , cabal-install-solver = H.callHackage "cabal-install-solver" "3.10.3.0"

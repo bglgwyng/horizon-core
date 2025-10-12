@@ -222,10 +222,6 @@
   , mapValue =
       "aaa67910d413dd1a21e77e9a1a44b87ec965a792dfbad06aa376df750d07e8c1"
   }
-, { mapKey = "bytestring-handle"
-  , mapValue =
-      "760dc368bebb9d30e93235234e8a08e628caea06478f79712f55c64b748b5881"
-  }
 , { mapKey = "cabal-doctest"
   , mapValue =
       "faa7c3856b2b22861f70906097ceed20872d8628a08cd3544a7adf0b54c9e070"
