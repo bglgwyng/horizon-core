@@ -36,7 +36,7 @@
   }
 , { mapKey = "QuickCheck"
   , mapValue =
-      "cfabe92c7bb29158d29a3085684d17d5521688d19d62e8d2c376e190313cce4a"
+      "f5a0263d7d37c3061d8230e878593e6d31a586c4f02da12472cbdf712bab41d1"
   }
 , { mapKey = "SHA"
   , mapValue =
@@ -396,7 +396,7 @@
   }
 , { mapKey = "data-default-class"
   , mapValue =
-      "f638eb07794e750711fa1537e4299bbf1b80ab768c7da7c28fcfdafb024782d7"
+      "7a478478da63cbbd5a0152973b1f23e6593fd22209a956379d4589c068503518"
   }
 , { mapKey = "data-default-instances-dlist"
   , mapValue =
@@ -530,10 +530,6 @@
   , mapValue =
       "b8b183eefea37b7faa80fa88f870626dfe6158c38624b2a8dbcc02c11643c6b9"
   }
-, { mapKey = "fingertree-psqueue"
-  , mapValue =
-      "e1322e870523af68384ce008009b51d9b08f905233805e2e5594959b21c93c83"
-  }
 , { mapKey = "first-class-families"
   , mapValue =
       "35138278ebe99e085f17c3885a0ee55bf63a7c060e3465e6680789ab52cbe1df"
@@ -598,10 +594,6 @@
   , mapValue =
       "41c294614f1b9a4dbcc098233f334eb63ba39c15b527ec9522783db1d63c02ed"
   }
-, { mapKey = "gitlab-haskell"
-  , mapValue =
-      "7a953f6eb8ee82ab1334771c2b3c585b1860bfb5d6de21851059bb4e015ec3e3"
-  }
 , { mapKey = "gitrev"
   , mapValue =
       "8d566dfc351faddba94162f69cec1218be7baaca9935257bd042354a5dc8ce99"
@@ -628,7 +620,7 @@
   }
 , { mapKey = "hashable"
   , mapValue =
-      "548a859e70b5f92d4daad022c6d7ce8b14cf3f1829e83981a65a13c7ab3c7c67"
+      "70c8455e1c0a783b8a043e9c978363f3d4514898c8207292fdd6f1262b2d0b61"
   }
 , { mapKey = "hashmap"
   , mapValue =
@@ -660,7 +652,7 @@
   }
 , { mapKey = "hoogle"
   , mapValue =
-      "3de705f672bcc1622a85a982238df1503a66f5917f767353f13f995c9e72b1de"
+      "1111d93d95cabdb8510156965b3fc6ecf0635665e76f0b9ce744f02ddfb41973"
   }
 , { mapKey = "hopenssl"
   , mapValue =
@@ -908,15 +900,15 @@
   }
 , { mapKey = "microlens"
   , mapValue =
-      "d5f56a9743096aaae27ae7faff7e5e5864e52bdd23f5cf154ca1be95f3f65e58"
+      "3bf8242633d061f67093b8154a3e3b5ccd0293e714e2e360f047000bca990a6b"
   }
 , { mapKey = "microlens-mtl"
   , mapValue =
-      "6674c695af3c3aa705110ac75ddfa19a22e49a12c5badad032ee914fe57cc96c"
+      "f6527ebecef6de46d5da85935e265b02c6cc1129ff09f29450c72c0a284e3c50"
   }
 , { mapKey = "microlens-th"
   , mapValue =
-      "c7237c09db82581a63d62131e29b2442a17f2dcf1d30a1f48491f1fa1f73c9d2"
+      "79d50a551ce14d47bf42a4d8df66bbc88383e7efe75f395eebaeb9a7764bcca6"
   }
 , { mapKey = "mime-types"
   , mapValue =
@@ -1156,7 +1148,7 @@
   }
 , { mapKey = "random"
   , mapValue =
-      "9069f27fb2396b6545b24d041f7cb3c4e39cedfbbce512190bcdb2da3c5d6abf"
+      "ed1c1a8d4a148e3ef593970980bb1b0437acd72bb085379f78a1809f9b5918d7"
   }
 , { mapKey = "random-bytestring"
   , mapValue =
@@ -1380,7 +1372,7 @@
   }
 , { mapKey = "tar"
   , mapValue =
-      "c06886e77b4ee778923dc1ed09d85c22b299dda022c3fb4fa007fe10000fbc5c"
+      "cd2e4f45f737355cb3d81baf21d9d98bd9d173b4190c299e4e09a4ae8afe8b83"
   }
 , { mapKey = "tasty"
   , mapValue =
@@ -1536,7 +1528,7 @@
   }
 , { mapKey = "tls"
   , mapValue =
-      "c2f8f0005a36a292596cef883f5e2091e7a7c2e3bbb2fd2d1417fec8faf65c52"
+      "8d403649519f4dae773a729b40657a24c860c3572cd3cca0f1ebabc036296ddb"
   }
 , { mapKey = "tls-session-manager"
   , mapValue =

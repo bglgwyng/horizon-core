@@ -14,17 +14,6 @@ final: prev: {
 
   bytestring-handle = null;
 
-  fingertree-psqueue = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/fingertree-psqueue-01.patch
-        ];
-      })
-    prev.fingertree-psqueue;
-
-  gitlab-haskell = null;
-
   pgp-wordlist = overrideCabal
     (_:
       {
@@ -33,7 +22,6 @@ final: prev: {
         ];
       })
     prev.pgp-wordlist;
-
 
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
 

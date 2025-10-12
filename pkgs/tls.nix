@@ -1,27 +1,24 @@
 { mkDerivation, QuickCheck, asn1-encoding, asn1-types, async, base
-, base16-bytestring, base64-bytestring, bytestring, cereal, crypton
-, crypton-x509, crypton-x509-store, crypton-x509-validation
-, data-default, ech-config, hourglass, hpke, hspec, hspec-discover
-, lib, memory, mtl, network, random, serialise, transformers
-, unix-time, zlib
+, base16-bytestring, bytestring, cereal, crypton, crypton-x509
+, crypton-x509-store, crypton-x509-validation, data-default
+, hourglass, hspec, hspec-discover, lib, memory, mtl, network
+, serialise, transformers, unix-time
 }:
 mkDerivation {
   pname = "tls";
-  version = "2.1.11";
-  sha256 = "059a173398504f03cdcf33543ee33ba45082c3270f52a4d5810f84ddf7f684e3";
+  version = "2.1.6";
+  sha256 = "a2d9571fb47ea1ca7f3009e09eac46ee0ca80d039bbbb092736d810931e03c38";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     asn1-encoding asn1-types base base16-bytestring bytestring cereal
     crypton crypton-x509 crypton-x509-store crypton-x509-validation
-    data-default ech-config hpke memory mtl network random serialise
-    transformers unix-time zlib
+    data-default memory mtl network serialise transformers unix-time
   ];
   testHaskellDepends = [
-    asn1-types async base base64-bytestring bytestring crypton
-    crypton-x509 crypton-x509-validation ech-config hourglass hspec
-    QuickCheck serialise
+    asn1-types async base bytestring crypton crypton-x509
+    crypton-x509-validation hourglass hspec QuickCheck serialise
   ];
   testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;
