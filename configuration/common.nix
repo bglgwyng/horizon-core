@@ -12,7 +12,15 @@ final: prev: {
 
   Cabal-tests = null;
 
-  bytestring-handle = null;
+  hoogle = doJailbreak prev.hoogle;
+
+  horizon-spec = doJailbreak prev.horizon-spec;
+
+  horizon-gen-nix = doJailbreak prev.horizon-gen-nix;
+
+  horizon-spec-lens = doJailbreak prev.horizon-spec-lens;
+
+  horizon-spec-pretty = doJailbreak prev.horizon-spec-pretty;
 
   pgp-wordlist = overrideCabal
     (_:
