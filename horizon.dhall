@@ -101,11 +101,7 @@ let packages =
       , cryptonite = H.callHackage "cryptonite" "0.30"
       , data-clist = H.callHackage "data-clist" "0.2"
       , data-default = H.callHackage "data-default" "0.8.0.1"
-      , data-default-class = H.callHackage "data-default-class" "0.1.2.0"
-      , data-default-instances-dlist =
-          H.callHackage "data-default-instances-dlist" "0.0.1.2"
-      , data-default-instances-old-locale =
-          H.callHackage "data-default-instances-old-locale" "0.0.1.2"
+      , data-default-class = H.callHackage "data-default-class" "0.2.0.0"
       , data-fix = H.callHackage "data-fix" "0.3.4"
       , dec = H.callHackage "dec" "0.0.6"
       , derp = H.callHackage "derp" "0.1.6"
