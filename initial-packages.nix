@@ -200,10 +200,6 @@ self: with pkgs.haskell.lib; {
 
   data-default-class = f self "data-default-class" (self.callPackage (./pkgs/data-default-class.nix) { });
 
-  data-default-instances-dlist = f self "data-default-instances-dlist" (self.callPackage (./pkgs/data-default-instances-dlist.nix) { });
-
-  data-default-instances-old-locale = f self "data-default-instances-old-locale" (self.callPackage (./pkgs/data-default-instances-old-locale.nix) { });
-
   data-fix = f self "data-fix" (self.callPackage (./pkgs/data-fix.nix) { });
 
   dec = f self "dec" (self.callPackage (./pkgs/dec.nix) { });

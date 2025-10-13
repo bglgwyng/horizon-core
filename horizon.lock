@@ -392,15 +392,7 @@
   }
 , { mapKey = "data-default-class"
   , mapValue =
-      "7a478478da63cbbd5a0152973b1f23e6593fd22209a956379d4589c068503518"
-  }
-, { mapKey = "data-default-instances-dlist"
-  , mapValue =
-      "c39989bdd1101a24df7a97b3990c2440ec89e347c0e4be68d6a776240a98f22d"
-  }
-, { mapKey = "data-default-instances-old-locale"
-  , mapValue =
-      "b1b834764919cd94eec63a79688719da54b092956ee973aa4337347b14c7f435"
+      "f638eb07794e750711fa1537e4299bbf1b80ab768c7da7c28fcfdafb024782d7"
   }
 , { mapKey = "data-fix"
   , mapValue =
