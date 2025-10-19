@@ -11,55 +11,40 @@
     flake-parts.url = "github:hercules-ci/flake-parts";
     nixpkgs.url = "github:nixos/nixpkgs/haskell-updates";
     horizon-build-packages.url = "git+https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages?ref=lts/ghc-9.6.x";
+    haskell-make-package-set.url = "git+https://gitlab.horizon-haskell.net/nix/haskell-make-package-set?ref=refs/tags/0.1.0";
   };
 
   outputs = inputs:
     inputs.flake-parts.lib.mkFlake { inherit inputs; }
       {
+        imports = [
+          inputs.haskell-make-package-set.flakeModule
+        ];
+
         systems = [
           "aarch64-darwin"
           "aarch64-linux"
           "x86_64-darwin"
           "x86_64-linux"
         ];
-        perSystem = { pkgs, system, ... }:
-          let
-            buildHaskellPackages = inputs.horizon-build-packages.legacyPackages.${system};
-            ghc = inputs.horizon-build-packages.packages.${system}.ghc;
-            haskellLib = pkgs.haskell.lib.compose;
-            modifiers = import ./modifiers.nix { inherit pkgs; };
-          in
-          with haskellLib;
-          with pkgs.lib;
-          let
 
-            legacyPackages = pkgs.callPackage (inputs.nixpkgs + /pkgs/development/haskell-modules) {
-              inherit buildHaskellPackages;
-              compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
-              configurationArm = { pkgs, haskellLib }: self: super: { };
+        perSystem = { pkgs, system, ... }: {
+          haskell.packageSet =
+
+            let
+              modifiers = import ./modifiers.nix { inherit pkgs; };
+              haskellLib = pkgs.haskell.lib;
+            in
+            {
+              buildHaskellPackages = inputs.horizon-build-packages.legacyPackages.${system};
+              enable = true;
+              ghc = inputs.horizon-build-packages.packages.${system}.ghc;
+              initialPackages = { pkgs, ... }: import ./initial-packages.nix { inherit pkgs haskellLib; f = modifiers; };
+              compilerConfig = import ./configuration/ghc.nix;
               configurationCommon = import ./configuration/common.nix;
               configurationDarwin = import ./configuration/darwin.nix;
-              configurationNix = { pkgs, haskellLib }: self: super: { };
-              inherit haskellLib;
-              inherit ghc;
-              initialPackages = { pkgs, ... }: import ./initial-packages.nix { inherit pkgs haskellLib; f = modifiers; };
-              nonHackagePackages = { pkgs, haskellLib }: self: super: { };
             };
 
-            packages = filterAttrs (_: isDerivation) legacyPackages;
-
-          in
-          {
-
-            _module.args.pkgs = import inputs.nixpkgs {
-              inherit system;
-              config.allowUnfree = true;
-            };
-
-            inherit legacyPackages;
-
-            inherit packages;
-
-          };
+        };
       };
 }
