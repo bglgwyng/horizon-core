@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "atomic-counter";
-  version = "0.1.2.3";
-  sha256 = "ce4b63391b3c0d426cbe32af89f483222602a5b43aa5379aa720bf6f45f4cf04";
+  version = "0.1.2.4";
+  sha256 = "b101e8dedc66da051a16022287d9b05c2dcb2f54f973fb09298b3486cd63ec2f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

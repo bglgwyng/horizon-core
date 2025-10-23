@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "fast-logger";
-  version = "3.2.5";
-  sha256 = "315210080fec12654cae17f9feb32610e442efc1f86be0e46a30583051d8ad31";
+  version = "3.2.6";
+  sha256 = "bd66c622de84170ef41cd6ca37f507882322a3968e39a89c620613f33e63c5c3";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

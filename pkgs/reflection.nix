@@ -5,6 +5,8 @@ mkDerivation {
   pname = "reflection";
   version = "2.1.9";
   sha256 = "c6a7d5e41ad0ee1a05c660acf4fd34b21f38330eec165d246b7fffb398e59fb3";
+  revision = "1";
+  editedCabalFile = "1q717za8dn36gxhjbr1vmaw6hv5k4id2230yxl3a6627i34qvwpa";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

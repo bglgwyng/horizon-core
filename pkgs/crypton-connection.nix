@@ -1,18 +1,17 @@
-{ mkDerivation, base, basement, bytestring, containers
-, crypton-x509, crypton-x509-store, crypton-x509-system
-, crypton-x509-validation, data-default, lib, network, socks, tls
+{ mkDerivation, base, bytestring, containers, crypton-socks
+, crypton-x509-store, crypton-x509-system, data-default, lib
+, network, tls
 }:
 mkDerivation {
   pname = "crypton-connection";
-  version = "0.4.3";
-  sha256 = "c98825ce395e6aed4550fefae7c8e7d6b5b4435f5ad57d12aad33fd356f82ae1";
+  version = "0.4.5";
+  sha256 = "bcddb9f095eb7f13526bcbd4c20001b4bec737c1e6b2dcb6939f643fb83225de";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    base basement bytestring containers crypton-x509 crypton-x509-store
-    crypton-x509-system crypton-x509-validation data-default network
-    socks tls
+    base bytestring containers crypton-socks crypton-x509-store
+    crypton-x509-system data-default network tls
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

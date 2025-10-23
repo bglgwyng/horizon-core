@@ -1,8 +1,8 @@
 { mkDerivation, base, containers, lib, mtl }:
 mkDerivation {
   pname = "data-default";
-  version = "0.8.0.0";
-  sha256 = "23f20e3089976fee1670077b745746219a25290bd5e654320c8af6aedf72dd31";
+  version = "0.8.0.1";
+  sha256 = "ce085de8ec2196f0c1d30af0ad8a517d5737c9edfd4ebfbb49e8687dfc40b6ca";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

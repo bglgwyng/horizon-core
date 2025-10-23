@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "charset";
-  version = "0.3.11";
-  sha256 = "9343757569249865b42aa218461c311d619d3c8027dfddbb635146363cc08aac";
+  version = "0.3.12";
+  sha256 = "1ce8c6d444ae9d5685099fe118fda2744c4a6037559507d8213ff686dfca722d";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -4,15 +4,6 @@ with haskellLib;
 
 final: prev: {
 
-  QuickCheck = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/QuickCheck/01.patch
-        ];
-      })
-    prev.QuickCheck;
-
   cabal2nix = overrideCabal
     (_:
       {
@@ -31,32 +22,23 @@ final: prev: {
       })
     prev.dhall;
 
-  feedback = overrideCabal
+  hint = overrideCabal
     (_:
       {
         patches = [
-          ./patches/feedback/01.patch
+          ./patches/hint/01.patch
         ];
       })
-    prev.feedback;
+    prev.hint;
 
-  fingertree-psqueue = overrideCabal
+  horizon-gen-nix = overrideCabal
     (_:
       {
         patches = [
-          ./patches/fingertree-psqueue/01.patch
+          ./patches/horizon-gen-nix/01.patch
         ];
       })
-    prev.fingertree-psqueue;
-
-  fsnotify = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/fsnotify/01.patch
-        ];
-      })
-    prev.fsnotify;
+    prev.horizon-gen-nix;
 
   hpack = overrideCabal
     (_:
@@ -76,24 +58,6 @@ final: prev: {
       })
     prev.integer-logarithms;
 
-  language-haskell-extract = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/language-haskell-extract/01.patch
-        ];
-      })
-    prev.language-haskell-extract;
-
-  nothunks = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/nothunks/01.patch
-        ];
-      })
-    prev.nothunks;
-
   pgp-wordlist = overrideCabal
     (_:
       {
@@ -102,5 +66,31 @@ final: prev: {
         ];
       })
     prev.pgp-wordlist;
+
+  serialise = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/serialise/01.patch
+        ];
+      })
+    prev.serialise;
+
+  time = overrideCabal
+    (_:
+      {
+        patches = [
+        ];
+      })
+    prev.time;
+
+  turtle = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/turtle/01.patch
+        ];
+      })
+    prev.turtle;
 
 }

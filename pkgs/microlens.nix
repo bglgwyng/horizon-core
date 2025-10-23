@@ -1,8 +1,8 @@
 { mkDerivation, base, lib }:
 mkDerivation {
   pname = "microlens";
-  version = "0.4.14.0";
-  sha256 = "56792a613e4fb0634bdedf54dcb773ac4baae8be0fec8bd88e1bb8b7a649922e";
+  version = "0.5.0.0";
+  sha256 = "04608e891112af94eb218b602e5edd5efa58bee9016764df914fa0bdb814bf65";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

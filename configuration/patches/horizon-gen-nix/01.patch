@@ -1,0 +1,22 @@
+diff --git a/horizon-gen-nix/src/Horizon/Gen/Nix/Pretty.hs b/horizon-gen-nix/src/Horizon/Gen/Nix/Pretty.hs
+index 3db22f0..ce243b3 100644
+--- a/src/Horizon/Gen/Nix/Pretty.hs
++++ b/src/Horizon/Gen/Nix/Pretty.hs
+@@ -26,7 +26,7 @@ import           Distribution.Nixpkgs.Haskell.Derivation      (Derivation,
+                                                                setupDepends,
+                                                                src, subpath,
+                                                                testDepends,
+-                                                               testTarget)
++                                                               testTargets)
+ import           Language.Nix                                 (ident, localName)
+ import           Language.Nix.PrettyPrinting                  (Doc, attr, char,
+                                                                doubleQuotes,
+@@ -101,7 +101,7 @@ prettyDerivation drv = funargs (map text ("mkDerivation" : toAscList inputs)) $$
+       , boolattr "jailbreak" $ drv ^. jailbreak
+       , boolattr "doCheck" $ drv ^. doCheck
+       , boolattr "doBenchmark" $ drv ^. doBenchmark
+-      , onlyIf (not (null $ drv ^. testTarget)) $ attr "testTarget" $ string $ drv ^. testTarget
++      , onlyIf (not (null $ drv ^. testTargets)) $ attr "testTargets" $ vcat (map text $ drv ^. testTargets)
+       , boolattr "hyperlinkSource" $ drv ^. hyperlinkSource
+       , onlyIf (not (null $ drv ^. phaseOverrides)) $ vcat ((map text . lines) $ drv ^. phaseOverrides)
+       , prettyMeta $ drv ^. metaSection

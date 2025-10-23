@@ -1,0 +1,30 @@
+diff --git a/hint.cabal b/hint.cabal
+index 1849fa2..49eae7a 100644
+--- a/hint.cabal
++++ b/hint.cabal
+@@ -74,7 +74,7 @@ library
+   default-language: Haskell2010
+   build-depends: base == 4.*,
+                  containers,
+-                 ghc >= 8.4 && < 9.13,
++                 ghc >= 8.4 && < 9.15,
+                  ghc-paths,
+                  ghc-boot,
+                  transformers,
+diff --git a/src/Hint/Context.hs b/src/Hint/Context.hs
+index 33e42de..48394f6 100644
+--- a/src/Hint/Context.hs
++++ b/src/Hint/Context.hs
+@@ -85,10 +85,10 @@ getContext = do
+          m ([GHC.Module], [GHC.ImportDecl GHC.GhcPs])
+     f (ns, ds) i = case i of
+       (GHC.IIDecl d)     -> return (ns, d : ds)
+-      (GHC.IIModule m) -> do n <- GHC.findModule m Nothing; return (n : ns, ds)
++      (GHC.IIModule m) -> return (m : ns, ds)
+ 
+ modToIIMod :: GHC.Module -> GHC.InteractiveImport
+-modToIIMod = GHC.IIModule . GHC.moduleName
++modToIIMod = GHC.IIModule
+ 
+ getContextNames :: GHC.GhcMonad m => m([String], [String])
+ getContextNames = fmap (map name *** map decl) getContext
