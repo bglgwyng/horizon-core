@@ -12,9 +12,13 @@ final: prev: {
 
   Cabal-tests = null;
 
+  doctest-parallel = null;
+
   hoogle = doJailbreak prev.hoogle;
 
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
+
+  quickcheck-instances = null;
 
   test-framework-th = null;
 
