@@ -1,8 +1,8 @@
 { mkDerivation, base, containers, lib, mtl, tasty, tasty-hunit }:
 mkDerivation {
   pname = "syb";
-  version = "0.7.2.4";
-  sha256 = "ec7c1e8822d62ab910386361cdcee40a22a26cd344c34741fadd982302291e60";
+  version = "0.7.3";
+  sha256 = "676668d46941fc1be26bdd2cfd727aa13bcb909eaa8189937a9dbd6d41ac3b8d";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

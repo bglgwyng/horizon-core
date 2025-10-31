@@ -1,17 +1,17 @@
 { mkDerivation, asn1-encoding, asn1-types, base, bytestring
 , containers, crypton, crypton-x509, directory, filepath, lib, mtl
-, pem, tasty, tasty-hunit
+, pem, tasty, tasty-hunit, unix
 }:
 mkDerivation {
   pname = "crypton-x509-store";
-  version = "1.6.9";
-  sha256 = "3e6218af12e039cc291d19792db044df1647b5cf0bbc60b909a027e7595a256f";
+  version = "1.6.12";
+  sha256 = "d7a0af5bdf1f1812fa21d1ebd91c2c02458ae82781ab19da052b65ba88e83c91";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
     asn1-encoding asn1-types base bytestring containers crypton
-    crypton-x509 directory filepath mtl pem
+    crypton-x509 directory filepath mtl pem unix
   ];
   testHaskellDepends = [
     base bytestring crypton-x509 tasty tasty-hunit

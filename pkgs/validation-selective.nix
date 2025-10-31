@@ -5,8 +5,8 @@ mkDerivation {
   pname = "validation-selective";
   version = "0.2.0.0";
   sha256 = "9a884e97e6a64f2cacadec8d5ea7e8ba7562d0c8fa9ab7cd5c34055eaec64987";
-  revision = "4";
-  editedCabalFile = "01q9py4gs3hq1dbiny0irfpirdl1b08nydd56za1nfqf24d7z16c";
+  revision = "6";
+  editedCabalFile = "14m1iwnz026ypqn1xzs5dgsq2jkyxfcam82dbmdidwhviyr7hzbz";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

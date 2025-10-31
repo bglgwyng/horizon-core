@@ -3,10 +3,8 @@
 }:
 mkDerivation {
   pname = "resolv";
-  version = "0.2.0.2";
-  sha256 = "880d283df9132a7375fa28670f71e86480a4f49972256dc2a204c648274ae74b";
-  revision = "3";
-  editedCabalFile = "0i9h81lrl0gdk6i1yrg2kqdx89fzr0wb29b6p7g2y3bnnmd2cs28";
+  version = "0.2.0.3";
+  sha256 = "7702a48ab88b2ccbb78d4c4748f70a0bca2347b603daa2eb8ab014439d577103";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

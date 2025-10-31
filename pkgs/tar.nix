@@ -5,8 +5,10 @@
 }:
 mkDerivation {
   pname = "tar";
-  version = "0.6.4.0";
-  sha256 = "7949a50004a80993000512079bc03ebcad4872414fc181f45b3883d743c0f3aa";
+  version = "0.7.0.0";
+  sha256 = "6e4ad12cecf8d945be3777d00a3c13ab80c837797b7a8df1fe853e0621729036";
+  revision = "2";
+  editedCabalFile = "0gx6fvmrgs42m3rkwswmfwmnlqyzsi35w7j7phlh092gwfwynp4b";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -21,8 +23,7 @@ mkDerivation {
     tasty-quickcheck temporary time
   ];
   benchmarkHaskellDepends = [
-    array base bytestring containers deepseq directory filepath
-    tasty-bench temporary time
+    base bytestring directory tasty-bench temporary
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

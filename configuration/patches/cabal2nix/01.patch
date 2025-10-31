@@ -1,13 +1,71 @@
-diff --git a/cabal2nix/src/Distribution/Nixpkgs/Haskell/FromCabal/Configuration.hs b/cabal2nix/src/Distribution/Nixpkgs/Haskell/FromCabal/Configuration.hs
-index 3a4bcdc..a861f12 100644
---- a/src/Distribution/Nixpkgs/Haskell/FromCabal/Configuration.hs
-+++ b/src/Distribution/Nixpkgs/Haskell/FromCabal/Configuration.hs
-@@ -19,7 +19,7 @@ import Control.Monad.Fail
- import Data.Aeson
- import Data.Map as Map
- import Data.Set as Set
--import Data.Text as T
-+import Data.Text as T hiding (show)
- import Data.Yaml
- import Distribution.Compiler
- import Distribution.Nixpkgs.Haskell.Constraint
+diff --git a/cabal2nix/src/Distribution/Nixpkgs/Haskell/FromCabal.hs b/cabal2nix/src/Distribution/Nixpkgs/Haskell/FromCabal.hs
+index 3781cebe..e076fb09 100644
+--- a/src/Distribution/Nixpkgs/Haskell/FromCabal.hs
++++ b/src/Distribution/Nixpkgs/Haskell/FromCabal.hs
+@@ -27,7 +27,10 @@ import qualified Distribution.PackageDescription as Cabal
+ import Distribution.PackageDescription.Configuration as Cabal
+ import Distribution.System
+ import Distribution.Types.PackageVersionConstraint
++import Distribution.Types.DependencySatisfaction (DependencySatisfaction(..))
+ import Distribution.Text ( display )
++import Distribution.Types.MissingDependencyReason (MissingDependencyReason(..))
++import Distribution.Types.MissingDependency (MissingDependency(..))
+ import Distribution.Types.ComponentRequestedSpec as Cabal
+ import Distribution.Types.ExeDependency as Cabal
+ import Distribution.Types.LegacyExeDependency as Cabal
+@@ -46,7 +49,7 @@ fromGenericPackageDescription haskellResolver nixpkgsResolver arch compiler flag
+     where
+       (descr, missingDeps) = finalizeGenericPackageDescription haskellResolver arch compiler flags constraints genDesc
+ 
+-finalizeGenericPackageDescription :: HaskellResolver -> Platform -> CompilerInfo -> FlagAssignment -> [Constraint] -> GenericPackageDescription -> (PackageDescription, [Dependency])
++finalizeGenericPackageDescription :: HaskellResolver -> Platform -> CompilerInfo -> FlagAssignment -> [Constraint] -> GenericPackageDescription -> (PackageDescription, [MissingDependency])
+ finalizeGenericPackageDescription haskellResolver arch compiler flags constraints genDesc =
+   let
+     -- finalizePD incooperates the 'LibraryName' of a dependency
+@@ -67,8 +70,9 @@ finalizeGenericPackageDescription haskellResolver arch compiler flags constraint
+ 
+     -- We have to call the Cabal finalizer several times with different resolver
+     -- functions, and this convenience function makes our code shorter.
+-    finalize :: HaskellResolver -> Either [Dependency] (PackageDescription,FlagAssignment)
+-    finalize resolver = finalizePD flags requestedComponents (makeCabalResolver resolver) arch compiler (makeCabalConstraints constraints) genDesc
++    finalize :: HaskellResolver -> Either [MissingDependency] (PackageDescription,FlagAssignment)
++    finalize resolver = finalizePD flags requestedComponents
++      (\dep -> if makeCabalResolver resolver dep then Satisfied else Unsatisfied MissingPackage) arch compiler (makeCabalConstraints constraints) genDesc
+ 
+     requestedComponents :: ComponentRequestedSpec
+     requestedComponents = ComponentRequestedSpec
+@@ -89,10 +93,10 @@ finalizeGenericPackageDescription haskellResolver arch compiler flags constraint
+   in case finalize (jailbroken (withInternalLibs haskellResolver)) of
+     Left m -> case finalize (const True) of
+                 Left _      -> error ("Cabal cannot finalize " ++ display (packageId genDesc))
+-                Right (d,_) -> (d,m)
++                Right (d,_) -> (d, m)
+     Right (d,_)  -> (d,[])
+ 
+-fromPackageDescription :: HaskellResolver -> NixpkgsResolver -> [Dependency] -> FlagAssignment -> PackageDescription -> Derivation
++fromPackageDescription :: HaskellResolver -> NixpkgsResolver -> [MissingDependency] -> FlagAssignment -> PackageDescription -> Derivation
+ fromPackageDescription haskellResolver nixpkgsResolver missingDeps flags PackageDescription {..} = normalize $ postProcess $ nullDerivation
+     & isLibrary .~ isJust library
+     & pkgid .~ package
+@@ -154,7 +158,7 @@ fromPackageDescription haskellResolver nixpkgsResolver missingDeps flags Package
+         _ -> Nothing
+ 
+     resolveInHackage :: Identifier -> Binding
+-    resolveInHackage i | (i^.ident) `elem` [ unPackageName n | (Dependency n _ _) <- missingDeps ] = bindNull i
++    resolveInHackage i | (i^.ident) `elem` [ unPackageName n | (MissingDependency (Dependency n _ _) _) <- missingDeps ] = bindNull i
+                        | otherwise = binding # (i, path # ["self",i])   -- TODO: "self" shouldn't be hardcoded.
+ 
+     -- TODO: This is all very confusing. Haskell packages refer to the Nixpkgs
+diff --git a/cabal2nix/src/Distribution/Nixpkgs/Haskell/FromCabal/License.hs b/cabal2nix/src/Distribution/Nixpkgs/Haskell/FromCabal/License.hs
+index 74a69f89..973b327c 100644
+--- a/src/Distribution/Nixpkgs/Haskell/FromCabal/License.hs
++++ b/src/Distribution/Nixpkgs/Haskell/FromCabal/License.hs
+@@ -65,7 +65,7 @@ fromSPDXLicense (SPDX.License expr) =
+             SPDX.Apache_2_0 -> Known "lib.licenses.asl20"
+             SPDX.BSL_1_0 -> Known "lib.licenses.boost"
+             SPDX.Beerware -> Known "lib.licenses.beerware"
+-            SPDX.NullBSD -> Known "lib.licenses.bsd0"
++            SPDX.N_0BSD -> Known "lib.licenses.bsd0"
+             SPDX.BSD_2_Clause -> Known "lib.licenses.bsd2"
+             SPDX.BSD_3_Clause -> Known "lib.licenses.bsd3"
+             SPDX.BSD_4_Clause -> Known "lib.licenses.bsdOriginal"

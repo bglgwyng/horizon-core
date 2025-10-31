@@ -6,8 +6,8 @@ mkDerivation {
   pname = "uuid-types";
   version = "1.0.6";
   sha256 = "7e0dd953483d6fd3ca49bcaed6b11f9e3c2787213479b2581e07747836b8357e";
-  revision = "1";
-  editedCabalFile = "19jmxffgqp10s4rwxdsrbk65wm8iqi3b8byhbkl8p41n1m848mjr";
+  revision = "3";
+  editedCabalFile = "183dz7p96r7da14064xkvdzxs66gzlxi26xca5m6yrypm20vdhjs";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

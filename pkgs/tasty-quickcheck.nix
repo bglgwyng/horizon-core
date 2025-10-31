@@ -5,8 +5,8 @@ mkDerivation {
   pname = "tasty-quickcheck";
   version = "0.11.1";
   sha256 = "e3d4de7455ed342f8874d84686def897b8a316ce198461da18106d8a1f63246a";
-  revision = "1";
-  editedCabalFile = "0l4ck9xqbylrdhyi0gwvws7jakn3qcyd146g9wwcqmjryzkzpj68";
+  revision = "4";
+  editedCabalFile = "13sn5bwvw04d7l3xv6mkj8mf6wyvhqqhabdqnb4xchzcc48akdxz";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

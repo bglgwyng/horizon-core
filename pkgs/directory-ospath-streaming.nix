@@ -3,8 +3,10 @@
 }:
 mkDerivation {
   pname = "directory-ospath-streaming";
-  version = "0.2.1";
-  sha256 = "45c56130594256f3bb0f77743804b4f6cf949a7ad19694fdd8a46047ea185706";
+  version = "0.3";
+  sha256 = "7e86ee4f4d17c98f4943ea3e224448563870123e19a5d0d2ab4b874ef5f10f42";
+  revision = "1";
+  editedCabalFile = "160q5cz246zla09nkg91jgwbfi1a8pz6zandfndqwf2dx2nsxgvd";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

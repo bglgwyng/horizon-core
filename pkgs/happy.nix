@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "happy";
-  version = "2.1.4";
-  sha256 = "6d71f93efc9e40d1573c6d9ffe2fea644ff2e7005628efca93cb229e5f3a6033";
+  version = "2.1.7";
+  sha256 = "9e390f0ab082d11d46598f6215b2f6e8253059721860f81082409091532d7e2a";
   isLibrary = false;
   isExecutable = true;
   enableSeparateDataOutput = false;

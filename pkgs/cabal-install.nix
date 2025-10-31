@@ -3,18 +3,18 @@
 , array, async, base, base16-bytestring, binary, bytestring
 , cabal-install-solver, containers, cryptohash-sha256, directory
 , echo, edit-distance, exceptions, filepath, hackage-security, lib
-, lukko, mtl, network-uri, open-browser, parsec, pretty
-, pretty-show, process, random, regex-base, regex-posix, resolv
-, safe-exceptions, semaphore-compat, stm, tagged, tar, tasty
+, mtl, network-uri, open-browser, parsec, pretty, pretty-show
+, process, random, regex-base, regex-posix, resolv, safe-exceptions
+, semaphore-compat, silently, stm, tagged, tar, tasty
 , tasty-expected-failure, tasty-golden, tasty-hunit
 , tasty-quickcheck, text, time, tree-diff, unix, zlib
 }:
 mkDerivation {
   pname = "cabal-install";
-  version = "3.14.1.1";
-  sha256 = "f11d364ab87fb46275a987e60453857732147780a8c592460eec8a16dbb6bace";
-  revision = "1";
-  editedCabalFile = "0yz85jln3nipglik8pn45kmbdn63i74xcll5yx5fdawlfrl4qav2";
+  version = "3.16.0.0";
+  sha256 = "282a499fe3beeee0a2a50dc1adf264c204a090873679e2753e0355d6cf6c561a";
+  revision = "2";
+  editedCabalFile = "1f8gi3v27hr4x2ydqa20ijqdcv3pm09lyykhqcaz8zy7dvz96xb0";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
@@ -22,16 +22,16 @@ mkDerivation {
     array async base base16-bytestring binary bytestring Cabal
     cabal-install-solver Cabal-syntax containers cryptohash-sha256
     directory echo edit-distance exceptions filepath hackage-security
-    HTTP lukko mtl network-uri open-browser parsec pretty process
-    random regex-base regex-posix resolv safe-exceptions
-    semaphore-compat stm tar text time unix zlib
+    HTTP mtl network-uri open-browser parsec pretty process random
+    regex-base regex-posix resolv safe-exceptions semaphore-compat stm
+    tar text time unix zlib
   ];
   executableHaskellDepends = [ base ];
   testHaskellDepends = [
     array base bytestring Cabal Cabal-described cabal-install-solver
     Cabal-QuickCheck Cabal-syntax Cabal-tests Cabal-tree-diff
     containers directory filepath mtl network-uri pretty-show process
-    QuickCheck random tagged tar tasty tasty-expected-failure
+    QuickCheck random silently tagged tar tasty tasty-expected-failure
     tasty-golden tasty-hunit tasty-quickcheck time tree-diff zlib
   ];
   enableLibraryProfiling = true;

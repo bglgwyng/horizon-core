@@ -1,18 +1,16 @@
-{ mkDerivation, auto-update, base, basement, bytestring, clock
-, crypto-token, lib, memory, psqueues, serialise, tls
+{ mkDerivation, auto-update, base, bytestring, clock, crypto-token
+, lib, memory, psqueues, serialise, tls
 }:
 mkDerivation {
   pname = "tls-session-manager";
-  version = "0.0.7";
-  sha256 = "cc1a23609aa426690493b31c464d0fd95a51e5ba04800eee8f067dc5b8650859";
-  revision = "1";
-  editedCabalFile = "16ipngf44pbzf9xdvh6khkjrjz860nd48f5lrzbi5dnbjhcd6vi2";
+  version = "0.0.8";
+  sha256 = "9c7f48b2251cdc4af35715bc012f9d243188a6b49f0fa01442efcb7955fd32da";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    auto-update base basement bytestring clock crypto-token memory
-    psqueues serialise tls
+    auto-update base bytestring clock crypto-token memory psqueues
+    serialise tls
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

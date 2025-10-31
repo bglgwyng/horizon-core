@@ -1,10 +1,10 @@
-{ mkDerivation, base, containers, deepseq, lib, process, random
-, splitmix, template-haskell, transformers
+{ mkDerivation, base, containers, deepseq, hint, lib, process
+, random, split, splitmix, template-haskell, transformers
 }:
 mkDerivation {
   pname = "QuickCheck";
-  version = "2.15.0.1";
-  sha256 = "a3b2216ddbaf481dbc82414b6120f8b726d969db3f0b51f20a7a45425ef36e7f";
+  version = "2.17.1.0";
+  sha256 = "0830434f54629d4d2f4751059556c94f9b3980fdd5466a7a19334a630c7b7937";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -12,7 +12,10 @@ mkDerivation {
     base containers deepseq random splitmix template-haskell
     transformers
   ];
-  testHaskellDepends = [ base containers deepseq process ];
+  testHaskellDepends = [
+    base containers deepseq hint process split template-haskell
+    transformers
+  ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;
