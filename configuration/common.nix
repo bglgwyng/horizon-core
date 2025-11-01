@@ -12,6 +12,8 @@ final: prev: {
 
   Cabal-tests = null;
 
+  doctest-parallel = null;
+
   hoogle = doJailbreak prev.hoogle;
 
   horizon-spec = doJailbreak prev.horizon-spec;
@@ -21,6 +23,8 @@ final: prev: {
   horizon-spec-lens = doJailbreak prev.horizon-spec-lens;
 
   horizon-spec-pretty = doJailbreak prev.horizon-spec-pretty;
+
+  quickcheck-instances = null;
 
   pgp-wordlist = overrideCabal
     (_:
