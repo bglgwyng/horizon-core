@@ -4,6 +4,10 @@ with pkgs.haskell.lib.compose;
 
 final: prev: {
 
+  serialise = prev.serialise.overrideAttrs (old : old // { patchFlags = ["--binary"]; });
+
+  turtle = prev.turtle.overrideAttrs (old : old // { patchFlags = ["--binary"]; });
+
   Cabal-QuickCheck = null;
 
   Cabal-described = null;
@@ -13,8 +17,6 @@ final: prev: {
   Cabal-tests = null;
 
   doctest-parallel = null;
-
-  hoogle = doJailbreak prev.hoogle;
 
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
 
