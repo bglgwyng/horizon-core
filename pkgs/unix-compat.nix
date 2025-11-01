@@ -1,16 +1,16 @@
-{ mkDerivation, HUnit, base, directory, extra, hspec, lib
-, monad-parallel, temporary, unix
+{ mkDerivation, HUnit, base, directory, hspec, lib, monad-parallel
+, temporary, unix
 }:
 mkDerivation {
   pname = "unix-compat";
-  version = "0.7.4";
-  sha256 = "689b3a960c8fe12910554aa5b739d5c4769c1d180ade20402fde2ed49db7eff4";
+  version = "0.7.4.1";
+  sha256 = "3f9611624a100c75e672d900e63fe7a0e595615a34e6605662edaff151e44054";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [ base unix ];
   testHaskellDepends = [
-    base directory extra hspec HUnit monad-parallel temporary
+    base directory hspec HUnit monad-parallel temporary
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

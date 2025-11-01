@@ -1,8 +1,8 @@
 { mkDerivation, auto-update, base, containers, lib, stm }:
 mkDerivation {
   pname = "time-manager";
-  version = "0.2.2";
-  sha256 = "d605d046f9c7e416e27d5e150d096a19556f14fdb317c47a1925179245cda9ea";
+  version = "0.2.3";
+  sha256 = "eeb7c33d3b4492af771db0061222239a29727ee68a786a0488b1dba0a63d68e8";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "os-string";
-  version = "2.0.7";
-  sha256 = "339c35fd3a290522f23de4e33528423cfd0b0a8f22946b0b9816a817b926cba0";
+  version = "2.0.8";
+  sha256 = "02794279dd30282e7b0d45a860dda50ee26a92b1461f5da4545f62dab4172686";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "crypton-x509-store";
-  version = "1.6.10";
-  sha256 = "cef0631c0dad9ca43984e51140f030e7de9a1f4bfd0b2223ed9c6d41fe4238b0";
+  version = "1.6.11";
+  sha256 = "03a991cc1241873435761b379eed94a4e899e0c4804df1719ea5b281903b781f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

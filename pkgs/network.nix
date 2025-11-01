@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "network";
-  version = "3.2.7.0";
-  sha256 = "68548e660632a3c09b230c33fe08cc880273372b485e65cbe7a717936de9728b";
+  version = "3.2.8.0";
+  sha256 = "51788e5eeb7d77264f260acd48df8055a4dbc2477e8d634a8493677bb15c5fc8";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "regex-tdfa";
-  version = "1.3.2.3";
-  sha256 = "8571bcf85825e503c768d2ffb868fc5ddccced06ad385228f1ed85ee6d32dc6f";
+  version = "1.3.2.5";
+  sha256 = "2e3dfb449a548484f7d3b4e2a1b1040b39be26c4f3182a47004dc5eddf028a78";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -13,8 +13,8 @@ mkDerivation {
     array base bytestring containers mtl parsec regex-base text
   ];
   testHaskellDepends = [
-    array base bytestring containers directory doctest-parallel
-    filepath mtl regex-base text utf8-string
+    array base bytestring directory doctest-parallel filepath
+    regex-base utf8-string
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
