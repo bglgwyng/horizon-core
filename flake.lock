@@ -20,11 +20,11 @@
         "nixpkgs-lib": "nixpkgs-lib"
       },
       "locked": {
-        "lastModified": 1759362264,
-        "narHash": "sha256-wfG0S7pltlYyZTM+qqlhJ7GMw2fTF4mLKCIVhLii/4M=",
+        "lastModified": 1760948891,
+        "narHash": "sha256-TmWcdiUUaWk8J4lpjzu4gCGxWY6/Ok7mOK4fIFfBuU4=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "758cf7296bee11f1706a574c77d072b8a7baa881",
+        "rev": "864599284fc7c0ba6357ed89ed5e2cd5040f0c04",
         "type": "github"
       },
       "original": {
@@ -38,11 +38,11 @@
         "nixpkgs-lib": "nixpkgs-lib_2"
       },
       "locked": {
-        "lastModified": 1759362264,
-        "narHash": "sha256-wfG0S7pltlYyZTM+qqlhJ7GMw2fTF4mLKCIVhLii/4M=",
+        "lastModified": 1760948891,
+        "narHash": "sha256-TmWcdiUUaWk8J4lpjzu4gCGxWY6/Ok7mOK4fIFfBuU4=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "758cf7296bee11f1706a574c77d072b8a7baa881",
+        "rev": "864599284fc7c0ba6357ed89ed5e2cd5040f0c04",
         "type": "github"
       },
       "original": {
@@ -135,18 +135,38 @@
         "url": "https://gitlab.horizon-haskell.net/nix/haskell-make-package-set"
       }
     },
+    "haskell-make-package-set_2": {
+      "locked": {
+        "lastModified": 1746113440,
+        "narHash": "sha256-rP0YO7m9ZmYV5T8QEWGt7ifx9OfWJlBeyBvd/SYT3eI=",
+        "ref": "refs/tags/0.1.0",
+        "rev": "4221feeca1175f1069f29826eeb860be0bc72f41",
+        "revCount": 1,
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/haskell-make-package-set"
+      },
+      "original": {
+        "ref": "refs/tags/0.1.0",
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/haskell-make-package-set"
+      }
+    },
     "horizon-build-packages": {
       "inputs": {
         "flake-parts": "flake-parts_2",
         "horizon-ghc": "horizon-ghc",
-        "nixpkgs": "nixpkgs_2"
+        "nixpkgs": [
+          "horizon-build-packages",
+          "horizon-ghc",
+          "nixpkgs"
+        ]
       },
       "locked": {
-        "lastModified": 1759928612,
-        "narHash": "sha256-dhcr9AsTjxCFtlqodRfjtU5hu4E6Kn/WbK9M2/Yc4O8=",
+        "lastModified": 1761998950,
+        "narHash": "sha256-9N3N9dP5eP2cFGADlP6o9vlzDrWfnbqurRWUi5qOi7M=",
         "ref": "lts/ghc-9.6.x",
-        "rev": "d133d954ff8b7491f39661d28b80faa137103a2a",
-        "revCount": 58,
+        "rev": "57a0a5d02caa0dc36ba5b8f03651c582eec0734b",
+        "revCount": 62,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages"
       },
@@ -161,7 +181,7 @@
         "flake-parts": "flake-parts_3",
         "get-flake": "get-flake",
         "ghc-common-hadrian": "ghc-common-hadrian",
-        "haskell-make-package-set": "haskell-make-package-set",
+        "haskell-make-package-set": "haskell-make-package-set_2",
         "horizon-gitlab-omnix-ci": "horizon-gitlab-omnix-ci",
         "horizon-supported-systems": "horizon-supported-systems",
         "import-tree": "import-tree",
@@ -185,19 +205,14 @@
     "horizon-ghc": {
       "inputs": {
         "horizon-flake-parts": "horizon-flake-parts",
-        "nixpkgs": [
-          "horizon-build-packages",
-          "horizon-ghc",
-          "horizon-flake-parts",
-          "nixpkgs"
-        ]
+        "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1759927921,
-        "narHash": "sha256-BHspYW7N/IZE+t5M9YxMxliLvjqCTsReM7/DpOnNY9E=",
+        "lastModified": 1761998048,
+        "narHash": "sha256-fIfDLUeFunl59xlAgIyVJJ5lq9FB2oiO5zBmgwUtA/4=",
         "ref": "lts/ghc-9.6.x",
-        "rev": "f73889a43dbdbf9a2417cdad846e4b95d10c89a9",
-        "revCount": 113,
+        "rev": "ca7b04da87d21374d7ee6e9b70dd75f59f069b7c",
+        "revCount": 119,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/ghc/horizon-ghc"
       },
@@ -320,32 +335,16 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1759831965,
-        "narHash": "sha256-vgPm2xjOmKdZ0xKA6yLXPJpjOtQPHfaZDRtH+47XEBo=",
-        "owner": "nixos",
+        "lastModified": 1761907660,
+        "narHash": "sha256-kJ8lIZsiPOmbkJypG+B5sReDXSD1KGu2VEPNqhRa/ew=",
+        "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "c9b6fb798541223bbb396d287d16f43520250518",
+        "rev": "2fb006b87f04c4d3bdf08cfdbc7fab9c13d94a15",
         "type": "github"
       },
       "original": {
-        "owner": "nixos",
+        "owner": "NixOS",
         "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_3": {
-      "locked": {
-        "lastModified": 1759919668,
-        "narHash": "sha256-V3ODOgG4CP1IKvlXnlEA6fdycNwpS/CA1TYCUKYo9G0=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "054e2d254162b5ee0f82299ff7557cb46a0aedcc",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "haskell-updates",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -353,8 +352,12 @@
     "root": {
       "inputs": {
         "flake-parts": "flake-parts",
+        "haskell-make-package-set": "haskell-make-package-set",
         "horizon-build-packages": "horizon-build-packages",
-        "nixpkgs": "nixpkgs_3"
+        "nixpkgs": [
+          "horizon-build-packages",
+          "nixpkgs"
+        ]
       }
     }
   },
