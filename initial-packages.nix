@@ -506,8 +506,6 @@ self: with pkgs.haskell.lib; {
 
   ordered-containers = f self "ordered-containers" (self.callPackage (./pkgs/ordered-containers.nix) { });
 
-  os-string = f self "os-string" (self.callPackage (./pkgs/os-string.nix) { });
-
   parallel = f self "parallel" (self.callPackage (./pkgs/parallel.nix) { });
 
   parsec-class = f self "parsec-class" (self.callPackage (./pkgs/parsec-class.nix) { });
