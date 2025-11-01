@@ -6,8 +6,8 @@ mkDerivation {
   pname = "free";
   version = "5.2";
   sha256 = "72867f7c89173263765736e8d395e94291f1aaea626ecb1d673d72ce90b94f89";
-  revision = "5";
-  editedCabalFile = "0vn4rk8gw60571j4smw8x7jldigj3i84jr0rycxlkag94w6rrr1i";
+  revision = "7";
+  editedCabalFile = "0h43xp4f38bpxhs5s06x1jw6d6zv55hhyhj6cmdbmfw7d6k94fbz";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -4,21 +4,20 @@
 , cryptohash-sha256, data-fix, deepseq, directory, doctest, dotgen
 , either, exceptions, filepath, foldl, generic-random, half
 , hashable, haskeline, http-client, http-client-tls, http-types
-, indexed-traversable, lens-family-core, lib, megaparsec, mmorph
-, mockery, mtl, network-uri, optparse-applicative
+, indexed-traversable, lib, megaparsec, microlens, microlens-mtl
+, mmorph, mockery, mtl, network-uri, optparse-applicative
 , parser-combinators, parsers, pretty-simple, prettyprinter
-, prettyprinter-ansi-terminal, profunctors, quickcheck-instances
-, repline, scientific, serialise, special-values, spoon, tasty
-, tasty-bench, tasty-expected-failure, tasty-hunit
-, tasty-quickcheck, tasty-silver, template-haskell, temporary, text
-, text-manipulate, text-short, th-lift-instances, time
-, transformers, turtle, unix, unix-compat, unordered-containers
-, vector
+, prettyprinter-ansi-terminal, quickcheck-instances, repline
+, scientific, serialise, special-values, spoon, tasty, tasty-bench
+, tasty-expected-failure, tasty-hunit, tasty-quickcheck
+, tasty-silver, template-haskell, temporary, text, text-manipulate
+, text-short, th-lift-instances, time, transformers, turtle, unix
+, unix-compat, unordered-containers, vector
 }:
 mkDerivation {
   pname = "dhall";
-  version = "1.42.2";
-  sha256 = "9a907dd95f4eefee9110f8090d83021371b6b301da315b5b2911c766e0c67b3b";
+  version = "1.42.3";
+  sha256 = "cbb5612d9c55b9b3fa07ab73b72e6445875a6f53283f29979f164a9b3b067a00";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = true;
@@ -28,11 +27,11 @@ mkDerivation {
     containers contravariant cryptohash-sha256 data-fix deepseq Diff
     directory dotgen either exceptions filepath half hashable haskeline
     http-client http-client-tls http-types indexed-traversable
-    lens-family-core megaparsec mmorph mtl network-uri
+    megaparsec microlens microlens-mtl mmorph mtl network-uri
     optparse-applicative parser-combinators parsers pretty-simple
-    prettyprinter prettyprinter-ansi-terminal profunctors repline
-    scientific serialise template-haskell text text-manipulate
-    text-short th-lift-instances time transformers unix unix-compat
+    prettyprinter prettyprinter-ansi-terminal repline scientific
+    serialise template-haskell text text-manipulate text-short
+    th-lift-instances time transformers unix unix-compat
     unordered-containers vector
   ];
   executableHaskellDepends = [
@@ -40,10 +39,10 @@ mkDerivation {
     base16-bytestring bytestring case-insensitive cborg cborg-json
     containers contravariant data-fix deepseq Diff directory dotgen
     either exceptions filepath half hashable haskeline
-    indexed-traversable lens-family-core megaparsec mmorph mtl
+    indexed-traversable megaparsec microlens microlens-mtl mmorph mtl
     network-uri optparse-applicative parser-combinators parsers
-    pretty-simple prettyprinter prettyprinter-ansi-terminal profunctors
-    repline scientific serialise template-haskell text text-manipulate
+    pretty-simple prettyprinter prettyprinter-ansi-terminal repline
+    scientific serialise template-haskell text text-manipulate
     text-short th-lift-instances time transformers unix unix-compat
     unordered-containers vector
   ];
@@ -53,9 +52,9 @@ mkDerivation {
     containers contravariant data-fix deepseq Diff directory doctest
     dotgen either exceptions filepath foldl generic-random half
     hashable haskeline http-client http-client-tls indexed-traversable
-    lens-family-core megaparsec mmorph mockery mtl network-uri
+    megaparsec microlens microlens-mtl mmorph mockery mtl network-uri
     optparse-applicative parser-combinators parsers pretty-simple
-    prettyprinter prettyprinter-ansi-terminal profunctors QuickCheck
+    prettyprinter prettyprinter-ansi-terminal QuickCheck
     quickcheck-instances repline scientific serialise special-values
     spoon tasty tasty-expected-failure tasty-hunit tasty-quickcheck
     tasty-silver template-haskell temporary text text-manipulate
@@ -67,10 +66,10 @@ mkDerivation {
     base16-bytestring bytestring case-insensitive cborg cborg-json
     containers contravariant data-fix deepseq Diff directory dotgen
     either exceptions filepath half hashable haskeline
-    indexed-traversable lens-family-core megaparsec mmorph mtl
+    indexed-traversable megaparsec microlens microlens-mtl mmorph mtl
     network-uri optparse-applicative parser-combinators parsers
-    pretty-simple prettyprinter prettyprinter-ansi-terminal profunctors
-    repline scientific serialise tasty-bench template-haskell text
+    pretty-simple prettyprinter prettyprinter-ansi-terminal repline
+    scientific serialise tasty-bench template-haskell text
     text-manipulate text-short th-lift-instances time transformers unix
     unix-compat unordered-containers vector
   ];

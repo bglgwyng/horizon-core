@@ -3,6 +3,8 @@ mkDerivation {
   pname = "singleton-bool";
   version = "0.1.8";
   sha256 = "261bf3d2b93b519a7901266af43d7d454b65aac4ac8fb4e113c68de4db131473";
+  revision = "1";
+  editedCabalFile = "1hbfb98zrk78cfbbw32yf9p37qy4m9q347ivy16jvr7s158kr1pj";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "pretty-simple";
-  version = "4.1.3.0";
-  sha256 = "2aab1db01cdb1cc7847b2d11d915ac80a7df8e12bc0e5567e5331a93b782d00e";
+  version = "4.1.4.0";
+  sha256 = "3a51aa5c987bba79c2bc75b14b28b2bcba7862f18162431811476512be2dae1f";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;

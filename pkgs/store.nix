@@ -1,23 +1,18 @@
 { mkDerivation, array, async, base, base-orphans, base64-bytestring
 , bifunctors, bytestring, cereal, cereal-vector, clock, containers
 , contravariant, criterion, cryptohash-sha1, deepseq, directory
-, fetchgit, filepath, free, ghc-prim, hashable, hspec
-, hspec-discover, hspec-smallcheck, integer-gmp, lib, lifted-base
-, monad-control, mono-traversable, nats, network, primitive
-, resourcet, safe, smallcheck, store-core, syb, template-haskell
-, text, th-lift, th-lift-instances, th-orphans, th-reify-many
-, th-utilities, time, transformers, unordered-containers, vector
+, filepath, free, ghc-prim, hashable, hspec, hspec-discover
+, hspec-smallcheck, integer-gmp, lib, lifted-base, monad-control
+, mono-traversable, nats, network, primitive, resourcet, safe
+, smallcheck, store-core, syb, template-haskell, text, th-lift
+, th-lift-instances, th-orphans, th-reify-many, th-utilities, time
+, transformers, unordered-containers, vector
 , vector-binary-instances, void, weigh
 }:
 mkDerivation {
   pname = "store";
-  version = "0.7.19";
-  src = fetchgit {
-    url = "https://github.com/jcmartin/store";
-    sha256 = "1mddyzphgwwsm15gkrxyfxn5zkpfalkbh49sbh6g88v1wp9ap95i";
-    rev = "1bf59ea022cb8a526b8782a431040ee55476c513";
-    fetchSubmodules = true;
-  };
+  version = "0.7.20";
+  sha256 = "20738f6befbed54259332c0615f03bb42289c00f6a39b818cd82770cdd4157fb";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

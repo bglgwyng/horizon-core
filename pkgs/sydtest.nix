@@ -6,8 +6,8 @@
 }:
 mkDerivation {
   pname = "sydtest";
-  version = "0.19.0.0";
-  sha256 = "004111930fe1855c3e01f7a748b2baac0f5f54465ad7ec1c1fee7011af19978b";
+  version = "0.22.0.0";
+  sha256 = "38c49966d20738b0d7416dbf8042ab8893318226aa1fa6061f205766184872bb";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

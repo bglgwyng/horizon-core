@@ -1,28 +1,26 @@
 { pkgs, haskellLib }:
 
+with pkgs.haskell.lib.compose;
+
 final: prev: {
 
-  Cabal-QuickCheck = null;
+  serialise = prev.serialise.overrideAttrs (old : old // { patchFlags = ["--binary"]; });
 
-  Cabal-tests = null;
+  turtle = prev.turtle.overrideAttrs (old : old // { patchFlags = ["--binary"]; });
+
+  Cabal-QuickCheck = null;
 
   Cabal-described = null;
 
   Cabal-tree-diff = null;
 
-  crypto-api-tests = null;
+  Cabal-tests = null;
 
   doctest-parallel = null;
 
-  hfsevents = null;
-
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
 
-  test-framework = null;
-
-  test-framework-hunit = null;
-
-  test-framework-quickcheck2 = null;
+  quickcheck-instances = null;
 
   test-framework-th = null;
 

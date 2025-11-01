@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "th-utilities";
-  version = "0.2.5.1";
-  sha256 = "32edc635202f3dae63b3cd5568d4d562b176e56bb3507e4163a3031ae0967a4f";
+  version = "0.2.5.2";
+  sha256 = "96627114f5ff49fd60ba3163fc400f86fd5d25d0356fe30c5d5f16309de58ed8";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

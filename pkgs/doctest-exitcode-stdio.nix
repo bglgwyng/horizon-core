@@ -3,10 +3,8 @@
 }:
 mkDerivation {
   pname = "doctest-exitcode-stdio";
-  version = "0.0";
-  sha256 = "1dec779d5e67ea46c8b0d69d454e0717383654e87323bdebc2bc0a8cb33f6cbc";
-  revision = "2";
-  editedCabalFile = "0gfnxkbm126m0d4pnqgl5ca6ab8x5p1vpbxjxgz1sxczablsmk5b";
+  version = "0.0.0.1";
+  sha256 = "73b7747859fc37a4271e6f5d5039edb0c7adbdc5b83323d9c5dbc74778ece54d";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

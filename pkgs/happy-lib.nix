@@ -1,8 +1,8 @@
 { mkDerivation, array, base, containers, lib, mtl, transformers }:
 mkDerivation {
   pname = "happy-lib";
-  version = "2.1.4";
-  sha256 = "7eeb499c69291c18c317e59ade03979c61f6225e68caba901c7d7b417d9bfa8a";
+  version = "2.1.7";
+  sha256 = "f625b2c4a3f2b5fafa3c560fa8757502cc8de83d9a84c2692fc943380900f269";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = true;
