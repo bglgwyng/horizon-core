@@ -7,8 +7,8 @@
 }:
 mkDerivation {
   pname = "hpack";
-  version = "0.38.1";
-  sha256 = "6a3d315b57a87604a0e9f7c123b27c3c0408d03c5fcd259e36992c19ca7a1e0f";
+  version = "0.38.2";
+  sha256 = "a661ec06c62aa4d7bff7d82b888936017e70e5e6e63b3ca697d3d17787cb87bc";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;

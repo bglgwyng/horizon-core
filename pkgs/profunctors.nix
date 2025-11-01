@@ -3,10 +3,8 @@
 }:
 mkDerivation {
   pname = "profunctors";
-  version = "5.6.2";
-  sha256 = "65955d7b50525a4a3bccdab1d982d2ae342897fd38140d5a94b5ef3800d8c92a";
-  revision = "3";
-  editedCabalFile = "0y2g5dhmvkbd8zsckpgxd1g4hr3g56g0iqi6crjjc8wqd12bly71";
+  version = "5.6.3";
+  sha256 = "b9c6f427368d2e811e4c48b59005218672458fd2f00a02cbefb8be9c751c0ef3";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

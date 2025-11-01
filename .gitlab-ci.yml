@@ -16,8 +16,6 @@ build:
          - cabal-install
          - cabal2nix
          - dhall
-         - dhall-docs
-         - dhall-nixpkgs
          - hoogle
          - horizon-gen-nix
          - hpack

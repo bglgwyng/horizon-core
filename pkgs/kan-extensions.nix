@@ -4,10 +4,8 @@
 }:
 mkDerivation {
   pname = "kan-extensions";
-  version = "5.2.6";
-  sha256 = "fa82283c1c9ac3dc0951b7ca9f5b2e6f13d8331c20154ebb222b509824eeeccc";
-  revision = "1";
-  editedCabalFile = "0cq87wbjx4zppyxamqqcy2hsahs3n3k23qnp6q7lrh5303wp5fg0";
+  version = "5.2.7";
+  sha256 = "c323acff95cdef6516f2f1a733a1f00f7e0caa1b7061f8831ed82e18fd37e158";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
