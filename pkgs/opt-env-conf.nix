@@ -6,8 +6,8 @@
 }:
 mkDerivation {
   pname = "opt-env-conf";
-  version = "0.8.0.0";
-  sha256 = "ccbf3d4f2c6c2fe0ca03eff672e096d1b97398938e543bc700b47730c3f6ca71";
+  version = "0.11.0.0";
+  sha256 = "72a46146b6be244f46ee95e3f27911c0128867b5a50f675695938eb6976f334f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

@@ -1,20 +1,20 @@
 { mkDerivation, async, base, base64-bytestring, bytestring, hspec
-, hspec-discover, lib, process, stm, temporary, transformers
+, hspec-discover, lib, process, stm, temporary, text, transformers
 , unliftio-core
 }:
 mkDerivation {
   pname = "typed-process";
-  version = "0.2.12.0";
-  sha256 = "4cee3d3ae851de720f40ce671510c04b7938ca76552952bd7c5e8b1bec161be1";
+  version = "0.2.13.0";
+  sha256 = "9400966013b541df2e54ac8d57c3a670fc28bde2be87767ce98f13bbe2aa43a0";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    async base bytestring process stm transformers unliftio-core
+    async base bytestring process stm text transformers unliftio-core
   ];
   testHaskellDepends = [
     async base base64-bytestring bytestring hspec process stm temporary
-    transformers unliftio-core
+    text transformers unliftio-core
   ];
   testToolDepends = [ hspec-discover ];
   enableLibraryProfiling = true;

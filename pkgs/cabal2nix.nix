@@ -1,21 +1,22 @@
-{ mkDerivation, Cabal, aeson, ansi-wl-pprint, base, bytestring
-, containers, deepseq, directory, distribution-nixpkgs, filepath
-, hackage-db, hopenssl, hpack, language-nix, lens, lib, monad-par
-, monad-par-extras, mtl, optparse-applicative, pretty, process
-, split, tasty, tasty-golden, text, time, transformers, yaml
+{ mkDerivation, Cabal, aeson, ansi-terminal, ansi-wl-pprint, base
+, bytestring, containers, deepseq, directory, distribution-nixpkgs
+, filepath, hackage-db, hopenssl, hpack, language-nix, lens, lib
+, monad-par, monad-par-extras, mtl, optparse-applicative, pretty
+, process, split, tasty, tasty-golden, text, time, transformers
+, yaml
 }:
 mkDerivation {
   pname = "cabal2nix";
-  version = "2.19.1";
-  sha256 = "e0dba35dba0917f4663ba3aee131341dcbf2241112227e07e4d4cfbe37f667b2";
+  version = "2.20.1";
+  sha256 = "7231de9ed1c4674ba3daf519629de891dbd36181412ef5ea09c85def6a86387a";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    aeson ansi-wl-pprint base bytestring Cabal containers deepseq
-    directory distribution-nixpkgs filepath hackage-db hopenssl hpack
-    language-nix lens optparse-applicative pretty process split text
-    time transformers yaml
+    aeson ansi-terminal ansi-wl-pprint base bytestring Cabal containers
+    deepseq directory distribution-nixpkgs filepath hackage-db hopenssl
+    hpack language-nix lens optparse-applicative pretty process split
+    text time transformers yaml
   ];
   executableHaskellDepends = [
     aeson base bytestring Cabal containers directory

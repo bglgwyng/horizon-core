@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "hspec-discover";
-  version = "2.11.11";
-  sha256 = "68aad42b59175632d7b6b0a5741b93f46ccd34b9a950c3dd7b2ea18ced4f2995";
+  version = "2.11.14";
+  sha256 = "8d6717b205a26e31b22e70f6cf8badb32203264ed9ca7c3c87992e062cb543ae";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;

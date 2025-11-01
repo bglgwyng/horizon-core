@@ -1,21 +1,27 @@
-{ mkDerivation, Glob, base, bytestring, containers, filepath
-, hedgehog, hspec, hspec-core, lib, tasty, tasty-golden
-, tasty-hedgehog, tasty-hspec, tasty-hunit, tasty-quickcheck
-, tasty-smallcheck
+{ mkDerivation, Glob, ansi-terminal, base, bytestring, containers
+, directory, filepath, hedgehog, hspec, hspec-core, lib, process
+, tasty, tasty-expected-failure, tasty-golden, tasty-hedgehog
+, tasty-hspec, tasty-hunit, tasty-quickcheck, tasty-smallcheck
+, temporary
 }:
 mkDerivation {
   pname = "tasty-discover";
-  version = "5.0.1";
-  sha256 = "8c13872fca63445966aff82411ec94f0b55b3107593697df5a7edbbdd8026d90";
+  version = "5.1.0";
+  sha256 = "2ee6ab127e0457be1ead3fde35267d7af141199e960d03f2deb8c56128f1d778";
+  revision = "1";
+  editedCabalFile = "1bac8ll0im08w7n5hj43fkjpilcax9bz0kbq0nr690lh49ws2353";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ base containers filepath Glob tasty ];
+  libraryHaskellDepends = [
+    base containers directory filepath Glob tasty
+  ];
   executableHaskellDepends = [ base filepath ];
   testHaskellDepends = [
-    base bytestring containers hedgehog hspec hspec-core tasty
+    ansi-terminal base bytestring containers directory filepath
+    hedgehog hspec hspec-core process tasty tasty-expected-failure
     tasty-golden tasty-hedgehog tasty-hspec tasty-hunit
-    tasty-quickcheck tasty-smallcheck
+    tasty-quickcheck tasty-smallcheck temporary
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
