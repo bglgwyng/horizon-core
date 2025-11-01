@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "atomic-write";
-  version = "0.2.1.0";
-  sha256 = "44cded44a73fe10222198c13339e53f8b14420252d8cf84c196cd7323382b539";
+  version = "0.2.1.1";
+  sha256 = "0a0af713bc225999b0218c98e4cdcb16b0613a0dd064ff40810b76b3d8df2916";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

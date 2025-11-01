@@ -4,59 +4,14 @@ with haskellLib;
 
 final: prev: {
 
-  QuickCheck = overrideCabal
+  horizon-gen-nix = overrideCabal
     (_:
       {
         patches = [
-          ./patches/QuickCheck/01.patch
+          ./patches/horizon-gen-nix/01.patch
         ];
       })
-    prev.QuickCheck;
-
-  cabal2nix = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/cabal2nix/01.patch
-        ];
-      })
-    prev.cabal2nix;
-
-  dhall = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/dhall/01.patch
-        ];
-      })
-    prev.dhall;
-
-  feedback = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/feedback/01.patch
-        ];
-      })
-    prev.feedback;
-
-  fingertree-psqueue = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/fingertree-psqueue/01.patch
-        ];
-      })
-    prev.fingertree-psqueue;
-
-  fsnotify = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/fsnotify/01.patch
-        ];
-      })
-    prev.fsnotify;
+    prev.horizon-gen-nix;
 
   hpack = overrideCabal
     (_:
@@ -67,23 +22,14 @@ final: prev: {
       })
     prev.hpack;
 
-  language-haskell-extract = overrideCabal
+  integer-logarithms = overrideCabal
     (_:
       {
         patches = [
-          ./patches/language-haskell-extract/01.patch
+          ./patches/integer-logarithms/01.patch
         ];
       })
-    prev.language-haskell-extract;
-
-  nothunks = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/nothunks/01.patch
-        ];
-      })
-    prev.nothunks;
+    prev.integer-logarithms;
 
   pgp-wordlist = overrideCabal
     (_:
@@ -93,5 +39,31 @@ final: prev: {
         ];
       })
     prev.pgp-wordlist;
+
+  serialise = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/serialise/01.patch
+        ];
+      })
+    prev.serialise;
+
+  time = overrideCabal
+    (_:
+      {
+        patches = [
+        ];
+      })
+    prev.time;
+
+  turtle = overrideCabal
+    (_:
+      {
+        patches = [
+          ./patches/turtle/01.patch
+        ];
+      })
+    prev.turtle;
 
 }

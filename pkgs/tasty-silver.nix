@@ -1,23 +1,22 @@
-{ mkDerivation, ansi-terminal, async, base, bytestring, containers
-, deepseq, directory, filepath, lib, mtl, optparse-applicative
-, process, process-extras, regex-tdfa, silently, stm, tagged, tasty
-, tasty-hunit, temporary, text, transformers
+{ mkDerivation, ansi-terminal, base, bytestring, containers
+, directory, filepath, lib, mtl, optparse-applicative, process
+, process-extras, regex-tdfa, silently, stm, tagged, tasty
+, tasty-hunit, temporary, text
 }:
 mkDerivation {
   pname = "tasty-silver";
-  version = "3.3.2";
-  sha256 = "af28067d9fc76f44668659dc932d323766ccb567371d0ea7dda419426d774dfb";
+  version = "3.3.2.1";
+  sha256 = "2738ab6096f224167ce1f68a99888a2d1cff78a820401b5b63f4553fcd298307";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
   libraryHaskellDepends = [
-    ansi-terminal async base bytestring containers deepseq directory
-    filepath mtl optparse-applicative process process-extras regex-tdfa
-    silently stm tagged tasty temporary text transformers
+    ansi-terminal base bytestring containers directory filepath mtl
+    optparse-applicative process process-extras regex-tdfa silently stm
+    tagged tasty temporary text
   ];
   testHaskellDepends = [
-    base directory filepath process silently tasty tasty-hunit
-    temporary transformers
+    base directory filepath silently tasty tasty-hunit temporary
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;

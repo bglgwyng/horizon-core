@@ -1,8 +1,8 @@
 { mkDerivation, HTTP, base, lib }:
 mkDerivation {
   pname = "js-jquery";
-  version = "3.3.1";
-  sha256 = "e0e0681f0da1130ede4e03a051630ea439c458cb97216cdb01771ebdbe44069b";
+  version = "3.7.1";
+  sha256 = "a087fa01a1c52f5386d43f5355f64841c5a4b56b53720090d66b5aa00bfeb106";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = true;

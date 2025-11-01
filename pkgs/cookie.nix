@@ -4,8 +4,8 @@
 }:
 mkDerivation {
   pname = "cookie";
-  version = "0.5.0";
-  sha256 = "0e51fe7090f8fbcd844bb7d1b7d9ed95b18ed3136a44836a9ce35f0a72a61a9d";
+  version = "0.5.1";
+  sha256 = "1adde62726e3a3bbe147c02514fe0c4f5f2c5a2ff63842deac10c451a2a6f7a0";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -23,7 +23,7 @@ mkDerivation {
   doCheck = false;
   doBenchmark = false;
   hyperlinkSource = false;
-  homepage = "http://github.com/snoyberg/cookie";
+  homepage = "https://github.com/snoyberg/cookie";
   description = "HTTP cookie parsing and rendering";
   license = lib.licenses.mit;
   broken = false;

@@ -1,14 +1,12 @@
-{ mkDerivation, array, base, containers, deepseq, ghc-prim, lib }:
+{ mkDerivation, array, base, containers, deepseq, lib }:
 mkDerivation {
   pname = "parallel";
-  version = "3.2.2.0";
-  sha256 = "170453a71a2a8b31cca63125533f7771d7debeb639700bdabdd779c34d8a6ef6";
-  revision = "8";
-  editedCabalFile = "0c9ychx28pzxdmfz3d3l170zdwd180galkbs901za5pzzl3hpkxr";
+  version = "3.3.0.0";
+  sha256 = "47c21e778d8e8ebf657aa72fd30e189e71ffddb188660e9d09ca9062d7541791";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
-  libraryHaskellDepends = [ array base containers deepseq ghc-prim ];
+  libraryHaskellDepends = [ array base containers deepseq ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
   doHaddock = true;

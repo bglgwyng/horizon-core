@@ -3,8 +3,8 @@
 }:
 mkDerivation {
   pname = "microlens-th";
-  version = "0.4.3.16";
-  sha256 = "8770b1248443c6bcb465b3c7b1359633a90cd25c1b32c7875353910ec0cfa4bd";
+  version = "0.4.3.18";
+  sha256 = "417ef41008ceab2a67bb008f364376b96224594e6e999499c083cab081b0ed8b";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
