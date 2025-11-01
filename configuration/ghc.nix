@@ -6,7 +6,6 @@ let
 in
 
 self: super: {
-  llvmPackages = lib.dontRecurseIntoAttrs self.ghc.llvmPackages;
 
   # Disable GHC core libraries.
   Cabal = null;
@@ -20,6 +19,7 @@ self: super: {
   directory = null;
   exceptions = null;
   filepath = null;
+  file-io = null;
   ghc-bignum = null;
   ghc-boot = null;
   ghc-boot-th = null;

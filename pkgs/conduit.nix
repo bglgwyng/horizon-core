@@ -6,8 +6,8 @@
 }:
 mkDerivation {
   pname = "conduit";
-  version = "1.3.6";
-  sha256 = "33e69a48c742b20c57a854ca9ab9e6e217d5f37387aebbd8f6c068591ede518d";
+  version = "1.3.6.1";
+  sha256 = "69902af03ea7e4cb982fa83da42afe36973b62d0a52ea140ae5362e52854ba3f";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

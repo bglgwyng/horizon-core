@@ -6,8 +6,10 @@
 }:
 mkDerivation {
   pname = "hspec-core";
-  version = "2.11.11";
-  sha256 = "c23bce761ae9a08da7a0f63b4fc5ee57d90fed2a6037dd1836829eea7a52c39b";
+  version = "2.11.14";
+  sha256 = "2909fdae00bfb0fd0e995e8da44a7c54591615af50aaca3ad135523f25dbcb42";
+  revision = "1";
+  editedCabalFile = "0s41xy88mkbxhbf93gdxb23vxr4vaip58519j2c8slz6cmvs0mq5";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

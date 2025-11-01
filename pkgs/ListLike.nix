@@ -1,11 +1,11 @@
 { mkDerivation, HUnit, QuickCheck, array, base, bytestring
-, containers, deepseq, dlist, fmlist, lib, random, text
-, utf8-string, vector
+, containers, deepseq, dlist, fmlist, lib, text, utf8-string
+, vector
 }:
 mkDerivation {
   pname = "ListLike";
-  version = "4.7.8.2";
-  sha256 = "ad637af1a0241934e33e6b43ad5b3f1c4a96f84be392a7aa6066f989d1aff9d4";
+  version = "4.7.8.4";
+  sha256 = "3bc7e503c204990b47cf977b9ffa498c564086165fba4700512afc6b5e3c69c4";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -14,8 +14,8 @@ mkDerivation {
     utf8-string vector
   ];
   testHaskellDepends = [
-    array base bytestring containers dlist fmlist HUnit QuickCheck
-    random text utf8-string vector
+    array base bytestring containers dlist fmlist HUnit QuickCheck text
+    utf8-string vector
   ];
   enableLibraryProfiling = true;
   enableExecutableProfiling = true;
