@@ -137,6 +137,22 @@
         "url": "https://gitlab.horizon-haskell.net/nix/gitlab-omnix-ci"
       }
     },
+    "haskell-make-package-set": {
+      "locked": {
+        "lastModified": 1746113440,
+        "narHash": "sha256-rP0YO7m9ZmYV5T8QEWGt7ifx9OfWJlBeyBvd/SYT3eI=",
+        "ref": "refs/tags/0.1.0",
+        "rev": "4221feeca1175f1069f29826eeb860be0bc72f41",
+        "revCount": 1,
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/haskell-make-package-set"
+      },
+      "original": {
+        "ref": "refs/tags/0.1.0",
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/haskell-make-package-set"
+      }
+    },
     "horizon-build-packages": {
       "inputs": {
         "flake-parts": [
@@ -152,11 +168,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1761210962,
-        "narHash": "sha256-7w2sbVsqriua7btAsUNr8AyS4s5Qscj3F/tsFqFmqEo=",
+        "lastModified": 1761997988,
+        "narHash": "sha256-dmgMQu/VAAH5gpaEVq2M0Ezo6CAmI7ZUgm19sWWhEC4=",
         "ref": "lts/ghc-9.14.x",
-        "rev": "e51a0f39ce3b4f9c75f178fc6a7134f061c0ee8d",
-        "revCount": 120,
+        "rev": "98abe16fbc314c6dc83ea29594ea56e9809c58af",
+        "revCount": 124,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages"
       },
@@ -176,11 +192,11 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1761167999,
-        "narHash": "sha256-xAmK0E/Rrk0S+gL9t53i2ef9YFiMeVSvrmBNIUR4xYk=",
+        "lastModified": 1761996090,
+        "narHash": "sha256-eTpox8rt+GPaVF4TKhdLsAwe/v29desDhb4YRNlsR24=",
         "ref": "lts/ghc-9.14.x",
-        "rev": "443d342f12de0594b0eb6270cf90323c9825e2f2",
-        "revCount": 128,
+        "rev": "872128290cbf1960c169b30a8f3211517286d2b1",
+        "revCount": 132,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/ghc/horizon-ghc"
       },
@@ -188,21 +204,6 @@
         "ref": "lts/ghc-9.14.x",
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/ghc/horizon-ghc"
-      }
-    },
-    "horizon-hoogle": {
-      "locked": {
-        "lastModified": 1701521742,
-        "narHash": "sha256-huf/95jYL7mY0AHSziJYXx4m/sP+G+YAbJb+Q5Ph/Jg=",
-        "ref": "refs/heads/master",
-        "rev": "ddf3b08c6458c1a9e0d881f968c050bc828b9b8e",
-        "revCount": 2,
-        "type": "git",
-        "url": "https://gitlab.horizon-haskell.net/nix/horizon-hoogle"
-      },
-      "original": {
-        "type": "git",
-        "url": "https://gitlab.horizon-haskell.net/nix/horizon-hoogle"
       }
     },
     "horizon-supported-systems": {
@@ -252,11 +253,11 @@
     },
     "import-tree_3": {
       "locked": {
-        "lastModified": 1752730890,
-        "narHash": "sha256-GES8fapSLGz36MMPRVNkSUWXUTtqvGQNXHjRmRLfJUY=",
+        "lastModified": 1761120675,
+        "narHash": "sha256-TEbh9zISiQcU82VwVoEbmXHnSGlUxTwvjJA9g9ErSDA=",
         "owner": "vic",
         "repo": "import-tree",
-        "rev": "6ebb8cb87987b20264c09296166543fd3761d274",
+        "rev": "a037ed2a58fc0ebed9e93b9ef79b0646e648f719",
         "type": "github"
       },
       "original": {
@@ -375,16 +376,16 @@
     },
     "nixpkgs_4": {
       "locked": {
-        "lastModified": 1761006120,
-        "narHash": "sha256-2AQ9B6L/thUbXKarBlVSrLh58+2dijAasIv+m4ixTSc=",
+        "lastModified": 1761907660,
+        "narHash": "sha256-kJ8lIZsiPOmbkJypG+B5sReDXSD1KGu2VEPNqhRa/ew=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "5c8ce67f93b9c2cf66127aafcbaa20f4eaf3a89e",
+        "rev": "2fb006b87f04c4d3bdf08cfdbc7fab9c13d94a15",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
-        "ref": "haskell-updates",
+        "ref": "nixos-unstable",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -392,8 +393,8 @@
     "root": {
       "inputs": {
         "flake-parts": "flake-parts",
+        "haskell-make-package-set": "haskell-make-package-set",
         "horizon-build-packages": "horizon-build-packages",
-        "horizon-hoogle": "horizon-hoogle",
         "nixpkgs": [
           "horizon-build-packages",
           "nixpkgs"
