@@ -19,7 +19,6 @@ self: super: {
   directory = null;
   exceptions = null;
   filepath = null;
-  file-io = null;
   ghc-bignum = null;
   ghc-boot = null;
   ghc-boot-th = null;

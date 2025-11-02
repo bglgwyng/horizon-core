@@ -270,7 +270,6 @@ let packages =
       , optional-args = H.callHackage "optional-args" "1.0.2"
       , optparse-applicative = H.callHackage "optparse-applicative" "0.18.1.0"
       , ordered-containers = H.callHackage "ordered-containers" "0.2.4"
-      , os-string = H.callHackage "os-string" "2.0.8"
       , parallel = H.callHackage "parallel" "3.2.2.0"
       , parsec-class = H.callHackage "parsec-class" "1.0.1.0"
       , parser-combinators = H.callHackage "parser-combinators" "1.3.0"

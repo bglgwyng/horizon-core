@@ -1006,10 +1006,6 @@
   , mapValue =
       "30a3b24fef9cc0cb810303fd3fb08535f07573853aa7ae5ac3ba09fff95f6d81"
   }
-, { mapKey = "os-string"
-  , mapValue =
-      "c77118ca774e0b6a4c67bd4e5a9f1aa77e870e68c83fddd55dcba9a5a7fc7ee7"
-  }
 , { mapKey = "parallel"
   , mapValue =
       "b7d98f43feff3a5e20d4e0cca1f43bc143d8e5aec9d762c0d1a0712812407f71"
