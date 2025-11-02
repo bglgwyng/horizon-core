@@ -9,16 +9,19 @@
 
   inputs = {
     flake-parts.url = "github:hercules-ci/flake-parts";
-    nixpkgs.follows = "horizon-build-packages/nixpkgs";
-    horizon-build-packages.url = "git+https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages?ref=lts/ghc-9.6.x";
+    gitlab-omnix-ci.url = "git+https://gitlab.horizon-haskell.net/nix/gitlab-omnix-ci";
     haskell-make-package-set.url = "git+https://gitlab.horizon-haskell.net/nix/haskell-make-package-set?ref=refs/tags/0.1.0";
+    horizon-build-packages.url = "git+https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages?ref=lts/ghc-9.6.x";
+    nixpkgs.follows = "horizon-build-packages/nixpkgs";
   };
 
   outputs = inputs:
     inputs.flake-parts.lib.mkFlake { inherit inputs; }
       {
+
         imports = [
           inputs.haskell-make-package-set.flakeModule
+          inputs.gitlab-omnix-ci.flakeModule
         ];
 
         systems = [
@@ -29,6 +32,15 @@
         ];
 
         perSystem = { pkgs, system, ... }: {
+          gitlab.ci.omnix = {
+            enable = system == "x86_64-linux";
+            cachix = "horizon";
+            systems = [
+              "x86_64-linux"
+              "aarch64-darwin"
+            ];
+          };
+
           haskell.packageSet =
 
             let
