@@ -9,26 +9,33 @@
 
   inputs = {
     flake-parts.url = "github:hercules-ci/flake-parts";
-    nixpkgs.follows = "horizon-build-packages/nixpkgs";
+    gitlab-omnix-ci.url = "git+https://gitlab.horizon-haskell.net/nix/gitlab-omnix-ci";
     horizon-build-packages.url = "git+https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages?ref=lts/ghc-9.14.x";
+    horizon-supported-systems.url = "git+https://gitlab.horizon-haskell.net/nix/horizon-supported-systems?ref=refs/tags/1.1.0";
     haskell-make-package-set.url = "git+https://gitlab.horizon-haskell.net/nix/haskell-make-package-set?ref=refs/tags/0.1.0";
+    nixpkgs.follows = "horizon-build-packages/nixpkgs";
   };
 
   outputs = inputs:
     inputs.flake-parts.lib.mkFlake { inherit inputs; }
-      {
+      ({config, ...}: {
+
         imports = [
+          inputs.gitlab-omnix-ci.flakeModule
           inputs.haskell-make-package-set.flakeModule
+          inputs.horizon-supported-systems.flakeModule
         ];
 
-        systems = [
-          "aarch64-darwin"
-          "aarch64-linux"
-          "x86_64-darwin"
-          "x86_64-linux"
-        ];
+        systems = config.horizon.systems.supported;
 
         perSystem = { pkgs, lib, system, ... }: {
+
+          gitlab.ci.omnix = {
+            enable = system == config.horizon.systems.ci.host;
+            cachix = "horizon";
+            systems = config.horizon.systems.ci.targets;
+          };
+
           haskell.packageSet =
 
             let
@@ -49,5 +56,5 @@
             };
 
         };
-      };
+      });
 }
