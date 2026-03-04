@@ -7,7 +7,6 @@
 
   perSystem = { pkgs, lib, system, ... }:
     let
-      modifiers = import ../modifiers.nix { inherit pkgs; };
       haskellLib = pkgs.haskell.lib;
     in
     {
@@ -15,7 +14,7 @@
         buildHaskellPackages = inputs.horizon-build-packages.legacyPackages.${system};
         enable = true;
         ghc = inputs.horizon-build-packages.packages.${system}.ghc;
-        initialPackages = { pkgs, ... }: import ../initial-packages.nix { inherit pkgs haskellLib; f = modifiers; };
+        initialPackages = import ../initial-packages.nix;
         # Get compilerConfig from horizon-ghc through horizon-build-packages
         inherit (inputs.horizon-ghc.lib) compilerConfig;
         # Compose configuration functions
