@@ -8,6 +8,7 @@
   };
 
   inputs = {
+    import-tree.url = "github:vic/import-tree";
     flake-parts.url = "github:hercules-ci/flake-parts";
     gitlab-omnix-ci.url = "git+https://gitlab.horizon-haskell.net/nix/gitlab-omnix-ci";
     horizon-build-packages.url = "git+https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages?ref=lts/ghc-9.10.x";
@@ -16,7 +17,7 @@
     nixpkgs.follows = "horizon-build-packages/nixpkgs";
   };
 
-  outputs = inputs:
+  outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; } (inputs.import-tree ./nix);
     inputs.flake-parts.lib.mkFlake { inherit inputs; }
       ({config, ...}: {
 
