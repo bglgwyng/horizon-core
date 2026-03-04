@@ -1,11 +1,11 @@
-{ inputs, ... }:
+{ config, inputs, ... }:
 
 {
   imports = [
     inputs.haskell-make-package-set.flakeModule
   ];
 
-  perSystem = { pkgs, system, configurationCommon, configurationDarwin, ... }:
+  perSystem = { pkgs, lib, system, ... }:
     let
       modifiers = import ../modifiers.nix { inherit pkgs; };
       haskellLib = pkgs.haskell.lib;
@@ -18,7 +18,12 @@
         initialPackages = { pkgs, ... }: import ../initial-packages.nix { inherit pkgs haskellLib; f = modifiers; };
         # Get compilerConfig from horizon-ghc through horizon-build-packages
         inherit (inputs.horizon-ghc.lib) compilerConfig;
-        inherit configurationCommon configurationDarwin;
+        # Compose configuration functions
+        configurationCommon = { pkgs, haskellLib }: lib.composeManyExtensions [
+          (config.flake.lib.configurationPatches { inherit haskellLib; })
+          (config.flake.lib.configurationCommon { inherit pkgs haskellLib; })
+        ];
+        configurationDarwin = config.flake.lib.configurationDarwin;
       };
     };
 }
