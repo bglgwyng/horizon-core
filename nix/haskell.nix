@@ -14,7 +14,7 @@
       haskell.packageSet = {
         buildHaskellPackages = inputs.horizon-build-packages.legacyPackages.${system};
         enable = true;
-        ghc = inputs.horizon-build-packages.packages.${system}.ghc;
+        inherit (inputs.horizon-build-packages.packages.${system}) ghc;
         initialPackages = { pkgs, ... }: import ../initial-packages.nix { inherit pkgs haskellLib; f = modifiers; };
         # Get compilerConfig from horizon-ghc through horizon-build-packages
         inherit (inputs.horizon-ghc.lib) compilerConfig;
@@ -23,7 +23,7 @@
           (config.flake.lib.configurationPatches { inherit haskellLib; })
           (config.flake.lib.configurationCommon { inherit pkgs haskellLib; })
         ];
-        configurationDarwin = config.flake.lib.configurationDarwin;
+        inherit (config.flake.lib) configurationDarwin;
       };
     };
 }
