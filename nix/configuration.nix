@@ -102,9 +102,9 @@ local: {
 
       final: prev: {
 
-        rdtsc = null;
-
         procex = null;
+
+        rdtsc = null;
 
       };
 
