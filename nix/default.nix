@@ -21,7 +21,8 @@ local: {
         enable = true;
         ghc = local.inputs.horizon-build-packages.packages.${system}.ghc;
         initialPackages = { pkgs, ... }: import ../initial-packages.nix { inherit pkgs haskellLib; f = modifiers; };
-        compilerConfig = import ../configuration/ghc.nix;
+        # Use compilerConfig from horizon-ghc (via horizon-build-packages)
+        inherit (local.inputs.horizon-build-packages.inputs.horizon-ghc.lib) compilerConfig;
         configurationCommon = { pkgs, haskellLib }: lib.composeManyExtensions [
           (import ../configuration/patches.nix { inherit haskellLib; })
           (import ../configuration/common.nix { inherit pkgs haskellLib; })
