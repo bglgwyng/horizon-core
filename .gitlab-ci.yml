@@ -1,10 +1,2 @@
 include:
-  - local: .gitlab/generated-ci.yml
-
-generate-flake-ci:
-  stage: .pre
-  script:
-    - nix run .#apps.x86_64-linux.gitlab-ci > .gitlab/generated-ci.yml
-  artifacts:
-    paths:
-      - .gitlab/generated-ci.yml
+  - remote: https://gitlab.horizon-haskell.net/nix/gitlab-ci/-/raw/0.3.0/remote/gitlab-ci.yml
