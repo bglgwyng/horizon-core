@@ -1,5 +1,5 @@
 { pkgs, ... }:
 
-with pkgs.haskell.lib.compose;
+with pkgs.lib;
 
 _: n: v: v
