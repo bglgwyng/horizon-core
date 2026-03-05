@@ -3,5 +3,5 @@
 with haskellLib;
 
 final: prev: {
-  # No patches needed for ghc-9.4.x
+  # No patches for ghc-9.4.x
 }
