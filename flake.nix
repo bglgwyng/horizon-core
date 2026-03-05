@@ -10,78 +10,12 @@
   inputs = {
     import-tree.url = "github:vic/import-tree";
     flake-parts.url = "github:hercules-ci/flake-parts";
-    lint-utils.url = "git+https://gitlab.nixica.dev/nix/lint-utils";
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+    gitlab-ci.url = "git+https://gitlab.horizon-haskell.net/nix/gitlab-ci?ref=refs/tags/0.8.0";
+    horizon-build-packages.url = "git+https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages?ref=lts/ghc-9.6.x";
+    horizon-supported-systems.url = "git+https://gitlab.horizon-haskell.net/nix/horizon-supported-systems?ref=refs/tags/1.1.0";
+    haskell-make-package-set.url = "git+https://gitlab.horizon-haskell.net/nix/haskell-make-package-set?ref=refs/tags/0.1.0";
+    nixpkgs.follows = "horizon-build-packages/nixpkgs";
   };
 
-  outputs =
-    inputs@
-    { self
-    , flake-parts
-    , lint-utils
-    , nixpkgs
-    , ...
-    }:
-    flake-parts.lib.mkFlake { inherit inputs; }
-      {
-        systems = [
-          "aarch64-darwin"
-          "aarch64-linux"
-          "x86_64-darwin"
-          "x86_64-linux"
-        ];
-        perSystem = { system, ... }:
-          let
-            pkgs = import nixpkgs { inherit system; config.allowUnfree = true; };
-            haskellLib = pkgs.haskell.lib.compose;
-          in
-          with haskellLib;
-          with pkgs.lib;
-          let
-
-            ghcData = builtins.fromJSON (builtins.readFile "${self}/ghc.json");
-
-            buildLegacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
-              buildHaskellPackages = pkgs.haskell.packages.ghc947;
-              compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
-              configurationArm = { pkgs, haskellLib }: self: super: { };
-              configurationCommon = import ./configuration/common.nix;
-              configurationDarwin = { pkgs, haskellLib }: self: super: { };
-              configurationNix = { pkgs, haskellLib }: self: super: { };
-              ghc = pkgs.haskell.compiler.ghc947;
-              inherit haskellLib;
-              initialPackages = import ./initial-packages.nix;
-              nonHackagePackages = self: super: { };
-            };
-
-            legacyPackages = pkgs.callPackage (nixpkgs + /pkgs/development/haskell-modules) {
-              buildHaskellPackages = buildLegacyPackages;
-              compilerConfig = pkgs.callPackage ./configuration/ghc.nix { inherit haskellLib; };
-              configurationArm = { pkgs, haskellLib }: self: super: { };
-              configurationCommon = import ./configuration/common.nix;
-              configurationDarwin = { pkgs, haskellLib }: self: super: { };
-              configurationNix = { pkgs, haskellLib }: self: super: { };
-              ghc = pkgs.haskell.compiler.ghc947;
-              inherit haskellLib;
-              initialPackages = import ./initial-packages.nix;
-              nonHackagePackages = self: super: { };
-            };
-
-            packages = filterAttrs (_: isDerivation) legacyPackages;
-
-          in
-          {
-
-            checks = with lint-utils.linters.${system}; {
-              dhall-format = dhall-format { src = self; };
-              nixpkgs-fmt = nixpkgs-fmt { src = self; find = "flake.nix"; };
-              stylish-haskell = stylish-haskell { src = self; };
-            };
-
-            inherit legacyPackages;
-
-            inherit packages;
-
-          };
-      };
+  outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; } (inputs.import-tree ./nix);
 }
