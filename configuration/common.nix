@@ -4,8 +4,6 @@ with pkgs.haskell.lib.compose;
 
 final: prev: {
 
-  serialise = prev.serialise.overrideAttrs (old : old // { patchFlags = ["--binary"]; });
-
   turtle = prev.turtle.overrideAttrs (old : old // { patchFlags = ["--binary"]; });
 
   Cabal-QuickCheck = null;

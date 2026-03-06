@@ -67,14 +67,8 @@ final: prev: {
       })
     prev.pgp-wordlist;
 
-  serialise = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/serialise/01.patch
-        ];
-      })
-    prev.serialise;
+  # serialise already uses jailbreak = true, so no patch needed
+  serialise = prev.serialise;
 
   time = overrideCabal
     (_:
