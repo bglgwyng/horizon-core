@@ -16,14 +16,7 @@ final: prev: {
 
   quickcheck-instances = null;
 
-  pgp-wordlist = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/pgp-wordlist-01.patch
-        ];
-      })
-    prev.pgp-wordlist;
+  pgp-wordlist = prev.pgp-wordlist;
 
   splitmix = prev.callPackage ../pkgs/splitmix.nix { inherit (pkgs) testu01; };
 
