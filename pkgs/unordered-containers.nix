@@ -1,12 +1,14 @@
 { mkDerivation, ChasingBottoms, HUnit, QuickCheck, base, bytestring
-, containers, deepseq, hashable, hashmap, lib, mtl, nothunks
-, random, tasty, tasty-bench, tasty-hunit, tasty-quickcheck
+, containers, deepseq, hashable, hashmap, lib, nothunks, random
+, tasty, tasty-bench, tasty-hunit, tasty-quickcheck
 , template-haskell
 }:
 mkDerivation {
   pname = "unordered-containers";
-  version = "0.2.20.1";
-  sha256 = "708a60513d6da61e09b60b9a486106af703a889b5b43472a27c3b60bf35246ab";
+  version = "0.2.21";
+  sha256 = "3b2ad1522b546e61960153257d1e5d239eeec5e83da847d5cb4d896a5bb7f9c0";
+  revision = "2";
+  editedCabalFile = "01anv9bqh3jw56cs9w5yyv93fp6c38fpf6l5rpscblvy6yrizpn5";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
@@ -16,7 +18,7 @@ mkDerivation {
     random tasty tasty-hunit tasty-quickcheck
   ];
   benchmarkHaskellDepends = [
-    base bytestring containers deepseq hashable hashmap mtl random
+    base bytestring containers deepseq hashable hashmap random
     tasty-bench
   ];
   enableLibraryProfiling = true;
