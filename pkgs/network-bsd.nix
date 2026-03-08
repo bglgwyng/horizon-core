@@ -3,8 +3,8 @@ mkDerivation {
   pname = "network-bsd";
   version = "2.8.1.0";
   sha256 = "d94961ca15c42c798d19cde540ec12b25cc43435fb95e682399d6c1a02022d4e";
-  revision = "5";
-  editedCabalFile = "00j8p4z1ymzh99lgy8lld0slc850xr6wfafj97bb1crvn0xgfzg2";
+  revision = "6";
+  editedCabalFile = "173jmmqfmqwv6am1yk127ixbdqzng9sjj45v9f9g3cvf3kw6fy6c";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

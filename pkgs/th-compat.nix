@@ -5,8 +5,8 @@ mkDerivation {
   pname = "th-compat";
   version = "0.1.4";
   sha256 = "d8f97ac14ab47b6b8a7b0fdb4ff95426322ec56badd01652ac15da4a44d4bab8";
-  revision = "3";
-  editedCabalFile = "1zrjfmbm9dm3mh3s4h6nb80ixwypkmc2dzgxim6b1jkjkj7inz9y";
+  revision = "4";
+  editedCabalFile = "0drd28785137wfwy2say899qviz5ck2nrnv85lyvihf1xiwwdwpm";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

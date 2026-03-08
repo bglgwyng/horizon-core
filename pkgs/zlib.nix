@@ -5,8 +5,8 @@ mkDerivation {
   pname = "zlib";
   version = "0.6.3.0";
   sha256 = "9eaa989ad4534438b5beb51c1d3a4c8f6a088fdff0b259a5394fbf39aaee04da";
-  revision = "4";
-  editedCabalFile = "0v8f3y0isi60c1ldmh5rvl08gjglwaqxs47csl8pi5bimxcpgsqr";
+  revision = "5";
+  editedCabalFile = "0mj3f7ql54p0pfa5a6q4xv4ci8xf00616ls0nyadpmlqbb4qilwn";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

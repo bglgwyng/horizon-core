@@ -4,8 +4,8 @@ mkDerivation {
   pname = "vector-th-unbox";
   version = "0.2.2";
   sha256 = "8aa4ca464e842706e5b5234b8242d1aafec9ee755659b0e3ff44ecde13a80149";
-  revision = "5";
-  editedCabalFile = "1mw2ssj6a772cvw2mf0r5qvz4blaq8k194p6bj0wnl1plr16r90b";
+  revision = "9";
+  editedCabalFile = "19ii0sr843crmlrbhysl4byfpkp2nlgd61icshm47gcl5nkcrrp9";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

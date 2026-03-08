@@ -7,6 +7,8 @@ mkDerivation {
   pname = "vector";
   version = "0.13.1.0";
   sha256 = "63f272279eab8ab9411a0fffb1252ac309b297313f8e33be9ebbc2f981edecee";
+  revision = "3";
+  editedCabalFile = "05x0h8vbn7h5aqqncxw2pdcphhb64mybc7fpfvvzhji7ljxaw117";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

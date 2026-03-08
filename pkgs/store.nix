@@ -13,6 +13,8 @@ mkDerivation {
   pname = "store";
   version = "0.7.18";
   sha256 = "e0a35b5143514a55bfa2ed4fe74132a9d842a29bc5d2bd289deea119e4816ee3";
+  revision = "1";
+  editedCabalFile = "1wqsr9hx5fxjhqhshffv2x4ahzr07gl2s3bbjipkms43yshrl5ab";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
