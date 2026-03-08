@@ -40,15 +40,6 @@ final: prev: {
       })
     prev.pgp-wordlist;
 
-  serialise = overrideCabal
-    (_:
-      {
-        patches = [
-          ./patches/serialise/01.patch
-        ];
-      })
-    prev.serialise;
-
   time = overrideCabal
     (_:
       {
