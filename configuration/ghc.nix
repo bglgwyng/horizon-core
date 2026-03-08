@@ -1,11 +1,6 @@
 { pkgs, haskellLib }:
 
-let
-  inherit (pkgs) fetchpatch lib;
-  inherit (lib) throwIfNot versionOlder;
-in
-
-self: super: {
+self: _super: {
   # Disable GHC core libraries.
   Cabal = null;
   Cabal-syntax = null;

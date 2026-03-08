@@ -2,4 +2,4 @@
 
 with pkgs.haskell.lib.compose;
 
-self: name: v: v
+_self: _name: v: v
