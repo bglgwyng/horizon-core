@@ -2,6 +2,6 @@
 
 with haskellLib;
 
-final: prev: {
+_final: _prev: {
   # No patches for ghc-9.4.x
 }
