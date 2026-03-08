@@ -2,4 +2,4 @@
 
 with pkgs.haskell.lib.compose;
 
-_: n: v: v
+_: _n: v: v

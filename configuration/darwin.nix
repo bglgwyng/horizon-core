@@ -1,6 +1,6 @@
-{ pkgs, haskellLib}: 
+{ pkgs, haskellLib }:
 
-final: prev: {
+_final: _prev: {
 
   rdtsc = null;
 
