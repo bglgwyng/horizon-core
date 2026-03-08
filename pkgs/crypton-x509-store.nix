@@ -6,6 +6,8 @@ mkDerivation {
   pname = "crypton-x509-store";
   version = "1.6.12";
   sha256 = "d7a0af5bdf1f1812fa21d1ebd91c2c02458ae82781ab19da052b65ba88e83c91";
+  revision = "2";
+  editedCabalFile = "12vwv645rjhnly31yziaawqqg6i4d7b39jybcl08n5ss73p6h8sc";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
