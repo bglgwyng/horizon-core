@@ -1,4 +1,4 @@
-{ pkgs, haskellLib}: 
+{ pkgs, haskellLib }:
 
 final: prev: {
 
