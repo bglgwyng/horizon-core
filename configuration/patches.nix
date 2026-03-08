@@ -2,8 +2,4 @@
 
 with haskellLib;
 
-final: prev: {
-
-
-
-}
+_final: _prev: { }

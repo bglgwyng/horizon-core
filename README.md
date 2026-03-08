@@ -1,15 +1,10 @@
-# Horizon Haskell Core (GHC 9.8.x Branch)
+# Horizon Haskell Core
 
 [horizon-haskell.net](https://horizon-haskell.net).
 
 Horizon is a haskell package set targetting new builds of GHC.
 
 This is the core subset required to bootstrap horizon-gen-nix.
-
-We currently maintain branches of this repository for
-
-GHC 9.8.x: lts/ghc-9.8.x
-GHC 9.6.x: lts/ghc-9.6.x
 
 ## Package Set Policy
 
@@ -23,9 +18,6 @@ This package set has the following policy:
 * The following applications must always build:
   * cabal-install
   * cabal2nix
-  * dhall
-  * dhall-docs
-  * dhall-nixpkgs
   * foliage
   * horizon-gen-nix
   * hpack
@@ -41,24 +33,27 @@ This package set has the following policy:
 Generating the nix expressions for the package set is a two step process.
 
 1. Edit the `horizon.dhall` file.
-2. Generate the nix expressions with `nix run develop/#horizon-gen-nix`.
-
-You can edit the `horizon.dhall` file in one of two ways: manually using a text
-editor, or programatically using `horizon-shell`.
-
-### Using horizon-shell.
-
-To use `horizon-shell`.
+2. Generate the nix expressions with [`horizon-gen-nix`](https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix):
 
 ```
-nix run develop/#horizon-shell
+nix run git+https://gitlab.horizon-haskell.net/haskell/horizon-gen-nix?ref=refs/tags/0.14.0
+```
+
+You can edit the `horizon.dhall` file in one of two ways: manually using a text
+editor, or programatically using [`horizon-shell`](https://gitlab.horizon-haskell.net/shells/horizon-shell).
+
+### Using horizon-shell
+
+To use `horizon-shell`:
+
+```
+nix run git+https://gitlab.horizon-haskell.net/shells/horizon-shell?ref=refs/tags/0.0.12
 ```
 
 This is a haskell interpreter with a few shortcut functions available. Running
 `tryToUpgradeEverything` will poll hackage for any potential updates and add
 them to the dhall file. This will only modify the dhall, not the nix
-expressions. You must remember to run `nix run develop/#horizon-gen-nix`
-afterwards.
+expressions. You must remember to run `horizon-gen-nix` afterwards.
 
 To quickly add a new package to the dhall, use the `addHackage` function. For example
 `addHackage "optics"`.
@@ -78,18 +73,10 @@ applied over the generated derivations.
 If you need to nullify libraries, use the `configuration/hacking.nix` overlay.
 Try to leave a note as to why this library has been nullified.
 
-## Feedback
+## Building and Testing
 
-To build all packages, run
-
-```
-nix run develop/#feedback -- build
-```
-
-## Hoogle
-
-To run a hoogle server containing the entire package set. Do
+To build all packages, use [`omnix`](https://github.com/juspay/omnix):
 
 ```
-nix run .#run-hoogle
+om ci run
 ```
