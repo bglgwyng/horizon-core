@@ -7,6 +7,8 @@ mkDerivation {
   pname = "cabal-install-solver";
   version = "3.12.1.0";
   sha256 = "71dba1d353e9039834573291eaefdb10d7cbc62ee0d81e7a53e9e8cf55225e7a";
+  revision = "1";
+  editedCabalFile = "0bai933mfjv0gazbbvvwaglzhgqnzdf3i1zl8r18cc9amwrh4rag";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
