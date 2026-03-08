@@ -2,7 +2,7 @@
 
 with haskellLib;
 
-final: prev: {
+_final: prev: {
 
   horizon-gen-nix = overrideCabal
     (_:
