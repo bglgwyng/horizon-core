@@ -6,6 +6,8 @@ mkDerivation {
   pname = "psqueues";
   version = "0.2.8.0";
   sha256 = "b36de238414845d5f0e8e521154e670b2129a21b98070a02fd6b7c873b46e462";
+  revision = "2";
+  editedCabalFile = "1qq7xd4pq69wf9vxkn2mdjsbc7wkrrx85y0l5iy60jrwz4hhya7c";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

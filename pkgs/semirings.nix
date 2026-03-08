@@ -5,8 +5,8 @@ mkDerivation {
   pname = "semirings";
   version = "0.6";
   sha256 = "99356619b137c7c4cf6597909be3c9df118f08a7dff4897549e350b95719059b";
-  revision = "1";
-  editedCabalFile = "1c06yhfa053sv3rfz0d72a33l5qb0xmj1b3hy2z7pzxrcay6g1yc";
+  revision = "2";
+  editedCabalFile = "1km8k2j0b7ym1c6gp8m4rx5y1vh8n27ff1w4l2g6865z0fg1d56l";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

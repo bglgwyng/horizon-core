@@ -9,8 +9,8 @@ mkDerivation {
   pname = "tree-diff";
   version = "0.3.0.1";
   sha256 = "40e67c9f7f21850f17ecc96ef983d833284626bbe3f43f2e8a0877ace9d472ae";
-  revision = "4";
-  editedCabalFile = "1m13fy6igixsjg02nx2hhlxmhy2isvx28b1wzmllsdd99lmdasy5";
+  revision = "5";
+  editedCabalFile = "167hw7jsvajj68g9inqrjkh6wj50yvvy2i6g97is31i6fhqifg09";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

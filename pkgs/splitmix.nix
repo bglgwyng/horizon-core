@@ -7,6 +7,8 @@ mkDerivation {
   pname = "splitmix";
   version = "0.1.0.5";
   sha256 = "9df07a9611ef45f1b1258a0b412f4d02c920248f69d2e2ce8ccda328f7e13002";
+  revision = "1";
+  editedCabalFile = "0yxp6jhbza30w829zjvp02458sj2aziz9h53yv3rc55z5alv9afa";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

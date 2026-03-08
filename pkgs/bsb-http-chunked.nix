@@ -6,8 +6,8 @@ mkDerivation {
   pname = "bsb-http-chunked";
   version = "0.0.0.4";
   sha256 = "148309e23eb8b261c1de374712372d62d8c8dc8ee504c392809c7ec33c0a0e7c";
-  revision = "3";
-  editedCabalFile = "15hg352id2f4x0dnvv47bdiz6gv5hp5a2mki9yzmhc7ajpk31mdd";
+  revision = "4";
+  editedCabalFile = "0fx431lgf3mhlg4fg9yqs49c43pwrypf4mdi7vx3q78vqdqp7khw";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;

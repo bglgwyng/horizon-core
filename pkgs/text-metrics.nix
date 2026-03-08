@@ -5,8 +5,8 @@ mkDerivation {
   pname = "text-metrics";
   version = "0.3.2";
   sha256 = "bdd730a8f1ebc98a2d56edd73d94ebba6062ee1b49d4d019ffc2c37eaadd836e";
-  revision = "3";
-  editedCabalFile = "1hdxv7jka6x7d621cxn4r802w4rip45calmvjrb8aar34dshkg4q";
+  revision = "4";
+  editedCabalFile = "1blvnlylfs5s91q4n48la7pcl2sz5gajmjdx9jagcml5nmsnirqq";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
