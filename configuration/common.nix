@@ -2,7 +2,7 @@
 
 with pkgs.haskell.lib.compose;
 
-final: prev: {
+_final: prev: {
 
   bytestring-handle = null;
 
