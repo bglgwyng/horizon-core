@@ -12,8 +12,8 @@ mkDerivation {
   pname = "cabal-install";
   version = "3.10.3.0";
   sha256 = "a8e706f0cf30cd91e006ae8b38137aecf65983346f44d0cba4d7a60bbfa3da9e";
-  revision = "1";
-  editedCabalFile = "1w3i7rss9q7kyiy0rhxn88w7blx1v19mqkfm0pbdwg9bv0qbv96k";
+  revision = "3";
+  editedCabalFile = "0ircvkjjwrdwpa9c6h06ivxg9q60xh5i1fg85yy9qhkxh1krl4y0";
   isLibrary = true;
   isExecutable = true;
   enableSeparateDataOutput = false;
