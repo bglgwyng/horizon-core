@@ -6,8 +6,8 @@
 }:
 mkDerivation {
   pname = "rio";
-  version = "0.1.23.0";
-  sha256 = "2cb20097bb4506a5c47c9907391139617df212e662ee488c8fe22088b9912b21";
+  version = "0.1.24.0";
+  sha256 = "c9e3090eccc19eb4e8c134a0197237c635c620b3adf3163221dcb9ddb167d9bf";
   isLibrary = true;
   isExecutable = false;
   enableSeparateDataOutput = false;
