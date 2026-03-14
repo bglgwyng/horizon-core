@@ -1,6 +1,6 @@
-{ inputs, ... }: {
+local: {
   imports = [
-    inputs.horizon-flake-parts.flakeModule
+    local.inputs.horizon-flake-parts.flakeModule
   ];
 
   horizon.systems.supported.enable = true;
