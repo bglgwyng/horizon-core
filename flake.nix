@@ -1,5 +1,4 @@
 {
-
   description = "A Haskell package set for the Horizon Haskell toolchain.";
 
   nixConfig = {
@@ -8,12 +7,11 @@
   };
 
   inputs = {
-    flake-parts.url = "github:hercules-ci/flake-parts";
-    import-tree.url = "github:vic/import-tree";
-    horizon-flake-parts.url = "git+https://gitlab.horizon-haskell.net/nix/horizon-flake-parts?ref=refs/tags/0.12.1";
     horizon-build-packages.url = "git+https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages?ref=lts/ghc-9.6.x";
+    horizon-flake-parts.url = "git+https://gitlab.horizon-haskell.net/nix/horizon-flake-parts?ref=refs/tags/0.18.0";
+    nixica.follows = "horizon-flake-parts/nixica";
     nixpkgs.follows = "horizon-build-packages/nixpkgs";
   };
 
-  outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; } (inputs.import-tree ./nix);
+  outputs = inputs: inputs.nixica.lib.mkFlake { inherit inputs; modules = ./nix; ci.modules = ./ci/nix; };
 }
