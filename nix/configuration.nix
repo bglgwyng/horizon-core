@@ -1,11 +1,5 @@
-{ inputs, ... }: {
-  imports = [
-    inputs.horizon-flake-parts.flakeModule
-  ];
-
+_local: {
   horizon.systems.supported.enable = true;
-  horizon.ci.enable = true;
-  horizon.ci.horizon-gen-nix = true;
   horizon.formatting.enable = true;
   horizon.formatting.excludes = [
     "initial-packages.nix"
