@@ -9,10 +9,10 @@
 
   inputs = {
     horizon-build-packages.url = "git+https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages?ref=refs/heads/lts/ghc-9.14.x";
-    horizon-flake-parts.url = "git+https://gitlab.horizon-haskell.net/nix/horizon-flake-parts?ref=refs/tags/0.16.0";
+    horizon-flake-parts.url = "git+https://gitlab.horizon-haskell.net/nix/horizon-flake-parts?ref=refs/tags/0.18.0";
     nixica.follows = "horizon-flake-parts/nixica";
     nixpkgs.follows = "horizon-build-packages/nixpkgs";
   };
 
-  outputs = inputs: inputs.nixica.lib.mkFlake inputs ./nix;
+  outputs = inputs: inputs.nixica.lib.mkFlake { inherit inputs; modules = ./nix; ci.modules = ./ci/nix; };
 }
