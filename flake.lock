@@ -908,14 +908,14 @@
       "locked": {
         "lastModified": 1776137954,
         "narHash": "sha256-JUKX8VwFa1YwX+yFwqIUmun2boMcMSzld+MIq4XMvh0=",
-        "ref": "refs/tags/0.21.0",
+        "ref": "refs/tags/0.22.0",
         "rev": "e205312eaa5846d107c5cb43a3563f2a5f26fa98",
         "revCount": 96,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/nix/horizon-flake-parts"
       },
       "original": {
-        "ref": "refs/tags/0.21.0",
+        "ref": "refs/tags/0.22.0",
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/nix/horizon-flake-parts"
       }
