@@ -10,14 +10,7 @@ local: {
         {
           enable = true;
           name = "horizon-core";
-          requiredPackages = [
-            "cabal-install"
-            "cabal2nix"
-            "dhall"
-            "hoogle"
-            "horizon-gen-nix"
-            "sydtest"
-          ];
+          inherit (local.config.horizon.assurances.sets.core) requiredPackages;
           description = "Core Haskell package set for the Horizon toolchain (lts/ghc-9.6.x)";
 
           base = {
