@@ -192,6 +192,42 @@
         "type": "github"
       }
     },
+    "flake-parts_18": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib_18"
+      },
+      "locked": {
+        "lastModified": 1772408722,
+        "narHash": "sha256-rHuJtdcOjK7rAHpHphUb1iCvgkU3GpfvicLMwwnfMT0=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "f20dc5d9b8027381c474144ecabc9034d6a839a3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_19": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib_19"
+      },
+      "locked": {
+        "lastModified": 1772408722,
+        "narHash": "sha256-rHuJtdcOjK7rAHpHphUb1iCvgkU3GpfvicLMwwnfMT0=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "f20dc5d9b8027381c474144ecabc9034d6a839a3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
     "flake-parts_2": {
       "inputs": {
         "nixpkgs-lib": "nixpkgs-lib_2"
@@ -202,6 +238,96 @@
         "owner": "hercules-ci",
         "repo": "flake-parts",
         "rev": "758cf7296bee11f1706a574c77d072b8a7baa881",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_20": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib_20"
+      },
+      "locked": {
+        "lastModified": 1772408722,
+        "narHash": "sha256-rHuJtdcOjK7rAHpHphUb1iCvgkU3GpfvicLMwwnfMT0=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "f20dc5d9b8027381c474144ecabc9034d6a839a3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_21": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib_21"
+      },
+      "locked": {
+        "lastModified": 1772408722,
+        "narHash": "sha256-rHuJtdcOjK7rAHpHphUb1iCvgkU3GpfvicLMwwnfMT0=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "f20dc5d9b8027381c474144ecabc9034d6a839a3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_22": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib_22"
+      },
+      "locked": {
+        "lastModified": 1772408722,
+        "narHash": "sha256-rHuJtdcOjK7rAHpHphUb1iCvgkU3GpfvicLMwwnfMT0=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "f20dc5d9b8027381c474144ecabc9034d6a839a3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_23": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib_23"
+      },
+      "locked": {
+        "lastModified": 1772408722,
+        "narHash": "sha256-rHuJtdcOjK7rAHpHphUb1iCvgkU3GpfvicLMwwnfMT0=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "f20dc5d9b8027381c474144ecabc9034d6a839a3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_24": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib_24"
+      },
+      "locked": {
+        "lastModified": 1772408722,
+        "narHash": "sha256-rHuJtdcOjK7rAHpHphUb1iCvgkU3GpfvicLMwwnfMT0=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "f20dc5d9b8027381c474144ecabc9034d6a839a3",
         "type": "github"
       },
       "original": {
@@ -424,6 +550,26 @@
         "url": "https://gitlab.horizon-haskell.net/nix/ghc-common-hadrian"
       }
     },
+    "ghc-common-hadrian_4": {
+      "inputs": {
+        "nixica": "nixica_3",
+        "nixpkgs": "nixpkgs_28"
+      },
+      "locked": {
+        "lastModified": 1775135392,
+        "narHash": "sha256-qpEXds1QdOzQmFj3upz4491QF6qab0EScOzdUf8EQ9Y=",
+        "ref": "refs/tags/0.6.0",
+        "rev": "9998c51723e7219f441736fe6bc0c0f3162cd549",
+        "revCount": 27,
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/ghc-common-hadrian"
+      },
+      "original": {
+        "ref": "refs/tags/0.6.0",
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/ghc-common-hadrian"
+      }
+    },
     "gitlab-ci": {
       "inputs": {
         "flake-parts": "flake-parts_3",
@@ -623,6 +769,26 @@
         "url": "https://gitlab.horizon-haskell.net/nix/haskell-make-package-set"
       }
     },
+    "haskell-make-package-set_4": {
+      "inputs": {
+        "nixica": "nixica_4",
+        "nixpkgs": "nixpkgs_31"
+      },
+      "locked": {
+        "lastModified": 1775135450,
+        "narHash": "sha256-fhcu+2IYxpgw1cdcq2aVCd1jstRP6uDm0qW7feqCcyo=",
+        "ref": "refs/tags/0.2.0",
+        "rev": "655b6420c28854e76e9ab0b88b1cf912cb19f586",
+        "revCount": 17,
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/haskell-make-package-set"
+      },
+      "original": {
+        "ref": "refs/tags/0.2.0",
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/haskell-make-package-set"
+      }
+    },
     "horizon-build-packages": {
       "inputs": {
         "flake-parts": "flake-parts",
@@ -648,6 +814,31 @@
         "ref": "lts/ghc-9.10.x",
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages"
+      }
+    },
+    "horizon-end-user-assurances": {
+      "inputs": {
+        "horizon-flake-parts": "horizon-flake-parts_4",
+        "nixica": [
+          "horizon-flake-parts",
+          "horizon-end-user-assurances",
+          "horizon-flake-parts",
+          "nixica"
+        ]
+      },
+      "locked": {
+        "lastModified": 1776082773,
+        "narHash": "sha256-Id8r35ukvfrqRvG8+YU15jeL64vc0z91TlLPKNAwVts=",
+        "ref": "refs/tags/0.1.0",
+        "rev": "725e578a4e9b7ab1c30f831482c5d91fc31f6c5f",
+        "revCount": 4,
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/horizon-end-user-assurances"
+      },
+      "original": {
+        "ref": "refs/tags/0.1.0",
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/horizon-end-user-assurances"
       }
     },
     "horizon-flake-parts": {
@@ -707,22 +898,49 @@
       "inputs": {
         "ghc-common-hadrian": "ghc-common-hadrian_3",
         "haskell-make-package-set": "haskell-make-package-set_3",
-        "horizon-supported-systems": "horizon-supported-systems_3",
-        "nixica": "nixica_4",
-        "nixpkgs": "nixpkgs_31",
-        "werrorwolf": "werrorwolf"
+        "horizon-end-user-assurances": "horizon-end-user-assurances",
+        "horizon-hoogle": "horizon-hoogle_2",
+        "horizon-supported-systems": "horizon-supported-systems_4",
+        "nixica": "nixica_11",
+        "nixpkgs": "nixpkgs_52",
+        "werrorwolf": "werrorwolf_2"
       },
       "locked": {
-        "lastModified": 1775168901,
-        "narHash": "sha256-3kocHfkF2M1oVH11u9iYe8vUtnh/Iu1pJZcNffB20Dc=",
-        "ref": "refs/tags/0.19.1",
-        "rev": "1ffacadfd256aee39fc63f1f6fdb5685d08f0457",
-        "revCount": 92,
+        "lastModified": 1776137954,
+        "narHash": "sha256-JUKX8VwFa1YwX+yFwqIUmun2boMcMSzld+MIq4XMvh0=",
+        "ref": "refs/tags/0.21.0",
+        "rev": "e205312eaa5846d107c5cb43a3563f2a5f26fa98",
+        "revCount": 96,
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/nix/horizon-flake-parts"
       },
       "original": {
-        "ref": "refs/tags/0.19.1",
+        "ref": "refs/tags/0.21.0",
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/horizon-flake-parts"
+      }
+    },
+    "horizon-flake-parts_4": {
+      "inputs": {
+        "ghc-common-hadrian": "ghc-common-hadrian_4",
+        "haskell-make-package-set": "haskell-make-package-set_4",
+        "horizon-hoogle": "horizon-hoogle",
+        "horizon-supported-systems": "horizon-supported-systems_3",
+        "nixica": "nixica_7",
+        "nixpkgs": "nixpkgs_40",
+        "werrorwolf": "werrorwolf"
+      },
+      "locked": {
+        "lastModified": 1775217427,
+        "narHash": "sha256-JCi8RX1c5U7OjIB7huPhtQwdBmkDBGscLNkol/NF7Bg=",
+        "ref": "refs/tags/0.20.0",
+        "rev": "d741cbf5a2283ced633f987d328098b485abd9d0",
+        "revCount": 94,
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/horizon-flake-parts"
+      },
+      "original": {
+        "ref": "refs/tags/0.20.0",
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/nix/horizon-flake-parts"
       }
@@ -748,6 +966,46 @@
         "ref": "lts/ghc-9.10.x",
         "type": "git",
         "url": "https://gitlab.horizon-haskell.net/ghc/horizon-ghc"
+      }
+    },
+    "horizon-hoogle": {
+      "inputs": {
+        "nixica": "nixica_5",
+        "nixpkgs": "nixpkgs_34"
+      },
+      "locked": {
+        "lastModified": 1775214518,
+        "narHash": "sha256-e7FQLg4dBoMCvjot2QVwmVsGO/S9nWK8l7CNRi67WkI=",
+        "ref": "refs/tags/0.2.0",
+        "rev": "b5f2fbdf92f55cb3c2b5ec5347d1b3c5d32abe07",
+        "revCount": 9,
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/horizon-hoogle"
+      },
+      "original": {
+        "ref": "refs/tags/0.2.0",
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/horizon-hoogle"
+      }
+    },
+    "horizon-hoogle_2": {
+      "inputs": {
+        "nixica": "nixica_9",
+        "nixpkgs": "nixpkgs_46"
+      },
+      "locked": {
+        "lastModified": 1775214518,
+        "narHash": "sha256-e7FQLg4dBoMCvjot2QVwmVsGO/S9nWK8l7CNRi67WkI=",
+        "ref": "refs/tags/0.2.0",
+        "rev": "b5f2fbdf92f55cb3c2b5ec5347d1b3c5d32abe07",
+        "revCount": 9,
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/horizon-hoogle"
+      },
+      "original": {
+        "ref": "refs/tags/0.2.0",
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/horizon-hoogle"
       }
     },
     "horizon-supported-systems": {
@@ -798,8 +1056,28 @@
     },
     "horizon-supported-systems_3": {
       "inputs": {
-        "nixica": "nixica_3",
-        "nixpkgs": "nixpkgs_28"
+        "nixica": "nixica_6",
+        "nixpkgs": "nixpkgs_37"
+      },
+      "locked": {
+        "lastModified": 1775135261,
+        "narHash": "sha256-ZAjrHxWbJKHpPVa4pY23CNo1uHFWPlt/As8NXuynCMU=",
+        "ref": "refs/tags/1.4.0",
+        "rev": "ad3c9f7024b838880900877f2b70f4bb1749432b",
+        "revCount": 22,
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/horizon-supported-systems"
+      },
+      "original": {
+        "ref": "refs/tags/1.4.0",
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/horizon-supported-systems"
+      }
+    },
+    "horizon-supported-systems_4": {
+      "inputs": {
+        "nixica": "nixica_10",
+        "nixpkgs": "nixpkgs_49"
       },
       "locked": {
         "lastModified": 1775135261,
@@ -951,6 +1229,36 @@
         "type": "github"
       }
     },
+    "import-tree_18": {
+      "locked": {
+        "lastModified": 1772999353,
+        "narHash": "sha256-dPb0WxUhFaz6wuR3B6ysqFJpsu8txKDPZvS47AT2XLI=",
+        "owner": "vic",
+        "repo": "import-tree",
+        "rev": "545a4df146fce44d155573e47f5a777985acf912",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vic",
+        "repo": "import-tree",
+        "type": "github"
+      }
+    },
+    "import-tree_19": {
+      "locked": {
+        "lastModified": 1772999353,
+        "narHash": "sha256-dPb0WxUhFaz6wuR3B6ysqFJpsu8txKDPZvS47AT2XLI=",
+        "owner": "vic",
+        "repo": "import-tree",
+        "rev": "545a4df146fce44d155573e47f5a777985acf912",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vic",
+        "repo": "import-tree",
+        "type": "github"
+      }
+    },
     "import-tree_2": {
       "locked": {
         "lastModified": 1752730890,
@@ -958,6 +1266,81 @@
         "owner": "vic",
         "repo": "import-tree",
         "rev": "6ebb8cb87987b20264c09296166543fd3761d274",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vic",
+        "repo": "import-tree",
+        "type": "github"
+      }
+    },
+    "import-tree_20": {
+      "locked": {
+        "lastModified": 1772999353,
+        "narHash": "sha256-dPb0WxUhFaz6wuR3B6ysqFJpsu8txKDPZvS47AT2XLI=",
+        "owner": "vic",
+        "repo": "import-tree",
+        "rev": "545a4df146fce44d155573e47f5a777985acf912",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vic",
+        "repo": "import-tree",
+        "type": "github"
+      }
+    },
+    "import-tree_21": {
+      "locked": {
+        "lastModified": 1772999353,
+        "narHash": "sha256-dPb0WxUhFaz6wuR3B6ysqFJpsu8txKDPZvS47AT2XLI=",
+        "owner": "vic",
+        "repo": "import-tree",
+        "rev": "545a4df146fce44d155573e47f5a777985acf912",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vic",
+        "repo": "import-tree",
+        "type": "github"
+      }
+    },
+    "import-tree_22": {
+      "locked": {
+        "lastModified": 1772999353,
+        "narHash": "sha256-dPb0WxUhFaz6wuR3B6ysqFJpsu8txKDPZvS47AT2XLI=",
+        "owner": "vic",
+        "repo": "import-tree",
+        "rev": "545a4df146fce44d155573e47f5a777985acf912",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vic",
+        "repo": "import-tree",
+        "type": "github"
+      }
+    },
+    "import-tree_23": {
+      "locked": {
+        "lastModified": 1772999353,
+        "narHash": "sha256-dPb0WxUhFaz6wuR3B6ysqFJpsu8txKDPZvS47AT2XLI=",
+        "owner": "vic",
+        "repo": "import-tree",
+        "rev": "545a4df146fce44d155573e47f5a777985acf912",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vic",
+        "repo": "import-tree",
+        "type": "github"
+      }
+    },
+    "import-tree_24": {
+      "locked": {
+        "lastModified": 1772999353,
+        "narHash": "sha256-dPb0WxUhFaz6wuR3B6ysqFJpsu8txKDPZvS47AT2XLI=",
+        "owner": "vic",
+        "repo": "import-tree",
+        "rev": "545a4df146fce44d155573e47f5a777985acf912",
         "type": "github"
       },
       "original": {
@@ -1095,6 +1478,78 @@
         "type": "gitlab"
       }
     },
+    "nixica_10": {
+      "inputs": {
+        "flake-parts": "flake-parts_22",
+        "import-tree": "import-tree_22",
+        "nixpkgs": "nixpkgs_47",
+        "treefmt-nix": "treefmt-nix_20"
+      },
+      "locked": {
+        "host": "gitlab.horizon-haskell.net",
+        "lastModified": 1775077024,
+        "narHash": "sha256-CjOPszD6W9aX3p0U8mpSX/xugR9fLEaPqRSi4x7DQow=",
+        "owner": "nix",
+        "repo": "nixica",
+        "rev": "21b916eec21d6ffe7b1395dbae2be6b58a4b0f6d",
+        "type": "gitlab"
+      },
+      "original": {
+        "host": "gitlab.horizon-haskell.net",
+        "owner": "nix",
+        "ref": "refs/tags/0.9.0",
+        "repo": "nixica",
+        "type": "gitlab"
+      }
+    },
+    "nixica_11": {
+      "inputs": {
+        "flake-parts": "flake-parts_23",
+        "import-tree": "import-tree_23",
+        "nixpkgs": "nixpkgs_50",
+        "treefmt-nix": "treefmt-nix_21"
+      },
+      "locked": {
+        "host": "gitlab.horizon-haskell.net",
+        "lastModified": 1775077024,
+        "narHash": "sha256-CjOPszD6W9aX3p0U8mpSX/xugR9fLEaPqRSi4x7DQow=",
+        "owner": "nix",
+        "repo": "nixica",
+        "rev": "21b916eec21d6ffe7b1395dbae2be6b58a4b0f6d",
+        "type": "gitlab"
+      },
+      "original": {
+        "host": "gitlab.horizon-haskell.net",
+        "owner": "nix",
+        "ref": "refs/tags/0.9.0",
+        "repo": "nixica",
+        "type": "gitlab"
+      }
+    },
+    "nixica_12": {
+      "inputs": {
+        "flake-parts": "flake-parts_24",
+        "import-tree": "import-tree_24",
+        "nixpkgs": "nixpkgs_53",
+        "treefmt-nix": "treefmt-nix_22"
+      },
+      "locked": {
+        "host": "gitlab.horizon-haskell.net",
+        "lastModified": 1775077024,
+        "narHash": "sha256-CjOPszD6W9aX3p0U8mpSX/xugR9fLEaPqRSi4x7DQow=",
+        "owner": "nix",
+        "repo": "nixica",
+        "rev": "21b916eec21d6ffe7b1395dbae2be6b58a4b0f6d",
+        "type": "gitlab"
+      },
+      "original": {
+        "host": "gitlab.horizon-haskell.net",
+        "owner": "nix",
+        "ref": "refs/tags/0.9.0",
+        "repo": "nixica",
+        "type": "gitlab"
+      }
+    },
     "nixica_2": {
       "inputs": {
         "flake-parts": "flake-parts_14",
@@ -1173,6 +1628,102 @@
         "import-tree": "import-tree_17",
         "nixpkgs": "nixpkgs_32",
         "treefmt-nix": "treefmt-nix_15"
+      },
+      "locked": {
+        "host": "gitlab.horizon-haskell.net",
+        "lastModified": 1775077024,
+        "narHash": "sha256-CjOPszD6W9aX3p0U8mpSX/xugR9fLEaPqRSi4x7DQow=",
+        "owner": "nix",
+        "repo": "nixica",
+        "rev": "21b916eec21d6ffe7b1395dbae2be6b58a4b0f6d",
+        "type": "gitlab"
+      },
+      "original": {
+        "host": "gitlab.horizon-haskell.net",
+        "owner": "nix",
+        "ref": "refs/tags/0.9.0",
+        "repo": "nixica",
+        "type": "gitlab"
+      }
+    },
+    "nixica_6": {
+      "inputs": {
+        "flake-parts": "flake-parts_18",
+        "import-tree": "import-tree_18",
+        "nixpkgs": "nixpkgs_35",
+        "treefmt-nix": "treefmt-nix_16"
+      },
+      "locked": {
+        "host": "gitlab.horizon-haskell.net",
+        "lastModified": 1775077024,
+        "narHash": "sha256-CjOPszD6W9aX3p0U8mpSX/xugR9fLEaPqRSi4x7DQow=",
+        "owner": "nix",
+        "repo": "nixica",
+        "rev": "21b916eec21d6ffe7b1395dbae2be6b58a4b0f6d",
+        "type": "gitlab"
+      },
+      "original": {
+        "host": "gitlab.horizon-haskell.net",
+        "owner": "nix",
+        "ref": "refs/tags/0.9.0",
+        "repo": "nixica",
+        "type": "gitlab"
+      }
+    },
+    "nixica_7": {
+      "inputs": {
+        "flake-parts": "flake-parts_19",
+        "import-tree": "import-tree_19",
+        "nixpkgs": "nixpkgs_38",
+        "treefmt-nix": "treefmt-nix_17"
+      },
+      "locked": {
+        "host": "gitlab.horizon-haskell.net",
+        "lastModified": 1775077024,
+        "narHash": "sha256-CjOPszD6W9aX3p0U8mpSX/xugR9fLEaPqRSi4x7DQow=",
+        "owner": "nix",
+        "repo": "nixica",
+        "rev": "21b916eec21d6ffe7b1395dbae2be6b58a4b0f6d",
+        "type": "gitlab"
+      },
+      "original": {
+        "host": "gitlab.horizon-haskell.net",
+        "owner": "nix",
+        "ref": "refs/tags/0.9.0",
+        "repo": "nixica",
+        "type": "gitlab"
+      }
+    },
+    "nixica_8": {
+      "inputs": {
+        "flake-parts": "flake-parts_20",
+        "import-tree": "import-tree_20",
+        "nixpkgs": "nixpkgs_41",
+        "treefmt-nix": "treefmt-nix_18"
+      },
+      "locked": {
+        "host": "gitlab.horizon-haskell.net",
+        "lastModified": 1775077024,
+        "narHash": "sha256-CjOPszD6W9aX3p0U8mpSX/xugR9fLEaPqRSi4x7DQow=",
+        "owner": "nix",
+        "repo": "nixica",
+        "rev": "21b916eec21d6ffe7b1395dbae2be6b58a4b0f6d",
+        "type": "gitlab"
+      },
+      "original": {
+        "host": "gitlab.horizon-haskell.net",
+        "owner": "nix",
+        "ref": "refs/tags/0.9.0",
+        "repo": "nixica",
+        "type": "gitlab"
+      }
+    },
+    "nixica_9": {
+      "inputs": {
+        "flake-parts": "flake-parts_21",
+        "import-tree": "import-tree_21",
+        "nixpkgs": "nixpkgs_44",
+        "treefmt-nix": "treefmt-nix_19"
       },
       "locked": {
         "host": "gitlab.horizon-haskell.net",
@@ -1342,6 +1893,36 @@
         "type": "github"
       }
     },
+    "nixpkgs-lib_18": {
+      "locked": {
+        "lastModified": 1772328832,
+        "narHash": "sha256-e+/T/pmEkLP6BHhYjx6GmwP5ivonQQn0bJdH9YrRB+Q=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "c185c7a5e5dd8f9add5b2f8ebeff00888b070742",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib_19": {
+      "locked": {
+        "lastModified": 1772328832,
+        "narHash": "sha256-e+/T/pmEkLP6BHhYjx6GmwP5ivonQQn0bJdH9YrRB+Q=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "c185c7a5e5dd8f9add5b2f8ebeff00888b070742",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
     "nixpkgs-lib_2": {
       "locked": {
         "lastModified": 1754788789,
@@ -1349,6 +1930,81 @@
         "owner": "nix-community",
         "repo": "nixpkgs.lib",
         "rev": "a73b9c743612e4244d865a2fdee11865283c04e6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib_20": {
+      "locked": {
+        "lastModified": 1772328832,
+        "narHash": "sha256-e+/T/pmEkLP6BHhYjx6GmwP5ivonQQn0bJdH9YrRB+Q=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "c185c7a5e5dd8f9add5b2f8ebeff00888b070742",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib_21": {
+      "locked": {
+        "lastModified": 1772328832,
+        "narHash": "sha256-e+/T/pmEkLP6BHhYjx6GmwP5ivonQQn0bJdH9YrRB+Q=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "c185c7a5e5dd8f9add5b2f8ebeff00888b070742",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib_22": {
+      "locked": {
+        "lastModified": 1772328832,
+        "narHash": "sha256-e+/T/pmEkLP6BHhYjx6GmwP5ivonQQn0bJdH9YrRB+Q=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "c185c7a5e5dd8f9add5b2f8ebeff00888b070742",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib_23": {
+      "locked": {
+        "lastModified": 1772328832,
+        "narHash": "sha256-e+/T/pmEkLP6BHhYjx6GmwP5ivonQQn0bJdH9YrRB+Q=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "c185c7a5e5dd8f9add5b2f8ebeff00888b070742",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib_24": {
+      "locked": {
+        "lastModified": 1772328832,
+        "narHash": "sha256-e+/T/pmEkLP6BHhYjx6GmwP5ivonQQn0bJdH9YrRB+Q=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "c185c7a5e5dd8f9add5b2f8ebeff00888b070742",
         "type": "github"
       },
       "original": {
@@ -1768,16 +2424,16 @@
     },
     "nixpkgs_28": {
       "locked": {
-        "lastModified": 1764521362,
-        "narHash": "sha256-M101xMtWdF1eSD0xhiR8nG8CXRlHmv6V+VoY65Smwf4=",
+        "lastModified": 1748026580,
+        "narHash": "sha256-rWtXrcIzU5wm/C8F9LWvUfBGu5U5E7cFzPYT1pHIJaQ=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "871b9fd269ff6246794583ce4ee1031e1da71895",
+        "rev": "11cb3517b3af6af300dd6c055aeda73c9bf52c48",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
-        "ref": "refs/tags/25.11",
+        "ref": "refs/tags/25.05",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -1894,6 +2550,86 @@
         "type": "github"
       }
     },
+    "nixpkgs_35": {
+      "locked": {
+        "lastModified": 1764521362,
+        "narHash": "sha256-M101xMtWdF1eSD0xhiR8nG8CXRlHmv6V+VoY65Smwf4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "871b9fd269ff6246794583ce4ee1031e1da71895",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "refs/tags/25.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_36": {
+      "locked": {
+        "lastModified": 1770107345,
+        "narHash": "sha256-tbS0Ebx2PiA1FRW8mt8oejR0qMXmziJmPaU1d4kYY9g=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "4533d9293756b63904b7238acb84ac8fe4c8c2c4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_37": {
+      "locked": {
+        "lastModified": 1764521362,
+        "narHash": "sha256-M101xMtWdF1eSD0xhiR8nG8CXRlHmv6V+VoY65Smwf4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "871b9fd269ff6246794583ce4ee1031e1da71895",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "refs/tags/25.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_38": {
+      "locked": {
+        "lastModified": 1764521362,
+        "narHash": "sha256-M101xMtWdF1eSD0xhiR8nG8CXRlHmv6V+VoY65Smwf4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "871b9fd269ff6246794583ce4ee1031e1da71895",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "refs/tags/25.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_39": {
+      "locked": {
+        "lastModified": 1770107345,
+        "narHash": "sha256-tbS0Ebx2PiA1FRW8mt8oejR0qMXmziJmPaU1d4kYY9g=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "4533d9293756b63904b7238acb84ac8fe4c8c2c4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs_4": {
       "locked": {
         "lastModified": 1754340878,
@@ -1910,6 +2646,166 @@
         "type": "github"
       }
     },
+    "nixpkgs_40": {
+      "locked": {
+        "lastModified": 1764521362,
+        "narHash": "sha256-M101xMtWdF1eSD0xhiR8nG8CXRlHmv6V+VoY65Smwf4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "871b9fd269ff6246794583ce4ee1031e1da71895",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "refs/tags/25.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_41": {
+      "locked": {
+        "lastModified": 1764521362,
+        "narHash": "sha256-M101xMtWdF1eSD0xhiR8nG8CXRlHmv6V+VoY65Smwf4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "871b9fd269ff6246794583ce4ee1031e1da71895",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "refs/tags/25.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_42": {
+      "locked": {
+        "lastModified": 1770107345,
+        "narHash": "sha256-tbS0Ebx2PiA1FRW8mt8oejR0qMXmziJmPaU1d4kYY9g=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "4533d9293756b63904b7238acb84ac8fe4c8c2c4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_43": {
+      "locked": {
+        "lastModified": 1764521362,
+        "narHash": "sha256-M101xMtWdF1eSD0xhiR8nG8CXRlHmv6V+VoY65Smwf4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "871b9fd269ff6246794583ce4ee1031e1da71895",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "refs/tags/25.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_44": {
+      "locked": {
+        "lastModified": 1764521362,
+        "narHash": "sha256-M101xMtWdF1eSD0xhiR8nG8CXRlHmv6V+VoY65Smwf4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "871b9fd269ff6246794583ce4ee1031e1da71895",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "refs/tags/25.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_45": {
+      "locked": {
+        "lastModified": 1770107345,
+        "narHash": "sha256-tbS0Ebx2PiA1FRW8mt8oejR0qMXmziJmPaU1d4kYY9g=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "4533d9293756b63904b7238acb84ac8fe4c8c2c4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_46": {
+      "locked": {
+        "lastModified": 1764521362,
+        "narHash": "sha256-M101xMtWdF1eSD0xhiR8nG8CXRlHmv6V+VoY65Smwf4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "871b9fd269ff6246794583ce4ee1031e1da71895",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "refs/tags/25.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_47": {
+      "locked": {
+        "lastModified": 1764521362,
+        "narHash": "sha256-M101xMtWdF1eSD0xhiR8nG8CXRlHmv6V+VoY65Smwf4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "871b9fd269ff6246794583ce4ee1031e1da71895",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "refs/tags/25.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_48": {
+      "locked": {
+        "lastModified": 1770107345,
+        "narHash": "sha256-tbS0Ebx2PiA1FRW8mt8oejR0qMXmziJmPaU1d4kYY9g=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "4533d9293756b63904b7238acb84ac8fe4c8c2c4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_49": {
+      "locked": {
+        "lastModified": 1764521362,
+        "narHash": "sha256-M101xMtWdF1eSD0xhiR8nG8CXRlHmv6V+VoY65Smwf4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "871b9fd269ff6246794583ce4ee1031e1da71895",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "refs/tags/25.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs_5": {
       "locked": {
         "lastModified": 1760596604,
@@ -1922,6 +2818,102 @@
       "original": {
         "owner": "nixos",
         "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_50": {
+      "locked": {
+        "lastModified": 1764521362,
+        "narHash": "sha256-M101xMtWdF1eSD0xhiR8nG8CXRlHmv6V+VoY65Smwf4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "871b9fd269ff6246794583ce4ee1031e1da71895",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "refs/tags/25.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_51": {
+      "locked": {
+        "lastModified": 1770107345,
+        "narHash": "sha256-tbS0Ebx2PiA1FRW8mt8oejR0qMXmziJmPaU1d4kYY9g=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "4533d9293756b63904b7238acb84ac8fe4c8c2c4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_52": {
+      "locked": {
+        "lastModified": 1764521362,
+        "narHash": "sha256-M101xMtWdF1eSD0xhiR8nG8CXRlHmv6V+VoY65Smwf4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "871b9fd269ff6246794583ce4ee1031e1da71895",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "refs/tags/25.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_53": {
+      "locked": {
+        "lastModified": 1764521362,
+        "narHash": "sha256-M101xMtWdF1eSD0xhiR8nG8CXRlHmv6V+VoY65Smwf4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "871b9fd269ff6246794583ce4ee1031e1da71895",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "refs/tags/25.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_54": {
+      "locked": {
+        "lastModified": 1770107345,
+        "narHash": "sha256-tbS0Ebx2PiA1FRW8mt8oejR0qMXmziJmPaU1d4kYY9g=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "4533d9293756b63904b7238acb84ac8fe4c8c2c4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_55": {
+      "locked": {
+        "lastModified": 1764521362,
+        "narHash": "sha256-M101xMtWdF1eSD0xhiR8nG8CXRlHmv6V+VoY65Smwf4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "871b9fd269ff6246794583ce4ee1031e1da71895",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "refs/tags/25.11",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -2130,6 +3122,78 @@
         "type": "github"
       }
     },
+    "treefmt-nix_16": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_36"
+      },
+      "locked": {
+        "lastModified": 1773297127,
+        "narHash": "sha256-6E/yhXP7Oy/NbXtf1ktzmU8SdVqJQ09HC/48ebEGBpk=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "71b125cd05fbfd78cab3e070b73544abe24c5016",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "treefmt-nix_17": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_39"
+      },
+      "locked": {
+        "lastModified": 1773297127,
+        "narHash": "sha256-6E/yhXP7Oy/NbXtf1ktzmU8SdVqJQ09HC/48ebEGBpk=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "71b125cd05fbfd78cab3e070b73544abe24c5016",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "treefmt-nix_18": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_42"
+      },
+      "locked": {
+        "lastModified": 1773297127,
+        "narHash": "sha256-6E/yhXP7Oy/NbXtf1ktzmU8SdVqJQ09HC/48ebEGBpk=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "71b125cd05fbfd78cab3e070b73544abe24c5016",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "treefmt-nix_19": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_45"
+      },
+      "locked": {
+        "lastModified": 1773297127,
+        "narHash": "sha256-6E/yhXP7Oy/NbXtf1ktzmU8SdVqJQ09HC/48ebEGBpk=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "71b125cd05fbfd78cab3e070b73544abe24c5016",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
     "treefmt-nix_2": {
       "inputs": {
         "nixpkgs": "nixpkgs_4"
@@ -2140,6 +3204,60 @@
         "owner": "numtide",
         "repo": "treefmt-nix",
         "rev": "5eda4ee8121f97b218f7cc73f5172098d458f1d1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "treefmt-nix_20": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_48"
+      },
+      "locked": {
+        "lastModified": 1773297127,
+        "narHash": "sha256-6E/yhXP7Oy/NbXtf1ktzmU8SdVqJQ09HC/48ebEGBpk=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "71b125cd05fbfd78cab3e070b73544abe24c5016",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "treefmt-nix_21": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_51"
+      },
+      "locked": {
+        "lastModified": 1773297127,
+        "narHash": "sha256-6E/yhXP7Oy/NbXtf1ktzmU8SdVqJQ09HC/48ebEGBpk=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "71b125cd05fbfd78cab3e070b73544abe24c5016",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "type": "github"
+      }
+    },
+    "treefmt-nix_22": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_54"
+      },
+      "locked": {
+        "lastModified": 1773297127,
+        "narHash": "sha256-6E/yhXP7Oy/NbXtf1ktzmU8SdVqJQ09HC/48ebEGBpk=",
+        "owner": "numtide",
+        "repo": "treefmt-nix",
+        "rev": "71b125cd05fbfd78cab3e070b73544abe24c5016",
         "type": "github"
       },
       "original": {
@@ -2276,8 +3394,28 @@
     },
     "werrorwolf": {
       "inputs": {
-        "nixica": "nixica_5",
-        "nixpkgs": "nixpkgs_34"
+        "nixica": "nixica_8",
+        "nixpkgs": "nixpkgs_43"
+      },
+      "locked": {
+        "lastModified": 1775135312,
+        "narHash": "sha256-FeKya6elCJhLzv5V4nAM29ci3hkUmZyOfD2/g2eLi3w=",
+        "ref": "refs/tags/0.5.0",
+        "rev": "372ad0d14d7ae9af8d661f6553c1322aa61e46bb",
+        "revCount": 27,
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/werrorwolf"
+      },
+      "original": {
+        "ref": "refs/tags/0.5.0",
+        "type": "git",
+        "url": "https://gitlab.horizon-haskell.net/nix/werrorwolf"
+      }
+    },
+    "werrorwolf_2": {
+      "inputs": {
+        "nixica": "nixica_12",
+        "nixpkgs": "nixpkgs_55"
       },
       "locked": {
         "lastModified": 1775135312,
