@@ -8,7 +8,7 @@
 
   inputs = {
     horizon-build-packages.url = "git+https://gitlab.horizon-haskell.net/package-sets/horizon-build-packages?ref=lts/ghc-9.6.x";
-    horizon-flake-parts.url = "git+https://gitlab.horizon-haskell.net/nix/horizon-flake-parts?ref=refs/tags/0.21.0";
+    horizon-flake-parts.url = "git+https://gitlab.horizon-haskell.net/nix/horizon-flake-parts?ref=refs/tags/0.22.0";
     nixica.follows = "horizon-flake-parts/nixica";
     nixpkgs.follows = "horizon-build-packages/nixpkgs";
   };
