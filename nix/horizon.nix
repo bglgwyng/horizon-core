@@ -1,6 +1,6 @@
 local: {
   perSystem =
-    { pkgs, lib, system, ... }:
+    { config, pkgs, lib, system, ... }:
     {
       horizon.packageSet =
         let
@@ -10,7 +10,7 @@ local: {
         {
           enable = true;
           name = "horizon-core";
-          inherit (local.config.horizon.assurances.sets.core) requiredPackages;
+          inherit (config.horizon.assurances.sets.core) requiredPackages;
           description = "Core Haskell package set for the Horizon toolchain (lts/ghc-9.12.x)";
 
           base = {
